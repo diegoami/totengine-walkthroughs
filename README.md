@@ -1,4 +1,15 @@
-# Scenarios played to win
+# ToTEngine walkthroughs and scenario management
+
+Companion to [ToTEngine](https://github.com/diegoami/totengine). Walkthroughs, plans, diaries, recorded games and results live here, apart from the software. Scenario inventory and test records are in [scenarios/](scenarios/README.md).
+
+The commands run in a ToTEngine checkout with this repository beside it:
+
+```bash
+git clone https://github.com/diegoami/totengine
+git clone https://github.com/diegoami/totengine-walkthroughs ../totengine-walkthroughs
+```
+
+## Scenarios played to win
 
 One seat of a scenario is played as a person would play it: first by hand, turn by turn, with a diary; then a program
 is written that follows the plan by itself, and it is judged on games nobody has looked at. The other seats are played by
@@ -19,25 +30,25 @@ the original's AI (`original-units-1`).
 
 A seat that only ends its turns loses all 24 decisively, in either scenario.
 
-**To watch a game again on the map**, with the scenario in the folder its file names ([where it comes from](../scenarios.md)):
+**To watch a game again on the map**, with the scenario in the folder its file names ([where it comes from](https://github.com/diegoami/totengine/blob/main/docs/scenarios.md)):
 
 ```sh
-cargo run --release -p totui --bin totplay -- --replay=docs/play/falklands/program-seed1001.orders --film
+cargo run --release -p totui --bin totplay -- --replay=../totengine-walkthroughs/falklands/program-seed1001.orders --film
 ```
 
 ```sh
-cargo run --release -p totui --bin totplay -- --replay=docs/play/rome/program-seed4021.orders --film
+cargo run --release -p totui --bin totplay -- --replay=../totengine-walkthroughs/rome/program-seed4021.orders --film
 ```
 
 ```sh
-cargo run --release -p totui --bin totplay -- --replay=docs/play/hannibal/program-seed9402.orders --film
+cargo run --release -p totui --bin totplay -- --replay=../totengine-walkthroughs/hannibal/program-seed9402.orders --film
 ```
 
 `--features desktop --bin totdesktop` opens a window of its own. Without `--film` the watching screen has its frame. For the result alone:
 
 ```sh
 cargo build --release -p totui --example seat
-python3 tools/player/seat.py replay docs/play/falklands/program-seed1001.orders
+python3 tools/player/seat.py replay ../totengine-walkthroughs/falklands/program-seed1001.orders
 ```
 
 It gives the recorded orders to a new game and prints the result. A record belongs to its build: when computer play changes, the same orders

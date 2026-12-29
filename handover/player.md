@@ -24,7 +24,7 @@ judged version, and has no judgement of its own. For the proven program take the
 
 ## 2. How to play
 
-Build once, and point to an installation of the game with the scenario in it (which files each needs: [scenarios](../../scenarios.md)):
+Build once, and point to an installation of the game with the scenario in it (which files each needs: [scenarios](https://github.com/diegoami/totengine/blob/main/docs/scenarios.md)):
 
 ```sh
 cargo build --release -p totui --example seat --example arena
@@ -116,7 +116,7 @@ unpack `.rar`. Treat a downloaded archive as untrusted: a folder of its own outs
 
 ## 5. Napoléon I: begin anew
 
-The game on seed 2 is recorded to turn 51 (`docs/play/napoleon/seed2-to-turn-51.orders`: commit `a0c9e6b1`, corrections 1941895574). A record gets its board only at the end of a game, so this one has none; replayed it gives turn 51,
+The game on seed 2 is recorded to turn 51 (`napoleon/seed2-to-turn-51.orders`: commit `a0c9e6b1`, corrections 1941895574). A record gets its board only at the end of a game, so this one has none; replayed it gives turn 51,
 52 towns, 127 units, 280 francs. It did so on this branch with main of 2026-12-28 merged too (`8266bba7`). Nothing in it was taken back. Austria made peace on turn 8, Prussia and Russia on turn 35. Then France shrank, and five of ten cities is all it holds. **I recommend a fresh game on a new seed**, not this one.
 
 **The lessons, in the order of what they cost:**

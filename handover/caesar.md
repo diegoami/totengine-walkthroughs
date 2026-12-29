@@ -5,13 +5,13 @@
 > the sea: without ships fifteen conquests give at most 37. No game here has tried the ships, and none has withstood the revolt.
 
 Written on 2026-12-29 for somebody who has seen none of the work. Longer texts: [Caesar's diary](../caesar/diary.md),
-[Napoléon's notes](../napoleon/notes.md), [the seat's protocol](../protocol.md), [what the engine does for scripts](../../tracks/fragments/lua-scenarios.md).
+[Napoléon's notes](../napoleon/notes.md), [the seat's protocol](../protocol.md), [what the engine does for scripts](https://github.com/diegoami/totengine/blob/main/docs/tracks/fragments/lua-scenarios.md).
 
 **Caesar has not been won here.** Six games by hand count: best 32 points, 50 are a marginal victory. The person who played had read the script.
 
 ## Installing the four scenarios
 
-No file of theirs is in the repository. The archives are on the Scenario League (addresses in [scenarios.md](../../scenarios.md)); unpack each into
+No file of theirs is in the repository. The archives are on the Scenario League (addresses in [scenarios.md](https://github.com/diegoami/totengine/blob/main/docs/scenarios.md)); unpack each into
 a new folder first and look at it. They go under `Scenario/` of the Test of Time folder that `CIVTOT_HOME` names.
 
 | Scenario, author | From | Into | Start |

@@ -2,7 +2,7 @@
 
 Owner, 2026-12-28: the sessions that play scenarios finish here; another tool takes the work over. The engine and the clients go on being built in Claude.
 
-**The goal** stays the one at the top of [codex-goal.md](../../codex-goal.md): the scenarios play as their authors meant, and they are won, *first by hand, then by a program or a character that follows the plan*.
+**The goal** stays the one at the top of [codex-goal.md](https://github.com/diegoami/totengine/blob/main/docs/codex-goal.md): the scenarios play as their authors meant, and they are won, *first by hand, then by a program or a character that follows the plan*.
 
 | Read | For |
 | --- | --- |
@@ -11,13 +11,13 @@ Owner, 2026-12-28: the sessions that play scenarios finish here; another tool ta
 | [characters.md](characters.md) | characters to watch, the guide to scenarios and the laboratory |
 | [builtin-2.md](builtin-2.md) | our own better computer player, on whose army characters are built |
 | [the seat's protocol](../protocol.md), [the results so far](../README.md) | |
-| [scenario-readmes.md](../../scenario-readmes.md) | what each author asks for, whom to play and how it is won |
+| [scenario-readmes.md](https://github.com/diegoami/totengine/blob/main/docs/scenario-readmes.md) | what each author asks for, whom to play and how it is won |
 
 ## Who does what
 
 | | Outside | In Claude |
 | --- | --- | --- |
-| Files | `docs/play/**`, `docs/lab/**`, `tools/player/**`, `tools/test_player.py`, `crates/engine/src/character/*.txt`, the laboratory's repository | everything else: engine, clients, probes, evidence, registries, `CHANGELOG.md` |
+| Files | this walkthroughs repository (`plans`, diaries, records, results, tested, scenario management); `docs/lab/**`, `tools/player/**`, `tools/test_player.py`, `crates/engine/src/character/*.txt`, the laboratory's repository | everything else: engine, clients, probes, evidence, registries, `CHANGELOG.md` |
 | Branches | `play/*` | `claude/*` |
 | A fault in the engine or a client | an issue whose title begins with `Play:`, with the shortest way to see it | mended there, answered in the issue |
 | Into `main` | a pull request of one finished result; the tests below green | the same |

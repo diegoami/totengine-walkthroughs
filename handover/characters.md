@@ -14,13 +14,13 @@ A **character** is a computer player of ours for one civilization of one scenari
 
 The owner has decided that they stay for watched games: they do not become opponents in a game a person plays. `original-units-1` and `builtin-1` must play exactly as before, whatever is done for a character.
 
-The whole story, with everything that failed, is [characters-plan.md](../../lab/characters-plan.md): section 7 West Rome, 8 the Falklands, 9 Hannibal.
+The whole story, with everything that failed, is [characters-plan.md](https://github.com/diegoami/totengine/blob/main/docs/lab/characters-plan.md): section 7 West Rome, 8 the Falklands, 9 Hannibal.
 
 ## Before you begin
 
-- **The game's files.** Everything needs your own Test of Time installation; below it is `$HOME_TOT`. The scenarios lie where [the guide](../../scenario-guide.md) says; where each comes from is in [scenarios.md](../../scenarios.md). Nothing of an installation may go into a repository, and nothing made from one but names and numbers.
+- **The game's files.** Everything needs your own Test of Time installation; below it is `$HOME_TOT`. The scenarios lie where [the guide](https://github.com/diegoami/totengine/blob/main/docs/scenario-guide.md) says; where each comes from is in [scenarios.md](https://github.com/diegoami/totengine/blob/main/docs/scenarios.md). Nothing of an installation may go into a repository, and nothing made from one but names and numbers.
 - **Build:** `cargo build --release -p totui --example arena --example scenario_facts`
-- **The arena** plays a scenario many times with nobody in a seat, a line of JSON a game: `target/release/examples/arena SCENARIO LINEUP SEEDS [JOBS [SHEET]]`. What a line says stands at the top of [arena.rs](../../../crates/totui/examples/arena.rs). The same commit, line-up, sheet and seed give the same game, always. If they do not, something walks an unordered set: that is a fault, and it has happened.
+- **The arena** plays a scenario many times with nobody in a seat, a line of JSON a game: `target/release/examples/arena SCENARIO LINEUP SEEDS [JOBS [SHEET]]`. What a line says stands at the top of [arena.rs](https://github.com/diegoami/totengine/blob/main/crates/totui/examples/arena.rs). The same commit, line-up, sheet and seed give the same game, always. If they do not, something walks an unordered set: that is a fault, and it has happened.
 
 ## How a character is made
 
@@ -46,14 +46,14 @@ target/release/examples/scenario_facts "$HOME_TOT" Hannibal/Hannibal cities
 
 | Line | What it does | Code |
 | --- | --- | --- |
-| `road C...` | up to eight cities, in the order in which they are to fall. The seat is then played by `builtin-2`'s army and towns: it touches none before its turn, goes over the sea, and storms with everybody on one day | [road.rs](../../../crates/engine/src/ai/second/road.rs) |
-| `sells B...` | improvements, by number, that are sold where they do not earn their keep; only what a city came with | [purse.rs](../../../crates/engine/src/skills/purse.rs) |
+| `road C...` | up to eight cities, in the order in which they are to fall. The seat is then played by `builtin-2`'s army and towns: it touches none before its turn, goes over the sea, and storms with everybody on one day | [road.rs](https://github.com/diegoami/totengine/blob/main/crates/engine/src/ai/second/road.rs) |
+| `sells B...` | improvements, by number, that are sold where they do not earn their keep; only what a city came with | [purse.rs](https://github.com/diegoami/totengine/blob/main/crates/engine/src/skills/purse.rs) |
 | `purse G` | the original's AI leaves G gold alone, for the plan | |
-| `envoys N`, `pays P` | N Diplomats buy cities, at most P gold for each point a city counts | [envoys.rs](../../../crates/engine/src/skills/envoys.rs) |
-| `strikes C` | aircraft attack at a chance of C in a hundred or better, and fly home | [strike.rs](../../../crates/engine/src/skills/strike.rs) |
+| `envoys N`, `pays P` | N Diplomats buy cities, at most P gold for each point a city counts | [envoys.rs](https://github.com/diegoami/totengine/blob/main/crates/engine/src/skills/envoys.rs) |
+| `strikes C` | aircraft attack at a chance of C in a hundred or better, and fly home | [strike.rs](https://github.com/diegoami/totengine/blob/main/crates/engine/src/skills/strike.rs) |
 | `temper A E C` | the leader's three traits. Tried; it brought nothing that could be shown | |
 
-Without `road` the original's AI has the seat after the plan's orders. With it, nothing of that AI plays there. How a sheet is read is at the top of [character.rs](../../../crates/engine/src/character.rs).
+Without `road` the original's AI has the seat after the plan's orders. With it, nothing of that AI plays there. How a sheet is read is at the top of [character.rs](https://github.com/diegoami/totengine/blob/main/crates/engine/src/character.rs).
 
 ### 2. Skills
 
@@ -61,7 +61,7 @@ What a line asks for is a **skill**, in `crates/engine/src/skills`: it is asked 
 
 ### 3. The order of work
 
-1. **Begin with a plan that has won**, by hand or by a program ([docs/play](../README.md)), and find out what carries it: leave out one part at a time, 12 games each. For Hannibal it was the ships and the sales; archers and waves made no difference.
+1. **Begin with a plan that has won**, by hand or by a program ([this repository](../README.md)), and find out what carries it: leave out one part at a time, 12 games each. For Hannibal it was the ships and the sales; archers and waves made no difference.
 2. **Write down what will count, and commit it, before any judged game.** Which seeds, how many wins, and against what.
 3. **Tune** on seeds kept for that, as often as you like. They prove nothing.
 4. **Freeze** it: commit, and change nothing more.
@@ -115,7 +115,7 @@ A character still holds if it does what was asked of it: West Rome 3 points more
 
 ## The guide, and how it is counted anew
 
-[The scenario guide](../../scenario-guide.md) says for each scenario who wins it with which computer players, and names a game to watch for each win. Whenever computer play changes, its games are others, and it has to be counted again:
+[The scenario guide](https://github.com/diegoami/totengine/blob/main/docs/scenario-guide.md) says for each scenario who wins it with which computer players, and names a game to watch for each win. Whenever computer play changes, its games are others, and it has to be counted again:
 
 ```sh
 python3 tools/guide_again.py "$HOME_TOT" out/guide-COMMIT --lab ../totengine-lab
@@ -133,7 +133,7 @@ python3 tools/guide_again.py "$HOME_TOT" out/guide-COMMIT --lab ../totengine-lab
 
 ## Where the lab comes in
 
-[totengine-lab](https://github.com/diegoami/totengine-lab) is the public record: one JSON file an experiment, the raw games, and pages made from them by `python3 lab.py tables`. **It is public: names and numbers only, never a file, picture or text of a game.** Experiment 07 is the guide's games, 13 West Rome's character, 14 and 15 the Falklands'. Hannibal's judged and final games lie here in [`docs/lab/data/characters`](../../lab/data/README.md) and are **not in the lab yet**; experiment 15 is the pattern for a page of them.
+[totengine-lab](https://github.com/diegoami/totengine-lab) is the public record: one JSON file an experiment, the raw games, and pages made from them by `python3 lab.py tables`. **It is public: names and numbers only, never a file, picture or text of a game.** Experiment 07 is the guide's games, 13 West Rome's character, 14 and 15 the Falklands'. Hannibal's judged and final games lie here in [`docs/lab/data/characters`](https://github.com/diegoami/totengine/blob/main/docs/lab/data/README.md) and are **not in the lab yet**; experiment 15 is the pattern for a page of them.
 
 `VICTORIES.md` puts plans that win first and says plainly that games of computer players among themselves are no way to win.
 
@@ -145,7 +145,7 @@ None of these is begun, and nothing below has been measured for a character: the
 | --- | --- | --- |
 | **The American Revolution, British (6)** | Won by hand, with a [plan](../independence/strategy.md) like Hannibal's: sell in the first days, go over the sea, take named cities in an order (New York, Charlestown, Boston, Philadelphia). That is `sells` and `road`, a sheet and perhaps no code. Key `97724d687dbc1383`; by slot New York 7, Boston 8, Charlestown 31, Philadelphia 38, three points each; 24 of 34 points win | a town that loses its last citizen is gone, and its points with it; guns sail with the fleet |
 | **The Fall of Rome, Byzantines (6)** | the same scenario and the same two skills as West Rome; the original's AI there wins 1 of 24 among its own kind | their war is another one, and nobody has won it by a plan |
-| **World War II, Europe, Axis (3)** | `builtin-2`'s way of besieging pays there: it brought its own play from 21.3 to 27.7 points ([builtin-2.md](../../lab/builtin-2.md)), so its army on a road has something to build on | no plan has won yet; aircraft are not `builtin-2`'s strength |
+| **World War II, Europe, Axis (3)** | `builtin-2`'s way of besieging pays there: it brought its own play from 21.3 to 27.7 points ([builtin-2.md](https://github.com/diegoami/totengine/blob/main/docs/lab/builtin-2.md)), so its army on a road has something to build on | no plan has won yet; aircraft are not `builtin-2`'s strength |
 | **Bronze Age, Egyptians (5)** | the same: from 20.3 to 27.2 points | seven sides, and no plan |
 | *Alexander, Macedonians (1)* | *not now:* a player's program got 7 of the 21 points it needs, for Macedonia makes too few shields | |
 

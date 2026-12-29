@@ -1,6 +1,6 @@
 # Handover: `builtin-2`, our own AI for watched scenarios
 
-State of 28 December 2026. For somebody who takes the work up and knows nothing of it. The full account, with every criterion and result, is [docs/lab/builtin-2.md](../../lab/builtin-2.md); section numbers below are its sections.
+State of 28 December 2026. For somebody who takes the work up and knows nothing of it. The full account, with every criterion and result, is [docs/lab/builtin-2.md](https://github.com/diegoami/totengine/blob/main/docs/lab/builtin-2.md); section numbers below are its sections.
 
 ## What it is, and what it may be used for
 

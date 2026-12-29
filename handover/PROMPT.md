@@ -1,6 +1,6 @@
 # The prompt for the session that takes over
 
-Paste everything below the line into the new tool, in a clone of this repository.
+Paste everything below the line into the new tool. Work with two checkouts side by side: the **ToTEngine software repository** and this **walkthroughs repository**, cloned as `totengine-walkthroughs` beside it. Walkthroughs, plans, records, tested results and scenario management live here; engine, clients, tools and the main documentation live in the software repository.
 
 ---
 
@@ -16,14 +16,14 @@ You do three things, side by side:
 
 ## Before anything else
 
-1. `git checkout main && git pull`. Read, in this order: `AGENTS.md`, `docs/play/handover/README.md` and the four files it names, `docs/play/README.md`, `docs/play/protocol.md`. The rules in the handover's README hold for you and every helper; where this prompt says otherwise, this prompt holds.
+1. In the software checkout: `git checkout main && git pull`. Read `AGENTS.md`. In this walkthroughs checkout: `git checkout main && git pull`; read `handover/README.md` and the four files it names, `README.md`, `protocol.md` and `scenarios/README.md`. The rules in the handover's README hold for you and every helper; where this prompt says otherwise, this prompt holds.
 2. My game is at `/home/diego/totengine-private/CIVTOT`, Multiplayer Gold at `/mnt/c/games/civ2mge`. **Change nothing in either.** Make a copy to work in, and put every new scenario there and nowhere else:
    `cp -a /home/diego/totengine-private/CIVTOT /home/diego/totengine-private/CIVTOT-lab`
    and in every shell: `export CIVTOT_HOME=/home/diego/totengine-private/CIVTOT-lab`
    If a folder is not there, or the disk is short of space, ask me.
 3. Build, and try the seat:
    `cargo build --release -p totui --example seat --example arena --example scenario_facts --example scenario_survey --bin totplay`
-   `python3 tools/player/seat.py replay docs/play/rome/program-seed4021.orders`
+   `python3 tools/player/seat.py replay ../totengine-walkthroughs/rome/program-seed4021.orders`
    This is West Rome's win, a game of a few minutes. It has to end in a decisive victory on the recorded board. If it does not, stop and tell me.
 4. Tell me in ten lines what you found, how many cores the machine has, and how you divide the work. Then begin without waiting.
 
@@ -42,10 +42,10 @@ You do three things, side by side:
 1. Copy its folder into `Scenario/` of the working copy, read its ReadMe, and note in your own words: whom to play, how it is won, what rules of its own it asks for.
 2. Ask the engine: `python3 tools/scenario_survey.py LIST OUT.jsonl --bots original-units-1,builtin-1 --seconds 120`. `LIST` has a line for each scenario: name, age, path of the file inside the installation, with tabs between them. It says whether the scenario opens, what is missing, and how far each computer player gets.
 3. If it opens, play 15 turns from the side the author means, through `tools/player/hand.py`. Answer its boxes, and look at its start once in the browser client (`totplay`).
-4. Save the result: a row in `docs/play/tested.md` (name, author, address, date, engine commit, opens or not, which AIs play it to the end, how it is won, what is missing) and the raw line in `docs/play/tested.jsonl`. Make both files with the first scenario. A scenario that does not play is a result too.
+4. Save the result in **this walkthroughs repository**: a row in `scenarios/tested.md` (name, author, address, date, engine commit, opens or not, which AIs play it to the end, how it is won, what is missing) and the raw line in `scenarios/tested.jsonl`. Make both files with the first scenario. A scenario that does not play is a result too.
 5. Something of it does not work: an issue `Play: SCENARIO: …`, with the shortest way to see it. One issue for one fault; look first whether it is there already.
 
-Test in batches of about ten, one pull request a batch. Then choose the best for winning: a clear aim, a side meant for a person, a length that can be played.
+Test in batches of about ten; put each batch in a pull request in this walkthroughs repository. Then choose the best for winning: a clear aim, a side meant for a person, a length that can be played.
 
 ## 2. Winning
 
@@ -73,11 +73,11 @@ Our AI is `builtin-2` (`crates/engine/src/ai/second*`), the skills it shares wit
 
 ## Saving the results
 
-- **Push at least every hour**, on branches `play/*`: diaries, plans, records (`.orders`), tables, raw lines. What is not pushed is lost when a machine stops.
-- **Saves never go into git**, for they hold the game's data. They stay in a folder outside the repository.
+- **Push at least every hour**: walkthroughs, diaries, plans, records (`.orders`), tables, raw lines, tested results and scenario management go into **this walkthroughs repository**, on branches `play/*`, with a pull request merged when your replay check passes. Software changes to `tools/player/**`, `tools/test_player.py` or character code go to the software repository. What is not pushed is lost when a machine stops.
+- **Saves never go into git**, for they hold the game's data. They stay in a folder outside the repository. Nothing of a scenario installation goes into either repository.
 - Every result names the engine's commit, the scenario, the side and the seed. A series stays on one commit.
-- One result, one pull request. You merge it yourself when these are green: `cargo fmt --check`, `cargo clippy --workspace --all-targets -- -D warnings`, `cargo test --release -p totui --lib -- replay seat`, and `python3 -m unittest test_player` in `tools`. A change under `crates/` needs the full `make fmt clippy test`, `cargo test -p totui --features desktop` and `make check-browser` as well. Never push to `main` directly, never force-push, never weaken a test. No tags, releases or version numbers.
-- Keep `docs/play/README.md` true: it is the page where I look what is won.
+- One result, one pull request. In the software repository you merge when these are green: `cargo fmt --check`, `cargo clippy --workspace --all-targets -- -D warnings`, `cargo test --release -p totui --lib -- replay seat`, and `python3 -m unittest test_player` in `tools`. A change under `crates/` needs the full `make fmt clippy test`, `cargo test -p totui --features desktop` and `make check-browser` as well. Never push to `main` directly in either repository, never force-push, never weaken a test. No tags, releases or version numbers.
+- Keep this repository's `README.md` true: it is the page where I look what is won.
 
 ## How you lead
 

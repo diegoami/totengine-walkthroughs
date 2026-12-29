@@ -24,7 +24,7 @@ Rome won. Given again to a new game it ends in the same way on the same turn, an
 event has no board number in its record, so "the same board to the last unit" is not proved here.
 
 ```sh
-cargo run --release -p totui --bin totplay -- --replay=docs/play/hannibal/road-seed41.orders --film
+cargo run --release -p totui --bin totplay -- --replay=../totengine-walkthroughs/hannibal/road-seed41.orders --film
 ```
 
 ## The judgement
