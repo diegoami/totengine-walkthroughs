@@ -1,56 +1,52 @@
-# ToTEngine walkthroughs and scenario management
+# ToTEngine walkthroughs (private)
 
-Companion to [ToTEngine](https://github.com/diegoami/totengine). Walkthroughs, plans, diaries, recorded games and results live here, apart from the software. Scenario inventory and test records are in [scenarios/](scenarios/README.md).
+Private companion to [ToTEngine](https://github.com/diegoami/totengine): scenario management, the index of walkthrough records, and working records for our own walkthroughs. The public software repository remains the home of the **canonical judged records** under [`docs/play`](https://github.com/diegoami/totengine/tree/main/docs/play); this repository keeps their list and the new records we make.
 
-The commands run in a ToTEngine checkout with this repository beside it:
+- [WALKTHROUGHS.md](WALKTHROUGHS.md) — generated list: canonical records with links, then working records stored under `records/`.
+- [walkthroughs.json](walkthroughs.json) — the canonical record index (simple JSON now; a real database can come later).
+- [records/](records/) — one folder per record created here: `record.json`, `orders.json`, `session.log`.
+- [scenarios/](scenarios/README.md) — scenario inventory, install history, survey results and the plain-words zips report. No scenario files, images, sounds, saves or readme text belong in either part.
+
+## Start and save a walkthrough
+
+Requirements: a built ToTEngine checkout (default sibling `../totengine`, or `TOTENGINE_DIR`), and `CIVTOT_HOME` pointing at a Test of Time installation with the scenario. For the headless prompt `tools/walkthrough.py` uses the software repository's `tools/player/hand.py`; commands for that prompt are in the software repository's `docs/play/handover/player.md` (`s` state, `e` end turn, `m` move, `q` city, `?` help, `quit` to finish).
 
 ```bash
-git clone https://github.com/diegoami/totengine
-git clone https://github.com/diegoami/totengine-walkthroughs ../totengine-walkthroughs
+export CIVTOT_HOME=/path/to/CIVTOT-lab
+export TOTENGINE_DIR=/path/to/totengine          # default: ../totengine from here
+
+# 1. Create a record and start its prompt in the background
+python3 tools/walkthrough.py start falklands-20001 \
+  --scenario Scenario/Falklands/falkland.scn --side 6 --seed 20001 \
+  --side-name British --note "first private attempt"
+
+# 2. Play it (one command at a time; reads/writes that record's session)
+python3 tools/walkthrough.py ask falklands-20001
+# or script several lines:
+python3 tools/walkthrough.py ask falklands-20001 "s" "b 10 10 4" "e"
+
+# 3. Finish: the server writes orders.json and updates record.json + WALKTHROUGHS.md
+python3 tools/walkthrough.py finish falklands-20001
+
+# Other helpers
+python3 tools/walkthrough.py list
+python3 tools/walkthrough.py show falklands-20001
+python3 tools/walkthrough.py sync
+
+# Add an existing recorded game (for example from tools/player/judge.py)
+python3 tools/walkthrough.py import old-program-win \
+  --scenario Scenario/Falklands/falkland.scn --side 6 --seed 10001 \
+  --orders /path/to/program-seed1001.orders --result "24 of 24 judged" --note "copied record"
 ```
 
-## Scenarios played to win
+`orders.json` has the same shape as the canonical `.orders` files: scenario, civ, seed, policy, engine commit and accepted orders, plus the ending board when the game finished. Replay it with the software command:
 
-One seat of a scenario is played as a person would play it: first by hand, turn by turn, with a diary; then a program
-is written that follows the plan by itself, and it is judged on games nobody has looked at. The other seats are played by
-the original's AI (`original-units-1`).
-
-**To go on with this work: [the handover](handover/player.md)**: how to play, how long it takes, how a program is judged, which seeds are used up, the next step for each scenario.
-
-| Scenario | Seat | By hand | The program | Read |
-| --- | --- | --- | --- | --- |
-| The Falklands War | British | decisive victory (seed 1) | **24 of 24**, all decisive, on fresh seeds 10001 to 10024 and the engine of 2026-12-28; the original's AI in the same seat 12. Before: 24 of 24 on seeds 1001 to 1024, 23 of 24 on 7001 to 7024 (7003 lost). Since then the original's AI plays more like the original: 24 of 24 on 1001 to 1024 again (one of them marginal), 23 of 24 on fresh seeds 8001 to 8024 (8014 lost) | [plan](falklands/strategy.md), [diary](falklands/diary.md), [how it was judged](falklands/judged.md) |
-| The Fall of Rome, by the ToTPP rules it asks for | West Romans | not won by hand | **23 of 24** (19 decisive) on fresh seeds 5001 to 5024 and the engine of 2026-12-28; the original's AI in the same seat 2. Before: 21 of 24 on seeds 4001 to 4024 (12 decisive), and 19 of the same 24 (14 decisive) on the rules of 2026-12-28; the original's AI in the same seat wins 4 of the same 24. Before, without those rules, 23 of 24 | [plan](rome/strategy.md), [diary](rome/diary.md), [how it was judged](rome/judged.md) |
-| Alexander the Great | Macedonians | not won | not won: 7 points on each of four development seeds, 21 needed; Macedonia makes too few shields to take and hold what counts | [plan](alexander/strategy.md), [diary](alexander/diary.md) |
-| Hannibal, by the ToTPP rules it asks for | Carthaginians | decisive victory, 46 of 46 points (seed 31), **first of five parts only**; the record is to be watched at commit `00fc4a2` | with the author's parts as they follow by his events: **23 of 24** on seeds 3401 to 3424 (22 decisive), by points at the deadline, in part 2 or 3 of five; before the parts were built 24 of 24 on 3101 to 3124; the original's AI in the same seat wins none of either | [plan](hannibal/strategy.md), [diary](hannibal/diary.md), [how it was judged](hannibal/judged.md) |
-| Hannibal, the author's road through all five parts | Carthaginians | **the author's victory** on turn 74, second try on seed 51 | **24 of 24** on fresh seeds 3701 to 3724 and the engine of 2026-12-28; the original's AI and the idle seat none. Before: 22 of 24 on seeds 3601 to 3624 (two lost by Hannibal's death), and 24 of 24 on 3501 to 3524, counted by replaying each game, for the judge's own lines said "crash" after the end ([why](hannibal/road.md)); the original's AI and the idle seat none | [plan in words and diary](hannibal/road-diary.md), [the program and its judgement](hannibal/road.md) |
-| Napoléon I, 1805 to 1815 | French | **not won**: stopped at turn 51 of 120 (seed 2, nothing taken back) with 5 of the 10 cities needed; Prussia and Russia had made peace on turn 35 | none | [notes](napoleon/notes.md), [diary with the mistakes](napoleon/diary.md) |
-| Caesar's Gallic Wars, by TheNamelessOne, with its Lua script | Romans | **not won**: six games, 32 points at best, 50 needed; what is missing is written down | none | [diary and plan](caesar/diary.md), [handover](handover/caesar.md) |
-| The American Revolution | British | marginal victory, 28 points (seed 41); the record is to be watched at commit `31b4e9b` | **not judged**; best practice 17 of 48 on seeds 41 to 88 | [plan](independence/strategy.md), [diary](independence/diary.md), [all that was tried](independence/practice.md) |
-
-A seat that only ends its turns loses all 24 decisively, in either scenario.
-
-**To watch a game again on the map**, with the scenario in the folder its file names ([where it comes from](https://github.com/diegoami/totengine/blob/main/docs/scenarios.md)):
-
-```sh
-cargo run --release -p totui --bin totplay -- --replay=../totengine-walkthroughs/falklands/program-seed1001.orders --film
+```bash
+python3 tools/player/seat.py replay ../totengine-walkthroughs/records/falklands-20001/orders.json
 ```
 
-```sh
-cargo run --release -p totui --bin totplay -- --replay=../totengine-walkthroughs/rome/program-seed4021.orders --film
-```
+Saves and checkpoints stay outside Git, as do all scenario files and assets. Every new record names the engine commit it was made on; a build change means a new seed/record.
 
-```sh
-cargo run --release -p totui --bin totplay -- --replay=../totengine-walkthroughs/hannibal/program-seed9402.orders --film
-```
+## Canonical records
 
-`--features desktop --bin totdesktop` opens a window of its own. Without `--film` the watching screen has its frame. For the result alone:
-
-```sh
-cargo build --release -p totui --example seat
-python3 tools/player/seat.py replay ../totengine-walkthroughs/falklands/program-seed1001.orders
-```
-
-It gives the recorded orders to a new game and prints the result. A record belongs to its build: when computer play changes, the same orders
-meet another game and are refused. The program's game is recorded anew then; the Falklands by hand (`hand-seed1.orders`) can be seen again at commit `4e8d53db`, Hannibal by hand (`hannibal/hand-seed31.orders`) at `00fc4a2`, the American Revolution (`independence/hand-seed41.orders`) at `31b4e9b`: keep the file, `git checkout` that commit and give `--replay` the file's path. [How a program or a person at a prompt takes a seat](protocol.md).
- 
+See [WALKTHROUGHS.md](WALKTHROUGHS.md) and, in the software repository, [`docs/play/README.md`](https://github.com/diegoami/totengine/blob/main/docs/play/README.md), `docs/play/handover/player.md` and `docs/play/protocol.md`.
