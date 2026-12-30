@@ -54,3 +54,10 @@ Private working list. Canonical judged records remain in the public software rep
 | [bronze-prince-20025](records/bronze-prince-20025/record.json) | Scenario/ToT_AE-1200BC-Prince/ae-1200b.scn | Egyptians | 20025 | diff 2 Prince / barb 0 Villages Only | unfinished | Resigned turn 8 |
 | [bronze-prince-20026](records/bronze-prince-20026/record.json) | Scenario/ToT_AE-1200BC-Prince/ae-1200b.scn | Sea Peoples | 20026 | diff 2 Prince / barb 0 Villages Only | unfinished | Resigned turn 22 |
 | [bronze-prince-20027](records/bronze-prince-20027/record.json) | Scenario/ToT_AE-1200BC-Prince/ae-1200b.scn | Babylonians | 20027 | diff 2 Prince / barb 0 Villages Only | unfinished | Resigned turn 51 |
+
+## Additional hand games on play/bronze-hand
+
+Ancient Empires 1200 BC, Egyptians, Prince and Villages Only. Both games reached turn 150 and replayed to the same board.
+
+- [20101 diary](https://github.com/diegoami/totengine/blob/7f61050b/docs/play/bronze-prince/egypt-20101.md) and [orders](https://github.com/diegoami/totengine/blob/7f61050b/docs/play/bronze-prince/egypt-20101.orders) • 28/52 stalemate
+- [20102 diary](https://github.com/diegoami/totengine/blob/7f61050b/docs/play/bronze-prince/egypt-20102.md) and [orders](https://github.com/diegoami/totengine/blob/7f61050b/docs/play/bronze-prince/egypt-20102.orders) • 8/52 decisive defeat
