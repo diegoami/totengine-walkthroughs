@@ -9,11 +9,20 @@
  "engine_commit": "97b819a0",
  "engine_dirty": false,
  "created": "2026-12-30T13:00:18+00:00",
- "updated": "2026-12-30T13:00:18+00:00",
- "status": "in_progress",
- "orders": null,
- "result_text": null,
+ "updated": "2026-12-30T13:10:50+00:00",
+ "status": "finished",
+ "orders": "orders.json",
+ "result_text": "{\"ending\": \"Some(Ending { cause: Defeat, turn: 319, year: -330, civ: Some(3), score: Some(Score { citizens: 0, achievements: 0, pollution: 0, peace: 0, future: 0, barbarians: 25, casualties: 0, betrayals: 0, ship: 0, total: 25, bonus: 0 }) })\", \"event\": \"Some(EventGameOver { turn: 319, endscreens: true })\", \"reason\": \"GameOver\", \"turn\": 319, \"type\": \"game_over\", \"won\": null}",
  "notes": "Counted hand attempt 10, no reloads",
  "socket": "records/ae-assyria-20010/session.sock",
- "pid": 51815
+ "pid": null,
+ "result": {
+  "ending": "Some(Ending { cause: Defeat, turn: 319, year: -330, civ: Some(3), score: Some(Score { citizens: 0, achievements: 0, pollution: 0, peace: 0, future: 0, barbarians: 25, casualties: 0, betrayals: 0, ship: 0, total: 25, bonus: 0 }) })",
+  "event": "Some(EventGameOver { turn: 319, endscreens: true })",
+  "reason": "GameOver",
+  "turn": 319,
+  "type": "game_over",
+  "won": null
+ },
+ "turn": 319
 }
