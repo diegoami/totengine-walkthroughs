@@ -107,12 +107,12 @@ def send(sock_path, text, timeout=120):
     return b"".join(chunks).decode()
 
 
-def load_prompt(engine, scenario, side, seed, policy):
+def load_prompt(engine, scenario, side, seed, policy, difficulty=None):
     player_dir = str(Path(engine) / "tools" / "player")
     if player_dir not in sys.path:
         sys.path.insert(0, player_dir)
     import hand
-    return hand.Prompt(scenario, int(side), int(seed), policy=policy)
+    return hand.Prompt(scenario, int(side), int(seed), policy=policy, difficulty=difficulty)
 
 
 def sync():
@@ -161,7 +161,7 @@ def cmd_start(args):
         "player": "human", "engine_commit": commit, "engine_dirty": dirty,
         "created": now(), "updated": now(), "status": "in_progress",
         "orders": None, "result_text": None, "notes": args.note or "",
-        "difficulty": None, "barbarian_level": None,
+        "difficulty": args.difficulty, "barbarian_level": None,
         "socket": sock, "pid": None,
     }
     write_record(name, rec)
@@ -198,7 +198,7 @@ def cmd_serve(args):
     if sp.exists():
         sp.unlink()
     sp.parent.mkdir(parents=True, exist_ok=True)
-    seat = load_prompt(engine, rec["scenario"], rec["side"], rec["seed"], rec.get("policy", "original-units-1"))
+    seat = load_prompt(engine, rec["scenario"], rec["side"], rec["seed"], rec.get("policy", "original-units-1"), rec.get("difficulty"))
     rec["difficulty"] = seat.hello.get("difficulty")
     rec["barbarian_level"] = seat.hello.get("barbarian_level")
     write_record(name, rec)
@@ -355,6 +355,7 @@ def main():
     sub = p.add_subparsers(dest="cmd", required=True)
 
     s = sub.add_parser("start")
+    s.add_argument("--difficulty", type=int, choices=range(6))
     s.add_argument("name")
     s.add_argument("--scenario", required=True)
     s.add_argument("--side", required=True, type=int)
