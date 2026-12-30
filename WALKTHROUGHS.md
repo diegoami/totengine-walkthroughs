@@ -20,4 +20,6 @@ Private working list. Canonical judged records remain in the public software rep
 
 | Record | Scenario | Side | Seed | Difficulty / barbarians | Status | Result |
 | --- | --- | --- | ---: | --- | --- | --- |
-| - | - | - | - | - | - | - |
+| [bronze-prince-20025](records/bronze-prince-20025/record.json) | Scenario/ToT_AE-1200BC-Prince/ae-1200b.scn | Egyptians | 20025 | diff 2 Prince / barb 0 Villages Only | unfinished | Resigned turn 8 |
+| [bronze-prince-20026](records/bronze-prince-20026/record.json) | Scenario/ToT_AE-1200BC-Prince/ae-1200b.scn | Sea Peoples | 20026 | diff 2 Prince / barb 0 Villages Only | unfinished | Resigned turn 22 |
+| [bronze-prince-20027](records/bronze-prince-20027/record.json) | Scenario/ToT_AE-1200BC-Prince/ae-1200b.scn | Babylonians | 20027 | diff 2 Prince / barb 0 Villages Only | unfinished | Resigned turn 51 |
