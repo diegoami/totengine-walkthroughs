@@ -13,9 +13,10 @@ of these two repositories.
 | --- | --- | --- |
 | Canonical judged record | `diegoami/totengine` (public), `docs/play/<scenario>/` on a `play/*` branch, merged by PR | `strategy.md` (plan in ten points), `diary.md` (mistakes and attempts), `judged.md` (criterion declared before the games, seeds, three arms, results), `.orders` records that replay. Add the row in `docs/play/README.md`. |
 | Private record index | `diegoami/totengine-walkthroughs`, `walkthroughs.json` and generated `WALKTHROUGHS.md` | One canonical index entry per judged walkthrough, linking to its public `docs/play/...` folder; the working records in `records/`; scenario management in `scenarios/`. |
-| Working or hand-played record | `diegoami/totengine-walkthroughs`, `records/<name>/` via `tools/walkthrough.py` | `record.json`, `orders.json`, `session.log`. Use this for a human playthrough started here, or `import` an existing orders file. |
+| Working or hand-played record | `diegoami/totengine-walkthroughs`, `records/<name>/` via `tools/walkthrough.py` | `record.json`, `orders.json`, `session.log`, including the scenario's difficulty and barbarian activity (`difficulty`, `barbarian_level`; from `hello.difficulty`/`hello.barbarian_level`). Use this for a human playthrough started here, or `import` an existing orders file. |
 | New scenario tests and surveys | `diegoami/totengine-walkthroughs/scenarios/` | `tested.md`/`tested.jsonl` and dated surveys under `scenarios/surveys/<engine-commit>/`, with their reports. Reports never stay only in `/tmp`. |
 | Raw computer-player experiments | `diegoami/totengine-lab` (public) | Experiment registration before games, raw arena JSONL, summaries. |
+| Catalogue of specialized players | `diegoami/totengine-lab` (public), `SPECIALISTS.md` | Every specialized `character-1` sheet and player program, scenario/seat, judged results, controls, frozen baseline and status. |
 | Game files, saves, checkpoints, pictures, sounds, readme text | Nowhere in git, GitHub issues or chat | Keep them in the private installation or a scratch folder outside both repositories. |
 
 The public software repository rules are in `docs/play/handover/README.md`; the private repository rules are here and
@@ -35,9 +36,12 @@ in `scenarios/README.md`.
 ### 2. Play by hand
 
 - **By hand means no automation before the first win.** Do not run an existing scenario program or character, do not use
-  `builtin-1`/`builtin-2`/`original-units-1` as your seat, and do not write a script or program until the scenario has
-  been won by hand. Use only single human orders in `hand.py` or the client; do not use `hand.py`'s `w`, `d` or `py`
-  helper commands to generate the playing.
+  `builtin-1`/`builtin-2`/`original-units-1` as your seat, do not use a modified seat, and do not write a script or
+  program until the scenario has been won by hand. Use only single human orders in `hand.py` or the client; do not use
+  `hand.py`'s `w`, `d` or `py` helper commands to generate the playing.
+- Exception: if `totengine-lab/SPECIALISTS.md` already lists a proven winning specialized program for this seat, a
+  session assigned to renew it may verify it on fresh seeds and report it as the existing solution (never as a new hand
+  win). A new strategy or a seat without a proven player still starts by hand.
 - Start the headless prompt (or remember its commands) through `tools/player/hand.py`:
   ```sh
   python3 tools/player/hand.py serve /tmp/play.sock Scenario/NAME/FILE.scn <civ> <seed> &
@@ -88,7 +92,28 @@ pull request and merge it when the checks are green. Never push directly to `mai
   `scenarios/surveys/<engine-commit>/` with its README and raw lines, and link it from `scenarios/README.md`.
 - Commit and push this repository.
 
-### 6. If the private repository is not available in your session
+### 6. The specialized-player deliverable checklist
+
+A new or renewed specialized player is complete only when all of these are saved:
+
+- **Public canonical record** (`diegoami/totengine`, `docs/play/<scenario>/` on a `play/*` branch, merged by PR):
+  `diary.md` (complete, including losses and mistakes), `strategy.md` (ten-point strategy from the hand win),
+  `judged.md` (hand result plus criterion, fresh seeds, three arms and losses of the judged program — always naming
+  the scenario's **difficulty** and **barbarian activity**, e.g. `5 Deity / 3 Raging Hordes`), replayable `.orders`
+  (with `difficulty` and `barbarian_level`, never saves/assets), and the updated row in `docs/play/README.md`. No win
+  rate or walkthrough claim is complete without these levels.
+- **Private record** (`diegoami/totengine-walkthroughs`): the hand/working record under `records/<name>/` with
+  `tools/walkthrough.py` (or `import` of the existing orders); the canonical entry in `walkthroughs.json` plus
+  `python3 tools/walkthrough.py sync`; and any scenario survey/report under `scenarios/surveys/<engine-commit>/`
+  linked from `scenarios/README.md`.
+- **Lab deliverable** (`diegoami/totengine-lab`): criterion and fresh seeds committed before the judged games, raw
+  games and summary under `results/`, and one row in `SPECIALISTS.md` with artifact, scenario/seat, status, judged
+  result, three-arm controls, frozen `builtin-2` baseline beside it, engine commit and evidence. Mark failures and
+  unfinished attempts there too; never delete the baseline or present an existing program as a new hand win.
+- **Provenance:** say which session wrote the artifact, what was played by hand, what is an existing specialized
+  solution, and which commit/series the result belongs to.
+
+### 7. If the private repository is not available in your session
 
 Cloud sessions may only have the public checkout. In that case still save the canonical record under
 `docs/play/<scenario>/` on the `play/*` branch, push it and open the pull request. In your report name the private

@@ -5,7 +5,7 @@ Private companion to [ToTEngine](https://github.com/diegoami/totengine): scenari
 - [WALKTHROUGHS.md](WALKTHROUGHS.md) — generated list: canonical records with links, then working records stored under `records/`.
 - [WORKFLOW.md](WORKFLOW.md) — the full walkthrough workflow and where every file (public record, private index, working record, scenario survey) is saved.
 - [walkthroughs.json](walkthroughs.json) — the canonical record index (simple JSON now; a real database can come later).
-- [records/](records/) — one folder per record created here: `record.json`, `orders.json`, `session.log`.
+- [records/](records/) — one folder per record created here: `record.json`, `orders.json`, `session.log`. Records and new orders save the scenario's difficulty and barbarian activity (`difficulty`, `barbarian_level`), as the seat reports them.
 - [scenarios/](scenarios/README.md) — scenario inventory, install history, survey results and the plain-words zips report. No scenario files, images, sounds, saves or readme text belong in either part.
 
 ## Where walkthroughs are saved

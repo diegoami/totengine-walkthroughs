@@ -5,6 +5,7 @@ This folder keeps the **management record** for the scenarios used with ToTEngin
 - [`MY-SCENARIOS.md`](MY-SCENARIOS.md) — the generated page of installed scenarios, by age: file path inside `CIVTOT-lab`, side to play, how it is won, and Play/Watch commands.
 - [`installed-zips.txt`](installed-zips.txt) — the 55 archives supplied on 2026-12-29: date, archive, folder, whether it opened, duplicates and issues.
 - [`tested.md`](tested.md) and [`tested.jsonl`](tested.jsonl) — the dated survey of every installed scenario with both computer players (`tools/scenario_survey.py`). A row says whether it opens and how far each bot got in the 60-second test, not who won.
+- [Baseline scenario preflight](surveys/51f43cd9/README.md) — available starts and exclusions for the frozen `builtin-2` investigation at engine commit `51f43cd9`.
 - [Local coverage and difficulty, 2026-12-30](surveys/58f1fdaa/README.md) — a 187-start compatibility survey and a ten-scenario difficulty pilot at engine commit `58f1fdaa`.
 - [`zips-report.md`](zips-report.md) — the plain-words report for the zips set: opens, play side, how it is won, what does not work, one watch command.
 - [`manifests/`](manifests/) — machine-readable copies: `manifest.json` (download URLs and names), `list.txt` (scenario survey list), `list_zips.txt`, `zips_meta.json`, `survey.jsonl` (every raw survey line including older editions and first runs).
