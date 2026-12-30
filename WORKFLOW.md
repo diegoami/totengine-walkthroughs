@@ -34,6 +34,10 @@ in `scenarios/README.md`.
 
 ### 2. Play by hand
 
+- **By hand means no automation before the first win.** Do not run an existing scenario program or character, do not use
+  `builtin-1`/`builtin-2`/`original-units-1` as your seat, and do not write a script or program until the scenario has
+  been won by hand. Use only single human orders in `hand.py` or the client; do not use `hand.py`'s `w`, `d` or `py`
+  helper commands to generate the playing.
 - Start the headless prompt (or remember its commands) through `tools/player/hand.py`:
   ```sh
   python3 tools/player/hand.py serve /tmp/play.sock Scenario/NAME/FILE.scn <civ> <seed> &
