@@ -20,4 +20,4 @@ Private working list. Canonical judged records remain in the public software rep
 
 | Record | Scenario | Side | Seed | Status | Result |
 | --- | --- | --- | ---: | --- | --- |
-| - | - | - | - | - | - |
+| [ae-assyria-20001](records/ae-assyria-20001/record.json) | Scenario/Ancient Empires 3500 BC (Assyrians)/AE-3500B.SCN | Assyrians | 20001 | in_progress | - |
