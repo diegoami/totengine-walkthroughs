@@ -20,4 +20,4 @@ Private working list. Canonical judged records remain in the public software rep
 
 | Record | Scenario | Side | Seed | Status | Result |
 | --- | --- | --- | ---: | --- | --- |
-| [ae-assyria-20001](records/ae-assyria-20001/record.json) | Scenario/Ancient Empires 3500 BC (Assyrians)/AE-3500B.SCN | Assyrians | 20001 | in_progress | - |
+| [ae-assyria-20001](records/ae-assyria-20001/record.json) | Scenario/Ancient Empires 3500 BC (Assyrians)/AE-3500B.SCN | Assyrians | 20001 | finished | {"ending": "Some(Ending { cause: Defeat, turn: 343, year: -90, civ: Some(3), score: Some(Score { citizens: 0, achievements: 0, pollution: 0, peace: 0, future: 0, barbarians: 25, casualties: 0, betrayals: 0, ship: 0, total: 25, bonus: 0 }) })", "event": "Some(EventGameOver { turn: 343, endscreens: true })", "reason": "GameOver", "turn": 343, "type": "game_over", "won": null} |
