@@ -6,6 +6,7 @@ Private working list. Canonical judged records remain in the public software rep
 
 | Record | Scenario | Side | Status | Result | Records |
 | --- | --- | --- | --- | --- | --- |
+| [ancient-empires-3500-assyrians](https://github.com/diegoami/totengine/tree/main/docs/play/ae3500) | Ancient Empires 3500 BC | Assyrians | not won | 0/24 on fresh seeds 23501-23524, no second capital; the original AI in that seat reached three capitals eight times (5 needed for a marginal victory). | docs/play/ae3500 |
 | [falklands-british](https://github.com/diegoami/totengine/tree/main/docs/play/falklands) | The Falklands War | British | won | 24 of 24 on fresh seeds 10001-10024 (all decisive); original AI in the same seat 12. Won by hand on seed 1. | docs/play/falklands |
 | [fall-of-rome-west-romans](https://github.com/diegoami/totengine/tree/main/docs/play/rome) | The Fall of Rome | West Romans | won | 23 of 24 on fresh seeds 5001-5024, 19 decisive, by the ToTPP rules the scenario asks for; original AI in the same seat 2. | docs/play/rome |
 | [alexander-macedonians](https://github.com/diegoami/totengine/tree/main/docs/play/alexander) | Alexander the Great | Macedonians | not won | Best 7 points on four development seeds, 21 needed; not won by hand or program. | docs/play/alexander |

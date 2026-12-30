@@ -15,7 +15,7 @@ Run history and success are recorded in three places:
 
 1. **Opens/runs smoke history** — `tested.md` / `tested.jsonl` here. Each table is tied to a date and engine commit. Use a new commit-named survey file when recounting on a newer engine.
 2. **Win-rate history** — raw games and criteria in the public [`totengine-lab`](https://github.com/diegoami/totengine-lab) (experiment 07 for the scenario guide, 08 for scenarios by age) and the software repository's `docs/scenario-guide.json` / `docs/scenario-guide.md`.
-3. **Human/program walkthroughs** — this repository's plans, diaries, `judged.md`, `.orders` records and the summary in [`../README.md`](../README.md). A win is proved by replaying the recorded orders on the named engine commit and board checksum.
+3. **Human/program walkthroughs** — the canonical judged records (plans, diaries, `judged.md`, `.orders`) live in the public software repository under `docs/play/`; this private repository keeps their index in [`../walkthroughs.json`](../walkthroughs.json) and [`../WALKTHROUGHS.md`](../WALKTHROUGHS.md), plus working records under `records/`. See [`../WORKFLOW.md`](../WORKFLOW.md) for where every file goes. A win is proved by replaying the recorded orders on the named engine commit and board checksum. Never leave a report or walkthrough only in `/tmp` or a local session folder: put scenario surveys here under `surveys/<engine-commit>/` and link them above.
 
 ## Local paths and private material
 

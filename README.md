@@ -3,9 +3,18 @@
 Private companion to [ToTEngine](https://github.com/diegoami/totengine): scenario management, the index of walkthrough records, and working records for our own walkthroughs. The public software repository remains the home of the **canonical judged records** under [`docs/play`](https://github.com/diegoami/totengine/tree/main/docs/play); this repository keeps their list and the new records we make.
 
 - [WALKTHROUGHS.md](WALKTHROUGHS.md) — generated list: canonical records with links, then working records stored under `records/`.
+- [WORKFLOW.md](WORKFLOW.md) — the full walkthrough workflow and where every file (public record, private index, working record, scenario survey) is saved.
 - [walkthroughs.json](walkthroughs.json) — the canonical record index (simple JSON now; a real database can come later).
 - [records/](records/) — one folder per record created here: `record.json`, `orders.json`, `session.log`.
 - [scenarios/](scenarios/README.md) — scenario inventory, install history, survey results and the plain-words zips report. No scenario files, images, sounds, saves or readme text belong in either part.
+
+## Where walkthroughs are saved
+
+- **Canonical judged record:** public `diegoami/totengine`, `docs/play/<scenario>/` (plan, diary, judgement, `.orders`) plus its row in `docs/play/README.md`, merged on a `play/*` branch.
+- **Private index:** this repository, `walkthroughs.json` and `WALKTHROUGHS.md` (run `python3 tools/walkthrough.py sync`).
+- **Working or hand-played record:** this repository, `records/<name>/` via `tools/walkthrough.py`.
+- **Scenario tests and survey history:** this repository, `scenarios/`.
+- **Never only in `/tmp` or a session folder.** The full flow is in [WORKFLOW.md](WORKFLOW.md).
 
 ## Start and save a walkthrough
 
