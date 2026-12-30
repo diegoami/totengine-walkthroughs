@@ -13,7 +13,7 @@ of these two repositories.
 | --- | --- | --- |
 | Canonical judged record | `diegoami/totengine` (public), `docs/play/<scenario>/` on a `play/*` branch, merged by PR | `strategy.md` (plan in ten points), `diary.md` (mistakes and attempts), `judged.md` (criterion declared before the games, seeds, three arms, results), `.orders` records that replay. Add the row in `docs/play/README.md`. |
 | Private record index | `diegoami/totengine-walkthroughs`, `walkthroughs.json` and generated `WALKTHROUGHS.md` | One canonical index entry per judged walkthrough, linking to its public `docs/play/...` folder; the working records in `records/`; scenario management in `scenarios/`. |
-| Working or hand-played record | `diegoami/totengine-walkthroughs`, `records/<name>/` via `tools/walkthrough.py` | `record.json`, `orders.json`, `session.log`. Use this for a human playthrough started here, or `import` an existing orders file. |
+| Working or hand-played record | `diegoami/totengine-walkthroughs`, `records/<name>/` via `tools/walkthrough.py` | `record.json`, `orders.json`, `session.log`, including the scenario's difficulty and barbarian activity (`difficulty`, `barbarian_level`; from `hello.difficulty`/`hello.barbarian_level`). Use this for a human playthrough started here, or `import` an existing orders file. |
 | New scenario tests and surveys | `diegoami/totengine-walkthroughs/scenarios/` | `tested.md`/`tested.jsonl` and dated surveys under `scenarios/surveys/<engine-commit>/`, with their reports. Reports never stay only in `/tmp`. |
 | Raw computer-player experiments | `diegoami/totengine-lab` (public) | Experiment registration before games, raw arena JSONL, summaries. |
 | Catalogue of specialized players | `diegoami/totengine-lab` (public), `SPECIALISTS.md` | Every specialized `character-1` sheet and player program, scenario/seat, judged results, controls, frozen baseline and status. |
@@ -98,8 +98,10 @@ A new or renewed specialized player is complete only when all of these are saved
 
 - **Public canonical record** (`diegoami/totengine`, `docs/play/<scenario>/` on a `play/*` branch, merged by PR):
   `diary.md` (complete, including losses and mistakes), `strategy.md` (ten-point strategy from the hand win),
-  `judged.md` (hand result plus criterion, fresh seeds, three arms and losses of the judged program), replayable
-  `.orders` (never saves/assets), and the updated row in `docs/play/README.md`.
+  `judged.md` (hand result plus criterion, fresh seeds, three arms and losses of the judged program — always naming
+  the scenario's **difficulty** and **barbarian activity**, e.g. `5 Deity / 3 Raging Hordes`), replayable `.orders`
+  (with `difficulty` and `barbarian_level`, never saves/assets), and the updated row in `docs/play/README.md`. No win
+  rate or walkthrough claim is complete without these levels.
 - **Private record** (`diegoami/totengine-walkthroughs`): the hand/working record under `records/<name>/` with
   `tools/walkthrough.py` (or `import` of the existing orders); the canonical entry in `walkthroughs.json` plus
   `python3 tools/walkthrough.py sync`; and any scenario survey/report under `scenarios/surveys/<engine-commit>/`

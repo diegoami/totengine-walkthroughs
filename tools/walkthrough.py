@@ -28,6 +28,16 @@ ROOT = Path(__file__).resolve().parent.parent
 RECORDS = ROOT / "records"
 INDEX = ROOT / "walkthroughs.json"
 PAGE = ROOT / "WALKTHROUGHS.md"
+DIFFICULTIES = ["Chieftain", "Warlord", "Prince", "King", "Emperor", "Deity"]
+BARBARIANS = ["Villages Only", "Roving Bands", "Restless Tribes", "Raging Hordes"]
+
+
+def level_text(rec):
+    def one(value, names):
+        if value is None:
+            return "-"
+        return f"{value} {names[value]}" if isinstance(value, int) and 0 <= value < len(names) else str(value)
+    return f"diff {one(rec.get('difficulty'), DIFFICULTIES)} / barb {one(rec.get('barbarian_level'), BARBARIANS)}"
 
 
 def now():
@@ -111,22 +121,22 @@ def sync():
     lines = ["# Walkthrough records", "",
              "Private working list. Canonical judged records remain in the public software repository under [docs/play](https://github.com/diegoami/totengine/tree/main/docs/play); new records live here under `records/`.", "",
              "## Canonical judged records (in ToTEngine)", "",
-             "| Record | Scenario | Side | Status | Result | Records |",
-             "| --- | --- | --- | --- | --- | --- |"]
+             "| Record | Scenario | Side | Difficulty / barbarians | Status | Result | Records |",
+             "| --- | --- | --- | --- | --- | --- | --- |"]
     def cell(x):
         return str(x or "-").replace("|", "/").replace("\n", " ")
     for r in rows:
         link = f"[{r['id']}]({r['url']})" if r.get("url") else r["id"]
-        lines.append("| " + " | ".join(cell(x) for x in [link, r.get("scenario"), r.get("side"), r.get("status"), r.get("result"), r.get("canonical")]) + " |")
+        lines.append("| " + " | ".join(cell(x) for x in [link, r.get("scenario"), r.get("side"), level_text(r), r.get("status"), r.get("result"), r.get("canonical")]) + " |")
     lines += ["", "## Working records (in this repository)", "",
-              "| Record | Scenario | Side | Seed | Status | Result |", "| --- | --- | --- | ---: | --- | --- |"]
+              "| Record | Scenario | Side | Seed | Difficulty / barbarians | Status | Result |", "| --- | --- | --- | ---: | --- | --- | --- |"]
     local = sorted(RECORDS.glob("*/record.json"))
     if not local:
-        lines.append("| - | - | - | - | - | - |")
+        lines.append("| - | - | - | - | - | - | - |")
     for p in local:
         r = json.loads(p.read_text())
         res = r.get("result_text") or (json.dumps(r["result"], ensure_ascii=False)[:160] if r.get("result") else "")
-        lines.append("| " + " | ".join(cell(x) for x in [f"[{r['id']}](records/{r['id']}/record.json)", r.get("scenario"), r.get("side_name") or r.get("side"), r.get("seed"), r.get("status"), res]) + " |")
+        lines.append("| " + " | ".join(cell(x) for x in [f"[{r['id']}](records/{r['id']}/record.json)", r.get("scenario"), r.get("side_name") or r.get("side"), r.get("seed"), level_text(r), r.get("status"), res]) + " |")
     lines.append("")
     PAGE.write_text("\n".join(lines))
     return len(local)
@@ -151,6 +161,7 @@ def cmd_start(args):
         "player": "human", "engine_commit": commit, "engine_dirty": dirty,
         "created": now(), "updated": now(), "status": "in_progress",
         "orders": None, "result_text": None, "notes": args.note or "",
+        "difficulty": None, "barbarian_level": None,
         "socket": sock, "pid": None,
     }
     write_record(name, rec)
@@ -188,6 +199,9 @@ def cmd_serve(args):
         sp.unlink()
     sp.parent.mkdir(parents=True, exist_ok=True)
     seat = load_prompt(engine, rec["scenario"], rec["side"], rec["seed"], rec.get("policy", "original-units-1"))
+    rec["difficulty"] = seat.hello.get("difficulty")
+    rec["barbarian_level"] = seat.hello.get("barbarian_level")
+    write_record(name, rec)
     server = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
     server.bind(str(sp))
     server.listen()
@@ -307,6 +321,7 @@ def cmd_import(args):
         "created": now(), "updated": now(),
         "status": "finished" if data.get("board") else "unfinished",
         "orders": "orders.json", "result_text": args.result,
+        "difficulty": data.get("difficulty"), "barbarian_level": data.get("barbarian_level"),
         "result": None, "notes": args.note or "",
         "source_orders": str(src), "socket": None, "pid": None,
     }
@@ -319,7 +334,7 @@ def cmd_list(_args):
     data = json.loads(INDEX.read_text())
     print("CANONICAL (in ToTEngine docs/play)")
     for r in data.get("canonical", []):
-        print(f"  {r['id']}: {r.get('scenario')} — {r.get('side')} — {r.get('status')} — {r.get('url')}")
+        print(f"  {r['id']}: {r.get('scenario')} — {r.get('side')} — {level_text(r)} — {r.get('status')} — {r.get('url')}")
     print("WORKING (records/)")
     local = sorted(RECORDS.glob("*/record.json"))
     if not local:
@@ -327,7 +342,7 @@ def cmd_list(_args):
     for p in local:
         r = json.loads(p.read_text())
         res = r.get("result_text") or ""
-        print(f"  {r['id']}: {r.get('scenario')} — side {r.get('side_name') or r.get('side')} — seed {r.get('seed')} — {r.get('status')} {res[:80]}")
+        print(f"  {r['id']}: {r.get('scenario')} — side {r.get('side_name') or r.get('side')} — seed {r.get('seed')} — {level_text(r)} — {r.get('status')} {res[:80]}")
 
 
 def cmd_show(args):
