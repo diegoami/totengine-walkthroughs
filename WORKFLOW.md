@@ -16,6 +16,7 @@ of these two repositories.
 | Working or hand-played record | `diegoami/totengine-walkthroughs`, `records/<name>/` via `tools/walkthrough.py` | `record.json`, `orders.json`, `session.log`. Use this for a human playthrough started here, or `import` an existing orders file. |
 | New scenario tests and surveys | `diegoami/totengine-walkthroughs/scenarios/` | `tested.md`/`tested.jsonl` and dated surveys under `scenarios/surveys/<engine-commit>/`, with their reports. Reports never stay only in `/tmp`. |
 | Raw computer-player experiments | `diegoami/totengine-lab` (public) | Experiment registration before games, raw arena JSONL, summaries. |
+| Catalogue of specialized players | `diegoami/totengine-lab` (public), `SPECIALISTS.md` | Every specialized `character-1` sheet and player program, scenario/seat, judged results, controls, frozen baseline and status. |
 | Game files, saves, checkpoints, pictures, sounds, readme text | Nowhere in git, GitHub issues or chat | Keep them in the private installation or a scratch folder outside both repositories. |
 
 The public software repository rules are in `docs/play/handover/README.md`; the private repository rules are here and
