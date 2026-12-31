@@ -88,3 +88,13 @@ The active target is four scoring capitals held together after an opposing round
 The first Greek lift lost a support port and a loaded transport while holding Mycenae and Knossos. The follow-up starts from the established Egyptian bridgehead at T289. The first Hittite defense lost walled Kadesh to Ramesses and delayed rams by taking Civil Service after Fortifications. The follow-up starts at T194 with the hero available before the crisis. [Greek T275](greeks-prince/dual-expedition.json) · [Hittite T270](hittites-prince/prince-eastern-muster.json)
 
 Egypt established walled Minya on Crete by T136. The Greek Delta follow-up lost Tanis on T304 after Egyptian sorties depleted its mounted reserve, so the next branch starts with the fleet still at peace. Assyria reached Ur with a southern siege force, but lost its entire western column when six towers collected on the tile of a wounded escort. [Egyptian T136](egyptians-prince/prince-early-crete-and-levant.json) · [Greek T304](greeks-prince/delta-hold-and-anatolia.json) · [Assyrian T233](assyrians-prince/eastern-and-western-approaches.json)
+
+| Seat and seed | Best replay-verified Prince hold | Latest comparison |
+|---|---|---|
+| Hittites · 32101 | 1/7 · Hattusas | Kanesh defeated Ramesses, then a later assault took the city and its supported siege force. [T277](hittites-prince/fortified-west-muster.json) |
+| Assyrians · 32103 | 2/7 · Nineveh and Ecbatana | Splitting the western towers kept all six in motion through T256. The later Sippar assault erased the intended staging town. [T317 hold](assyrians-prince/southern-ransom-and-siege.json) · [T256 march](assyrians-prince/split-marching-groups.json) · [T279 comparison](assyrians-prince/western-anchor-and-sippar.json) |
+| Egyptians · 32104 | 2/7 · Memphis and Knossos | Ramesses retook Knossos and held the opposing round 73 turns ahead of Egypt's previous verified hold. [T242](egyptians-prince/cretan-breakthrough.json) |
+| Persians · 32105 | 1/7 · Ecbatana | Arbela held after the assault. Reconnaissance later confirmed the guard at the original Nineveh coordinates stood on a tile without a city. [T318](persians-prince/arbela-t318.json) · [T327](persians-prince/staged-nineveh-attack.json) |
+| Greeks · 32106 | 2/7 · Mycenae and Knossos | The Pylos ransom preserved a fleet base and Knossos held 12 turns ahead of the previous Greek hold. [T258](greeks-prince/early-knossos-assault.json) |
+
+Babylon's earlier Prince / Roving Bands record remains 5/7 at T352. The five practice holds above are still below the four-capital target for this phase.

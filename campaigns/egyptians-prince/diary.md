@@ -91,3 +91,9 @@ A Minoan ship sank two loaded transports and their escort on one exposed tile. A
 ### Early bases on Crete and in the Levant
 
 From the early Nile campaign, the Faiyum fleet established Amarna at (50,76) on T99. Its walls went up on T106. Minoan peace paid 500 gold on T109 and opened a window for separate scout and settler voyages. Moving the first hull through Amarna left the settler ashore. A second hull picked it up and brought it to Crete. The scout landed on T126. Minya was founded at (22,52) on T134 and held with walls on T136. Asyut at (102,50) had been founded on T128 and was also present on the T136 board. Memphis remained Egypt's only scoring capital. The next branch can train ladders at Minya while reinforcing the Levant base. [T136 replay](prince-early-crete-and-levant.json)
+
+### Rams from Minya and a durable second capital
+
+Egypt learned Battering Ram on T213 and trained siege troops on Crete. On the Nile, Sea Peoples arrived at T227 and the loss of Amarna destroyed its supported fleet. Egypt retook Amarna that turn. Rosetta and other Delta settlements fell during the wider assault. Pithom remained walled in the Levant, and Ramesses reached Crete at T238. [T239 muster](cretan-rams-and-levant.json)
+
+Two rams and four ladders died on T240 while weakening Knossos. Ramesses won three attacks and another ladder cleared the last spear. A fresh ladder entered and lost the city in the response. Ramesses retook Knossos at T241, rehomed there with the surviving ladder, and held through T242. Memphis and Knossos were held together for **2/7**, 73 turns ahead of Egypt's previous verified Prince hold. The next expeditions launch from Crete toward Greece and from walled Pithom toward the eastern capitals. [T242 hold](cretan-breakthrough.json)
