@@ -121,3 +121,9 @@ Pharsalos was founded on T223 and finished walls on T226 and barracks on T229. T
 ### The Pylos ransom and an earlier Knossos hold
 
 Paying the 58-gold ransom kept Pylos through the same response. Several unsupported transports still disbanded, so I rebuilt the lift while committing the first mounted assault to Crete. On T257 a Chariot IV and veteran bronze infantry cleared Knossos. The chariot occupied the city and held through T258. Greece held Mycenae and Knossos for **2/7**, 12 turns ahead of its previous verified hold. Pharsalos fell that round. The next branch must restore the staging port and provide permanent defenders before sailing toward the Delta and Anatolia. [T257 staging](protected-pylos-fleet.json) · [T258 hold](early-knossos-assault.json)
+
+### Walled Cretan ports and an exposed Delta landing
+
+Herakleia fell on T267. I recovered Pharsalos and kept a permanent garrison. Two spearmen defended Phaistos before the T280 capture, and its walls came up on T282. Persia razed Delphi and Plataea. The Beak enabled Pentekonters, but one was lost at sea and the campaign still lacked a Bireme. A Chariot IV and a ram crossed on separate Early Sails by a wider southeast route. The chariot had landed by T313, and Greece still held both scoring capitals. [T313 crossing](reinforce-knossos-and-herakleia.json)
+
+The chariot fortified east of Canopus while the ram came ashore two tiles farther north. An Egyptian Chariot IV killed the isolated veteran in the response ending T316. Egyptian infantry then killed the ram in the T317 response. I retained this landing and returned to T258 to prepare a force that can land and hold together. [T317 failed landing](eastern-delta-bridgehead.json)

@@ -97,3 +97,7 @@ I extracted the position at the start of T231, before the towers converged. The 
 ### Split marches and the loss of the intended southern base
 
 All six western towers survived the separate march through T256. A lone Chariot III later attacked Karatepe before the rest of the force could support it. The chariot and western towers were lost. At Sippar a successful move onto the weakened size-two town removed the city, so the southern force gained no base for Ur. A separate Egyptian attack took Nisibis before peace. Nineveh stayed Assyrian and defeated Mursilis on T262, earning 500 gold. Persia took Suri in the response ending T279. I extracted T215 to take Ranged Fire Tactics ahead of Bronze Age and test whether earlier massed rams can replace unsupported attacks. [T256 march](split-marching-groups.json) · [T279 campaign](western-anchor-and-sippar.json) · [T215 branch point](before-bronze-t215.json)
+
+### Battering Ram before Bronze Age
+
+Ranged Fire Tactics finished on T234, Fortifications on T253 and Battering Ram on T269. Ashurbanipal arrived on T283. Babylonian attacks killed two southern farmers and took walled Wassugani in the response ending T295, destroying a supported ram. Persia took Ashur. The subsequent treaties replenished the treasury. Ashurbanipal removed both Warriors blocking the western pass, collecting 50 gold each. Four rams, two ladders, Ashurbanipal and a mounted occupier were at or within two moves of Ecbatana on T310. Nineveh still held for **1/7**. [T310 muster](ram-research-before-bronze.json)
