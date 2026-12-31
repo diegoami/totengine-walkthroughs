@@ -11,3 +11,9 @@ Continue toward Bronze Weapons and a trained field reserve. The first advance to
 Battering Ram finished at T157. The first investment put two veteran rams in western towns at T158, and Pasargadae and Bactra became staging towns. At T217 a veteran ram defeated the Palace Guard, but entering Nineveh at size one razed it. Ecbatana was still the only scoring capital at T218. [T218 replay](western-buildout.json)
 
 I returned to the exact start of T217 and used the foreign-city report to follow Nineveh's population. A separate detachment captured Ashur on T232 and held it with rebuilt walls through T233. Nineveh reached size two at T236. On T241 three veteran rams fell reducing its Guard to 6 HP. A fourth defeated the Guard. Two veteran horsemen occupied and held Nineveh through T242, with walls purchased on the capture turn. Ecbatana and Nineveh gave **2/7**, and the southern rams remained available. [T217 prefix](nineveh-t217.json) · [T242 replay](preserve-nineveh.json)
+
+## Ur captured at T282
+
+Persia took Adab at T263 and rebuilt its walls. A Horsemen scout died at (136,64), so infantry covered the rams on the next approach. The army took Haridu at T274 and used it to shelter the reserve. An exposed regular ram died during the response to T278. Three veterans, an infantry and a Chariot IV assembled at (143,75) by T281. The foreign-city report confirmed Ur at size eight, with walls, its Palace Guard, three spearmen and a sail. [T281 approach replay](ur-and-hattusas.json)
+
+At T282 the first veteran ram defeated the Palace Guard and ended at 4/10 HP. Two more rams removed two spearmen. The Chariot IV defeated the last spear and the sail. Fresh infantry occupied, and the Chariot IV joined it. Ur rebuilt walls for 320 gold and held through T283. Babylon and Assyria offered ceasefires. Ecbatana, Nineveh and Ur gave **3/7** with 69 turns left. Three rams were already within a few tiles of Hattusas. [T283 replay](siege-of-ur.json)
