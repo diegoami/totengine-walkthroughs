@@ -87,3 +87,9 @@ The Persian veteran Chariot IV retook Ecbatana on T318. In one branch it killed 
 ## Prince four-capital continuation
 
 I reopened the T150 economy and began roads for separate armies. Egypt paid 300 gold for peace. An exposed farmer fell, and the Amorite attack took Halupe, Suri and Harada. The two ransoms together exceeded the available treasury that round. Nisibis and Ekallate held the approach. At T186, with four ladder towers assembled southwest of Suri, the first tower defeated the Desert Raiders and survived at 4 HP. Two chariots and three ladders entered the walled town. Suri held through T187, 63 turns before the earlier documented hold. Nineveh stayed Assyrian. The next branch splits the siege forces while scouting the approach to Ur. [T187 Suri replay](prince-early-siege-roads.json)
+
+### Western siege column lost while the southern column advanced
+
+Suri and Nineveh held. The Mitanni attack took Dibshiya and Khorsabad and destroyed Arrapkha. Three ladders and two Early Chariots reached the approaches to Ur, which still had one citizen at T233. A Chariot III killed a Warrior near (94,40) on T231, earned 50 gold and survived at 5 HP. The western towers converged on its tile over the next two rounds. A new barbarian attack in the response ending T233 destroyed the chariot and all six towers there. The replay preserves the group loss and the surviving southern position. [T233 replay](eastern-and-western-approaches.json)
+
+I extracted the position at the start of T231, before the towers converged. The comparison moved the escort away from the original tile and gave the towers separate routes around it. [T231 branch point](before-western-stack-loss.json)

@@ -85,3 +85,9 @@ The first two reinforcing transports and the first escort were sunk near Crete. 
 ### Holding two capitals at the deadline
 
 A Minoan ship sank two loaded transports and their escort on one exposed tile. A mounted sortie then destroyed a locally built ram traveling between Phaistos and Knossos. Egypt landed two veteran Chariot IIs separately by T348, one at each Cretan port. The game reached T352 with Asyut lost in the final round and Memphis and Knossos held. The engine recorded **2/7** and a marginal defeat. [T352 replay](knossos-to-mainland.json)
+
+## Prince four-capital continuation
+
+### Early bases on Crete and in the Levant
+
+From the early Nile campaign, the Faiyum fleet established Amarna at (50,76) on T99. Its walls went up on T106. Minoan peace paid 500 gold on T109 and opened a window for separate scout and settler voyages. Moving the first hull through Amarna left the settler ashore. A second hull picked it up and brought it to Crete. The scout landed on T126. Minya was founded at (22,52) on T134 and held with walls on T136. Asyut at (102,50) had been founded on T128 and was also present on the T136 board. Memphis remained Egypt's only scoring capital. The next branch can train ladders at Minya while reinforcing the Levant base. [T136 replay](prince-early-crete-and-levant.json)

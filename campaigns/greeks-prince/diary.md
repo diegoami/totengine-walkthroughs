@@ -111,3 +111,9 @@ From T289, I restored both cities' defenses and trained veteran rams at Tanis. A
 ## Prince four-capital continuation
 
 I reopened the T270 Knossos hold to try both expeditions. Pulling infantry away from Pharsalos exposed its home port. Pharsalos fell in the round ending T275 and the transport and infantry it supported were lost. A Minoan trikonter also sank the replacement transport carrying a chariot after it stopped at (28,48). Mycenae and Knossos still held. I kept this failed lift and returned to the T289 position, where Tanis and Meidum already provided two Egyptian staging towns. [T275 failed lift](dual-expedition.json)
+
+### Tanis lost after the mounted reserve was depleted
+
+From T289 I funded walls at Tanis and barracks in both Egyptian towns. Two more Chariot IVs reached the Delta. Two loaded Early Sails were sunk near Rhodes in the rounds ending T294 and T297, costing another chariot and a settler. Egyptian attacks depleted the Tanis defense between T301 and T304. Food shortage and unrest delayed its ram, and the final two chariots and ram fell before Tanis was taken in the T304 response. Mycenae and Knossos still held. The next comparison begins at T216, stages on Crete and probes the Anatolian coast before the early transports have to cross in wartime. [T304 replay](delta-hold-and-anatolia.json)
+
+Pharsalos was founded on T223 and finished walls on T226 and barracks on T229. The assault troops landed while at peace. Back on the mainland, the Sea Peoples took Pylos during the response ending T231. The capture destroyed five supported Early Sails. Pylos had walls and the final garrison was a ladder tower. Greece held Mycenae alone among the scoring capitals. I extracted T230 to test paying the ransom and putting infantry back into the port. [T232 replay](early-two-front-staging.json) · [T230 branch point](pylos-ransom-t230.json)
