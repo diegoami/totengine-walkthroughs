@@ -107,3 +107,7 @@ Putting a ram into Faiyum saved the city in the response ending T243. The ram di
 ### A short naval ceasefire gets Ramesses ashore
 
 I used the T256 prefix to pay the 100 gold and start Ramesses north with the Minoans at peace. The ceasefire broke on T261. Ramesses landed at (7,33) on T264 and then fortified at (5,35), repelling Greek infantry. Mycenae had grown to four citizens and retained its walls, Palace Guard and three spears. The eastern scout ram reached Nineveh, which had fallen to one citizen. I deferred that attack to preserve the original city. Memphis and Knossos held through T273. [T273 crossing and eastern reconnaissance](pay-minoan-tribute-and-sail.json)
+
+### A Greek ceasefire and the cost of crossing without an escort
+
+One ram landed at (6,36) and Ramesses stayed with it. Greece offered a ceasefire in the response ending T281. Assyria attacked at T283 and Ashurbanipal destroyed the ram outside Nineveh. Hittite chariots killed several following rams. Minoan ladders took Heliopolis while its garrison was down to one skirmisher. On T289 Minos sank three Early Sails in the same response, including the two carrying a ram and the settler. Egypt still held Memphis and Knossos. On T290 Phaistos finished a Bireme I, and the canal event provided a Bireme II in the Nile. A different approach can now test protecting the transports with combat ships. [T290 replay](reinforce-ramesses-and-nineveh.json)
