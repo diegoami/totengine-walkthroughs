@@ -18,9 +18,23 @@ def replay(game, turn=None):
     from hand import Prompt
 
     class Review(Prompt):
+        research_choices = ()
+
         def on_question(self, q):
             if self.playback:
                 return next(self.answers)
+            if q.get("ask") == "research":
+                options = {option["id"]: option["text"] for option in q["options"]}
+                self.out.append("Research choices " + ", ".join(
+                    f"{number} {name}" for number, name in options.items()))
+                choices = self.research_choices
+                self.research_choices = ()
+                if choices:
+                    choice = next((number for number in choices if number in options), None)
+                    if choice is None:
+                        self.out.append("No requested advance is available.")
+                    else:
+                        self.replies.insert(0, {"answer": choice})
             return super().on_question(q)
 
         def on_refused(self, q, why):
@@ -169,8 +183,13 @@ def main():
                 continue
             mission = re.fullmatch(r"mission (\d+) (\d+) (\d+) (yes|no)", line)
             improvement = re.fullmatch(r"improve (\d+) (\d+)", line)
+            research = re.fullmatch(r"research-next(?: (\d+(?: \d+)*|clear))", line)
             if line == "research":
                 result = civic_snapshot(p)
+            elif research:
+                options = research[1]
+                p.research_choices = () if options == "clear" else tuple(map(int, options.split()))
+                result = f"Research priorities {list(p.research_choices)}"
             elif mission:
                 unit, city, number, sure = mission.groups()
                 result = p.run("raw " + json.dumps(dict(action="mission", unit=int(unit),
@@ -189,6 +208,8 @@ def main():
             parser.error("missing :keep, no branch written")
         if p.replies:
             parser.error("unused reply")
+        if p.research_choices:
+            parser.error("unused research priorities. Use research-next clear before saving.")
         if not p.over:
             p.look()
     record = p.recorded()

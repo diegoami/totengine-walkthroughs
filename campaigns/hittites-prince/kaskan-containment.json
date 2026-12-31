@@ -1,0 +1,3301 @@
+{
+ "practice": true,
+ "source": "ae-hittites-32101",
+ "parent": "hatti-industry",
+ "question": "Can a second guard and walls on the surviving line arrest the northern raid while the east scout returns?",
+ "summary": "turn 115 2370 B.C. difficulty 2 barbarians 1 gold 146 tax 4 lux 0 sci 6 cities 11 units 20",
+ "visible_sha256": "17b41f71d047310e44ac9302ef9d9ddf072fcd6d4fe6b375f9764d0a3bf3effe",
+ "commands": [
+  [
+   "b 73 13 7",
+   "     59  61  63  65  67  69  71  73  75  77  79  81  83  85  87  \n  6:                   h   h   h   p                           \n  7:                 p   p   p   h   h                           \n  8:               p   p   p   p   p%  p                       \n  9:             p   p   p   p   p%  p%                          \n 10:           p   p!w h   p   p%  h   p%                      \n 11:     p   p   g   @1  p   p%  h   g   h                       \n 12:   p   p   h   h   p   @1  p%  p   p   h   p               \n 13: f   p   p   p   p   p   p%  g   p   p   p!c p               \n 14:   f   @0  h   @3  p   p%  p   h   f   p   h   h           \n 15: f   p   p   h   p   @1  g   @2  h   h   @1  h   p!w         \n 16:   @1  p   @1  p   p%  p   p   f   @2  h   f   p   h%      \n 17: p   h   h   p   @1  ~   p   f   h   hS  f   @2  h%  m%  h   \n 18:   h   p   p   ~   p   ~   p   h   m   f   p   p%  m   h   \n 19: p   p   p   ~   p   p   p=  @2  m   f%  @1  p%  h   m   h   \n 20:               ~   p   p   f%  h%  h%  f%  p%  f   h   m   \n"
+  ],
+  [
+   "u",
+   "78:Skirmishers 67,11 hp 10/10 mv 2\n1:Skirmishers* 70,12 hp 10/10 mv 2 F\n134:Skirmishers 66,14 hp 10/10 mv 2 F\n136:Skirmishers 66,14 hp 10/10 mv 2\n148:Skirmishers 66,14 hp 10/10 mv 2\n2:Skirmishers* 69,15 hp 10/10 mv 2 F\n147:Skirmishers 73,15 hp 10/10 mv 2\n0:Palace Guard* 73,15 hp 20/20 mv 0 F\n116:Skirmishers 79,15 hp 10/10 mv 2 F\n5:Skirmishers 60,16 hp 10/10 mv 2 F\n104:Skirmishers 64,16 hp 10/10 mv 2 F\n114:Skirmishers 76,16 hp 10/10 mv 2\n143:Skirmishers 76,16 hp 10/10 mv 2\n7:Skirmishers 67,17 hp 10/10 mv 2 F\n149:Skirmishers 77,17 hp 10/10 mv 2\n106:Skirmishers* 81,17 hp 10/10 mv 2 F\n159:Skirmishers 81,17 hp 10/10 mv 2\n83:Skirmishers 73,19 hp 10/10 mv 2 F\n155:Skirmishers 73,19 hp 10/10 mv 2\n125:Swordsmen 79,19 hp 10/10 mv 1\n15:Skirmishers 110,34 hp 10/10 mv 2 F\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 1 food +2 sh 2 tax 1 builds Skirmishers 6/10 price 8 units 2 [Palace,City Walls]\n9:Ancyra 69,15 size 1 food +2 sh 3 tax 2 builds School of Scribes 18/80 price 124 units 1 [School of Scribes]\n12:Goreme 70,12 size 1 food +2 sh 2 tax 1 builds Farmers 26/40 price 37 units 1 []\n13:Kussara 73,19 size 1 food +0 sh 0 tax 1 builds Skirmishers 0/10 price 50 units 2 []\n21:Kanesh 76,16 size 1 food +2 sh 0 tax 0 builds City Walls 0/80 price 320 units 2 []\n23:Alishar 66,14 size 2 food +1 sh 2 tax 0 builds Skirmishers 8/10 price 4 units 3 []\n25:Melitene 67,11 size 1 food +1 sh 4 tax 2 builds School of Scribes 50/80 price 60 units 1 [School of Scribes]\n30:Carchemish 79,15 size 1 food +1 sh 3 tax 0 builds Farmers 54/40 price None units 1 []\n31:Senjirli 79,19 size 1 food +1 sh 3 tax 1 builds City Walls 39/80 price 82 units 1 [School of Scribes]\n32:Tarsus 67,17 size 1 food +1 sh 2 tax 1 builds School of Scribes 6/80 price 148 units 1 [School of Scribes]\n33:Aleppo 62,14 size 1 food +2 sh 3 tax 0 builds Farmers 20/40 price 60 units 0 []\n34:Ugarit 64,16 size 1 food +1 sh 2 tax 0 builds Farmers 32/40 price 19 units 1 []\n36:Kadesh 81,17 size 1 food +1 sh 2 tax 0 builds Skirmishers 0/10 price 50 units 2 []\n42:Homs 60,16 size 1 food +2 sh 2 tax 0 builds Farmers 8/40 price 115 units 1 []\n"
+  ],
+  [
+   "garrisons",
+   "> garrisons: {\"city\": \"Hattusas\", \"index\": 0, \"points\": 1, \"defenders\": [0, 147], \"need\": 3, \"short\": 1, \"threats\": [162], \"spare\": [], \"shield_estimate\": 7.0, \"other\": [], \"counterattack\": [147]}\n{\"city\": \"Goreme\", \"index\": 12, \"points\": 0, \"defenders\": [1], \"need\": 2, \"short\": 1, \"threats\": [162], \"spare\": [], \"shield_estimate\": 1.5, \"other\": [], \"counterattack\": [1]}\n{\"city\": \"Carchemish\", \"index\": 30, \"points\": 0, \"defenders\": [116], \"need\": 2, \"short\": 1, \"threats\": [162], \"spare\": [], \"shield_estimate\": 1.0, \"other\": [], \"counterattack\": [116]}\n{\"city\": \"Senjirli\", \"index\": 31, \"points\": 0, \"defenders\": [125], \"need\": 2, \"short\": 1, \"threats\": [162], \"spare\": [], \"shield_estimate\": 2.0, \"other\": [], \"counterattack\": [125]}\n{\"city\": \"Aleppo\", \"index\": 33, \"points\": 0, \"defenders\": [], \"need\": 1, \"short\": 1, \"threats\": [], \"spare\": [], \"shield_estimate\": 0, \"other\": [], \"counterattack\": []}\n{\"city\": \"Kanesh\", \"index\": 21, \"points\": 0, \"defenders\": [114, 143], \"need\": 2, \"short\": 0, \"threats\": [162], \"spare\": [], \"shield_estimate\": 2.0, \"other\": [], \"counterattack\": [114, 143]}\n{\"city\": \"Kadesh\", \"index\": 36, \"points\": 0, \"defenders\": [106, 159], \"need\": 2, \"short\": 0, \"threats\": [162], \"spare\": [], \"shield_estimate\": 2.5, \"other\": [], \"counterattack\": [106, 159]}\n{\"city\": \"Ancyra\", \"index\": 9, \"points\": 0, \"defenders\": [2], \"need\": 1, \"short\": 0, \"threats\": [], \"spare\": [], \"shield_estimate\": 1.5, \"other\": [], \"counterattack\": [2]}\n{\"city\": \"Kussara\", \"index\": 13, \"points\": 0, \"defenders\": [83, 155], \"need\": 1, \"short\": 0, \"threats\": [], \"spare\": [155], \"shield_estimate\": 2.0, \"other\": [], \"counterattack\": [83, 155]}\n{\"city\": \"Alishar\", \"index\": 23, \"points\": 0, \"defenders\": [134, 136, 148], \"need\": 1, \"short\": 0, \"threats\": [], \"spare\": [136, 148], \"shield_estimate\": 3.0, \"other\": [], \"counterattack\": [134, 136, 148]}\n{\"city\": \"Melitene\", \"index\": 25, \"points\": 0, \"defenders\": [78], \"need\": 1, \"short\": 0, \"threats\": [], \"spare\": [], \"shield_estimate\": 1.0, \"other\": [], \"counterattack\": [78]}\n{\"city\": \"Tarsus\", \"index\": 32, \"points\": 0, \"defenders\": [7], \"need\": 1, \"short\": 0, \"threats\": [], \"spare\": [], \"shield_estimate\": 1.0, \"other\": [], \"counterattack\": [7]}\n2 more; use json garrisons\n"
+  ],
+  [
+   "odds 116 79,13",
+   "> odds 116 79,13: {\"unit\": 116, \"target\": [79, 13], \"seen\": [162], \"win_estimate\": 0.3912, \"adjacent\": true, \"moves_left\": 8, \"stack_mates\": [], \"walls\": null, \"defender_estimate\": 162, \"attack\": 16, \"defence\": 16, \"firepower\": [1, 1], \"mean_hp_if_won\": 3.29, \"mean_hp_lost\": 8.71, \"veteran\": false, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "b 77 14 4",
+   "     69  71  73  75  77  79  81  83  85  \n 10:   p   p%  h   p%                  \n 11: p   p%  h   g   h                   \n 12:   @1  p%  p   p   h   p           \n 13: p   p%  g   p   p   p!c p           \n 14:   p%  p   h   f   p   h   h       \n 15: @1  g   @2  h   h   @1  h   p!w     \n 16:   p   p   f   @2  h   f   p   h%  \n 17: ~   p   f   h   hS  f   @2  h%  m%  \n 18:   ~   p   h   m   f   p   p%  m   \n"
+  ],
+  [
+   "fort 116",
+   "> fort 116: fortified | 116:Skirmishers 79,15 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 106",
+   "> fort 106: fortified | 106:Skirmishers* 81,17 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 159",
+   "> fort 159: fortified | 159:Skirmishers 81,17 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 149 79,17",
+   "> m 149 79,17: moved | 149:Skirmishers 79,17 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 149 79,15",
+   "> m 149 79,15: REFUSED no moves left\n"
+  ],
+  [
+   "fort 149",
+   "> fort 149: fortified | 149:Skirmishers 79,17 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 143 75,15",
+   "> m 143 75,15: moved | 143:Skirmishers 75,15 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 143 73,15",
+   "> m 143 73,15: REFUSED no moves left\n"
+  ],
+  [
+   "fort 143",
+   "> fort 143: fortified | 143:Skirmishers 75,15 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 148 67,13",
+   "> m 148 67,13: moved | 148:Skirmishers 67,13 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 148 68,12",
+   "> m 148 68,12: moved | 148:Skirmishers 68,12 hp 10/10 mv 0\n"
+  ],
+  [
+   "build 12 Skirmishers",
+   "> build 12 Skirmishers: prod-set\n"
+  ],
+  [
+   "buy 12",
+   "> buy 12: REFUSED production is already funded\n"
+  ],
+  [
+   "buy 31",
+   "> buy 31: production-bought\n"
+  ],
+  [
+   "research-next 9 87 41",
+   "Research priorities [9, 87, 41]"
+  ],
+  [
+   "checklist",
+   "> checklist: T110 | 242 turns left | points 1/5 | gain points\nGold 367 (est. net 4) | city alerts 7 (estimates)\n  Hattusas #0 (1 pts) guards 2/3 | nearby [162]\n  Goreme #12 (0 pts) guards 1/2 | nearby [162]\n  Kanesh #21 (0 pts) guards 1/2 | nearby [162]\n  Carchemish #30 (0 pts) guards 1/2 | nearby [162]\nchanges [{'turn': 110, 'kind': 'lost', 'city': 'Hamath', 'at': (73, 9)}, {'turn': 110, 'kind': 'lost', 'city': 'Til Barsib', 'at': (71, 7)}]\nlast seen risk [{'city': 'Hattusas', 'count': 1, 'latest': 109}, {'city': 'Goreme', 'count': 1, 'latest': 109}, {'city': 'Kanesh', 'count': 1, 'latest': 109}, {'city': 'Carchemish', 'count': 1, 'latest': 109}]\nnearby risk [{'at': (75, 15), 'units': [143], 'nearby': [162], 'transports': []}, {'at': (79, 17), 'units': [149], 'nearby': [162], 'transports': []}]\nrush options [('Hattusas', 'Skirmishers', 8), ('Kanesh', 'City Walls', 320)]\nidle 6\n"
+  ],
+  [
+   "e",
+   "> e:   * [Hittite relief force announced]\n  * civ 0 took Carchemish, 0 gold, razed true\n  * Hattusas grew\n  * Senjirli built City Walls\n  * Alishar built a unit\n  * Goreme built a unit\n  * Hattusas built a unit\nturn 111 2410 B.C. difficulty 2 barbarians 1 gold 370 tax 4 lux 0 sci 6 cities 13 units 25\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n165:Bronze Infantry II 72,10 hp 20/20 civ 0\n163:Chariot II 71,11 hp 5/10 civ 0\n164:Bronze Infantry II 75,13 hp 20/20 civ 0\n39:Warriors* 83,15 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 111 2410 B.C. difficulty 2 barbarians 1 gold 370 tax 4 lux 0 sci 6 cities 13 units 25\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "u",
+   "78:Skirmishers 67,11 hp 10/10 mv 2\n148:Skirmishers 68,12 hp 10/10 mv 2\n1:Skirmishers* 70,12 hp 10/10 mv 2 F\n103:Skirmishers 70,12 hp 10/10 mv 2\n91:Skirmishers 66,14 hp 10/10 mv 2\n134:Skirmishers 66,14 hp 10/10 mv 2 F\n136:Skirmishers 66,14 hp 10/10 mv 2\n2:Skirmishers* 69,15 hp 10/10 mv 2 F\n138:Skirmishers 73,15 hp 10/10 mv 2\n147:Skirmishers 73,15 hp 10/10 mv 2\n169:Chariot II 73,15 hp 10/10 mv 4\n170:Royal Envoy 73,15 hp 10/10 mv 2\n0:Palace Guard* 73,15 hp 20/20 mv 0 F\n143:Skirmishers 75,15 hp 10/10 mv 2 F\n5:Skirmishers 60,16 hp 10/10 mv 2 F\n104:Skirmishers 64,16 hp 10/10 mv 2 F\n114:Skirmishers 76,16 hp 10/10 mv 2\n7:Skirmishers 67,17 hp 10/10 mv 2 F\n149:Skirmishers 79,17 hp 10/10 mv 2 F\n106:Skirmishers* 81,17 hp 10/10 mv 2 F\n159:Skirmishers 81,17 hp 10/10 mv 2 F\n83:Skirmishers 73,19 hp 10/10 mv 2 F\n155:Skirmishers 73,19 hp 10/10 mv 2\n125:Swordsmen 79,19 hp 10/10 mv 1\n15:Skirmishers 110,34 hp 10/10 mv 2 F\n"
+  ],
+  [
+   "b 73 13 5",
+   "     63  65  67  69  71  73  75  77  79  81  83  \n  8:       p   p   p   p   p%  p               \n  9:     p   p   p   p   p%  p%                  \n 10:   p   p!w h   p   p!b h   p%              \n 11: p   g   @1  p   p!c h   g   h               \n 12:   h   h   pS  @2  p%  p   p   h   p       \n 13: p   p   p   p   p%  g   p!b p   p   p       \n 14:   h   @3  p   p%  p   h   f   p   h   h   \n 15: p   h   p   @1  g   @5  hS  h   h   h   p!w \n 16:   @1  p   p%  p   p   f   @1  h   f   p   \n 17: h   p   @1  ~   p   f   h   h   fS  @2  h%  \n 18:   p   ~   p   ~   p   h   m   f   p   p%  \n"
+  ],
+  [
+   "odds 1 71,11",
+   "> odds 1 71,11: {\"unit\": 1, \"target\": [71, 11], \"seen\": [163], \"win_estimate\": 0.882, \"adjacent\": true, \"moves_left\": 8, \"stack_mates\": [103], \"walls\": null, \"defender_estimate\": 163, \"attack\": 24, \"defence\": 24, \"firepower\": [1, 1], \"mean_hp_if_won\": 5.44, \"mean_hp_lost\": 5.2, \"veteran\": true, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": true, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "odds 78 71,11",
+   "> odds 78 71,11: {\"unit\": 78, \"target\": [71, 11], \"seen\": [163], \"win_estimate\": 0.4568, \"adjacent\": false, \"moves_left\": 8, \"stack_mates\": [], \"walls\": null, \"defender_estimate\": 163, \"attack\": 16, \"defence\": 24, \"firepower\": [1, 1], \"mean_hp_if_won\": 3.93, \"mean_hp_lost\": 8.2, \"veteran\": false, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": true, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "odds 147 75,13",
+   "> odds 147 75,13: {\"unit\": 147, \"target\": [75, 13], \"seen\": [164], \"win_estimate\": 0.0, \"adjacent\": false, \"moves_left\": 8, \"stack_mates\": [0, 138, 169, 170], \"walls\": null, \"defender_estimate\": 164, \"attack\": 16, \"defence\": 24, \"firepower\": [1, 2], \"mean_hp_if_won\": 2.57, \"mean_hp_lost\": 10.0, \"veteran\": false, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "m 1 71,11",
+   "> m 1 71,11: attack won | 1:Skirmishers* 70,12 hp 6/10 mv 0 F\n"
+  ],
+  [
+   "fort 103",
+   "> fort 103: fortified | 103:Skirmishers 70,12 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 148 69,13",
+   "> m 148 69,13: moved | 148:Skirmishers 69,13 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 148 70,12",
+   "> m 148 70,12: moved | 148:Skirmishers 70,12 hp 10/10 mv 0\n"
+  ],
+  [
+   "fort 148",
+   "> fort 148: fortified | 148:Skirmishers 70,12 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 169 73,13",
+   "> m 169 73,13: moved | 169:Chariot II 73,13 hp 10/10 mv 3\n"
+  ],
+  [
+   "odds 169 75,13",
+   "> odds 169 75,13: {\"unit\": 169, \"target\": [75, 13], \"seen\": [164], \"win_estimate\": 0.0886, \"adjacent\": true, \"moves_left\": 12, \"stack_mates\": [], \"walls\": null, \"defender_estimate\": 164, \"attack\": 40, \"defence\": 24, \"firepower\": [1, 2], \"mean_hp_if_won\": 3.39, \"mean_hp_lost\": 9.7, \"veteran\": false, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "odds 169 72,10",
+   "> odds 169 72,10: {\"unit\": 169, \"target\": [72, 10], \"seen\": [165], \"win_estimate\": 0.0025, \"adjacent\": false, \"moves_left\": 12, \"stack_mates\": [], \"walls\": null, \"defender_estimate\": 165, \"attack\": 40, \"defence\": 36, \"firepower\": [1, 2], \"mean_hp_if_won\": 2.89, \"mean_hp_lost\": 9.99, \"veteran\": false, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": true, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "m 170 74,14",
+   "> m 170 74,14: moved | 170:Royal Envoy 74,14 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 170 75,15",
+   "> m 170 75,15: REFUSED no moves left\n"
+  ],
+  [
+   "m 114 75,15",
+   "> m 114 75,15: moved | 114:Skirmishers 75,15 hp 10/10 mv 0\n"
+  ],
+  [
+   "fort 114",
+   "> fort 114: fortified | 114:Skirmishers 75,15 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "build 33 Skirmishers",
+   "> build 33 Skirmishers: prod-set\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T111 | 241 turns left | points 1/5 | gain points\nGold 370 (est. net 3) | city alerts 10 (estimates)\n  Kanesh #21 (0 pts) guards 0/2 | nearby [164, 165]\n  Ancyra #9 (0 pts) guards 1/2 | nearby [164, 165]\n  Melitene #25 (0 pts) guards 1/2 | nearby [164, 165]\n  Senjirli #31 (0 pts) guards 1/2 | nearby [164]\nchanges [{'turn': 110, 'kind': 'lost', 'city': 'Hamath', 'at': (73, 9)}, {'turn': 110, 'kind': 'lost', 'city': 'Til Barsib', 'at': (71, 7)}, {'turn': 111, 'kind': 'lost', 'city': 'Carchemish', 'at': (79, 15)}]\nlast seen risk [{'city': 'Hattusas', 'count': 3, 'latest': 111}, {'city': 'Goreme', 'count': 3, 'latest': 111}, {'city': 'Kanesh', 'count': 3, 'latest': 111}, {'city': 'Ancyra', 'count': 1, 'latest': 111}] (+6 more)\nnearby risk [{'at': (75, 15), 'units': [114, 143], 'nearby': [164], 'transports': []}, {'at': (73, 13), 'units': [169], 'nearby': [164, 165], 'transports': []}, {'at': (74, 14), 'units': [170], 'nearby': [164, 165], 'transports': []}]\nrush options [('Kanesh', 'City Walls', 320), ('Ancyra', 'School of Scribes', 118), ('Melitene', 'School of Scribes', 52)]\nidle 8\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n165:Bronze Infantry II 72,10 hp 20/20 civ 0\n164:Bronze Infantry II 75,13 hp 20/20 civ 0\n39:Warriors* 83,15 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 111 2410 B.C. difficulty 2 barbarians 1 gold 370 tax 4 lux 0 sci 6 cities 13 units 25\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "m 169 73,15",
+   "> m 169 73,15: moved | 169:Chariot II 73,15 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 169 74,16",
+   "> m 169 74,16: moved | 169:Chariot II 74,16 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 169 76,16",
+   "> m 169 76,16: REFUSED no moves left\n"
+  ],
+  [
+   "m 138 74,16",
+   "> m 138 74,16: moved | 138:Skirmishers 74,16 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 138 76,16",
+   "> m 138 76,16: REFUSED no moves left\n"
+  ],
+  [
+   "fort 138",
+   "> fort 138: fortified | 138:Skirmishers 74,16 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "build 21 Skirmishers",
+   "> build 21 Skirmishers: prod-set\n"
+  ],
+  [
+   "buy 21",
+   "> buy 21: production-bought\n"
+  ],
+  [
+   "m 155 74,18",
+   "> m 155 74,18: moved | 155:Skirmishers 74,18 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 170 73,15",
+   "> m 170 73,15: REFUSED no moves left\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T111 | 241 turns left | points 1/5 | gain points\nGold 320 (est. net 3) | city alerts 10 (estimates)\n  Hattusas #0 (1 pts) guards 2/3 | nearby [164, 165]\n  Kanesh #21 (0 pts) guards 0/2 | nearby [164, 165]\n  Ancyra #9 (0 pts) guards 1/2 | nearby [164, 165]\n  Kussara #13 (0 pts) guards 1/2 | nearby [164, 165]\nchanges [{'turn': 110, 'kind': 'lost', 'city': 'Hamath', 'at': (73, 9)}, {'turn': 110, 'kind': 'lost', 'city': 'Til Barsib', 'at': (71, 7)}, {'turn': 111, 'kind': 'lost', 'city': 'Carchemish', 'at': (79, 15)}]\nlast seen risk [{'city': 'Hattusas', 'count': 3, 'latest': 111}, {'city': 'Goreme', 'count': 3, 'latest': 111}, {'city': 'Kanesh', 'count': 3, 'latest': 111}, {'city': 'Ancyra', 'count': 1, 'latest': 111}] (+6 more)\nnearby risk [{'at': (75, 15), 'units': [114, 143], 'nearby': [164], 'transports': []}, {'at': (74, 16), 'units': [138, 169], 'nearby': [164], 'transports': []}, {'at': (74, 14), 'units': [170], 'nearby': [164, 165], 'transports': []}]\nrush options [('Hattusas', 'Skirmishers', 50), ('Ancyra', 'School of Scribes', 118), ('Kussara', 'Skirmishers', 50)]\nrepeated no progress [170]\nidle 5\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 0 took Goreme, 0 gold, razed true\n  * Lost with Goreme: Skirmishers.\n  * civ 0's unit attacked at 75,15: won, we lost [\"Skirmishers\", \"Skirmishers\"]\n  * Senjirli grew\n  * City(21, Unsupported(4))\n  * a unit of city 125 disbanded\n  * Aleppo built a unit\n  * Kanesh built a unit\nturn 112 2400 B.C. difficulty 2 barbarians 1 gold 324 tax 4 lux 0 sci 6 cities 12 units 21\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n165:Bronze Infantry II* 71,11 hp 16/20 civ 0\n164:Bronze Infantry II* 75,13 hp 18/20 civ 0\n162:Chariot II 81,15 hp 4/10 civ 0\n39:Warriors* 83,15 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 112 2400 B.C. difficulty 2 barbarians 1 gold 324 tax 4 lux 0 sci 6 cities 12 units 21\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 13, 22, 23, 24, 32, 46, 47, 65, 79, 86, 88], \"gold\": 324, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 150, \"research_progress\": 108, \"researching\": 11, \"science\": 6, \"tax\": 4, \"city_science\": 18, \"research_name\": \"Horse Training\"}"
+  ],
+  [
+   "u",
+   "148:Skirmishers 70,12 hp 10/10 mv 2 F\n116:Skirmishers 62,14 hp 10/10 mv 2\n91:Skirmishers 66,14 hp 10/10 mv 2\n134:Skirmishers 66,14 hp 10/10 mv 2 F\n136:Skirmishers 66,14 hp 10/10 mv 2\n170:Royal Envoy 74,14 hp 10/10 mv 2\n2:Skirmishers* 69,15 hp 10/10 mv 2 F\n147:Skirmishers 73,15 hp 10/10 mv 2\n0:Palace Guard* 73,15 hp 20/20 mv 0 F\n5:Skirmishers 60,16 hp 10/10 mv 2 F\n104:Skirmishers 64,16 hp 10/10 mv 2 F\n138:Skirmishers 74,16 hp 10/10 mv 2 F\n169:Chariot II 74,16 hp 10/10 mv 4\n163:Skirmishers 76,16 hp 10/10 mv 2\n7:Skirmishers 67,17 hp 10/10 mv 2 F\n149:Skirmishers 79,17 hp 10/10 mv 2 F\n106:Skirmishers* 81,17 hp 10/10 mv 2 F\n159:Skirmishers 81,17 hp 10/10 mv 2 F\n155:Skirmishers 74,18 hp 10/10 mv 2\n83:Skirmishers 73,19 hp 10/10 mv 2 F\n15:Skirmishers 110,34 hp 10/10 mv 2 F\n"
+  ],
+  [
+   "b 73 14 5",
+   "     63  65  67  69  71  73  75  77  79  81  83  \n  9:     p   p   p   p   p%  p%                  \n 10:   p   p!w h   p   p%  h   p%              \n 11: p   g   @0  p   p!b h   g   h               \n 12:   h   h   p   gS  p%  p   p   h   p       \n 13: p   p   p   p   p%  g   p!b p   p   p       \n 14:   h   @3  p   p%  p   hR  f   p   h   h   \n 15: p   h   p   @1  g   @2  h   h   h   h!c p!w \n 16:   @1  p   p%  p   p   fS2 @1  h   f   p   \n 17: h   p   @1  ~   p   f   h   h   fS  @2  h%  \n 18:   p   ~   p   ~   p   hS  m   f   p   p%  \n 19: p   ~   p   p   p=  @1  m   f%  @0  p%  h   \n"
+  ],
+  [
+   "odds 169 75,13",
+   "> odds 169 75,13: {\"unit\": 169, \"target\": [75, 13], \"seen\": [164], \"win_estimate\": 0.0061, \"adjacent\": false, \"moves_left\": 16, \"stack_mates\": [138], \"walls\": null, \"defender_estimate\": 164, \"attack\": 40, \"defence\": 36, \"firepower\": [1, 2], \"mean_hp_if_won\": 2.99, \"mean_hp_lost\": 9.98, \"veteran\": false, \"defender_veteran\": true, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "odds 169 81,15",
+   "> odds 169 81,15: {\"unit\": 169, \"target\": [81, 15], \"seen\": [162], \"win_estimate\": 0.9899, \"adjacent\": false, \"moves_left\": 16, \"stack_mates\": [138], \"walls\": null, \"defender_estimate\": 162, \"attack\": 40, \"defence\": 32, \"firepower\": [1, 1], \"mean_hp_if_won\": 7.28, \"mean_hp_lost\": 2.8, \"veteran\": false, \"defender_veteran\": false, \"terrain_defence\": 4, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "m 138 73,15",
+   "> m 138 73,15: moved | 138:Skirmishers 73,15 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "fort 138",
+   "> fort 138: fortified | 138:Skirmishers 73,15 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 170 73,15",
+   "> m 170 73,15: moved | 170:Royal Envoy 73,15 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 155 76,18",
+   "> m 155 76,18: moved | 155:Skirmishers 76,18 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 149 81,17",
+   "> m 149 81,17: moved | 149:Skirmishers 81,17 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "fort 149",
+   "> fort 149: fortified | 149:Skirmishers 81,17 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 159 79,17",
+   "> m 159 79,17: moved | 159:Skirmishers 79,17 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 159 79,19",
+   "> m 159 79,19: REFUSED no moves left\n"
+  ],
+  [
+   "fort 159",
+   "> fort 159: fortified | 159:Skirmishers 79,17 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n165:Bronze Infantry II* 71,11 hp 16/20 civ 0\n164:Bronze Infantry II* 75,13 hp 18/20 civ 0\n162:Chariot II 81,15 hp 4/10 civ 0\n39:Warriors* 83,15 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 112 2400 B.C. difficulty 2 barbarians 1 gold 324 tax 4 lux 0 sci 6 cities 12 units 21\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "odds 106 81,15",
+   "> odds 106 81,15: {\"unit\": 106, \"target\": [81, 15], \"seen\": [162], \"win_estimate\": 0.7449, \"adjacent\": true, \"moves_left\": 8, \"stack_mates\": [149], \"walls\": null, \"defender_estimate\": 162, \"attack\": 24, \"defence\": 32, \"firepower\": [1, 1], \"mean_hp_if_won\": 4.94, \"mean_hp_lost\": 6.32, \"veteran\": true, \"defender_veteran\": false, \"terrain_defence\": 4, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "m 159 79,19",
+   "> m 159 79,19: REFUSED no moves left\n"
+  ],
+  [
+   "home 159",
+   "> home 159: goto-set | 159:Skirmishers 79,17 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "fort 159",
+   "> fort 159: fortified | 159:Skirmishers 79,17 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 170 72,16",
+   "> m 170 72,16: moved | 170:Royal Envoy 72,16 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 155 77,17",
+   "> m 155 77,17: REFUSED no moves left\n"
+  ],
+  [
+   "fort 155",
+   "> fort 155: fortified | 155:Skirmishers 76,18 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 169 75,17",
+   "> m 169 75,17: moved | 169:Chariot II 75,17 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 169 77,17",
+   "> m 169 77,17: moved | 169:Chariot II 77,17 hp 10/10 mv 0\n"
+  ],
+  [
+   "b 79 16 4",
+   "     71  73  75  77  79  81  83  85  87  \n 12:   p%  p   p   h   p               \n 13: p%  g   p!b p   p   p               \n 14:   p   h   f   p   h   h           \n 15: g   @3  h   h   h   h!c p!w         \n 16:   pR  f   @1  h   f   p   h%      \n 17: p   f   h   hC  fS  @2  h%  m%  h   \n 18:   p   h   mS  f   p   p%  m   h   \n 19: p=  @1  m   f%  @0  p%  h   m   h   \n 20:   f%  h%  h%  f%  p%  f   h   m   \n"
+  ],
+  [
+   "m 106 81,15",
+   "> m 106 81,15: attack lost\n"
+  ],
+  [
+   "m 169 79,17",
+   "> m 169 79,17: REFUSED no moves left\n"
+  ],
+  [
+   "fort 169",
+   "> fort 169: fortified | 169:Chariot II 77,17 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 147 74,16",
+   "> m 147 74,16: moved | 147:Skirmishers 74,16 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 147 76,16",
+   "> m 147 76,16: REFUSED no moves left\n"
+  ],
+  [
+   "fort 147",
+   "> fort 147: fortified | 147:Skirmishers 74,16 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "build 31 Skirmishers",
+   "> build 31 Skirmishers: prod-set\n"
+  ],
+  [
+   "buy 31",
+   "> buy 31: production-bought\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T112 | 240 turns left | points 1/5 | gain points\nGold 305 (est. net 3) | city alerts 9 (estimates)\n  Hattusas #0 (1 pts) guards 2/4 | nearby [162, 164, 165]\n  Kanesh #21 (0 pts) guards 1/3 | nearby [162, 164, 165]\n  Melitene #25 (0 pts) guards 0/2 | nearby [164, 165]\n  Senjirli #31 (0 pts) guards 0/2 | nearby [162, 164]\nchanges [{'turn': 111, 'kind': 'lost', 'city': 'Carchemish', 'at': (79, 15)}, {'turn': 112, 'kind': 'lost', 'city': 'Goreme', 'at': (70, 12)}]\nrepeated losses [{'at': (75, 15), 'losses': 2, 'latest': 112}]\nlast seen risk [{'city': 'Hattusas', 'count': 2, 'latest': 111}, {'city': 'Kanesh', 'count': 2, 'latest': 111}, {'city': 'Ancyra', 'count': 1, 'latest': 111}, {'city': 'Kussara', 'count': 1, 'latest': 111}] (+3 more)\nnearby risk [{'at': (74, 16), 'units': [147], 'nearby': [164], 'transports': []}, {'at': (70, 12), 'units': [148], 'nearby': [164, 165], 'transports': []}, {'at': (76, 18), 'units': [155], 'nearby': [164], 'transports': []}]\nrush options [('Hattusas', 'Skirmishers', 16), ('Kanesh', 'Skirmishers', 50), ('Melitene', 'School of Scribes', 44)]\nrepeated no progress [159]\nidle 4\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 0's unit attacked at 70,12: won, we lost [\"Skirmishers\"]\n  * Kanesh grew\n  * Ancyra grew\n  * Senjirli built a unit\nturn 113 2390 B.C. difficulty 2 barbarians 1 gold 308 tax 4 lux 0 sci 6 cities 12 units 20\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n164:Bronze Infantry II* 76,14 hp 18/20 civ 0\n39:Warriors* 83,15 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 113 2390 B.C. difficulty 2 barbarians 1 gold 308 tax 4 lux 0 sci 6 cities 12 units 20\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 13, 22, 23, 24, 32, 46, 47, 65, 79, 86, 88], \"gold\": 308, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 150, \"research_progress\": 126, \"researching\": 11, \"science\": 6, \"tax\": 4, \"city_science\": 18, \"research_name\": \"Horse Training\"}"
+  ],
+  [
+   "u",
+   "116:Skirmishers 62,14 hp 10/10 mv 2\n91:Skirmishers 66,14 hp 10/10 mv 2\n134:Skirmishers 66,14 hp 10/10 mv 2 F\n136:Skirmishers 66,14 hp 10/10 mv 2\n2:Skirmishers* 69,15 hp 10/10 mv 2 F\n138:Skirmishers 73,15 hp 10/10 mv 2 F\n0:Palace Guard* 73,15 hp 20/20 mv 0 F\n5:Skirmishers 60,16 hp 10/10 mv 2 F\n104:Skirmishers 64,16 hp 10/10 mv 2 F\n170:Royal Envoy 72,16 hp 10/10 mv 2\n147:Skirmishers 74,16 hp 10/10 mv 2 F\n163:Skirmishers 76,16 hp 10/10 mv 2\n7:Skirmishers 67,17 hp 10/10 mv 2 F\n169:Chariot II 77,17 hp 10/10 mv 4 F\n159:Skirmishers 79,17 hp 10/10 mv 2 F\n149:Skirmishers* 81,17 hp 10/10 mv 2 F\n155:Skirmishers 76,18 hp 10/10 mv 2 F\n83:Skirmishers 73,19 hp 10/10 mv 2 F\n1:Skirmishers 79,19 hp 10/10 mv 2\n15:Skirmishers 110,34 hp 10/10 mv 2 F\n"
+  ],
+  [
+   "b 76 16 4",
+   "     68  70  72  74  76  78  80  82  84  \n 12: p   g   p%  p   p   h   p           \n 13:   p   p%  g   p   p   p   p       \n 14: p   p%  p   h   f!b p   h   h       \n 15:   @1  g   @2  h   h   h   h   p!w \n 16: p%  p   pR  fS  @1  h   f   p   h%  \n 17:   ~   p   f   h   hC  fS  @1  h%  \n 18: p   ~   p   h   mS  f   p   p%  m   \n 19:   p   p=  @1  m   f%  @1  p%  h   \n 20: p   p   f%  h%  h%  f%  p%  f   h   \n"
+  ],
+  [
+   "fort 169",
+   "> fort 169: fortified | 169:Chariot II 77,17 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 159 79,19",
+   "> m 159 79,19: moved | 159:Skirmishers 79,19 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "home 159",
+   "> home 159: home-city-set 31 | 159:Skirmishers 79,19 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "fort 159",
+   "> fort 159: fortified | 159:Skirmishers 79,19 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 155 76,16",
+   "> m 155 76,16: moved | 155:Skirmishers 76,16 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 155",
+   "> fort 155: fortified | 155:Skirmishers 76,16 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 147 73,15",
+   "> m 147 73,15: moved | 147:Skirmishers 73,15 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "fort 147",
+   "> fort 147: fortified | 147:Skirmishers 73,15 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "buy 0",
+   "> buy 0: production-bought\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T113 | 239 turns left | points 1/5 | gain points\nGold 302 (est. net 3) | city alerts 8 (estimates)\n  Ancyra #9 (0 pts) guards 1/2 | nearby [164]\n  Kussara #13 (0 pts) guards 1/2 | nearby [164]\n  Kadesh #36 (0 pts) guards 1/2 | nearby [164]\n  Hattusas #0 (1 pts) guards 3/3 | nearby [164]\nchanges [{'turn': 112, 'kind': 'lost', 'city': 'Goreme', 'at': (70, 12)}]\nrepeated losses [{'at': (75, 15), 'losses': 2, 'latest': 112}]\nlast seen risk [{'city': 'Hattusas', 'count': 3, 'latest': 112}, {'city': 'Kanesh', 'count': 3, 'latest': 112}, {'city': 'Ancyra', 'count': 2, 'latest': 112}, {'city': 'Kussara', 'count': 2, 'latest': 112}] (+5 more)\nnearby risk [{'at': (77, 17), 'units': [169], 'nearby': [164], 'transports': []}, {'at': (72, 16), 'units': [170], 'nearby': [164], 'transports': []}]\nrush options [('Ancyra', 'School of Scribes', 104), ('Kussara', 'Skirmishers', 50), ('Kadesh', 'Skirmishers', 6)]\nidle 6\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 0's unit attacked at 76,16: won, we lost [\"Skirmishers\"]\n  * Kadesh built a unit\n  * Hattusas built a unit\nturn 114 2380 B.C. difficulty 2 barbarians 1 gold 305 tax 4 lux 0 sci 6 cities 12 units 21\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n165:Bronze Infantry II* 69,11 hp 13/20 civ 0\n164:Bronze Infantry II* 76,14 hp 18/20 civ 0\n39:Warriors* 83,15 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 114 2380 B.C. difficulty 2 barbarians 1 gold 305 tax 4 lux 0 sci 6 cities 12 units 21\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 13, 22, 23, 24, 32, 46, 47, 65, 79, 86, 88], \"gold\": 305, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 150, \"research_progress\": 144, \"researching\": 11, \"science\": 6, \"tax\": 4, \"city_science\": 18, \"research_name\": \"Horse Training\"}"
+  ],
+  [
+   "b 73 15 4",
+   "     65  67  69  71  73  75  77  79  81  \n 11: g   @0  p!b p%  h   g   h           \n 12:   h   p   g   p%  p   p   h   p   \n 13: p   p   p   p%  g   p   p   p   p   \n 14:   @3  p   p%  p   h   f!b p   h   \n 15: h   p   @1  g   @4  h   h   h   h   \n 16:   p   p%  p   pR  f   @1  h   f   \n 17: p   @1  ~   p   f   h   hC  f   @2  \n 18:   ~   p   ~   p   h   m   f   p   \n 19: ~   p   p   p=  @1  m   f%  @2  p%  \n"
+  ],
+  [
+   "fort 147",
+   "> fort 147: fortified | 147:Skirmishers 73,15 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 138",
+   "> fort 138: fortified | 138:Skirmishers 73,15 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 169 79,17",
+   "> m 169 79,17: moved | 169:Chariot II 79,17 hp 10/10 mv 2 F\n"
+  ],
+  [
+   "m 169 80,18",
+   "> m 169 80,18: moved | 169:Chariot II 80,18 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "m 169 79,19",
+   "> m 169 79,19: moved | 169:Chariot II 79,19 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "improve 21 8",
+   "prod-set"
+  ],
+  [
+   "buy 21",
+   "> buy 21: production-bought\n"
+  ],
+  [
+   "m 91 67,13",
+   "> m 91 67,13: moved | 91:Skirmishers 67,13 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 91 67,11",
+   "> m 91 67,11: movement exhausted | 91:Skirmishers 67,13 hp 10/10 mv 0\n"
+  ],
+  [
+   "fort 91",
+   "> fort 91: fortified | 91:Skirmishers 67,13 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T114 | 238 turns left | points 1/5 | gain points\nGold 153 (est. net 3) | city alerts 11 (estimates)\n  Melitene #25 (0 pts) guards 0/2 | nearby [165]\n  Ancyra #9 (0 pts) guards 1/2 | nearby [164, 165]\n  Kussara #13 (0 pts) guards 1/2 | nearby [164]\n  Kanesh #21 (0 pts) guards 1/2 | nearby [164]\nrepeated losses [{'at': (75, 15), 'losses': 2, 'latest': 112}]\nlast seen risk [{'city': 'Hattusas', 'count': 2, 'latest': 112}, {'city': 'Kanesh', 'count': 2, 'latest': 112}, {'city': 'Ancyra', 'count': 1, 'latest': 111}, {'city': 'Kussara', 'count': 1, 'latest': 111}] (+5 more)\nnearby risk [{'at': (72, 16), 'units': [170], 'nearby': [164], 'transports': []}, {'at': (67, 13), 'units': [91], 'nearby': [165], 'transports': []}]\nrush options [('Melitene', 'School of Scribes', 28), ('Ancyra', 'School of Scribes', 96), ('Kussara', 'Skirmishers', 50)]\nidle 6\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"ransom\", \"city\": 25, \"default\": 0, \"gold\": 77} -> {'answer': 0}\nResearch choices 9 Ceremonial Burial, 36 Horseback Riding, 41 Leather Armor, 80 Synchronized Rowing, 87 The Wheel\nQUESTION {\"ask\": \"research\", \"default\": 9} -> {'answer': 9}\n> e:   * Kanesh built City Walls\n  * Discovery(11)\n  * civ 0 took Melitene, 0 gold, razed true\n  * civ 0's unit attacked at 76,16: won, we lost [\"Skirmishers\"]\nturn 115 2370 B.C. difficulty 2 barbarians 1 gold 146 tax 4 lux 0 sci 6 cities 11 units 20\n"
+  ],
+  [
+   "f",
+   "165:Bronze Infantry II* 67,11 hp 20/20 civ 0\n164:Bronze Infantry II* 76,14 hp 13/20 civ 0\n39:Warriors* 83,15 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 115 2370 B.C. difficulty 2 barbarians 1 gold 146 tax 4 lux 0 sci 6 cities 11 units 20\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 11, 13, 22, 23, 24, 32, 46, 47, 65, 79, 86, 88], \"gold\": 146, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 160, \"research_progress\": 11, \"researching\": 9, \"science\": 6, \"tax\": 4, \"city_science\": 14, \"research_name\": \"Ceremonial Burial\"}"
+  ]
+ ],
+ "game": {
+  "scenario": "Scenario/AE3500 Hittites Prince Roving/AE-3500B.SCN",
+  "civ": 1,
+  "seed": 32101,
+  "policy": "original-units-1",
+  "commit": "ebcf3c06",
+  "corrections": 5389025430,
+  "difficulty": 2,
+  "barbarian_level": 1,
+  "orders": [
+   {
+    "action": "rates",
+    "tax": 4,
+    "science": 6
+   },
+   {
+    "action": "goto",
+    "unit": 1,
+    "to": [
+     69,
+     15
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 2,
+    "to": [
+     69,
+     15
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 1
+   },
+   {
+    "action": "fortify",
+    "unit": 2
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 0,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 2
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 24
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 65
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 92,
+    "to": [
+     70,
+     12
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 1,
+    "to": [
+     70,
+     12
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 28,
+    "to": [
+     73,
+     19
+    ]
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 92
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 28
+   },
+   {
+    "action": "fortify",
+    "unit": 1
+   },
+   {
+    "action": "build",
+    "city": 13,
+    "unit_type": 5
+   },
+   {
+    "action": "buy",
+    "city": 13
+   },
+   {
+    "action": "build",
+    "city": 12,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 13
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 0
+   },
+   {
+    "action": "build",
+    "city": 12,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 22
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     74,
+     20
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 83
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     75,
+     21
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     77,
+     21
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     78,
+     22
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     77,
+     23
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 29
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     74,
+     20
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     75,
+     21
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 106,
+    "to": [
+     71,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 106,
+    "to": [
+     72,
+     16
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     79,
+     23
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     80,
+     24
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     77,
+     21
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 106,
+    "to": [
+     74,
+     16
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 99,
+    "to": [
+     74,
+     16
+    ]
+   },
+   {
+    "answer": 23
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 99,
+    "to": [
+     76,
+     16
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 106,
+    "to": [
+     76,
+     16
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 99
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     81,
+     25
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     79,
+     21
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     73,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     75,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     83,
+     25
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     81,
+     21
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     76,
+     16
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     78,
+     16
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     84,
+     26
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     83,
+     21
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     85,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     84,
+     20
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     79,
+     17
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 121,
+    "to": [
+     67,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     67,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     87,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     81,
+     17
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 121,
+    "to": [
+     66,
+     14
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     66,
+     14
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 121
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     89,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     85,
+     21
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     83,
+     17
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     90,
+     28
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     83,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 125,
+    "to": [
+     83,
+     19
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     92,
+     28
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 131,
+    "to": [
+     68,
+     12
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 78,
+    "to": [
+     68,
+     12
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     94,
+     28
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 131,
+    "to": [
+     67,
+     11
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 78,
+    "to": [
+     67,
+     11
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 131
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     96,
+     28
+    ]
+   },
+   {
+    "answer": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     98,
+     28
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     100,
+     28
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 116,
+    "to": [
+     75,
+     19
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     102,
+     28
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 116,
+    "to": [
+     77,
+     19
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     104,
+     28
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 116,
+    "to": [
+     77,
+     17
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     105,
+     29
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 116,
+    "to": [
+     76,
+     16
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 116
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     106,
+     30
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     107,
+     31
+    ]
+   },
+   {
+    "answer": 32
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     108,
+     32
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     109,
+     33
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     111,
+     33
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     112,
+     34
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     110,
+     34
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     110,
+     36
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 91,
+    "to": [
+     74,
+     14
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 116,
+    "to": [
+     75,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     109,
+     37
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 91,
+    "to": [
+     74,
+     12
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 116,
+    "to": [
+     74,
+     14
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 103,
+    "to": [
+     77,
+     17
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 125,
+    "to": [
+     81,
+     19
+    ]
+   },
+   {
+    "answer": 47
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 116,
+    "to": [
+     74,
+     12
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 91
+   },
+   {
+    "action": "move",
+    "unit": 103,
+    "to": [
+     78,
+     18
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 125,
+    "to": [
+     79,
+     19
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 103,
+    "to": [
+     79,
+     19
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 103
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     68,
+     16
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     107,
+     37
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     67,
+     17
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     105,
+     37
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 7,
+    "to": [
+     71,
+     19
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     103,
+     37
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 7,
+    "to": [
+     70,
+     20
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     101,
+     37
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 7,
+    "to": [
+     69,
+     19
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 7,
+    "to": [
+     68,
+     18
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 7,
+    "to": [
+     67,
+     17
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 127
+   },
+   {
+    "action": "fortify",
+    "unit": 7
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     100,
+     38
+    ]
+   },
+   {
+    "answer": 79
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 116,
+    "to": [
+     73,
+     11
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 122,
+    "to": [
+     71,
+     11
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 103,
+    "to": [
+     64,
+     14
+    ]
+   },
+   {
+    "action": "build",
+    "city": 23,
+    "unit_type": 5
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     72,
+     18
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     86,
+     20
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 116,
+    "to": [
+     72,
+     10
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 116,
+    "to": [
+     73,
+     9
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 122,
+    "to": [
+     72,
+     10
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     64,
+     14
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 5
+   },
+   {
+    "action": "fortify",
+    "unit": 5
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     72,
+     16
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     73,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 134,
+    "to": [
+     67,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 29,
+    "to": [
+     99,
+     37
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 122,
+    "to": [
+     73,
+     9
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 122
+   },
+   {
+    "action": "move",
+    "unit": 134,
+    "to": [
+     66,
+     14
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 134
+   },
+   {
+    "action": "build",
+    "city": 30,
+    "unit_type": 5
+   },
+   {
+    "action": "buy",
+    "city": 13
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     87,
+     19
+    ]
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 103,
+    "to": [
+     62,
+     14
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     62,
+     14
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 106,
+    "to": [
+     75,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     88,
+     18
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 103
+   },
+   {
+    "action": "home_city",
+    "unit": 5
+   },
+   {
+    "action": "fortify",
+    "unit": 5
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     89,
+     17
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 106,
+    "to": [
+     76,
+     16
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 106
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     90,
+     18
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 116,
+    "to": [
+     74,
+     18
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 134
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     91,
+     19
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 116
+   },
+   {
+    "action": "build",
+    "city": 25,
+    "unit_type": 5
+   },
+   {
+    "answer": 88
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     92,
+     20
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 116,
+    "to": [
+     74,
+     18
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     72,
+     16
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     93,
+     21
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 116,
+    "to": [
+     75,
+     17
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     73,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     74,
+     14
+    ]
+   },
+   {
+    "action": "build",
+    "city": 25,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     94,
+     22
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 116,
+    "to": [
+     76,
+     16
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 116
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     74,
+     14
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     95,
+     23
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     74,
+     12
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 114
+   },
+   {
+    "action": "fortify",
+    "unit": 114
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     96,
+     24
+    ]
+   },
+   {
+    "action": "build",
+    "city": 25,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 143,
+    "to": [
+     75,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 116,
+    "to": [
+     75,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     97,
+     25
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 143,
+    "to": [
+     77,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 116,
+    "to": [
+     77,
+     15
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 116
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     98,
+     26
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 143,
+    "to": [
+     79,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 116,
+    "to": [
+     79,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 100,
+    "to": [
+     67,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 104,
+    "to": [
+     67,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     99,
+     27
+    ]
+   },
+   {
+    "answer": 46
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 143
+   },
+   {
+    "action": "home_city",
+    "unit": 116
+   },
+   {
+    "action": "fortify",
+    "unit": 116
+   },
+   {
+    "action": "move",
+    "unit": 100,
+    "to": [
+     65,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 104,
+    "to": [
+     65,
+     15
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 104
+   },
+   {
+    "action": "move",
+    "unit": 145,
+    "to": [
+     77,
+     17
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 106,
+    "to": [
+     77,
+     17
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 100,
+    "to": [
+     64,
+     16
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 104,
+    "to": [
+     64,
+     16
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 104
+   },
+   {
+    "action": "move",
+    "unit": 145,
+    "to": [
+     79,
+     17
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 106,
+    "to": [
+     79,
+     17
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 106
+   },
+   {
+    "action": "build",
+    "city": 21,
+    "unit_type": 5
+   },
+   {
+    "action": "buy",
+    "city": 21
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     100,
+     28
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 100
+   },
+   {
+    "action": "home_city",
+    "unit": 104
+   },
+   {
+    "action": "fortify",
+    "unit": 104
+   },
+   {
+    "action": "move",
+    "unit": 145,
+    "to": [
+     81,
+     17
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 106,
+    "to": [
+     81,
+     17
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 106
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     101,
+     29
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 145
+   },
+   {
+    "action": "home_city",
+    "unit": 106
+   },
+   {
+    "action": "fortify",
+    "unit": 106
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     102,
+     30
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 31,
+    "improvement": 6
+   },
+   {
+    "action": "buy",
+    "city": 31
+   },
+   {
+    "action": "build",
+    "city": 25,
+    "improvement": 6
+   },
+   {
+    "action": "buy",
+    "city": 25
+   },
+   {
+    "action": "move",
+    "unit": 150,
+    "to": [
+     71,
+     11
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 100,
+    "to": [
+     68,
+     12
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 91,
+    "to": [
+     68,
+     12
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     103,
+     31
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 150,
+    "to": [
+     72,
+     10
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 91,
+    "to": [
+     69,
+     11
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 100,
+    "to": [
+     69,
+     11
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     104,
+     32
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 150,
+    "to": [
+     73,
+     9
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 91,
+    "to": [
+     71,
+     11
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 91
+   },
+   {
+    "action": "move",
+    "unit": 100,
+    "to": [
+     71,
+     11
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     105,
+     33
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 91,
+    "to": [
+     72,
+     10
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 91,
+    "to": [
+     73,
+     9
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 150
+   },
+   {
+    "action": "home_city",
+    "unit": 91
+   },
+   {
+    "action": "fortify",
+    "unit": 91
+   },
+   {
+    "action": "move",
+    "unit": 100,
+    "to": [
+     70,
+     10
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     106,
+     34
+    ]
+   },
+   {
+    "answer": 86
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     107,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 100,
+    "to": [
+     69,
+     9
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     108,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 100,
+    "to": [
+     71,
+     9
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     109,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 100,
+    "to": [
+     70,
+     8
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     110,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 100,
+    "to": [
+     69,
+     7
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 147,
+    "to": [
+     61,
+     15
+    ]
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "improvement": 6
+   },
+   {
+    "action": "buy",
+    "city": 9
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     111,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 147,
+    "to": [
+     60,
+     16
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     61,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 100,
+    "to": [
+     71,
+     7
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 103,
+    "to": [
+     67,
+     13
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 103,
+    "to": [
+     68,
+     12
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     60,
+     16
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 103,
+    "to": [
+     69,
+     11
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 103,
+    "to": [
+     70,
+     10
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 147
+   },
+   {
+    "action": "build",
+    "city": 0,
+    "unit_type": 5
+   },
+   {
+    "action": "build",
+    "city": 32,
+    "improvement": 6
+   },
+   {
+    "action": "buy",
+    "city": 32
+   },
+   {
+    "answer": 11
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 103,
+    "to": [
+     71,
+     9
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 103,
+    "to": [
+     71,
+     7
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 103
+   },
+   {
+    "action": "move",
+    "unit": 149,
+    "to": [
+     74,
+     18
+    ]
+   },
+   {
+    "action": "build",
+    "city": 21,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 100
+   },
+   {
+    "action": "home_city",
+    "unit": 103
+   },
+   {
+    "action": "move",
+    "unit": 149,
+    "to": [
+     75,
+     17
+    ]
+   },
+   {
+    "action": "build",
+    "city": 31,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 149,
+    "to": [
+     77,
+     17
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     110,
+     34
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 15
+   },
+   {
+    "action": "build",
+    "city": 36,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 116
+   },
+   {
+    "action": "fortify",
+    "unit": 106
+   },
+   {
+    "action": "fortify",
+    "unit": 159
+   },
+   {
+    "action": "move",
+    "unit": 149,
+    "to": [
+     79,
+     17
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 149
+   },
+   {
+    "action": "move",
+    "unit": 143,
+    "to": [
+     75,
+     15
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 143
+   },
+   {
+    "action": "move",
+    "unit": 148,
+    "to": [
+     67,
+     13
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 148,
+    "to": [
+     68,
+     12
+    ]
+   },
+   {
+    "action": "build",
+    "city": 12,
+    "unit_type": 5
+   },
+   {
+    "action": "buy",
+    "city": 31
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 1,
+    "to": [
+     71,
+     11
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 103
+   },
+   {
+    "action": "move",
+    "unit": 148,
+    "to": [
+     69,
+     13
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 148,
+    "to": [
+     70,
+     12
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 148
+   },
+   {
+    "action": "move",
+    "unit": 169,
+    "to": [
+     73,
+     13
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 170,
+    "to": [
+     74,
+     14
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     75,
+     15
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 114
+   },
+   {
+    "action": "build",
+    "city": 33,
+    "unit_type": 5
+   },
+   {
+    "action": "move",
+    "unit": 169,
+    "to": [
+     73,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 169,
+    "to": [
+     74,
+     16
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 138,
+    "to": [
+     74,
+     16
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 138
+   },
+   {
+    "action": "build",
+    "city": 21,
+    "unit_type": 5
+   },
+   {
+    "action": "buy",
+    "city": 21
+   },
+   {
+    "action": "move",
+    "unit": 155,
+    "to": [
+     74,
+     18
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 138,
+    "to": [
+     73,
+     15
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 138
+   },
+   {
+    "action": "move",
+    "unit": 170,
+    "to": [
+     73,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 155,
+    "to": [
+     76,
+     18
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 149,
+    "to": [
+     81,
+     17
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 149
+   },
+   {
+    "action": "move",
+    "unit": 159,
+    "to": [
+     79,
+     17
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 159
+   },
+   {
+    "action": "home_city",
+    "unit": 159
+   },
+   {
+    "action": "fortify",
+    "unit": 159
+   },
+   {
+    "action": "move",
+    "unit": 170,
+    "to": [
+     72,
+     16
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 155
+   },
+   {
+    "action": "move",
+    "unit": 169,
+    "to": [
+     75,
+     17
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 169,
+    "to": [
+     77,
+     17
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 106,
+    "to": [
+     81,
+     15
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 169
+   },
+   {
+    "action": "move",
+    "unit": 147,
+    "to": [
+     74,
+     16
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 147
+   },
+   {
+    "action": "build",
+    "city": 31,
+    "unit_type": 5
+   },
+   {
+    "action": "buy",
+    "city": 31
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 169
+   },
+   {
+    "action": "move",
+    "unit": 159,
+    "to": [
+     79,
+     19
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 159
+   },
+   {
+    "action": "fortify",
+    "unit": 159
+   },
+   {
+    "action": "move",
+    "unit": 155,
+    "to": [
+     76,
+     16
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 155
+   },
+   {
+    "action": "move",
+    "unit": 147,
+    "to": [
+     73,
+     15
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 147
+   },
+   {
+    "action": "buy",
+    "city": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 147
+   },
+   {
+    "action": "fortify",
+    "unit": 138
+   },
+   {
+    "action": "move",
+    "unit": 169,
+    "to": [
+     79,
+     17
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 169,
+    "to": [
+     80,
+     18
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 169,
+    "to": [
+     79,
+     19
+    ]
+   },
+   {
+    "action": "build",
+    "city": 21,
+    "improvement": 8
+   },
+   {
+    "action": "buy",
+    "city": 21
+   },
+   {
+    "action": "move",
+    "unit": 91,
+    "to": [
+     67,
+     13
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 91,
+    "to": [
+     67,
+     11
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 91
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 9
+   },
+   {
+    "action": "end_turn"
+   }
+  ]
+ }
+}

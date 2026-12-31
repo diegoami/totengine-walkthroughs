@@ -49,3 +49,17 @@ python3 tools/practice.py greeks-prince review orchomenos-walls
 ```
 
 The campaign tree keeps the failed positions, source order prefixes and corresponding sibling tests.
+
+## Four-capital checkpoints
+
+This phase tracks the original scoring cities actually held together after an opposing round. Four is the intermediate target. The original T352 victory threshold remains five. The five active seats are still at one held capital each in the checkpoints below. Babylon's earlier 5/7 hand victory remains verified under Prince / Roving Bands. The Minoan campaign is outside this phase.
+
+| Seat and seed | Original capitals held | Replay checkpoint | Measured bottleneck |
+|---|---|---|---|
+| Hittites · 32101 | 1/7 · Hattusas | [T110](hittites-prince/hatti-industry.json) | Two singly guarded northern towns razed in one opposing round. |
+| Assyrians · 32103 | 1/7 · Nineveh | [T109](assyrians-prince/nineveh-industry.json) | Peace restored with Persia and 13 guarded towns. A reliable southern supply route to Ur is still needed. |
+| Egyptians · 32104 | 1/7 · Memphis | [T110](egyptians-prince/heliopolis-counter.json) | The Heliopolis counterattack removed the wounded chariot. Memphis still needs a stronger defensive position and a supplied route out of the Nile. |
+| Persians · 32105 | 1/7 · Ecbatana | [T113](persians-prince/persian-industry.json) | Ten towns, 7 science per turn and about 2 recurring gold per turn. |
+| Greeks · 32106 | 1/7 · Mycenae | [T182](greeks-prince/greek-chariot-research.json) | Fleet preserved on the coastal line. Ranged Fire Tactics underway at 37 science per turn. |
+
+The research prompt now displays the available advances. A scoped answer stayed in place through the Homs naming question on T106 and selected Horse Training when Organized Warfare completed on T107. Writing, Ceremony and Code of Laws lead toward Monarchy where Copper Age is in hand. Bronze Weapons and Improved Harness lead to Spoked Wheels. Civil Service and Metal Axle are on the remaining path through Empire to Chariot Tactics.

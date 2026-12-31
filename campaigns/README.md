@@ -15,7 +15,7 @@ python3 tools/practice.py alexander-prince fork my-plan thebes 'Can we hold thro
 
 At the prompt try `c`, `u`, `f`, `b 2 14 5`, `q 24` and `garrisons`. Enter one hand command per line. Use `e` to end a turn. Save the child with `:keep` or discard with `:cancel`. The parent remains unchanged. Fork again from any nonterminal child. Use `review my-plan` to see the resulting orders and visible position. For a second example use `minoans-prince show crossing`.
 
-At a live prompt, `research` shows the current advance, beakers and city science. To inspect a saved node use `python3 tools/practice.py CAMPAIGN research NODE`. Use `q CITY` for the legal improvement IDs and `improve CITY ID` to queue one by number.
+At a live prompt, `research` shows the current advance, beakers and city science. To inspect a saved node use `python3 tools/practice.py CAMPAIGN research NODE`. At each research question the prompt reports the legal choices. To answer it, use `research-next ID [ID ...]` to give advance IDs in priority order. The first offered advance in that list is chosen, and unrelated questions keep their own answers. Use `research-next clear` to withdraw the choice. Use `q CITY` for the legal improvement IDs and `improve CITY ID` to queue one by number.
 
 The usual hand prompt help also lists automation, file, Python and raw commands disabled here. For a diplomatic mission use `mission UNIT CITY NUMBER yes|no`. Yes accepts the confirmation including any diplomatic incident. Mission 3 is industrial sabotage. The engine includes City Walls (8) among possible random targets. This seat command cannot select a specific building. Check the result before attacking. No successful wall removal has been demonstrated here.
 
