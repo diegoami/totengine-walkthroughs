@@ -59,3 +59,8 @@ Three skirmishers held Heliopolis until a second Minoan chariot destroyed it in 
 ### Survival of the Nile core
 
 Monarchy took effect at T168. Repeated raids and Minoan landings cut the campaign to five towns by T202. Damietta's walls and Memphis's veteran Palace Guard remained in place while the surrounding screen contracted. A second purchase left the treasury too low to sustain the neighboring walls at Pithom, and that improvement was automatically sold during the deficit. The Minoan peace exchange at T204 funded a recovery attempt. At T208 Egypt held Memphis, had 669 gold and was researching Use of Tin at 13 science per turn. [T208 peace and recovery checkpoint](memphis-monarchy.json)
+### Earlier Nile walls and a separate recovery line
+
+On the later recovery line, Hittite Chariot IVs took Damietta and then razed the newly founded Pelusium. At T226 four towns and Memphis remained. [Late recovery](nile-rebuilding.json)
+
+I went back to the T95 board and chose Organized Warfare after Writing. It completed at T106, nine turns before the earlier branch. Heliopolis, Thebes and Bubastis finished walls at T107 and Memphis at T108. Minoan peace at T111 added 450 gold. The next purchases completed walls at Canopus and Damietta, and Faiyum finished them from production. Bubastis lost five skirmishers defending against a Libyan unit through T116 and survived. At T124 Egypt had 13 towns and 176 gold. This comparison combines the research choice, earlier walls, and changed garrison and diplomacy outcomes. [T95 root](nile-t95.json) · [T124 defended Nile](early-nile-walls.json)

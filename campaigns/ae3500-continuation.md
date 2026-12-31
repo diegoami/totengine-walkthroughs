@@ -52,14 +52,14 @@ The campaign tree keeps the failed positions, source order prefixes and correspo
 
 ## Four-capital checkpoints
 
-This phase tracks the original scoring cities actually held together after an opposing round. Four is the intermediate target. The original T352 victory threshold remains five. The five active seats are still at one held capital each in the checkpoints below. Babylon's earlier 5/7 hand victory remains verified under Prince / Roving Bands. The Minoan campaign is outside this phase.
+This phase tracks the original scoring cities actually held together after an opposing round. Four is the intermediate target. The original T352 victory threshold remains five. Greece reached two held capitals. The other four active seats hold their starting capitals. Babylon's earlier 5/7 hand victory remains verified under Prince / Roving Bands. The Minoan campaign is outside this phase.
 
 | Seat and seed | Original capitals held | Replay checkpoint | Measured bottleneck |
 |---|---|---|---|
-| Hittites · 32101 | 1/7 · Hattusas | [T198](hittites-prince/hatti-monarchy.json) | Monarchy in force. The Luwian attack broke the western screen. A matched ransom comparison is underway. |
-| Assyrians · 32103 | 1/7 · Nineveh | [T214](assyrians-prince/nineveh-monarchy.json) | Southern raids captured the walled staging town of Suri. The Wheel was at 223/300. |
-| Egyptians · 32104 | 1/7 · Memphis | [T208](egyptians-prince/memphis-monarchy.json) | The capital held after the Nile screen contracted. New peace and 669 gold support rebuilding. |
-| Persians · 32105 | 1/7 · Ecbatana | [T237](persians-prince/persian-monarchy.json) | Peace with Babylon and Assyria. Eight towns and 11 science per turn. |
-| Greeks · 32106 | 1/7 · Mycenae | [T235](greeks-prince/crete-coastal-landing.json) | Pharsalos fortified on Crete. Chariot Tactics underway at 53 science per turn. |
+| Hittites · 32101 | 1/7 · Hattusas | [T228](hittites-prince/luwian-ransom.json) | The 380-gold ransom preserved all 15 towns through T198. The army reached Nineveh's approaches. |
+| Assyrians · 32103 | 1/7 · Nineveh | [T263](assyrians-prince/suri-concentrated-assault.json) | Retook and held Suri, an ordinary town. Scout cleared two blockers on the southern road. |
+| Egyptians · 32104 | 1/7 · Memphis | [T124](egyptians-prince/early-nile-walls.json) | Revised research unlocked walls at T106. Thirteen towns with early Minoan peace. |
+| Persians · 32105 | 1/7 · Ecbatana | [T294](persians-prince/ur-coast-probe.json) | Scouts reached Ur. A Scythian offensive reduced the plateau to six towns. |
+| Greeks · 32106 | 2/7 · Mycenae, Knossos | [T270](greeks-prince/knossos-breach.json) | Captured Knossos on T269 and repelled the first counterattack. |
 
 The research prompt now displays the available advances. A scoped answer stayed in place through the Homs naming question on T106 and selected Horse Training when Organized Warfare completed on T107. Writing, Ceremony and Code of Laws lead toward Monarchy where Copper Age is in hand. Bronze Weapons and Improved Harness lead to Spoked Wheels. Civil Service and Metal Axle are on the remaining path through Empire to Chariot Tactics.

@@ -51,3 +51,6 @@ The matched replay used the exact T114 wall purchase and unit moves, then paid 7
 ### Monarchy and the second western invasion
 
 Monarchy took effect at T144. The long quiet stretch allowed Harran, Catal Huyuk and Nesa to bring the count back to 15 at T194. I left the western defense too dependent on skirmishers. In the first Luwian response I let the ransom default to refusal, and the western line collapsed over four rounds. I also used the new Chariot III against a strong Desert Raider at low odds and lost it before Ancyra fell. Hattusas was still held at T198, with seven towns and 508 gold in this line. [T198 losing line](hatti-monarchy.json) · [Matched T194 fork](luwian-t194.json)
+### Paying the Luwian ransom
+
+At T194, I paid the 380-gold Melitene ransom from the matched board. At T195 the paying line had 15 towns, 60 units and 381 gold. The refusal line had 13 towns, 51 units and 737 gold. At T198 the paying line still held 15 towns with 63 units and 28 science per turn. The refusal line held seven with 38 units and nine science per turn. Bronze Weapons completed at T202 and The Wheel at T225. The advance party located Nineveh's walled river approach. Two exposed stacks of skirmishers fell during the T227–228 Sea Peoples attack near Kadesh, so I withdrew the local patrols and kept bronze infantry in the pass. [T228 paying line](luwian-ransom.json)

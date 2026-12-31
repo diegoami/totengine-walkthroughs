@@ -184,6 +184,7 @@ def main():
             mission = re.fullmatch(r"mission (\d+) (\d+) (\d+) (yes|no)", line)
             improvement = re.fullmatch(r"improve (\d+) (\d+)", line)
             research = re.fullmatch(r"research-next(?: (\d+(?: \d+)*|clear))", line)
+            worker = re.fullmatch(r"work (\d+) (\d+)", line)
             if line == "research":
                 result = civic_snapshot(p)
             elif research:
@@ -200,6 +201,10 @@ def main():
                                   if c["index"] == city), ())
                 result = (p.result(p.act("build", city=city, improvement=item))
                           if item in available else "REFUSED improvement unavailable")
+            elif worker:
+                city, square = map(int, worker.groups())
+                result = (p.result(p.act("work", city=city, square=square))
+                          if square <= 20 else "REFUSED invalid city radius tile")
             else:
                 result = p.run(line)
             log.append([line, result])
