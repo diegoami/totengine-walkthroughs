@@ -60,7 +60,7 @@ This phase tracks the original scoring cities held together after an opposing ro
 | Assyrians · 32103 | 2/7 · Nineveh, Ecbatana | [T320](assyrians-prince/early-ram-offensive.json) | Three rams fell while wearing down Ecbatana's Palace Guard. A fourth killed the guard. Ashurbanipal survived the assault and helped hold Ecbatana through the opposing round. |
 | Egyptians · 32104 | 2/7 · Memphis, Knossos | [T315](egyptians-prince/cretan-siege.json) | Produced two veteran rams at Phaistos. Ramesses took Knossos on T314 and kept it through the opposing round. |
 | Persians · 32105 | 1/7 · Ecbatana | [T328](persians-prince/keep-the-plateau.json) | Earlier walls bought two turns at Ctesiphon. The branch preserved 13 towns and Cyrus defeated one of the Scythian attackers after Ctesiphon fell. |
-| Greeks · 32106 | 2/7 · Mycenae, Knossos | [T308](greeks-prince/synchronized-delta-lift.json) | Held Meidum by T284 and Tanis from T288 through T300. After Egypt retook Tanis, two successive walled garrisons kept Meidum while two Greek chariots arrived separately. |
+| Greeks · 32106 | 2/7 · Mycenae, Knossos | [T306](greeks-prince/tanis-garrison.json) | Rebuilt Tanis and held both Delta bases through T306. Egyptian chariots destroyed the two veteran rams outside the garrisons. |
 
 The research prompt now displays the available advances. A scoped answer stayed in place through the Homs naming question on T106 and selected Horse Training when Organized Warfare completed on T107. Writing, Ceremony and Code of Laws lead toward Monarchy where Copper Age is in hand. Bronze Weapons and Improved Harness lead to Spoked Wheels. Civil Service and Metal Axle are on the remaining path through Empire to Chariot Tactics.
 
