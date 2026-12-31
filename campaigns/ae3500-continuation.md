@@ -1,6 +1,6 @@
 # Ancient Empires 3500 BC hand practice continuation
 
-All six seats beyond Babylon now have replayable midgame development, raids or opposing responses, and a tested route or reinforcement decision. Each position below uses **Prince (2) / Roving Bands (1)** with its own side-specific events, the recorded seed, the original rival policy and ToTEngine `ebcf3c06`. The branch orders were entered by hand and each saved position was replayed. Each seat still owns its starting capital and needs four more for a marginal win. The [opening report](ae3500-session.md) has the fixture verification, prior settings comparisons and historical hand-game results.
+All six seats beyond Babylon now have replayable midgame development, raids or opposing responses, and a tested route or reinforcement decision. Each position in the first table uses **Prince (2) / Roving Bands (1)** with its own side-specific events, the recorded seed, the original rival policy and ToTEngine `ebcf3c06`. The branch orders were entered by hand and each saved position was replayed. The [opening report](ae3500-session.md) has the fixture verification, prior settings comparisons and historical hand-game results.
 
 | Seat | Best documented position this session | What changed the strategy |
 |---|---|---|
@@ -56,10 +56,10 @@ This phase tracks the original scoring cities held together after an opposing ro
 
 | Seat and seed | Original capitals held | Replay checkpoint | Measured bottleneck |
 |---|---|---|---|
-| Hittites · 32101 | 1/7 · Hattusas | [T293](hittites-prince/shield-and-counterattack.json) | Fielded rams and held Catal Huyuk until T293. Withdrew Mursilis from Nineveh, then lost him and his escort to Ashurbanipal at Amarna. |
+| Hittites · 32101 | 1/7 · Hattusas | [T304](hittites-prince/kadesh-home-guard.json) | A local reserve kept Kadesh through T290. The Scythians took it on T291, after an Egyptian ladder killed the last defender. |
 | Assyrians · 32103 | 2/7 · Nineveh, Ecbatana | [T320](assyrians-prince/early-ram-offensive.json) | Three rams fell while wearing down Ecbatana's Palace Guard. A fourth killed the guard. Ashurbanipal survived the assault and helped hold Ecbatana through the opposing round. |
-| Egyptians · 32104 | 1/7 · Memphis | [T323](egyptians-prince/nile-expedition.json) | Reached Nineveh with Ramesses II and identified its veteran guard. Peace payments funded the first Chariot IVs, which were still in Egypt. |
-| Persians · 32105 | 1/7 · Ecbatana | [T299](persians-prince/plateau-mobilization.json) | Bronze Weapons arrived at T228. The Scythian raids then reduced the plateau to nine towns. Ecbatana held. |
-| Greeks · 32106 | 2/7 · Mycenae, Knossos | [T331](greeks-prince/delta-assault.json) | Took Meidum and Tanis. Egyptian Chariot IVs retook both towns before Greece could assemble enough reserves for Memphis. |
+| Egyptians · 32104 | 1/7 · Memphis | [T282](egyptians-prince/rosetta-convoy.json) | Ramesses II took Phaistos on T276 and bought walls with part of the capture proceeds. The port gives the two incoming chariots a place to land near Knossos. |
+| Persians · 32105 | 1/7 · Ecbatana | [T328](persians-prince/keep-the-plateau.json) | Earlier walls bought two turns at Ctesiphon. The branch preserved 13 towns and Cyrus defeated one of the Scythian attackers after Ctesiphon fell. |
+| Greeks · 32106 | 2/7 · Mycenae, Knossos | [T308](greeks-prince/synchronized-delta-lift.json) | Held Meidum by T284 and Tanis from T288 through T300. After Egypt retook Tanis, two successive walled garrisons kept Meidum while two Greek chariots arrived separately. |
 
 The research prompt now displays the available advances. A scoped answer stayed in place through the Homs naming question on T106 and selected Horse Training when Organized Warfare completed on T107. Writing, Ceremony and Code of Laws lead toward Monarchy where Copper Age is in hand. Bronze Weapons and Improved Harness lead to Spoked Wheels. Civil Service and Metal Axle are on the remaining path through Empire to Chariot Tactics.
