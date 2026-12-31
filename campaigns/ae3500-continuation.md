@@ -57,7 +57,7 @@ This phase tracks the original scoring cities held together after an opposing ro
 | Seat and seed | Original capitals held | Replay checkpoint | Measured bottleneck |
 |---|---|---|---|
 | Hittites · 32101 | 1/7 · Hattusas | [T304](hittites-prince/kadesh-home-guard.json) | A local reserve kept Kadesh through T290. The Scythians took it on T291, after an Egyptian ladder killed the last defender. |
-| Assyrians · 32103 | 2/7 · Nineveh, Ecbatana | [T320](assyrians-prince/early-ram-offensive.json) | Three rams fell while wearing down Ecbatana's Palace Guard. A fourth killed the guard. Ashurbanipal survived the assault and helped hold Ecbatana through the opposing round. |
+| Assyrians · 32103 | 2/7 · Nineveh, Ecbatana | [T317](assyrians-prince/southern-ransom-and-siege.json) · [T320](assyrians-prince/early-ram-offensive.json) | Two separate assaults succeeded. The earlier capture rebuilt Ecbatana's walls and held with two infantry while Persia attacked Bastoon. |
 | Egyptians · 32104 | 2/7 · Memphis, Knossos | [T315](egyptians-prince/cretan-siege.json) | Produced two veteran rams at Phaistos. Ramesses took Knossos on T314 and kept it through the opposing round. |
 | Persians · 32105 | 1/7 · Ecbatana | [T328](persians-prince/keep-the-plateau.json) | Earlier walls bought two turns at Ctesiphon. The branch preserved 13 towns and Cyrus defeated one of the Scythian attackers after Ctesiphon fell. |
 | Greeks · 32106 | 2/7 · Mycenae, Knossos | [T306](greeks-prince/tanis-garrison.json) | Rebuilt Tanis and held both Delta bases through T306. Egyptian chariots destroyed the two veteran rams outside the garrisons. |

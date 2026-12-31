@@ -77,3 +77,7 @@ At T319 Ecbatana had walls, a veteran Palace Guard and three spears. Three rams 
 ### Holding Ecbatana against the Persian response
 
 I reinforced the T320 capture with Bronze Infantry I and kept Ashurbanipal nearby. Persian siege towers killed several defenders during the next fifteen rounds. Ashurbanipal died defending the capital in the round ending T334. Two more defenders fell the next round and Persia occupied Ecbatana on T335. Nineveh stayed Assyrian. The next early offensive tests a cheaper route to Battering Ram and earlier replacement production. [T335 replay](eastern-capital-garrison.json)
+
+### A second capture and a rebuilt garrison
+
+In a separate line, Persia paid 1,000 gold during peace negotiations at T291. At T293 a veteran ram wounded the guard at Halupe, and Ashurbanipal cleared and occupied the town. Halupe held through T294. Five rams attacked Ecbatana together on T315 and died bringing the Palace Guard down to 8 HP. Ashurbanipal finished the guard and cleared the spearmen over two turns. A veteran Bronze Infantry I occupied Ecbatana on T316 and a second infantry reinforced it. Both held through T317 and newly purchased City Walls came up in the same round. Persia razed Bastoon during the response. Nineveh and Ecbatana held together at **2/7**. [T317 replay](southern-ransom-and-siege.json)
