@@ -52,16 +52,31 @@ The campaign tree keeps the failed positions, source order prefixes and correspo
 
 ## Four-capital checkpoints
 
-This phase tracks the original scoring cities held together after an opposing round. Four is the intermediate target. The original T352 victory threshold remains five. Babylon's earlier 5/7 hand victory remains verified under Prince / Roving Bands. The Minoan campaign is outside this phase.
+Every seat in this phase reached at least four of the original scoring cities held together after an opposing round. The five new results are Chieftain / Villages Only hand practice checkpoints. The original T352 victory threshold remains five. Babylon's earlier 5/7 hand victory remains verified under Prince / Roving Bands. The Minoan campaign is outside this phase.
 
 | Seat and seed | Original capitals held | Replay checkpoint | Measured bottleneck |
 |---|---|---|---|
 | Hittites · 32101 | 4/7 · Hattusas, Nineveh, Ecbatana, Ur | [T249](hittites-chieftain-villages/two-eastern-fronts.json) · [T295](hittites-chieftain-villages/counter-cyrus.json) | Chieftain / Villages Only. Keeping the escort with the rams preserved the siege of Ur. A local Chariot IV defeated Cyrus before the counterattack on Ecbatana. |
+| Babylonians · 20030 | 5/7 · Ur, Nineveh, Memphis, Hattusas, Ecbatana | [T352 hand victory](ae3500-session.md#activity-and-earlier-full-game-evidence) | Prince / Roving Bands. The uninterrupted game reached Chariot Tactics on T190 and the fifth capital on T241. |
 | Assyrians · 32103 | 4/7 · Nineveh, Ecbatana, Ur, Hattusas | [Ecbatana T260](assyrians-chieftain-villages/southern-staging.json) · [T313](assyrians-chieftain-villages/plateau-reserve.json) | Chieftain / Villages Only. Two veteran rams wounded Cyrus outside Ecbatana, then a Chariot IV defeated him. Two other chariots attacked and occupied Ur. Capturing Hattusas with the western ram column brought the count to four. |
-| Egyptians · 32104 | 3/7 · Memphis, Knossos, Mycenae | [Chieftain T177](egyptians-chieftain-villages/early-crete-lift.json) · [Mycenae T211](egyptians-chieftain-villages/northern-sieges.json) · [Prince T352](egyptians-prince/knossos-to-mainland.json) | The Damietta channel and the fortified base at Asyut brought the siege of Knossos 138 turns forward. At Mycenae the guard recovered between separate attacks, then fell to two veteran rams attacking in one turn. A Chariot IV and bronze infantry occupied the city and rebuilt the walls. |
+| Egyptians · 32104 | 4/7 · Memphis, Knossos, Mycenae, Nineveh | [Knossos T177](egyptians-chieftain-villages/early-crete-lift.json) · [Mycenae T211](egyptians-chieftain-villages/northern-sieges.json) · [T258](egyptians-chieftain-villages/siege-of-nineveh.json) | Chieftain / Villages Only. Asyut brought the siege of Knossos 138 turns forward. Two rams attacking in one turn cleared Mycenae. Arbela trained a replacement siege tower and a veteran ram after an unsupported tower died on the Levant route. They helped clear Nineveh, where three Chariot IVs occupied and rebuilt walls. |
 | Persians · 32105 | 4/7 · Ecbatana, Nineveh, Ur, Hattusas | [T242](persians-chieftain-villages/preserve-nineveh.json) · [T283](persians-chieftain-villages/siege-of-ur.json) · [T317](persians-chieftain-villages/covered-hattusas.json) | Chieftain / Villages Only. Nineveh survived a delayed capture. Adab and Haridu gave the southern army staging towns. Two siege towers, two rams and a covered Chariot IV assault secured Hattusas. |
 | Greeks · 32106 | 4/7 · Mycenae, Knossos, Memphis, Hattusas | [Knossos T204](greeks-chieftain-villages/island-siege.json) · [Memphis T260](greeks-chieftain-villages/memphis-siege.json) · [T334](greeks-chieftain-villages/siege-of-hattusas.json) | Chieftain / Villages Only. An earlier redeployment exposed Memphis and Knossos. Keeping both garrisons and raising a new force via Olympia and Ancyra secured Hattusas. Four veteran rams and a tower removed five defenders in one turn, and Alexander and two chariots occupied the walled capital. |
 
 The research prompt now displays the available advances. A scoped answer stayed in place through the Homs naming question on T106 and selected Horse Training when Organized Warfare completed on T107. Writing, Ceremony and Code of Laws lead toward Monarchy where Copper Age is in hand. Bronze Weapons and Improved Harness lead to Spoked Wheels. Civil Service and Metal Axle are on the remaining path through Empire to Chariot Tactics.
 
 Separate **Chieftain / Villages Only** trials used the same seats, seeds and side-specific events. Monarchy took effect at T84 for the Hittites, T68 for Persia and T112 for Greece. The Assyrian and Egyptian openings held eight and ten towns respectively. These timelines apply to the combined settings. [Hittite T124](hittites-chieftain-villages/bronze-production.json) · [Persian T80](persians-chieftain-villages/plateau-opening.json) · [Greek T115](greeks-chieftain-villages/early-sail-and-monarchy.json) · [Assyrian T79](assyrians-chieftain-villages/guarded-opening.json) · [Egyptian T80](egyptians-chieftain-villages/guarded-opening.json)
+
+## Replay the capital holds
+
+From the walkthrough checkout, use the matching staged scenarios and pinned engine. The review command verifies the saved position and prints the hand orders and board.
+
+```sh
+cd /workspace/walk
+source /workspace/scratch/ae-practice.env
+python3 tools/practice.py hittites-chieftain-villages review counter-cyrus
+python3 tools/practice.py assyrians-chieftain-villages review plateau-reserve
+python3 tools/practice.py egyptians-chieftain-villages review siege-of-nineveh
+python3 tools/practice.py persians-chieftain-villages review covered-hattusas
+python3 tools/practice.py greeks-chieftain-villages review siege-of-hattusas
+```
