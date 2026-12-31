@@ -38,6 +38,8 @@ The deadline remains **T352**, with **T351** the last actionable turn. The stock
 
 The historical judged automation and interrupted or completed hand attempts are tabulated separately in the [opening report](ae3500-session.md#activity-and-earlier-full-game-evidence). Three useful later benchmarks from Babylon were 16 towns at T108, Chariot Tactics at T190 and the fifth capital at T241. Their value here is comparative. The other seats still need an actual conquest followed by a defended occupation before any prediction about five capitals can be validated.
 
+A later Greek iteration tested the wartime landing from T101 through T140. It proved a covered forest landing and an escorted evacuation. Knossos remained Minoan. [Greek campaign diary](greeks-prince/diary.md#from-the-knossos-scout-to-a-supported-landing) · [T140 position](greeks-prince/crete-naval-cover.json)
+
 ## Reproduce the Greek raid and sea crossing
 
 ```sh
