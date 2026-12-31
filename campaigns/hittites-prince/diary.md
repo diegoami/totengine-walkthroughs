@@ -75,3 +75,7 @@ From the T262 local-reserve checkpoint, Mursilis and mobile reserves remained ne
 ### The support city behind the first ram
 
 The earlier branch learned Battering Ram on T263. A veteran from Kadesh reached (100,18) with two bronze infantry reserves nearby. Egyptian troops took Kadesh on T276, and the engine reported its ram lost with the city even though it was away on campaign. A second ram had already died with a weaker escort west of Kadesh. Ending production support in a front-line city can destroy a force already in transit. [T280 replay](earlier-hatti-siege.json)
+
+## Prince four-capital continuation
+
+I bought Kadesh's walls immediately from the T228 checkpoint. Ramesses broke through six defenders and captured the city by T239. Two groups positioned outside the city then fell in separate counterattacks. I also let the research priority expire after Fortifications, so Civil Service came before Battering Ram. At T270 Hattusas remained Hittite and the ram research was underway. The next branch returns to T194 with Mursilis near the main defenses and renews the priority at each discovery. [T270 early-wall attempt](prince-eastern-muster.json)

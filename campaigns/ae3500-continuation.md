@@ -80,3 +80,9 @@ python3 tools/practice.py egyptians-chieftain-villages review siege-of-nineveh
 python3 tools/practice.py persians-chieftain-villages review covered-hattusas
 python3 tools/practice.py greeks-chieftain-villages review siege-of-hattusas
 ```
+
+## Prince / Roving Bands continuation
+
+The active target is four scoring capitals held together after an opposing round by the five Prince / Roving Bands seats on their original seeds. The earlier Chieftain / Villages Only campaign provides tactics to test on these settings. Babylon's Prince / Roving Bands victory evidence remains in the opening report. The live attempts retain the original rivals and side-specific events.
+
+The first Greek lift lost a support port and a loaded transport while holding Mycenae and Knossos. The follow-up starts from the established Egyptian bridgehead at T289. The first Hittite defense lost walled Kadesh to Ramesses and delayed rams by taking Civil Service after Fortifications. The follow-up starts at T194 with the hero available before the crisis. [Greek T275](greeks-prince/dual-expedition.json) · [Hittite T270](hittites-prince/prince-eastern-muster.json)

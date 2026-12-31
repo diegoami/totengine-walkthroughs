@@ -107,3 +107,7 @@ In the T270 branch, three chariots landed before the comparable expedition from 
 Meidum fell on T311 in the continued line from T308. During the last defense, the mounted reserve removed several Egyptian attackers, but another wave of siege and mounted units exhausted both bronze defenders and the remaining chariot. I extracted the T289 position, just after Tanis first held, to test rebuilding its walls and barracks before building rams. [T311 loss](meidum-attrition.json) · [T289 prefix](tanis-t289.json)
 
 From T289, I restored both cities' defenses and trained veteran rams at Tanis. After Egypt broke the ceasefire, both garrisons held through T306. Egyptian Chariot IVs destroyed the two rams on the approaches on T302 and T303. The reserve defended the cities but could not prevent those attacks in the field. Mycenae and Knossos still held. [T306 garrison replay](tanis-garrison.json)
+
+## Prince four-capital continuation
+
+I reopened the T270 Knossos hold to try both expeditions. Pulling infantry away from Pharsalos exposed its home port. Pharsalos fell in the round ending T275 and the transport and infantry it supported were lost. A Minoan trikonter also sank the replacement transport carrying a chariot after it stopped at (28,48). Mycenae and Knossos still held. I kept this failed lift and returned to the T289 position, where Tanis and Meidum already provided two Egyptian staging towns. [T275 failed lift](dual-expedition.json)

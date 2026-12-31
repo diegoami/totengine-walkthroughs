@@ -79,3 +79,7 @@ I bought Ctesiphon's walls earlier and held it two turns longer, until the T294 
 ### Schools and the price of a slower research choice
 
 The T132 branch used 146 gold to buy schools at Ecbatana and Godin. It added Ctesiphon, raised parts of the road network, and reached 12 towns by T218. At T234, with 24 gold and nine science per round at half funding, Bronze Age still had 83 beakers remaining. A mounted sortie had earned 50 gold once, then the same chariot died attacking another Warrior. The earlier plateau branch already had Bronze Weapons at T228. The investment improved individual towns but gave this branch less time to field siege weapons. [T234 replay](trade-and-muster.json)
+
+## Prince four-capital continuation
+
+In the T161 restart, a veteran skirmisher defeated a warrior and earned 50 gold. I put 56 gold into finishing Ecbatana's Barter System. The plateau held all 13 towns through T230, but recurring upkeep exceeded tax receipts by three gold at half funding, the treasury stood at two gold and Ranged Fire Tactics remained in progress. I returned to T102 to test earlier contact payments and road commerce while advancing toward Monarchy and the siege technologies. [T230 plateau trial](prince-western-siege.json)
