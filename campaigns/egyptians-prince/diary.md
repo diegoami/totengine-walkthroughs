@@ -81,3 +81,7 @@ The early convoy reused the T249 embarkation. Sea Peoples defeated the Abydos ra
 ### Knossos captured from the landward approach
 
 The first two reinforcing transports and the first escort were sunk near Crete. Phaistos remained walled and produced two veteran rams. Both staged with Ramesses at (23,49). On T313 the first ram died and reduced the Knossos Palace Guard to 7 HP. The second ram defeated a spear. Ramesses killed the Palace Guard and the remaining spear, but had no movement left to enter. On T314 the second ram defeated a newly arrived chariot. Ramesses cleared the last ladder and entered. The treasury stood at 750 gold before spending 320 on replacement walls. The walls finished on T315, Ramesses remained at full health, and Memphis and Knossos were held together for **2/7**. The second convoy was still offshore. [T315 replay](cretan-siege.json)
+
+### Holding two capitals at the deadline
+
+A Minoan ship sank two loaded transports and their escort on one exposed tile. A mounted sortie then destroyed a locally built ram traveling between Phaistos and Knossos. Egypt landed two veteran Chariot IIs separately by T348, one at each Cretan port. The game reached T352 with Asyut lost in the final round and Memphis and Knossos held. The engine recorded **2/7** and a marginal defeat. [T352 replay](knossos-to-mainland.json)
