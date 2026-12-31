@@ -4,6 +4,9 @@ Use **ToTEngine Desktop**, build `ebcf3c06`, with the matching private Test of T
 
 ## Start here
 
+To have the program play from turn one, open **Watch Alexander AI (King)** in
+the [ToTEngine launcher](king-ai/README.md).
+
 The shared Cloud Desktop has the game open at **turn 1, Oct 335**, with **427 gold**, Pella, Thebes, and Athens. To restart that position, press **Ctrl+L**, select **king-01-start**, and press **Enter**. From the title screen, use **Load engine checkpoint**. Select the named slot and press **Enter**. The first map is the same starting position as the recorded hand win.
 
 ### Finish a win in two orders

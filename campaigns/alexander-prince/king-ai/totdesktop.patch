@@ -1,0 +1,212 @@
+diff --git a/crates/totui/src/bin/totdesktop.rs b/crates/totui/src/bin/totdesktop.rs
+index eb616038..668ca78b 100644
+--- a/crates/totui/src/bin/totdesktop.rs
++++ b/crates/totui/src/bin/totdesktop.rs
+@@ -18,6 +18,9 @@ fn main() {
+         std::env::var("CIVTOT_HOME").unwrap_or_default(),
+         totui::client::storage::default_folder(),
+     );
++    if let Some(runner) = std::env::var_os("TOTENGINE_ALEXANDER_KING_RUNNER") {
++        client.configure_alexander_king(runner.into());
++    }
+     // Other words were never read here and still are not.
+     let watch = start::watch_of(&mut args);
+     if let Err(why) = watch.and_then(|w| w.map_or(Ok(()), |w| client.watch_from_command(&w))) {
+diff --git a/crates/totui/src/client/desktop.rs b/crates/totui/src/client/desktop.rs
+index 1e46efd7..d2a52b95 100644
+--- a/crates/totui/src/client/desktop.rs
++++ b/crates/totui/src/client/desktop.rs
+@@ -351,6 +351,88 @@ fn default_window_size(screen: (u32, u32)) -> (u32, u32) {
+     )
+ }
+ 
++#[derive(Default)]
++pub(super) struct AlexanderKing {
++    runner: Option<std::path::PathBuf>,
++    game: Option<std::thread::JoinHandle<Result<crate::seat::Recorded, String>>>,
++}
++
++impl AlexanderKing {
++    pub(super) fn available(&self) -> bool {
++        self.runner.is_some()
++    }
++}
++
++impl Client {
++    /// The local launcher explicitly supplies a trusted executable; the scenario cannot set it.
++    pub fn configure_alexander_king(&mut self, runner: std::path::PathBuf) {
++        if runner.is_absolute() && runner.is_file() {
++            self.alexander_king.runner = Some(runner);
++        }
++    }
++
++    pub(super) fn launch_alexander_king(&mut self) -> Result<(), String> {
++        if self.alexander_king.game.is_some() {
++            return Ok(());
++        }
++        let seed: u32 = self.seed.parse().map_err(|_| "Enter a valid seed first")?;
++        let runner = self
++            .alexander_king
++            .runner
++            .clone()
++            .ok_or("No Alexander AI runner")?;
++        let home = self.home.clone();
++        let game = std::thread::Builder::new()
++            .name("Alexander King AI".into())
++            .spawn(move || {
++                let result = std::process::Command::new(runner)
++                    .arg("--orders-only")
++                    .arg(seed.to_string())
++                    .env("CIVTOT_HOME", home)
++                    .output()
++                    .map_err(|e| e.to_string())?;
++                if !result.status.success() {
++                    return Err(String::from_utf8_lossy(&result.stderr).trim().to_owned());
++                }
++                let orders = std::str::from_utf8(&result.stdout).map_err(|e| e.to_string())?;
++                crate::seat::Recorded::parse(orders)
++            })
++            .map_err(|e| e.to_string())?;
++        self.alexander_king.game = Some(game);
++        self.editing.clear();
++        self.status = format!("Alexander AI is playing King, seed {seed}…");
++        Ok(())
++    }
++
++    fn poll_alexander_king(&mut self) {
++        if self.loaded.is_some()
++            || self.modal.is_some()
++            || !self.editing.is_empty()
++            || !self
++                .alexander_king
++                .game
++                .as_ref()
++                .is_some_and(|job| job.is_finished())
++        {
++            return;
++        }
++        let Some(game) = self.alexander_king.game.take() else {
++            return;
++        };
++        let replay = game
++            .join()
++            .unwrap_or_else(|_| Err("The AI runner stopped".into()));
++        match replay.and_then(|recorded| self.start_recorded(recorded, None)) {
++            Ok(follow) => {
++                self.show_from(follow, Some(3), false);
++                self.sync_notices();
++            }
++            Err(why) => self.status = format!("Alexander AI: {why}"),
++        }
++        self.revision += 1;
++    }
++}
++
+ pub fn run(mut client: Client) -> Result<(), String> {
+     let font = fontdue::Font::from_bytes(
+         std::fs::read(font_path()).map_err(|e| {
+@@ -672,6 +754,7 @@ pub fn run(mut client: Client) -> Result<(), String> {
+         if client.closed {
+             break;
+         }
++        client.poll_alexander_king();
+         let frame = client.frame();
+         let why = speaker.hear(&frame.sounds, frame.drums.as_ref(), frame.volume, |name| {
+             client.sound(name)
+diff --git a/crates/totui/src/client/mod.rs b/crates/totui/src/client/mod.rs
+index 3020edf8..9d92d1f7 100644
+--- a/crates/totui/src/client/mod.rs
++++ b/crates/totui/src/client/mod.rs
+@@ -768,6 +768,8 @@ enum Action {
+     Scenarios,
+     /// Starts the preflight's scenario with a computer player in every seat.
+     WatchScenario,
++    #[cfg(feature = "desktop")]
++    WatchAlexanderKing,
+     /// Starts the setup screen's game the same way.
+     WatchGame,
+     /// A control of a watched game.
+@@ -1044,6 +1046,8 @@ const EVENT_BOX_LINES: usize = 16;
+ 
+ pub struct Client {
+     loaded: Option<Loaded>,
++    #[cfg(feature = "desktop")]
++    alexander_king: desktop::AlexanderKing,
+     /// The new-game boxes while they are open.
+     wizard: Option<Box<setup::Wizard>>,
+     /// Presentation-only message log (#284): each turn's notices, oldest
+@@ -1199,6 +1203,8 @@ impl Client {
+         };
+         Self {
+             loaded: None,
++            #[cfg(feature = "desktop")]
++            alexander_king: Default::default(),
+             wizard: None,
+             closed: false,
+             advancing: false,
+@@ -2990,6 +2996,8 @@ impl Client {
+             Action::BeginTalks(other) => self.order(Command::BeginTalks { other })?,
+             Action::ReplyToTalks(decision, reply) => self.reply_to_talks(decision, reply)?,
+             Action::Scenarios => self.open_scenarios()?,
++            #[cfg(feature = "desktop")]
++            Action::WatchAlexanderKing => self.launch_alexander_king()?,
+             Action::InspectOriginalSaves => self.open_original_saves()?,
+             Action::ScenarioPick(path) => {
+                 if matches!(self.modal, Some(Modal::OriginalSaves)) {
+@@ -5748,6 +5756,17 @@ impl Client {
+                 "Inspect ToT save / scenario".into(),
+                 Action::InspectOriginalSaves,
+             );
++            #[cfg(feature = "desktop")]
++            if self.alexander_king.available() {
++                add(
++                    100.,
++                    685.,
++                    824.,
++                    34.,
++                    "Watch Alexander AI (King)".into(),
++                    Action::WatchAlexanderKing,
++                );
++            }
+             return b;
+         }
+         if self.filming() {
+diff --git a/crates/totui/src/client/watch/replay.rs b/crates/totui/src/client/watch/replay.rs
+index 800c5401..3e566fe8 100644
+--- a/crates/totui/src/client/watch/replay.rs
++++ b/crates/totui/src/client/watch/replay.rs
+@@ -147,21 +147,29 @@ impl Client {
+     ) -> Result<Option<Follow>, String> {
+         let wrong = |why: String| format!("--replay={file}: {why}");
+         let recorded = Recorded::load(Path::new(file)).map_err(wrong)?;
+-        let path = self.scenario_named(&recorded.scenario).map_err(wrong)?;
++        self.start_recorded(recorded, follow).map_err(wrong)
++    }
++
++    pub(in crate::client) fn start_recorded(
++        &mut self,
++        recorded: Recorded,
++        follow: Option<&str>,
++    ) -> Result<Option<Follow>, String> {
++        let path = self.scenario_named(&recorded.scenario)?;
+         // Its orders were given on the first map.
+-        self.pick_scenario_on(&path, Some(false)).map_err(wrong)?;
++        self.pick_scenario_on(&path, Some(false))?;
+         let Some(Modal::ScenarioStart(mut choice)) = self.modal.take() else {
+-            return Err(wrong("the client has no start box for its scenario".into()));
++            return Err("the client has no start box for its scenario".into());
+         };
+         let civs = &choice.preflight.civs;
+         let Some(seat) = civs.iter().position(|c| c.civ == recorded.civ) else {
+             let civ = recorded.civ;
+-            return Err(wrong(format!("civilization {civ} is not in {path}")));
++            return Err(format!("civilization {civ} is not in {path}"));
+         };
+         let names: Vec<_> = civs.iter().map(|c| (c.civ, c.name.clone())).collect();
+         let follow = follow.map(|who| start::followed(who, &names)).transpose()?;
+         choice.civ = seat;
+-        self.show_recorded(&choice, recorded).map_err(wrong)?;
++        self.show_recorded(&choice, recorded)?;
+         Ok(follow)
+     }
+ 
