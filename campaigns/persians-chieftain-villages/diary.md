@@ -1,0 +1,7 @@
+# Persians · Chieftain / Villages Only hand trial
+
+The hand trial uses seat 5, seed 32105, Evnt-P, six original-units-1 rivals and engine `ebcf3c06`. The staged file is `Scenario/AE3500 Persians Chieftain Villages/AE-3500B.SCN`. Copy the [Prince / Roving Bands staging](../persians-prince/diary.md), change scenario byte 685 from 1 to 0 in the new copy, and use the engine's Chieftain override. The live opening verified difficulty 0 and barbarian activity 0. Both settings differ from the main run.
+
+I moved the second opening Farmer to (148,42), where Behistun had a positive food balance. Rhagae accumulated 108 of 40 Farmer shields at size one by T40. I redirected them to a school, which completed in the next round. Rhagae grew on T45 and finished its Farmer when I restored that queue on T55. The western scout defeated one Warrior and received a 50-gold payment and a Farmer. Babylon declared war early, but its first attack on Nush-i Jan was repelled. Monarchy was discovered on T64 and took effect on T68. The old Behistun attack did not destroy the town on T74 in this trial. At T80 Persia had eight towns and only its starting capital.
+
+Continue toward Bronze Weapons and a trained field reserve. The first advance toward a scoring city needs an escorted assault group, a return route and enough money to defend the settlement. [Hand opening](../../records/ae-persians-chieftain-villages-32105/orders.json) · [T80 replay](plateau-opening.json)

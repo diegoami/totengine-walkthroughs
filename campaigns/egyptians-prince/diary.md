@@ -77,3 +77,7 @@ Ramesses II helped clear the attacks around Rosetta and Asyut. He left the north
 ### A walled port on Crete
 
 The early convoy reused the T249 embarkation. Sea Peoples defeated the Abydos raider on T249 and the city was Egyptian again at T250. Ramesses landed on Crete by T276, defeated Phaistos's visible spear and entered with 20 HP. He stopped the defending chariot in the response ending T277 and then killed a sword. Selling the Asyut granary for 60 and spending 154 at Phaistos brought up walls by T278. Ramesses recovered to full strength. On T282 both reinforcing Chariot IIs were still aboard their transports and Memphis remained Egypt's only scoring capital. [T282 replay](rosetta-convoy.json)
+
+### Knossos captured from the landward approach
+
+The first two reinforcing transports and the first escort were sunk near Crete. Phaistos remained walled and produced two veteran rams. Both staged with Ramesses at (23,49). On T313 the first ram died and reduced the Knossos Palace Guard to 7 HP. The second ram defeated a spear. Ramesses killed the Palace Guard and the remaining spear, but had no movement left to enter. On T314 the second ram defeated a newly arrived chariot. Ramesses cleared the last ladder and entered. The treasury stood at 750 gold before spending 320 on replacement walls. The walls finished on T315, Ramesses remained at full health, and Memphis and Knossos were held together for **2/7**. The second convoy was still offshore. [T315 replay](cretan-siege.json)

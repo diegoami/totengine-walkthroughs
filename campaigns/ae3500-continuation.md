@@ -52,14 +52,16 @@ The campaign tree keeps the failed positions, source order prefixes and correspo
 
 ## Four-capital checkpoints
 
-This phase tracks the original scoring cities held together after an opposing round. Four is the intermediate target. The original T352 victory threshold remains five. Greece and Assyria have each held two scoring capitals. The Hittite, Egyptian and Persian replays have each held one. Babylon's earlier 5/7 hand victory remains verified under Prince / Roving Bands. The Minoan campaign is outside this phase.
+This phase tracks the original scoring cities held together after an opposing round. Four is the intermediate target. The original T352 victory threshold remains five. Egypt, Greece and Assyria have each held two scoring capitals. The Hittite and Persian replays have each held one. Babylon's earlier 5/7 hand victory remains verified under Prince / Roving Bands. The Minoan campaign is outside this phase.
 
 | Seat and seed | Original capitals held | Replay checkpoint | Measured bottleneck |
 |---|---|---|---|
 | Hittites · 32101 | 1/7 · Hattusas | [T304](hittites-prince/kadesh-home-guard.json) | A local reserve kept Kadesh through T290. The Scythians took it on T291, after an Egyptian ladder killed the last defender. |
 | Assyrians · 32103 | 2/7 · Nineveh, Ecbatana | [T320](assyrians-prince/early-ram-offensive.json) | Three rams fell while wearing down Ecbatana's Palace Guard. A fourth killed the guard. Ashurbanipal survived the assault and helped hold Ecbatana through the opposing round. |
-| Egyptians · 32104 | 1/7 · Memphis | [T282](egyptians-prince/rosetta-convoy.json) | Ramesses II took Phaistos on T276 and bought walls with part of the capture proceeds. The port gives the two incoming chariots a place to land near Knossos. |
+| Egyptians · 32104 | 2/7 · Memphis, Knossos | [T315](egyptians-prince/cretan-siege.json) | Produced two veteran rams at Phaistos. Ramesses took Knossos on T314 and kept it through the opposing round. |
 | Persians · 32105 | 1/7 · Ecbatana | [T328](persians-prince/keep-the-plateau.json) | Earlier walls bought two turns at Ctesiphon. The branch preserved 13 towns and Cyrus defeated one of the Scythian attackers after Ctesiphon fell. |
 | Greeks · 32106 | 2/7 · Mycenae, Knossos | [T308](greeks-prince/synchronized-delta-lift.json) | Held Meidum by T284 and Tanis from T288 through T300. After Egypt retook Tanis, two successive walled garrisons kept Meidum while two Greek chariots arrived separately. |
 
 The research prompt now displays the available advances. A scoped answer stayed in place through the Homs naming question on T106 and selected Horse Training when Organized Warfare completed on T107. Writing, Ceremony and Code of Laws lead toward Monarchy where Copper Age is in hand. Bronze Weapons and Improved Harness lead to Spoked Wheels. Civil Service and Metal Axle are on the remaining path through Empire to Chariot Tactics.
+
+Separate **Chieftain / Villages Only** trials used the same seats, seeds and side-specific events. Hittite Monarchy took effect at T84, and Persian Monarchy at T68. Both had their starting capital at the saved positions. Two settings changed together, so these trials establish opening timelines under their own settings. [Hittite T124](hittites-chieftain-villages/bronze-production.json) · [Persian T80](persians-chieftain-villages/plateau-opening.json)

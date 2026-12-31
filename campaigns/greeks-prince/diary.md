@@ -101,3 +101,7 @@ The next arrivals reached the beach piecemeal. Four Egyptian mounted attacks str
 ### A synchronized landing and a second garrison
 
 In the T270 branch, three chariots landed before the comparable expedition from the later branch. Meidum fell on T283 and held on T284, 36 turns earlier. Tanis had fallen by T288, giving Greece Battering Ram. Advancing two rams with insufficient support cost both to Egyptian mounted units. I also left Tanis vacant. Egypt occupied it on T301. At T308, after losing the first newly arrived Chariot IV to an Egyptian sortie, the surviving veteran and two Bronze Infantry II held Meidum. Two fresh Egyptian Chariot IVs were visible nearby. [T308 replay](synchronized-delta-lift.json)
+
+### Exact prefix before the Tanis defense
+
+Meidum fell on T311 in the continued line from T308. During the last defense, the mounted reserve removed several Egyptian attackers, but another wave of siege and mounted units exhausted both bronze defenders and the remaining chariot. I extracted the T289 position, just after Tanis first held, to test rebuilding its walls and barracks before building rams. [T311 loss](meidum-attrition.json) · [T289 prefix](tanis-t289.json)

@@ -75,3 +75,7 @@ Scythians arrived at T290. One destroyed Ctesiphon, while another exhausted the 
 ### Keeping the western towns through the Scythian attack
 
 I bought Ctesiphon's walls earlier and held it two turns longer, until the T294 response. Cyrus later defeated the remaining Scythian attacker at its site. The city no longer stood to be retaken. Ecbatana stayed Persian, and the branch held 13 towns at T328, including Susa, Nush-i Jan and Bactra. The stronger defense kept those bases available but left the army without a second scoring capital. [T328 replay](keep-the-plateau.json)
+
+### Schools and the price of a slower research choice
+
+The T132 branch used 146 gold to buy schools at Ecbatana and Godin. It added Ctesiphon, raised parts of the road network, and reached 12 towns by T218. At T234, with 24 gold and nine science per round at half funding, Bronze Age still had 83 beakers remaining. A mounted sortie had earned 50 gold once, then the same chariot died attacking another Warrior. The earlier plateau branch already had Bronze Weapons at T228. The investment improved individual towns but gave this branch less time to field siege weapons. [T234 replay](trade-and-muster.json)

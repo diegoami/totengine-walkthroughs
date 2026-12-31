@@ -71,3 +71,7 @@ The later branch retained the Kadesh victory over Ramesses, paid for walls at Ca
 ### Keeping a local reserve at Kadesh
 
 From the T262 local-reserve checkpoint, Mursilis and mobile reserves remained near Kadesh. Sending Mursilis into Catal Huyuk put him in reach of a Scythian Horde, which killed him in the round ending T283. Catal Huyuk fell on T289. Kadesh held through T290 and fell on T291 after the last defender died to an Egyptian ladder. The reserve extended the hold at Kadesh by six turns against the T285 loss in the earlier line. Hattusas remained Hittite among seven towns at T304. [T304 replay](kadesh-home-guard.json)
+
+### The support city behind the first ram
+
+The earlier branch learned Battering Ram on T263. A veteran from Kadesh reached (100,18) with two bronze infantry reserves nearby. Egyptian troops took Kadesh on T276, and the engine reported its ram lost with the city even though it was away on campaign. A second ram had already died with a weaker escort west of Kadesh. Ending production support in a front-line city can destroy a force already in transit. [T280 replay](earlier-hatti-siege.json)
