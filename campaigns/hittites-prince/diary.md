@@ -23,3 +23,9 @@ By T60 verify a defender and completed production in each new town. Check food o
 ## Review and next attempts
 
 Append the parent, prediction, order change, result after enemy moves and next decision. Keep failed branches.
+
+### kussara-screen · planned from `opening`
+
+Can Kussara produce a defender and reveal the eastern approach without pulling a western escort? At two shields per turn and 6/10, expect a skirmisher after two production turns if support stays steady. Scout southeast with one of its existing units while keeping a garrison. Check whether support or a new threat makes a route or continued guard production uneconomic.
+
+At T40 skirmisher 29 took the road southeast from Kussara, costing 0.25 movement on each of the first two turns. The off-road hills cost its full turn. It reached plains at 77,23 on T44 and was fortified on T45. Kussara completed a skirmisher during T41–42 without gold and still had three guards at T45, but net output fell from 2 to 1 after the build and food stayed at zero. Hattusas, Ancyra and Goreme kept their guards. Four towns, ten units, 64 gold and no visible attacks or losses. Use Kussara for a bounded reserve while western towns grow, and recheck support before stacking more production there. Next measure how far the road actually extends and compare the hill route with a northern approach before building a road to Nineveh.

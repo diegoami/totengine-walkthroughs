@@ -1,0 +1,693 @@
+{
+ "practice": true,
+ "source": "ae-minoans-32107",
+ "parent": "guard",
+ "question": "Can one built guard protect Grotta while the town returns to Farmers, and how many production turns does that cost?",
+ "summary": "turn 61 2910 B.C. difficulty 2 barbarians 1 gold 143 tax 4 lux 0 sci 6 cities 6 units 16",
+ "visible_sha256": "be0589e47d63c68a9a5c63481c1d3df9466a168d9f1482bc87f93aa24902e8a5",
+ "commands": [
+  [
+   "checklist",
+   "> checklist: T42 | 310 turns left | points 1/5 | gain points\nGold 48 (est. net 4) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Knossos', 'Farmers', 4), ('Phaistos', 'Farmers', 13), ('Kato Zakro', 'Farmers', 44)]\nidle 8\n"
+  ],
+  [
+   "q 15",
+   "{\"building\": {\"name\": \"Skirmishers\", \"unit_type\": 5}, \"can_build\": {\"improvements\": [51, 43, 30, 15, 1], \"units\": [0, 5, 34]}, \"disorder\": false, \"food\": 2, \"food_box\": 20, \"happy\": 0, \"id\": 14, \"improvements\": [], \"index\": 15, \"luxury\": 0, \"name\": \"Grotta\", \"no_price\": null, \"price\": 19, \"required\": 10, \"science\": 2, \"shield_box\": 2, \"shields\": 2, \"size\": 1, \"specialists\": [], \"support\": 0, \"tax\": 2, \"turns\": 4, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [11, 20], \"x\": 18, \"y\": 48}\n"
+  ],
+  [
+   "b 18 48 4",
+   "     10  12  14  16  18  20  22  24  26  \n 44:                         ~   ~   ~   \n 45:               ~   ~   ~   ~   ~   \n 46:             g!w ~   ~   ~T  ~   ~   \n 47:           p   g   p   ~   ~   ~   \n 48:             h   @1  f   @1  g   f   \n 49:           p   m   m   f!e m   h   \n 50:             ~   ~   @1  g   @1  m   \n 51:               ~   ~   ~   g   f   \n 52:                 ~   ~   @2  p   p   \n"
+  ],
+  [
+   "cargo 104",
+   "> cargo 104: {\"ships\": [{\"ship\": 99, \"at\": [22, 46], \"capacity\": 0, \"moves_left\": 12, \"special_cargo\": true, \"adjacent_danger\": false, \"escorts\": []}, {\"ship\": 104, \"at\": [29, 41], \"capacity\": 1, \"moves_left\": 12, \"special_cargo\": false, \"adjacent_danger\": false, \"escorts\": [], \"co_located_land\": [23, 30, 117]}], \"cargo\": \"assignment to individual ships unknown\", \"ports\": [[22, 48], [29, 41], [20, 50], [18, 48], [22, 52]], \"no_visible_lift\": []}\n"
+  ],
+  [
+   "build 15 Farmers",
+   "> build 15 Farmers: prod-set\n"
+  ],
+  [
+   "fort 118",
+   "> fort 118: fortified | 118:Skirmishers 18,48 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "q 15",
+   "{\"building\": {\"name\": \"Farmers\", \"unit_type\": 0}, \"can_build\": {\"improvements\": [51, 43, 30, 15, 1], \"units\": [0, 5, 34]}, \"disorder\": false, \"food\": 2, \"food_box\": 20, \"happy\": 0, \"id\": 14, \"improvements\": [], \"index\": 15, \"luxury\": 0, \"name\": \"Grotta\", \"no_price\": null, \"price\": 148, \"required\": 40, \"science\": 2, \"shield_box\": 2, \"shields\": 2, \"size\": 1, \"specialists\": [], \"support\": 0, \"tax\": 2, \"turns\": 19, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [11, 20], \"x\": 18, \"y\": 48}\n"
+  ],
+  [
+   "e",
+   "> e:   * Akrotiri grew\nturn 43 3090 B.C. difficulty 2 barbarians 1 gold 53 tax 4 lux 0 sci 6 cities 6 units 11\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T43 | 309 turns left | points 1/5 | gain points\nGold 53 (est. net 5) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Phaistos', 'Farmers', 8), ('Kato Zakro', 'Farmers', 37), ('Grotta', 'Farmers', 136)]\nidle 7\n"
+  ],
+  [
+   "f",
+   "91:Warriors 16,46 hp 10/10 civ 0\n115:Earthquake 21,49 hp 10/10 civ 0\n92:Warriors 27,51 hp 10/10 civ 0\n"
+  ],
+  [
+   "q 15",
+   "{\"building\": {\"name\": \"Farmers\", \"unit_type\": 0}, \"can_build\": {\"improvements\": [51, 43, 30, 15, 1], \"units\": [0, 5, 34]}, \"disorder\": false, \"food\": 2, \"food_box\": 22, \"happy\": 0, \"id\": 14, \"improvements\": [], \"index\": 15, \"luxury\": 0, \"name\": \"Grotta\", \"no_price\": null, \"price\": 136, \"required\": 40, \"science\": 2, \"shield_box\": 4, \"shields\": 2, \"size\": 1, \"specialists\": [], \"support\": 0, \"tax\": 2, \"turns\": 18, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [11, 20], \"x\": 18, \"y\": 48}\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 44 3080 B.C. difficulty 2 barbarians 1 gold 58 tax 4 lux 0 sci 6 cities 6 units 11\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T44 | 308 turns left | points 1/5 | gain points\nGold 58 (est. net 5) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Phaistos', 'Farmers', 4), ('Kato Zakro', 'Farmers', 31), ('Grotta', 'Farmers', 125)]\nidle 7\n"
+  ],
+  [
+   "f",
+   "91:Warriors 16,46 hp 10/10 civ 0\n115:Earthquake 21,49 hp 10/10 civ 0\n92:Warriors 27,51 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"research\", \"default\": 6} -> {'answer': 6}\n> e:   * Discovery(23)\nturn 45 3070 B.C. difficulty 2 barbarians 1 gold 63 tax 4 lux 0 sci 6 cities 6 units 11\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T45 | 307 turns left | points 1/5 | gain points\nGold 63 (est. net 5) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Kato Zakro', 'Farmers', 25), ('Grotta', 'Farmers', 115)]\nidle 7\n"
+  ],
+  [
+   "f",
+   "91:Warriors 16,46 hp 10/10 civ 0\n115:Earthquake 21,49 hp 10/10 civ 0\n92:Warriors 27,51 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 46 3060 B.C. difficulty 2 barbarians 1 gold 68 tax 4 lux 0 sci 6 cities 6 units 11\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T46 | 306 turns left | points 1/5 | gain points\nGold 68 (est. net 5) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Kato Zakro', 'Farmers', 19), ('Grotta', 'Farmers', 105)]\nidle 7\n"
+  ],
+  [
+   "f",
+   "91:Warriors 16,46 hp 10/10 civ 0\n115:Earthquake 21,49 hp 10/10 civ 0\n92:Warriors 27,51 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e:   * Kato Zakro grew\n  * Phaistos grew\n  * Phaistos built a unit\nturn 47 3050 B.C. difficulty 2 barbarians 1 gold 73 tax 4 lux 0 sci 6 cities 6 units 12\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T47 | 305 turns left | points 1/5 | gain points\nGold 73 (est. net 5) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Phaistos', 'Farmers', 320), ('Kato Zakro', 'Farmers', 6), ('Grotta', 'Farmers', 95)]\nidle 8\n"
+  ],
+  [
+   "f",
+   "91:Warriors 16,46 hp 10/10 civ 0\n115:Earthquake 21,49 hp 10/10 civ 0\n92:Warriors 27,51 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e:   * Kato Zakro built a unit\nturn 48 3040 B.C. difficulty 2 barbarians 1 gold 78 tax 4 lux 0 sci 6 cities 6 units 13\n"
+  ],
+  [
+   "c",
+   "7:Knossos 22,48 size 1 food +1 sh 2 tax 1 builds Farmers 50/40 price None units 1 [Palace,City Walls]\n8:Akrotiri 29,41 size 2 food +0 sh 1 tax 2 builds Harbor 46/60 price 28 units 4 [Palace]\n9:Phaistos 24,50 size 1 food +1 sh 2 tax 0 builds Farmers 2/40 price 148 units 2 []\n10:Kato Zakro 20,50 size 1 food +1 sh 1 tax 1 builds Farmers 0/40 price 320 units 2 []\n15:Grotta 18,48 size 1 food +2 sh 2 tax 2 builds Farmers 14/40 price 85 units 1 []\n18:Ayia Triadha 22,52 size 1 food +2 sh 0 tax 0 builds Skirmishers 0/10 price 50 units 2 []\n"
+  ],
+  [
+   "q 15",
+   "{\"building\": {\"name\": \"Farmers\", \"unit_type\": 0}, \"can_build\": {\"improvements\": [51, 43, 30, 15, 3, 1], \"units\": [0, 5, 34]}, \"disorder\": false, \"food\": 2, \"food_box\": 32, \"happy\": 0, \"id\": 14, \"improvements\": [], \"index\": 15, \"luxury\": 0, \"name\": \"Grotta\", \"no_price\": null, \"price\": 85, \"required\": 40, \"science\": 2, \"shield_box\": 14, \"shields\": 2, \"size\": 1, \"specialists\": [], \"support\": 0, \"tax\": 2, \"turns\": 13, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [11, 20], \"x\": 18, \"y\": 48}\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T48 | 304 turns left | points 1/5 | gain points\nGold 78 (est. net 5) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Phaistos', 'Farmers', 148), ('Kato Zakro', 'Farmers', 320), ('Grotta', 'Farmers', 85)]\nidle 9\n"
+  ],
+  [
+   "f",
+   "91:Warriors 16,46 hp 10/10 civ 0\n115:Earthquake 21,49 hp 10/10 civ 0\n92:Warriors 27,51 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 49 3030 B.C. difficulty 2 barbarians 1 gold 83 tax 4 lux 0 sci 6 cities 6 units 13\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T49 | 303 turns left | points 1/5 | gain points\nGold 83 (est. net 5) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Phaistos', 'Farmers', 136), ('Kato Zakro', 'Farmers', 154), ('Grotta', 'Farmers', 76)]\nidle 9\n"
+  ],
+  [
+   "f",
+   "91:Warriors 16,46 hp 10/10 civ 0\n115:Earthquake 21,49 hp 10/10 civ 0\n92:Warriors 27,51 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e:   * Ayia Triadha grew\nturn 50 3020 B.C. difficulty 2 barbarians 1 gold 88 tax 4 lux 0 sci 6 cities 6 units 13\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T50 | 302 turns left | points 1/5 | gain points\nGold 88 (est. net 5) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Phaistos', 'Farmers', 125), ('Kato Zakro', 'Farmers', 148), ('Grotta', 'Farmers', 68)]\nidle 9\n"
+  ],
+  [
+   "f",
+   "91:Warriors 16,46 hp 10/10 civ 0\n115:Earthquake 21,49 hp 10/10 civ 0\n92:Warriors 27,51 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 51 3010 B.C. difficulty 2 barbarians 1 gold 93 tax 4 lux 0 sci 6 cities 6 units 13\n"
+  ],
+  [
+   "q 15",
+   "{\"building\": {\"name\": \"Farmers\", \"unit_type\": 0}, \"can_build\": {\"improvements\": [51, 43, 30, 15, 3, 1], \"units\": [0, 5, 34]}, \"disorder\": false, \"food\": 2, \"food_box\": 38, \"happy\": 0, \"id\": 14, \"improvements\": [], \"index\": 15, \"luxury\": 0, \"name\": \"Grotta\", \"no_price\": null, \"price\": 60, \"required\": 40, \"science\": 2, \"shield_box\": 20, \"shields\": 2, \"size\": 1, \"specialists\": [], \"support\": 0, \"tax\": 2, \"turns\": 10, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [11, 20], \"x\": 18, \"y\": 48}\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T51 | 301 turns left | points 1/5 | gain points\nGold 93 (est. net 5) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Phaistos', 'Farmers', 115), ('Kato Zakro', 'Farmers', 142), ('Grotta', 'Farmers', 60)]\nidle 9\n"
+  ],
+  [
+   "f",
+   "91:Warriors 16,46 hp 10/10 civ 0\n115:Earthquake 21,49 hp 10/10 civ 0\n92:Warriors 27,51 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 52 3000 B.C. difficulty 2 barbarians 1 gold 98 tax 4 lux 0 sci 6 cities 6 units 13\n"
+  ],
+  [
+   "q 15",
+   "{\"building\": {\"name\": \"Farmers\", \"unit_type\": 0}, \"can_build\": {\"improvements\": [51, 43, 30, 15, 3, 1], \"units\": [0, 5, 34]}, \"disorder\": false, \"food\": 2, \"food_box\": 40, \"happy\": 0, \"id\": 14, \"improvements\": [], \"index\": 15, \"luxury\": 0, \"name\": \"Grotta\", \"no_price\": null, \"price\": 52, \"required\": 40, \"science\": 2, \"shield_box\": 22, \"shields\": 2, \"size\": 1, \"specialists\": [], \"support\": 0, \"tax\": 2, \"turns\": 9, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [11, 20], \"x\": 18, \"y\": 48}\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T52 | 300 turns left | points 1/5 | gain points\nGold 98 (est. net 5) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Phaistos', 'Farmers', 105), ('Kato Zakro', 'Farmers', 136), ('Grotta', 'Farmers', 52)]\nidle 9\n"
+  ],
+  [
+   "f",
+   "91:Warriors 16,46 hp 10/10 civ 0\n115:Earthquake 21,49 hp 10/10 civ 0\n92:Warriors 27,51 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"research\", \"default\": 32} -> {'answer': 32}\n> e:   * Grotta grew\n  * Ayia Triadha built a unit\n  * Discovery(6)\nturn 53 2990 B.C. difficulty 2 barbarians 1 gold 103 tax 4 lux 0 sci 6 cities 6 units 14\n"
+  ],
+  [
+   "q 15",
+   "{\"building\": {\"name\": \"Farmers\", \"unit_type\": 0}, \"can_build\": {\"improvements\": [67, 51, 43, 30, 15, 5, 3, 1], \"units\": [0, 5, 34]}, \"disorder\": false, \"food\": 2, \"food_box\": 2, \"happy\": 0, \"id\": 14, \"improvements\": [], \"index\": 15, \"luxury\": 0, \"name\": \"Grotta\", \"no_price\": null, \"price\": 44, \"required\": 40, \"science\": 2, \"shield_box\": 24, \"shields\": 2, \"size\": 2, \"specialists\": [], \"support\": 0, \"tax\": 2, \"turns\": 8, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [6, 11, 20], \"x\": 18, \"y\": 48}\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T53 | 299 turns left | points 1/5 | gain points\nGold 103 (est. net 5) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Phaistos', 'Farmers', 95), ('Kato Zakro', 'Farmers', 131), ('Grotta', 'Farmers', 44)]\nidle 10\n"
+  ],
+  [
+   "f",
+   "91:Warriors 16,46 hp 10/10 civ 0\n115:Earthquake 21,49 hp 10/10 civ 0\n92:Warriors 27,51 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 54 2980 B.C. difficulty 2 barbarians 1 gold 108 tax 4 lux 0 sci 6 cities 6 units 14\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T54 | 298 turns left | points 1/5 | gain points\nGold 108 (est. net 5) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Phaistos', 'Farmers', 85), ('Kato Zakro', 'Farmers', 125), ('Grotta', 'Farmers', 37)]\nidle 10\n"
+  ],
+  [
+   "f",
+   "91:Warriors 16,46 hp 10/10 civ 0\n115:Earthquake 21,49 hp 10/10 civ 0\n92:Warriors 27,51 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 55 2970 B.C. difficulty 2 barbarians 1 gold 113 tax 4 lux 0 sci 6 cities 6 units 14\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T55 | 297 turns left | points 1/5 | gain points\nGold 113 (est. net 5) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Phaistos', 'Farmers', 76), ('Kato Zakro', 'Farmers', 120), ('Grotta', 'Farmers', 31)]\nidle 10\n"
+  ],
+  [
+   "f",
+   "91:Warriors 16,46 hp 10/10 civ 0\n115:Earthquake 21,49 hp 10/10 civ 0\n92:Warriors 27,51 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 56 2960 B.C. difficulty 2 barbarians 1 gold 118 tax 4 lux 0 sci 6 cities 6 units 14\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T56 | 296 turns left | points 1/5 | gain points\nGold 118 (est. net 5) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Phaistos', 'Farmers', 68), ('Kato Zakro', 'Farmers', 115), ('Grotta', 'Farmers', 25)]\nidle 10\n"
+  ],
+  [
+   "f",
+   "91:Warriors 16,46 hp 10/10 civ 0\n115:Earthquake 21,49 hp 10/10 civ 0\n92:Warriors 27,51 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 57 2950 B.C. difficulty 2 barbarians 1 gold 123 tax 4 lux 0 sci 6 cities 6 units 14\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T57 | 295 turns left | points 1/5 | gain points\nGold 123 (est. net 5) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Phaistos', 'Farmers', 60), ('Kato Zakro', 'Farmers', 110), ('Grotta', 'Farmers', 19)]\nidle 10\n"
+  ],
+  [
+   "f",
+   "91:Warriors 16,46 hp 10/10 civ 0\n115:Earthquake 21,49 hp 10/10 civ 0\n92:Warriors 27,51 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e:   * Ayia Triadha built a unit\nturn 58 2940 B.C. difficulty 2 barbarians 1 gold 128 tax 4 lux 0 sci 6 cities 6 units 15\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T58 | 294 turns left | points 1/5 | gain points\nGold 128 (est. net 5) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Phaistos', 'Farmers', 52), ('Kato Zakro', 'Farmers', 105), ('Grotta', 'Farmers', 13)]\nidle 11\n"
+  ],
+  [
+   "f",
+   "91:Warriors 16,46 hp 10/10 civ 0\n115:Earthquake 21,49 hp 10/10 civ 0\n92:Warriors 27,51 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 59 2930 B.C. difficulty 2 barbarians 1 gold 133 tax 4 lux 0 sci 6 cities 6 units 15\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T59 | 293 turns left | points 1/5 | gain points\nGold 133 (est. net 5) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Phaistos', 'Farmers', 44), ('Kato Zakro', 'Farmers', 100), ('Grotta', 'Farmers', 8)]\nidle 11\n"
+  ],
+  [
+   "f",
+   "91:Warriors 16,46 hp 10/10 civ 0\n115:Earthquake 21,49 hp 10/10 civ 0\n92:Warriors 27,51 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 60 2920 B.C. difficulty 2 barbarians 1 gold 138 tax 4 lux 0 sci 6 cities 6 units 15\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T60 | 292 turns left | points 1/5 | gain points\nGold 138 (est. net 5) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Phaistos', 'Farmers', 37), ('Kato Zakro', 'Farmers', 95), ('Grotta', 'Farmers', 4)]\nidle 11\n"
+  ],
+  [
+   "f",
+   "91:Warriors 16,46 hp 10/10 civ 0\n115:Earthquake 21,49 hp 10/10 civ 0\n92:Warriors 27,51 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e:   * Grotta built a unit\nturn 61 2910 B.C. difficulty 2 barbarians 1 gold 143 tax 4 lux 0 sci 6 cities 6 units 16\n"
+  ],
+  [
+   "q 15",
+   "{\"building\": {\"name\": \"Farmers\", \"unit_type\": 0}, \"can_build\": {\"improvements\": [67, 51, 43, 30, 15, 5, 3, 1], \"units\": [0, 5, 34]}, \"disorder\": false, \"food\": 1, \"food_box\": 18, \"happy\": 0, \"id\": 14, \"improvements\": [], \"index\": 15, \"luxury\": 0, \"name\": \"Grotta\", \"no_price\": null, \"price\": 320, \"required\": 40, \"science\": 2, \"shield_box\": 0, \"shields\": 1, \"size\": 1, \"specialists\": [], \"support\": 1, \"tax\": 2, \"turns\": 40, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [11, 20], \"x\": 18, \"y\": 48}\n"
+  ],
+  [
+   "c",
+   "7:Knossos 22,48 size 1 food +1 sh 2 tax 1 builds Farmers 76/40 price None units 1 [Palace,City Walls]\n8:Akrotiri 29,41 size 2 food +0 sh 1 tax 2 builds Harbor 59/60 price 2 units 4 [Palace]\n9:Phaistos 24,50 size 1 food +1 sh 2 tax 0 builds Farmers 28/40 price 31 units 2 []\n10:Kato Zakro 20,50 size 1 food +1 sh 1 tax 1 builds Farmers 13/40 price 90 units 2 []\n15:Grotta 18,48 size 1 food +1 sh 1 tax 2 builds Farmers 0/40 price 320 units 2 []\n18:Ayia Triadha 22,52 size 2 food +1 sh 1 tax 0 builds Skirmishers 3/10 price 16 units 4 []\n"
+  ],
+  [
+   "u",
+   "117:Farmers 29,41 hp 20/20 mv 1\n30:Skirmishers 29,41 hp 10/10 mv 2\n104:Early Sail 29,41 hp 10/10 mv 3\n23:Palace Guard 29,41 hp 20/20 mv 0 F\n99:Trikonter 22,46 hp 10/10 mv 3\n127:Farmers 18,48 hp 20/20 mv 1\n118:Skirmishers 18,48 hp 10/10 mv 2 F\n19:Palace Guard* 22,48 hp 20/20 mv 0 F\n121:Farmers 20,50 hp 20/20 mv 1\n102:Skirmishers 20,50 hp 10/10 mv 2\n103:Farmers 24,50 hp 20/20 mv 1\n22:Skirmishers* 24,50 hp 10/10 mv 2 F\n108:Skirmishers 22,52 hp 10/10 mv 2\n111:Skirmishers 22,52 hp 10/10 mv 2\n114:Skirmishers 22,52 hp 10/10 mv 2\n126:Skirmishers 22,52 hp 10/10 mv 2\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T61 | 291 turns left | points 1/5 | gain points\nGold 143 (est. net 5) | city alerts 6 (estimates)\n  Knossos #7 (1 pts) guards 1/3 | nearby [115]\n  Phaistos #9 (0 pts) guards 1/2 | nearby [115]\n  Kato Zakro #10 (0 pts) guards 1/2 | nearby [115]\n  Grotta #15 (0 pts) guards 1/2 | nearby [115]\nnearby risk [{'at': (22, 46), 'units': [99], 'nearby': [115], 'transports': []}]\nrush options [('Phaistos', 'Farmers', 31), ('Kato Zakro', 'Farmers', 90), ('Grotta', 'Farmers', 320)]\nidle 12\n"
+  ],
+  [
+   "f",
+   "91:Warriors 16,46 hp 10/10 civ 0\n115:Earthquake 21,49 hp 10/10 civ 0\n92:Warriors 27,51 hp 10/10 civ 0\n"
+  ]
+ ],
+ "game": {
+  "scenario": "Scenario/AE3500 Minoans Prince Roving/AE-3500B.SCN",
+  "civ": 7,
+  "seed": 32107,
+  "policy": "original-units-1",
+  "commit": "ebcf3c06",
+  "corrections": 6194331862,
+  "difficulty": 2,
+  "barbarian_level": 1,
+  "orders": [
+   {
+    "action": "rates",
+    "tax": 4,
+    "science": 6
+   },
+   {
+    "action": "goto",
+    "unit": 20,
+    "to": [
+     24,
+     50
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 22,
+    "to": [
+     24,
+     50
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 21,
+    "to": [
+     18,
+     50
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 20
+   },
+   {
+    "action": "fortify",
+    "unit": 22
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 21
+   },
+   {
+    "action": "build",
+    "city": 10,
+    "unit_type": 5
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 2
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 7,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 24
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 10,
+    "unit_type": 0
+   },
+   {
+    "action": "goto",
+    "unit": 104,
+    "to": [
+     29,
+     41
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 65
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 13
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 104,
+    "to": [
+     22,
+     48
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 30,
+    "to": [
+     22,
+     48
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 105,
+    "to": [
+     22,
+     52
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 105
+   },
+   {
+    "action": "sentry",
+    "unit": 117
+   },
+   {
+    "action": "sentry",
+    "unit": 30
+   },
+   {
+    "action": "goto",
+    "unit": 104,
+    "to": [
+     29,
+     41
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 11,
+    "to": [
+     18,
+     48
+    ]
+   },
+   {
+    "action": "build",
+    "city": 18,
+    "unit_type": 5
+   },
+   {
+    "action": "buy",
+    "city": 18
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 22
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 11
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 104,
+    "to": [
+     22,
+     48
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 23
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "sentry",
+    "unit": 117
+   },
+   {
+    "action": "goto",
+    "unit": 104,
+    "to": [
+     29,
+     41
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 15,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 15,
+    "unit_type": 0
+   },
+   {
+    "action": "fortify",
+    "unit": 118
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 32
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   }
+  ]
+ }
+}

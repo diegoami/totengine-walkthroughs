@@ -1,0 +1,5 @@
+# Minoans · Prince / Villages Only practice
+
+This separate T2 start used AE-3500B-ToT, Evnt-M, seat 7, Prince (2), Villages Only (0), seed 32107, six original-units-1 rivals, corrections 6194331862 and engine ebcf3c06. The staged file is `Scenario/AE3500 Minoans Prince Villages/AE-3500B.SCN`; copy the [Roving staging](../minoans-prince/diary.md) and change only byte 685 to 0. I replayed the exact same prior hand orders as `crossing` to see which local threats remain when the ordinary activity setting changes. No new hand orders followed this prefix.
+
+At T40 the same six towns, nine units, 40 treasury and +4 estimated net income matched Roving Bands in this seed. Skirmishers 30 and Farmers 117 were in Akrotiri, Grotta was undefended at 16/40 shields for Farmers, the Earthquake was at (21,49), and Warriors were visible at (16,46) and (27,51). No setting-specific local combat or defense spending was observed through T40. This is a fixed-prefix comparison, with no visibility into unscouted raids. See the [Minoan diary](../minoans-prince/diary.md) for the adjacent Prince/Roving decisions and measures.

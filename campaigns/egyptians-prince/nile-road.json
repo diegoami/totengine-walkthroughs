@@ -1,0 +1,526 @@
+{
+ "practice": true,
+ "source": "ae-egyptians-32104",
+ "parent": "opening",
+ "question": "How much ordinary Nile income supports an escorted move toward the northeastern exit?",
+ "summary": "turn 46 3060 B.C. difficulty 2 barbarians 1 gold 195 tax 4 lux 0 sci 6 cities 4 units 9",
+ "visible_sha256": "5b1c8f5243f6504f83f1187af812c3dc97af291925abb4f87dc77966464a26ef",
+ "commands": [
+  [
+   "checklist",
+   "> checklist: T40 | 312 turns left | points 1/5 | gain points\nGold 175 (est. net 3) | city alerts 1 (estimates)\n  Memphis #3 (1 pts) guards 1/2 | nearby []\nrush options [('Memphis', 'Farmers', 37)]\nidle 6\n"
+  ],
+  [
+   "economy",
+   "> economy: {\"gold\": 175, \"tax\": 3, \"upkeep\": 0, \"estimated_net\": 3, \"projected_5_turns\": 190, \"first_priority_build_cost\": 37}\n"
+  ],
+  [
+   "b 55 82 6",
+   "     43  45  47  49  51  53  55  57  59  61  63  65  67  \n 76:                                                   \n 77: p                       j%                          \n 78:   p                   g!w g                       \n 79: p   g               g   gS  g%                      \n 80:   p                   g%  g                       \n 81: p   p               ~   g%  ~                       \n 82:   d               g   j   ~   g                   \n 83: d                   ~   @2  g                       \n 84:                   p   ~   ~   p                   \n 85:                     g   g%  g   p                   \n 86:                   p   ~   g   p   d               \n 87:                 g   ~   @1  p   d   ~               \n 88:                   g   gF  p   @1  d               \n"
+  ],
+  [
+   "fort 15",
+   "> fort 15: fortified | 15:Skirmishers 58,88 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 114 56,80",
+   "> m 114 56,80: moved | 114:Swordsmen 56,80 hp 10/10 mv 0\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T40 | 312 turns left | points 1/5 | gain points\nGold 175 (est. net 3) | city alerts 1 (estimates)\n  Memphis #3 (1 pts) guards 1/2 | nearby []\nrush options [('Memphis', 'Farmers', 37)]\nidle 4\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 41 3110 B.C. difficulty 2 barbarians 1 gold 178 tax 4 lux 0 sci 6 cities 4 units 9\n"
+  ],
+  [
+   "economy",
+   "> economy: {\"gold\": 178, \"tax\": 3, \"upkeep\": 0, \"estimated_net\": 3, \"projected_5_turns\": 193, \"first_priority_build_cost\": 31}\n"
+  ],
+  [
+   "f",
+   "none\n"
+  ],
+  [
+   "b 56 80 5",
+   "     46  48  50  52  54  56  58  60  62  64  66  \n 75:                                           \n 76:                                             \n 77:                   j%                      \n 78:                 g%  g                       \n 79:               g   g%  g%                  \n 80:                 g%  gS  ~                   \n 81:               ~   g%  ~                   \n 82:             g   j   ~   g                   \n 83:               ~   @2  g                   \n 84:             p   ~   ~   p                   \n 85:               g   g%  g   p               \n"
+  ],
+  [
+   "checklist",
+   "> checklist: T41 | 311 turns left | points 1/5 | gain points\nGold 178 (est. net 3) | city alerts 1 (estimates)\n  Memphis #3 (1 pts) guards 1/2 | nearby []\nrush options [('Memphis', 'Farmers', 31)]\nidle 5\n"
+  ],
+  [
+   "m 114 57,79",
+   "> m 114 57,79: moved | 114:Swordsmen 57,79 hp 10/10 mv 0\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T41 | 311 turns left | points 1/5 | gain points\nGold 178 (est. net 3) | city alerts 1 (estimates)\n  Memphis #3 (1 pts) guards 1/2 | nearby []\nrush options [('Memphis', 'Farmers', 31)]\nidle 4\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 42 3100 B.C. difficulty 2 barbarians 1 gold 181 tax 4 lux 0 sci 6 cities 4 units 9\n"
+  ],
+  [
+   "economy",
+   "> economy: {\"gold\": 181, \"tax\": 3, \"upkeep\": 0, \"estimated_net\": 3, \"projected_5_turns\": 196, \"first_priority_build_cost\": 25}\n"
+  ],
+  [
+   "f",
+   "none\n"
+  ],
+  [
+   "b 57 79 4",
+   "     49  51  53  55  57  59  61  63  65  \n 75:                                     \n 76:                                   \n 77:             j%  p%                  \n 78:           g%  g   ~               \n 79:         g   g%  gS  g               \n 80:           g%  g   ~               \n 81:         ~   g%  ~                   \n 82:       g   j   ~   g               \n 83:         ~   @2  g                   \n"
+  ],
+  [
+   "m 114 59,79",
+   "> m 114 59,79: moved | 114:Swordsmen 59,79 hp 10/10 mv 0\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T42 | 310 turns left | points 1/5 | gain points\nGold 181 (est. net 3) | city alerts 1 (estimates)\n  Memphis #3 (1 pts) guards 1/2 | nearby []\nrush options [('Memphis', 'Farmers', 25)]\nidle 4\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"research\", \"default\": 13} -> {'answer': 13}\n> e:   * Discovery(65)\nturn 43 3090 B.C. difficulty 2 barbarians 1 gold 184 tax 4 lux 0 sci 6 cities 4 units 9\n"
+  ],
+  [
+   "economy",
+   "> economy: {\"gold\": 184, \"tax\": 3, \"upkeep\": 0, \"estimated_net\": 3, \"projected_5_turns\": 199, \"first_priority_build_cost\": 19}\n"
+  ],
+  [
+   "f",
+   "none\n"
+  ],
+  [
+   "b 59 79 4",
+   "     51  53  55  57  59  61  63  65  67  \n 75:                                     \n 76:                                   \n 77:         j%  p%  g%                  \n 78:       g%  g   ~   j               \n 79:     g   g%  g%  gS  j               \n 80:       g%  g   ~   p               \n 81:     ~   g%  ~   p                   \n 82:   g   j   ~   g                   \n 83:     ~   @2  g                       \n"
+  ],
+  [
+   "m 114 60,80",
+   "> m 114 60,80: moved | 114:Swordsmen 60,80 hp 10/10 mv 0\n"
+  ],
+  [
+   "b 57 88 4",
+   "     49  51  53  55  57  59  61  63  65  \n 84:       p   ~   ~   p               \n 85:         g   g%  g   p               \n 86:       p   ~   g   p   d           \n 87:     g   ~   @1  p   d   ~           \n 88:       g   gF  p   @1  d           \n 89:     g   ~   p   h   d   ~           \n 90:       g   @3  d   h   d           \n 91:     g   ~   p   h   d               \n 92:       ~   g   d                   \n"
+  ],
+  [
+   "checklist",
+   "> checklist: T43 | 309 turns left | points 1/5 | gain points\nGold 184 (est. net 3) | city alerts 1 (estimates)\n  Memphis #3 (1 pts) guards 1/2 | nearby []\nrush options [('Memphis', 'Farmers', 19)]\nidle 4\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 44 3080 B.C. difficulty 2 barbarians 1 gold 187 tax 4 lux 0 sci 6 cities 4 units 9\n"
+  ],
+  [
+   "economy",
+   "> economy: {\"gold\": 187, \"tax\": 3, \"upkeep\": 0, \"estimated_net\": 3, \"projected_5_turns\": 202, \"first_priority_build_cost\": 13}\n"
+  ],
+  [
+   "f",
+   "none\n"
+  ],
+  [
+   "m 97 55,89",
+   "> m 97 55,89: moved | 97:Skirmishers 55,89 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 97 56,88",
+   "> m 97 56,88: moved | 97:Skirmishers 56,88 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 114 61,81",
+   "> m 114 61,81: moved | 114:Swordsmen 61,81 hp 10/10 mv 0\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T44 | 308 turns left | points 1/5 | gain points\nGold 187 (est. net 3) | city alerts 1 (estimates)\n  Memphis #3 (1 pts) guards 1/2 | nearby []\nrush options [('Memphis', 'Farmers', 13)]\nidle 3\n"
+  ],
+  [
+   "e",
+   "> e:   * Memphis grew\nturn 45 3070 B.C. difficulty 2 barbarians 1 gold 191 tax 4 lux 0 sci 6 cities 4 units 9\n"
+  ],
+  [
+   "economy",
+   "> economy: {\"gold\": 191, \"tax\": 4, \"upkeep\": 0, \"estimated_net\": 4, \"projected_5_turns\": 211, \"first_priority_build_cost\": 8}\n"
+  ],
+  [
+   "f",
+   "none\n"
+  ],
+  [
+   "c",
+   "3:Memphis 55,87 size 2 food +2 sh 2 tax 1 builds Farmers 36/40 price 8 units 1 [Palace]\n9:Heliopolis 54,90 size 1 food +2 sh 1 tax 1 builds Farmers 10/40 price 105 units 2 []\n12:Tanis 55,83 size 1 food +2 sh 2 tax 2 builds Farmers 22/40 price 52 units 2 []\n13:Thebes 58,88 size 1 food +1 sh 2 tax 0 builds Farmers 22/40 price 52 units 1 []\n"
+  ],
+  [
+   "m 97 58,88",
+   "> m 97 58,88: moved | 97:Skirmishers 58,88 hp 10/10 mv 1\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T45 | 307 turns left | points 1/5 | gain points\nGold 191 (est. net 4) | city alerts 1 (estimates)\n  Memphis #3 (1 pts) guards 1/2 | nearby []\nrush options [('Memphis', 'Farmers', 8)]\nidle 5\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 46 3060 B.C. difficulty 2 barbarians 1 gold 195 tax 4 lux 0 sci 6 cities 4 units 9\n"
+  ],
+  [
+   "economy",
+   "> economy: {\"gold\": 195, \"tax\": 4, \"upkeep\": 0, \"estimated_net\": 4, \"projected_5_turns\": 215, \"first_priority_build_cost\": 4}\n"
+  ],
+  [
+   "f",
+   "none\n"
+  ],
+  [
+   "c",
+   "3:Memphis 55,87 size 2 food +2 sh 2 tax 1 builds Farmers 38/40 price 4 units 1 [Palace]\n9:Heliopolis 54,90 size 1 food +2 sh 1 tax 1 builds Farmers 11/40 price 100 units 2 []\n12:Tanis 55,83 size 1 food +2 sh 2 tax 2 builds Farmers 24/40 price 44 units 2 []\n13:Thebes 58,88 size 1 food +1 sh 2 tax 0 builds Farmers 24/40 price 44 units 2 []\n"
+  ]
+ ],
+ "game": {
+  "scenario": "Scenario/AE3500 Egyptians Prince Roving/AE-3500B.SCN",
+  "civ": 4,
+  "seed": 32104,
+  "policy": "original-units-1",
+  "commit": "ebcf3c06",
+  "corrections": 6194331862,
+  "difficulty": 2,
+  "barbarian_level": 1,
+  "orders": [
+   {
+    "action": "rates",
+    "tax": 4,
+    "science": 6
+   },
+   {
+    "action": "goto",
+    "unit": 10,
+    "to": [
+     54,
+     90
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 11,
+    "to": [
+     54,
+     90
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 10
+   },
+   {
+    "action": "fortify",
+    "unit": 11
+   },
+   {
+    "action": "buy",
+    "city": 3
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 3,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "buy",
+    "city": 9
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 2
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 97,
+    "to": [
+     55,
+     83
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 98,
+    "to": [
+     55,
+     83
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 92,
+    "to": [
+     58,
+     88
+    ]
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 24
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 97
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 92
+   },
+   {
+    "action": "fortify",
+    "unit": 98
+   },
+   {
+    "action": "build",
+    "city": 13,
+    "unit_type": 5
+   },
+   {
+    "action": "build",
+    "city": 12,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 65
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 0
+   },
+   {
+    "action": "build",
+    "city": 12,
+    "unit_type": 0
+   },
+   {
+    "action": "build",
+    "city": 13,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 15
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     56,
+     80
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     57,
+     79
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     59,
+     79
+    ]
+   },
+   {
+    "answer": 13
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     60,
+     80
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     55,
+     89
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     56,
+     88
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     61,
+     81
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     58,
+     88
+    ]
+   },
+   {
+    "action": "end_turn"
+   }
+  ]
+ }
+}

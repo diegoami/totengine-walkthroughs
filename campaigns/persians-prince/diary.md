@@ -23,3 +23,9 @@ By T60 verify a defender and completed production in each new town. Check food o
 ## Review and next attempts
 
 Append the parent, prediction, order change, result after enemy moves and next decision. Keep failed branches.
+
+### rhagae-grow · planned from `opening`
+
+When will the fully funded Farmers in Rhagae complete on the current food assignment? Hold production and measure Rhagae's food. The engine requires size two. If the box is almost full, expect growth followed by Farmer completion with no new spending. Reconsider using the shields for immediate defense if growth is too slow or the nearby Warriors move.
+
+Rhagae had 108/40 shields and 36 food at T40. The food box rose to 40 and shields to 120 at T44 while it was still size one. Ending T44 grew Rhagae and completed Farmers 130 immediately at T45, consuming the extra citizen. The town returned to size one, showed zero net food and an empty production box. No gold was spent, a veteran remained fortified in Rhagae and the nearby Warriors held at 141,41. Four cities, seven units and 103 gold at T45. Research news at T45 was a scenario event. The stock engine's settler production deducts a citizen, so a funded bar does not imply immediate eligibility. Assign a source of positive food before scheduling a second Farmer. Establish separate guard production, then use an escorted settlement to test a mountain crossing without exposing Ecbatana. Route timing toward Nineveh and Ur remains open.

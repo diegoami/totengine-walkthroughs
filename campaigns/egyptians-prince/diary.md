@@ -23,3 +23,9 @@ By T60 verify a defender and completed production in each new town. Check food o
 ## Review and next attempts
 
 Append the parent, prediction, order change, result after enemy moves and next decision. Keep failed branches.
+
+### nile-road · planned from `opening`
+
+How much ordinary Nile income supports an escorted move toward the northeastern exit? Measure treasury change over multiple turns against visible city output, separate payments and one-off receipts. Use the existing Tanis relief unit or northern sword rather than strip Thebes. A route is viable for scouting if a unit advances and the river towns stay guarded.
+
+Thebes' skirmisher fortified T40. From 55,79 the swordsmen reached 61,81 at one visible tile per turn through T44 and were there at T46. The route showed shallow water pinch points, then plains. Skirmishers 97 left Heliopolis T44, reached Thebes T45 and remained there at T46. Heliopolis kept two defenders and Thebes had two. Treasury 175 → 178 → 181 → 184 → 187 → 191 → 195 demonstrates +3 per turn through T44 and +4 after Memphis grew. No cash spent or units lost. The older T34–35 replay showed 57 → 160 alongside the Egyptian unification scenario notice, followed by 163 on T36. The 103 jump includes ordinary +3 and a one-off 100. The T40 Warriors were out of sight after the first move; no raid was observed. Next assess the scouts' return leg and a second northern coastal/land staging point. A 40-gold reinforcement would consume ten turns of current net income and longer at the old rate; compare keeping that reserve with rush-buying a separate escort.

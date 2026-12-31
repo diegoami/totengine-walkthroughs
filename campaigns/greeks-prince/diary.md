@@ -23,3 +23,9 @@ By T60 verify a defender and completed production in each new town. Check food o
 ## Review and next attempts
 
 Append the parent, prediction, order change, result after enemy moves and next decision. Keep failed branches.
+
+### coastal-foothold · planned from `opening`
+
+Can the waiting Farmer reach a legal coastal site under a Spartan escort? Check mapped coastal tiles and legal founding distance before moving Farmer 115. Expect at least one movement turn, with the Spartan Spearman as escort if available and all home cities guarded. Stop or change destination if the coastal tile is illegal or arrives undefended.
+
+Farmer 115 left its illegal location at 10,32 on T40 via Mycenae and hills 7,33 and 8,34. At T43 it founded Corinth at 9,35 with Chariot I 57 already present. The Spartan Spearmen 112 arrived T44. Corinth held both after T44–45, with +1 food and 3 shields per turn. Sparta completed a replacement spear at T42 and kept it home. Mycenae lost its supported skirmisher 106 on the same turn; the engine reported a support disband, with no enemy visible. Chariot I appeared at 7,33 between T41 and T42; its origin was not needed for the plan. Four cities, five units, 89 gold, one support loss and no purchase. Corinth cannot build a transport in its current build list. Keep the coastal foothold and its spear, develop transport research and verify lift plus return time before planning a Knossos assault. An alternate quick land expansion would still need to solve the cross-sea capacity bottleneck for distant objectives.

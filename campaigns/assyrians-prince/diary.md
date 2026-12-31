@@ -23,3 +23,9 @@ By T60 verify a defender and completed production in each new town. Check food o
 ## Review and next attempts
 
 Append the parent, prediction, order change, result after enemy moves and next decision. Keep failed branches.
+
+### arbela-screen · planned from `opening`
+
+Can Calah cover Arbela and scout south while the Nineveh guard stays put? Test a Calah reinforcement toward Arbela and a short southbound scout only if a defender remains. Expect an additional unit at Arbela within two turns and at least one capital guard. Revise when a blocking tile, support burden or visible attacker makes the move costly.
+
+T40 orders moved skirmishers 110 from Calah to Arbela in two full movement points through 114,38. The original Arbela skirmisher 113 then scouted south. By T45, 113 was healthy and fortified at 115,47, 110 was healthy and fortified in Arbela, Calah still had two guards and Nineveh retained its Palace Guard. Four towns, seven units, 59 gold, no losses or purchases. The T43 sandstorm notice was a scenario event. The T45 Skirmishers at 107,39 were Hittite, not barbarian. Four turns opened nine rows south of Calah; they did not demonstrate arrival at Ur. Next compare a second reserve held near Nineveh with a forward road-builder escort. Recalculate if the Hittite unit approaches Khorsabad or the path to Ur reaches an unsupported choke point. Ur requires an occupier and a separately timed reserve before departure.
