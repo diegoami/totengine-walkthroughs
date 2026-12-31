@@ -52,14 +52,14 @@ The campaign tree keeps the failed positions, source order prefixes and correspo
 
 ## Four-capital checkpoints
 
-This phase tracks the original scoring cities held together after an opposing round. Four is the intermediate target. The original T352 victory threshold remains five. Egypt, Greece, Assyria and the Hittites have each held two scoring capitals. The Persian replays have held one. Babylon's earlier 5/7 hand victory remains verified under Prince / Roving Bands. The Minoan campaign is outside this phase.
+This phase tracks the original scoring cities held together after an opposing round. Four is the intermediate target. The original T352 victory threshold remains five. All five other seats in this phase have each held two scoring capitals. Babylon's earlier 5/7 hand victory remains verified under Prince / Roving Bands. The Minoan campaign is outside this phase.
 
 | Seat and seed | Original capitals held | Replay checkpoint | Measured bottleneck |
 |---|---|---|---|
 | Hittites · 32101 | 2/7 · Hattusas, Nineveh | [T209](hittites-chieftain-villages/eastern-siege.json) | Chieftain / Villages Only. Six veteran rams attacked together. The capture held through the response and Nineveh rebuilt its walls. |
 | Assyrians · 32103 | 2/7 · Nineveh, Ecbatana | [T317](assyrians-prince/southern-ransom-and-siege.json) · [T320](assyrians-prince/early-ram-offensive.json) | Two separate assaults succeeded. The earlier capture rebuilt Ecbatana's walls and held with two infantry while Persia attacked Bastoon. |
 | Egyptians · 32104 | 2/7 · Memphis, Knossos | [T315](egyptians-prince/cretan-siege.json) · [T352](egyptians-prince/knossos-to-mainland.json) | Produced two veteran rams at Phaistos. Ramesses took Knossos on T314 and Egypt held both scoring cities at the deadline. The engine recorded a marginal defeat. |
-| Persians · 32105 | 1/7 · Ecbatana | [T328](persians-prince/keep-the-plateau.json) | Earlier walls bought two turns at Ctesiphon. The branch preserved 13 towns and Cyrus defeated one of the Scythian attackers after Ctesiphon fell. |
+| Persians · 32105 | 2/7 · Ecbatana, Nineveh | [T242](persians-chieftain-villages/preserve-nineveh.json) | Chieftain / Villages Only. The first entry razed size-one Nineveh. The matched branch waited for growth, defeated the guard and held the surviving city with rebuilt walls. |
 | Greeks · 32106 | 2/7 · Mycenae, Knossos | [T306](greeks-prince/tanis-garrison.json) | Rebuilt Tanis and held both Delta bases through T306. Egyptian chariots destroyed the two veteran rams outside the garrisons. |
 
 The research prompt now displays the available advances. A scoped answer stayed in place through the Homs naming question on T106 and selected Horse Training when Organized Warfare completed on T107. Writing, Ceremony and Code of Laws lead toward Monarchy where Copper Age is in hand. Bronze Weapons and Improved Harness lead to Spoked Wheels. Civil Service and Metal Axle are on the remaining path through Empire to Chariot Tactics.
