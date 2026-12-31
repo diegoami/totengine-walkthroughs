@@ -56,10 +56,10 @@ This phase tracks the original scoring cities actually held together after an op
 
 | Seat and seed | Original capitals held | Replay checkpoint | Measured bottleneck |
 |---|---|---|---|
-| Hittites · 32101 | 1/7 · Hattusas | [T132](hittites-prince/kaskan-ransom-line.json) | A 77-gold ransom preserved Melitene in the matched comparison. The walled line held and Monarchy entered research. |
-| Assyrians · 32103 | 1/7 · Nineveh | [T150](assyrians-prince/ur-supply.json) | Monarchy in force, 15 towns, two guarded southern staging points and 26 science per turn. |
-| Egyptians · 32104 | 1/7 · Memphis | [T149](egyptians-prince/memphis-walls.json) | Memphis walled. Repeated Minoan attacks destroyed four satellite towns, and Pithom held on the former Thebes site. |
-| Persians · 32105 | 1/7 · Ecbatana | [T150](persians-prince/gulf-and-pass.json) | The walled capital held a Babylonian attack. Nine towns and 7 science per turn made growth the bottleneck. |
-| Greeks · 32106 | 1/7 · Mycenae | [T216](greeks-prince/aegean-screen.json) | A 1,000-gold peace settlement allowed a loaded convoy to approach the north coast of Crete. Spoked Wheels underway. |
+| Hittites · 32101 | 1/7 · Hattusas | [T198](hittites-prince/hatti-monarchy.json) | Monarchy in force. The Luwian attack broke the western screen. A matched ransom comparison is underway. |
+| Assyrians · 32103 | 1/7 · Nineveh | [T214](assyrians-prince/nineveh-monarchy.json) | Southern raids captured the walled staging town of Suri. The Wheel was at 223/300. |
+| Egyptians · 32104 | 1/7 · Memphis | [T208](egyptians-prince/memphis-monarchy.json) | The capital held after the Nile screen contracted. New peace and 669 gold support rebuilding. |
+| Persians · 32105 | 1/7 · Ecbatana | [T237](persians-prince/persian-monarchy.json) | Peace with Babylon and Assyria. Eight towns and 11 science per turn. |
+| Greeks · 32106 | 1/7 · Mycenae | [T235](greeks-prince/crete-coastal-landing.json) | Pharsalos fortified on Crete. Chariot Tactics underway at 53 science per turn. |
 
 The research prompt now displays the available advances. A scoped answer stayed in place through the Homs naming question on T106 and selected Horse Training when Organized Warfare completed on T107. Writing, Ceremony and Code of Laws lead toward Monarchy where Copper Age is in hand. Bronze Weapons and Improved Harness lead to Spoked Wheels. Civil Service and Metal Axle are on the remaining path through Empire to Chariot Tactics.

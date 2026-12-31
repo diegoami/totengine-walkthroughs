@@ -73,3 +73,9 @@ Monarchy took effect at T152 and brought science from 24 to 30 at the earlier 60
 The veteran escort sank additional Trikonters off Pelion while the ships and troops remained in port between fights. Bronze Weapons completed at T197 and the first veteran local Bronze Infantry followed. A guarded mainland town at (10,16) brought the total to 17. The Minoan emissary's T211 exchange restored peace and transferred 1,000 gold in two payments.
 
 I bought the waiting walls at Pelion and two schools. The coastal shield and education bill left recurring cash flow negative at the 70% science rate. At T216 the expedition had two separate loaded Early Sails near the north coast of Crete and the veteran Pentekonter offshore. The peace reconnaissance saw a veteran Palace Guard, spear and siege tower in Knossos. Spoked Wheels was at 182/336, with 45 science per turn. [T216 peace convoy](aegean-screen.json)
+
+### A permanent base at Pharsalos
+
+On the first peace landing I sent the veteran Pentekonter beyond the coastal lane and lost it on its last move into deep water. The trial landed one sword and returned to the T216 checkpoint for a controlled alternate route. The replacement line held the escort in the coastal lane, landed a sword and a ladder, then ferried a Farmer across separately. [T217 loss](crete-peace-landing.json) · [T216 fork](aegean-screen.json)
+
+The three units reached (20,50) overland. Pharsalos was founded at T226 and held with its two guards after the opposing round. Purchased walls completed at T228. Its observed food surplus was three and shield output three at size one. Metal Axle completed at T235, opening Chariot Tactics with 53 science per turn. Mycenae and Pharsalos were held. Knossos remained Minoan. [T235 defended base and research](crete-coastal-landing.json)

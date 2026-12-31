@@ -53,3 +53,7 @@ The next two escorted sites brought the count to 13. At T107 Persia offered two 
 I lost a second southern scout by stepping onto (125,57) after the defender disappeared from the current view. An escorted Farmer took the settlement route instead. Suri was founded at (120,46) and Wassugani at (116,50). All 15 towns had guards when the northern threat abated. The last stretch to Ur remains the next reconnaissance problem.
 
 Monarchy was learned at T142 and installed at T144. At T150, 70% science produced 26 science per turn, compared with 21 at T133. The extra 5 science per turn cost most of the recurring tax surplus. The walled capital and closer southern staging towns are in place. [T150 southern line](ur-supply.json)
+
+### The cost of the southern invasion
+
+The Amorite raids destroyed Halupe at T160 and captured walled Suri at T163. I moved a guard toward a wounded chariot and left it exposed before it could attack. Suri's 117-gold ransom was refused by the default prompt answer. The Desert Raider that captured it then held behind its walls. The nearby Chariot II had a displayed chance that rounded to zero, and the Royal Envoy received a Democracy refusal when pricing incitement. The north retained Nineveh while other attacks cut the town count to 12. The Wheel was at 223/300 on T214. [T214 southern pressure checkpoint](nineveh-monarchy.json)

@@ -55,3 +55,7 @@ At T108 a skirmisher counterattacked the exposed 4/10 HP Minoan chariot from Hel
 ### A walled capital and weaker satellite towns
 
 Three skirmishers held Heliopolis until a second Minoan chariot destroyed it in one round at T114. I used the first available walls to protect Memphis at T116 for 320 gold. Thebes and Canopus still fell to later attacks. The Memphis garrison destroyed the wounded Minoan sword, a siege tower and the second chariot in separate local counterattacks. Faiyum fell before its walls were funded. Pithom was founded on the old Thebes site with a nearby guard and held through T149. Memphis was still Egyptian, with Code of Laws approaching completion. [T149 Nile screen](memphis-walls.json)
+
+### Survival of the Nile core
+
+Monarchy took effect at T168. Repeated raids and Minoan landings cut the campaign to five towns by T202. Damietta's walls and Memphis's veteran Palace Guard remained in place while the surrounding screen contracted. A second purchase left the treasury too low to sustain the neighboring walls at Pithom, and that improvement was automatically sold during the deficit. The Minoan peace exchange at T204 funded a recovery attempt. At T208 Egypt held Memphis, had 669 gold and was researching Use of Tin at 13 science per turn. [T208 peace and recovery checkpoint](memphis-monarchy.json)
