@@ -126,7 +126,7 @@ def main():
     sub = parser.add_subparsers(dest="action", required=True)
     sub.add_parser("init")
     sub.add_parser("tree")
-    for action in ("root", "fork", "show", "review", "research"):
+    for action in ("root", "fork", "checkpoint", "show", "review", "research"):
         cmd = sub.add_parser(action)
         cmd.add_argument("name", type=valid_name)
         if action == "root":
@@ -134,7 +134,10 @@ def main():
             cmd.add_argument("turn", type=int)
         if action == "fork":
             cmd.add_argument("parent", type=valid_name)
-        if action in ("root", "fork"):
+        if action == "checkpoint":
+            cmd.add_argument("from_node", type=valid_name)
+            cmd.add_argument("turn", type=int)
+        if action in ("root", "fork", "checkpoint"):
             cmd.add_argument("question")
     args = parser.parse_args()
     folder = BASE / args.campaign
@@ -148,15 +151,25 @@ def main():
         return tree(folder)
     sys.path.insert(0, str(engine_dir() / "tools/player"))
     path = folder / (args.name + ".json")
-    if args.action in ("root", "fork") and path.exists():
+    if args.action in ("root", "fork", "checkpoint") and path.exists():
         parser.error("choose a new node name")
     log = []
+    parent = getattr(args, "parent", None)
     if args.action == "root":
         source = args.record
         game = json.loads((record_dir(source) / "orders.json").read_text())
         p = replay(game, args.turn)
         if p.over:
             parser.error("choose an earlier turn")
+    elif args.action == "checkpoint":
+        node = load(folder, args.from_node)
+        source = node["source"]
+        p = replay(node["game"], args.turn)
+        parent = args.from_node
+        while parent and len(node["game"]["orders"]) > len(p.orders):
+            parent = node["parent"]
+            if parent:
+                node = load(folder, parent)
     else:
         node = load(folder, args.parent if args.action == "fork" else args.name)
         source = node["source"]
@@ -171,6 +184,8 @@ def main():
             print(f"# Practice review · {args.campaign} / {args.name}\n")
             print(node["question"], "\n")
             print("Source", source, "· Parent", node["parent"] or "opening")
+            if "checkpoint" in node:
+                print("Replay prefix", node["checkpoint"]["node"], "· Turn", node["checkpoint"]["turn"])
             print("Engine", node["game"]["commit"], "· Seed", node["game"]["seed"])
             print("Visible state", node["visible_sha256"])
             print(f"\n`python3 tools/practice.py {args.campaign} show {args.name}`")
@@ -246,9 +261,11 @@ def main():
     check.close()
     if position(check) != position(p):
         parser.error("branch did not reproduce")
-    data = dict(practice=True, source=source, parent=getattr(args, "parent", None),
+    data = dict(practice=True, source=source, parent=parent,
                 question=args.question, summary=str(p.over) if p.over else p.head(),
                 visible_sha256=position(p), commands=log, game=record)
+    if args.action == "checkpoint":
+        data["checkpoint"] = {"node": args.from_node, "turn": args.turn}
     with path.open("x") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
         f.write("\n")

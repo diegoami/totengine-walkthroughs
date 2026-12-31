@@ -52,14 +52,14 @@ The campaign tree keeps the failed positions, source order prefixes and correspo
 
 ## Four-capital checkpoints
 
-This phase tracks the original scoring cities actually held together after an opposing round. Four is the intermediate target. The original T352 victory threshold remains five. Greece reached two held capitals. The other four active seats hold their starting capitals. Babylon's earlier 5/7 hand victory remains verified under Prince / Roving Bands. The Minoan campaign is outside this phase.
+This phase tracks the original scoring cities held together after an opposing round. Four is the intermediate target. The original T352 victory threshold remains five. Greece and Assyria have each held two scoring capitals. The Hittite, Egyptian and Persian replays have each held one. Babylon's earlier 5/7 hand victory remains verified under Prince / Roving Bands. The Minoan campaign is outside this phase.
 
 | Seat and seed | Original capitals held | Replay checkpoint | Measured bottleneck |
 |---|---|---|---|
-| Hittites · 32101 | 1/7 · Hattusas | [T285](hittites-prince/nineveh-concentrated-assault.json) | Defeated Ramesses II at Kadesh. The siege convoy was still en route when the assembled chariots and Mursilis were lost. |
-| Assyrians · 32103 | 1/7 · Nineveh | [T300](assyrians-prince/eastern-reserve.json) | Took and held Kabul through T298. Cyrus killed Ashurbanipal and retook Kabul on T300. |
-| Egyptians · 32104 | 1/7 · Memphis | [T219](egyptians-prince/delta-defense.json) | Retook Sais. A 600-gold Hittite peace payment funded two walls and two barracks. |
-| Persians · 32105 | 1/7 · Ecbatana | [T161](persians-prince/fortified-plateau.json) | Five walls held through Sargon's offensive. Monarchy took effect at T160 with 12 towns. |
-| Greeks · 32106 | 2/7 · Mycenae, Knossos | [T319](greeks-prince/clear-mounted-counterattack.json) | Three Chariot IVs held the Egyptian beachhead after destroying an exposed mounted reserve. |
+| Hittites · 32101 | 1/7 · Hattusas | [T293](hittites-prince/shield-and-counterattack.json) | Fielded rams and held Catal Huyuk until T293. Withdrew Mursilis from Nineveh, then lost him and his escort to Ashurbanipal at Amarna. |
+| Assyrians · 32103 | 2/7 · Nineveh, Ecbatana | [T320](assyrians-prince/early-ram-offensive.json) | Three rams fell while wearing down Ecbatana's Palace Guard. A fourth killed the guard. Ashurbanipal survived the assault and helped hold Ecbatana through the opposing round. |
+| Egyptians · 32104 | 1/7 · Memphis | [T323](egyptians-prince/nile-expedition.json) | Reached Nineveh with Ramesses II and identified its veteran guard. Peace payments funded the first Chariot IVs, which were still in Egypt. |
+| Persians · 32105 | 1/7 · Ecbatana | [T299](persians-prince/plateau-mobilization.json) | Bronze Weapons arrived at T228. The Scythian raids then reduced the plateau to nine towns. Ecbatana held. |
+| Greeks · 32106 | 2/7 · Mycenae, Knossos | [T331](greeks-prince/delta-assault.json) | Took Meidum and Tanis. Egyptian Chariot IVs retook both towns before Greece could assemble enough reserves for Memphis. |
 
 The research prompt now displays the available advances. A scoped answer stayed in place through the Homs naming question on T106 and selected Horse Training when Organized Warfare completed on T107. Writing, Ceremony and Code of Laws lead toward Monarchy where Copper Age is in hand. Bronze Weapons and Improved Harness lead to Spoked Wheels. Civil Service and Metal Axle are on the remaining path through Empire to Chariot Tactics.

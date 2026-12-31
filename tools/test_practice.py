@@ -16,6 +16,11 @@ class Practice(unittest.TestCase):
             self.assertTrue(node['practice'])
             self.assertEqual(len(node['visible_sha256']), 64)
             game = node['game']
+            if 'checkpoint' in node:
+                reference = path.with_name(node['checkpoint']['node'] + '.json')
+                source_game = json.loads(reference.read_text())['game']
+                self.assertEqual(source_game['orders'][:len(game['orders'])], game['orders'])
+                self.assertIn(f"turn {node['checkpoint']['turn']} ", node['summary'])
             visited = {path.stem}
             while node['parent']:
                 name = node['parent']
