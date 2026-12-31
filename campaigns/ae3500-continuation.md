@@ -46,4 +46,4 @@ source /workspace/scratch/ae-practice.env
 python3 tools/practice.py greeks-prince review orchomenos-walls
 ```
 
-The campaign tree keeps the failed positions, source order prefixes and corresponding sibling tests. GitHub reports the named walkthrough repository as public, so the working material is committed locally in the Cloud workspace.
+The campaign tree keeps the failed positions, source order prefixes and corresponding sibling tests.

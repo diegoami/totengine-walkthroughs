@@ -69,5 +69,3 @@ cd /workspace/walk
 source /workspace/scratch/ae-practice.env
 python3 tools/practice.py minoans-prince fork crete-next-lift grotta-transfer 'Can one scout leave Akrotiri and verify a safe second delivery?'
 ```
-
-GitHub reports the named walkthrough repository as public. These working records and the local commit are in the Cloud workspace, pending a private push destination.
