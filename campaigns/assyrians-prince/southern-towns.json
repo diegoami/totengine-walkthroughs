@@ -1,0 +1,1716 @@
+{
+ "practice": true,
+ "source": "ae-assyrians-32103",
+ "parent": "arbela-screen",
+ "question": "Can two defended towns extend the southern route without losing the Nineveh reserve?",
+ "summary": "turn 61 2910 B.C. difficulty 2 barbarians 1 gold 412 tax 4 lux 0 sci 6 cities 8 units 10",
+ "visible_sha256": "ce148eea585fbaf7ac4feaf2c36dd061b7c8aa3cec6011a199d85d397158c926",
+ "commands": [
+  [
+   "b 113 43 12",
+   "     89  91  93  95  97  99  101 103 105 107 109 111 113 115 117 119 121 123 125 127 129 131 133 135 137 \n 31:                                                 h                                                   \n 32:                                               m   m                                               \n 33:                                             h%  h   t                                               \n 34:                                           f   h%  f%  p%                                          \n 35:                                         f   p   @1  f%  f                                           \n 36:                                       p   p   p   p   p%  p                                       \n 37:                                     g   p   p   p   @2  p%                                          \n 38:                                       p   @2  p   g   p   g%                                      \n 39:                                     p!s g   p   p   p   p                                           \n 40:                                       p   p   f   @1  p                                           \n 41:                                         p   p   f   p   g                                           \n 42:                                               f   f   f                                           \n 43:                                                 f   f   p                                           \n 44:                                                   f   p   g                                       \n 45:                                                 p   g   p                                           \n 46:                                                   f   p                                           \n 47:                                                 p   fS  p                                           \n 48:                                                   p   f                                           \n 49:                                                     p                                               \n 50:                                                                                                   \n 51:                                                                                                     \n 52:                                                                                                   \n 53:                                                                                                     \n 54:                                                                                                   \n 55:                                                                                                     \n"
+  ],
+  [
+   "b 109 40 7",
+   "     95  97  99  101 103 105 107 109 111 113 115 117 119 121 123 \n 33:                                 h%  h   t                   \n 34:                               f   h%  f%  p%              \n 35:                             f   p   @1  f%  f               \n 36:                           p   p   p   p   p%  p           \n 37:                         g   p   p   p   @2  p%              \n 38:                           p   @2  p   g   p   g%          \n 39:                         p!s g   p   p   p   p               \n 40:                           p   p   f   @1  p               \n 41:                             p   p   f   p   g               \n 42:                                   f   f   f               \n 43:                                     f   f   p               \n 44:                                       f   p   g           \n 45:                                     p   g   p               \n 46:                                       f   p               \n 47:                                     p   fS  p               \n"
+  ],
+  [
+   "q 2",
+   "{\"building\": {\"name\": \"Farmers\", \"unit_type\": 0}, \"can_build\": {\"improvements\": [51], \"units\": [0, 5]}, \"disorder\": false, \"food\": 2, \"food_box\": 40, \"happy\": 0, \"id\": 3, \"improvements\": [{\"id\": 1, \"name\": \"Palace\", \"wonder\": false}, {\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 2, \"luxury\": 0, \"name\": \"Nineveh\", \"no_price\": \"production is already funded\", \"price\": null, \"required\": 40, \"science\": 2, \"shield_box\": 60, \"shields\": 3, \"size\": 1, \"specialists\": [], \"support\": 0, \"tax\": 2, \"turns\": 0, \"unhappy\": 0, \"upkeep\": 1, \"worked\": [8, 20], \"x\": 113, \"y\": 35}\n"
+  ],
+  [
+   "q 9",
+   "{\"building\": {\"name\": \"Farmers\", \"unit_type\": 0}, \"can_build\": {\"improvements\": [51, 1], \"units\": [0, 5]}, \"disorder\": false, \"food\": 2, \"food_box\": 38, \"happy\": 0, \"id\": 4, \"improvements\": [], \"index\": 9, \"luxury\": 0, \"name\": \"Calah\", \"no_price\": null, \"price\": 44, \"required\": 40, \"science\": 1, \"shield_box\": 24, \"shields\": 2, \"size\": 1, \"specialists\": [], \"support\": 1, \"tax\": 0, \"turns\": 8, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [8, 20], \"x\": 115, \"y\": 37}\n"
+  ],
+  [
+   "q 17",
+   "{\"building\": {\"name\": \"Farmers\", \"unit_type\": 0}, \"can_build\": {\"improvements\": [51, 1], \"units\": [0, 5]}, \"disorder\": false, \"food\": 2, \"food_box\": 32, \"happy\": 0, \"id\": 12, \"improvements\": [], \"index\": 17, \"luxury\": 0, \"name\": \"Arbela\", \"no_price\": null, \"price\": 8, \"required\": 40, \"science\": 1, \"shield_box\": 36, \"shields\": 3, \"size\": 1, \"specialists\": [], \"support\": 0, \"tax\": 1, \"turns\": 2, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [9, 20], \"x\": 114, \"y\": 40}\n"
+  ],
+  [
+   "diplomacy",
+   "> diplomacy: none\n"
+  ],
+  [
+   "wake 113",
+   "> wake 113: orders-cleared | 113:Skirmishers 115,47 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 113 115,49",
+   "> m 113 115,49: moved | 113:Skirmishers 115,49 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 113 116,50",
+   "> m 113 116,50: moved | 113:Skirmishers 116,50 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 114 114,36",
+   "> m 114 114,36: moved | 114:Skirmishers 114,36 hp 10/10 mv 1\n"
+  ],
+  [
+   "s",
+   "turn 45 3070 B.C. difficulty 2 barbarians 1 gold 59 tax 4 lux 0 sci 6 cities 4 units 7\n[]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T45 | 307 turns left | points 1/5 | gain points\nGold 59 (est. net 2) | city alerts 4 (estimates)\n  Nineveh #2 (1 pts) guards 1/3 | nearby [107]\n  Calah #9 (0 pts) guards 1/2 | nearby [107]\n  Arbela #17 (0 pts) guards 1/2 | nearby [107]\n  Khorsabad #16 (0 pts) guards 2/2 | nearby [107]\nrush options [('Calah', 'Farmers', 44), ('Arbela', 'Farmers', 8)]\nidle 2\n"
+  ],
+  [
+   "f",
+   "107:Skirmishers 107,39 hp 10/10 civ 1\n"
+  ],
+  [
+   "e",
+   "> e:   * Nineveh grew\n  * Nineveh built a unit\nturn 46 3060 B.C. difficulty 2 barbarians 1 gold 61 tax 4 lux 0 sci 6 cities 4 units 8\n"
+  ],
+  [
+   "u",
+   "117:Farmers 113,35 hp 20/20 mv 1\n6:Palace Guard* 113,35 hp 20/20 mv 0 F\n114:Skirmishers 114,36 hp 10/10 mv 2\n8:Skirmishers* 115,37 hp 10/10 mv 2 F\n92:Skirmishers 110,38 hp 10/10 mv 2 F\n119:Skirmishers 110,38 hp 10/10 mv 2\n110:Skirmishers 114,40 hp 10/10 mv 2 F\n113:Skirmishers 116,50 hp 10/10 mv 2\n"
+  ],
+  [
+   "c",
+   "2:Nineveh 113,35 size 1 food +1 sh 2 tax 2 builds Farmers 0/40 price 320 units 2 [Palace,City Walls]\n9:Calah 115,37 size 1 food +2 sh 2 tax 0 builds Farmers 26/40 price 37 units 1 []\n16:Khorsabad 110,38 size 1 food +2 sh 2 tax 0 builds Farmers 24/40 price 44 units 2 []\n17:Arbela 114,40 size 1 food +2 sh 3 tax 1 builds Farmers 39/40 price 2 units 1 []\n"
+  ],
+  [
+   "m 113 117,51",
+   "> m 113 117,51: moved | 113:Skirmishers 117,51 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 113 118,52",
+   "> m 113 118,52: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "m 114 116,34",
+   "> m 114 116,34: moved | 114:Skirmishers 116,34 hp 10/10 mv 0.5\n"
+  ],
+  [
+   "m 117 114,34",
+   "> m 117 114,34: moved | 117:Farmers 114,34 hp 20/20 mv 0.75\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T46 | 306 turns left | points 1/5 | gain points\nGold 61 (est. net 2) | city alerts 1 (estimates)\n  Nineveh #2 (1 pts) guards 1/2 | nearby []\nlast seen risk [{'city': 'Nineveh', 'count': 1, 'latest': 45}, {'city': 'Calah', 'count': 1, 'latest': 45}, {'city': 'Khorsabad', 'count': 1, 'latest': 45}, {'city': 'Arbela', 'count': 1, 'latest': 45}]\nrush options [('Nineveh', 'Farmers', 320)]\nidle 4\n"
+  ],
+  [
+   "f",
+   "57:Warriors 117,53 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e:   * Calah grew\nturn 47 3050 B.C. difficulty 2 barbarians 1 gold 64 tax 4 lux 0 sci 6 cities 4 units 8\n"
+  ],
+  [
+   "u",
+   "117:Farmers 114,34 hp 20/20 mv 1\n114:Skirmishers 116,34 hp 10/10 mv 2\n6:Palace Guard* 113,35 hp 20/20 mv 0 F\n8:Skirmishers* 115,37 hp 10/10 mv 2 F\n92:Skirmishers 110,38 hp 10/10 mv 2 F\n119:Skirmishers 110,38 hp 10/10 mv 2\n110:Skirmishers 114,40 hp 10/10 mv 2 F\n113:Skirmishers 117,51 hp 10/10 mv 2\n"
+  ],
+  [
+   "b 118 52 6",
+   "     106 108 110 112 114 116 118 120 122 124 126 128 130 \n 46:                 f   p                               \n 47:               p   f   p                           \n 48:                 p   f                               \n 49:               p   p   p                           \n 50:                 p   g   p                           \n 51:                   p   pS  g                       \n 52:                     p   p                           \n 53:                       p!w                         \n 54:                                                     \n 55:                                                   \n 56:                                                     \n 57:                                                   \n 58:                                                     \n"
+  ],
+  [
+   "m 117 116,34",
+   "> m 117 116,34: moved | 117:Farmers 116,34 hp 20/20 mv 0\n"
+  ],
+  [
+   "found 117",
+   "QUESTION {\"ask\": \"city_name\", \"default\": 1, \"text\": \"Ashur\"} -> {'answer': 1}\n> found 117: None\n"
+  ],
+  [
+   "m 113 116,50",
+   "> m 113 116,50: moved | 113:Skirmishers 116,50 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 113 114,50",
+   "> m 113 114,50: moved | 113:Skirmishers 114,50 hp 10/10 mv 0\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T47 | 305 turns left | points 1/5 | gain points\nGold 64 (est. net 4) | city alerts 1 (estimates)\n  Nineveh #2 (1 pts) guards 1/2 | nearby []\nchanges [{'turn': 47, 'kind': 'acquired', 'city': 'Ashur', 'at': (116, 34)}]\nlast seen risk [{'city': 'Nineveh', 'count': 1, 'latest': 45}, {'city': 'Calah', 'count': 1, 'latest': 45}, {'city': 'Khorsabad', 'count': 1, 'latest': 45}, {'city': 'Arbela', 'count': 1, 'latest': 45}]\nrush options [('Nineveh', 'Farmers', 148)]\nidle 2\n"
+  ],
+  [
+   "f",
+   "none\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"research\", \"default\": 22} -> {'answer': 22}\n> e:   * Discovery(13)\nturn 48 3040 B.C. difficulty 2 barbarians 1 gold 68 tax 4 lux 0 sci 6 cities 5 units 7\n"
+  ],
+  [
+   "u",
+   "114:Skirmishers 116,34 hp 10/10 mv 2\n6:Palace Guard* 113,35 hp 20/20 mv 0 F\n8:Skirmishers* 115,37 hp 10/10 mv 2 F\n92:Skirmishers 110,38 hp 10/10 mv 2 F\n119:Skirmishers 110,38 hp 10/10 mv 2\n110:Skirmishers 114,40 hp 10/10 mv 2 F\n113:Skirmishers 114,50 hp 10/10 mv 2\n"
+  ],
+  [
+   "c",
+   "2:Nineveh 113,35 size 1 food +2 sh 3 tax 2 builds Farmers 5/40 price 131 units 1 [Palace,City Walls]\n9:Calah 115,37 size 2 food +2 sh 4 tax 1 builds Farmers 34/40 price 13 units 1 []\n16:Khorsabad 110,38 size 1 food +2 sh 2 tax 0 builds Farmers 28/40 price 31 units 2 []\n17:Arbela 114,40 size 1 food +2 sh 3 tax 1 builds Farmers 45/40 price None units 1 []\n23:Ashur 116,34 size 1 food +1 sh 3 tax 1 builds Farmers 3/40 price 142 units 1 []\n"
+  ],
+  [
+   "m 113 112,50",
+   "> m 113 112,50: moved | 113:Skirmishers 112,50 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 113 113,51",
+   "> m 113 113,51: moved | 113:Skirmishers 113,51 hp 10/10 mv 0\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T48 | 304 turns left | points 1/5 | gain points\nGold 68 (est. net 4) | city alerts 1 (estimates)\n  Nineveh #2 (1 pts) guards 1/2 | nearby []\nchanges [{'turn': 47, 'kind': 'acquired', 'city': 'Ashur', 'at': (116, 34)}]\nlast seen risk [{'city': 'Nineveh', 'count': 1, 'latest': 45}, {'city': 'Calah', 'count': 1, 'latest': 45}, {'city': 'Khorsabad', 'count': 1, 'latest': 45}, {'city': 'Arbela', 'count': 1, 'latest': 45}]\nrush options [('Nineveh', 'Farmers', 131)]\nidle 2\n"
+  ],
+  [
+   "f",
+   "none\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 49 3030 B.C. difficulty 2 barbarians 1 gold 72 tax 4 lux 0 sci 6 cities 5 units 7\n"
+  ],
+  [
+   "u",
+   "114:Skirmishers 116,34 hp 10/10 mv 2\n6:Palace Guard* 113,35 hp 20/20 mv 0 F\n8:Skirmishers* 115,37 hp 10/10 mv 2 F\n92:Skirmishers 110,38 hp 10/10 mv 2 F\n119:Skirmishers 110,38 hp 10/10 mv 2\n110:Skirmishers 114,40 hp 10/10 mv 2 F\n113:Skirmishers 113,51 hp 10/10 mv 2\n"
+  ],
+  [
+   "c",
+   "2:Nineveh 113,35 size 1 food +2 sh 3 tax 2 builds Farmers 8/40 price 115 units 1 [Palace,City Walls]\n9:Calah 115,37 size 2 food +2 sh 4 tax 1 builds Farmers 38/40 price 4 units 1 []\n16:Khorsabad 110,38 size 1 food +2 sh 2 tax 0 builds Farmers 30/40 price 25 units 2 []\n17:Arbela 114,40 size 1 food +2 sh 3 tax 1 builds Farmers 48/40 price None units 1 []\n23:Ashur 116,34 size 1 food +1 sh 3 tax 1 builds Farmers 6/40 price 125 units 1 []\n"
+  ],
+  [
+   "b 113 51 6",
+   "     101 103 105 107 109 111 113 115 117 119 121 123 125 \n 45:                         p   g   p                   \n 46:                           f   p                   \n 47:                         p   f   p                   \n 48:                       p   p   f                   \n 49:                     g   p   p   p                   \n 50:                   ~   p   p   g   p               \n 51:                     ~   pS  p   p   g               \n 52:                       ~   ~   p   p               \n 53:                         p%      p=                  \n 54:                                                   \n 55:                                                     \n 56:                                                   \n 57:                                                     \n"
+  ],
+  [
+   "m 119 111,39",
+   "> m 119 111,39: moved | 119:Skirmishers 111,39 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 119 112,40",
+   "> m 119 112,40: moved | 119:Skirmishers 112,40 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 113 115,51",
+   "> m 113 115,51: moved | 113:Skirmishers 115,51 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 113 115,53",
+   "> m 113 115,53: REFUSED move refused\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T49 | 303 turns left | points 1/5 | gain points\nGold 72 (est. net 4) | city alerts 1 (estimates)\n  Nineveh #2 (1 pts) guards 1/2 | nearby []\nrush options [('Nineveh', 'Farmers', 115)]\nidle 2\n"
+  ],
+  [
+   "f",
+   "none\n"
+  ],
+  [
+   "e",
+   "> e:   * Arbela grew\n  * Khorsabad grew\n  * Arbela built a unit\n  * Calah built a unit\nturn 50 3020 B.C. difficulty 2 barbarians 1 gold 75 tax 4 lux 0 sci 6 cities 5 units 9\n"
+  ],
+  [
+   "u",
+   "114:Skirmishers 116,34 hp 10/10 mv 2\n6:Palace Guard* 113,35 hp 20/20 mv 0 F\n109:Farmers 115,37 hp 20/20 mv 1\n8:Skirmishers* 115,37 hp 10/10 mv 2 F\n92:Skirmishers 110,38 hp 10/10 mv 2 F\n119:Skirmishers 112,40 hp 10/10 mv 2\n80:Farmers 114,40 hp 20/20 mv 1\n110:Skirmishers 114,40 hp 10/10 mv 2 F\n113:Skirmishers 115,51 hp 10/10 mv 2\n"
+  ],
+  [
+   "b 115 53 6",
+   "     103 105 107 109 111 113 115 117 119 121 123 125 127 \n 47:                     p   f   p                       \n 48:                   p   p   f                       \n 49:                 g   p   p   p                       \n 50:               ~   p   p   g   p                   \n 51:                 ~   p   pS  p   g                   \n 52:                   ~   ~   p   p                   \n 53:                     p%  ~   p=                      \n 54:                                                   \n 55:                                                     \n 56:                                                   \n 57:                                                     \n 58:                                                   \n 59:                                                     \n"
+  ],
+  [
+   "build 2 Skirmishers",
+   "> build 2 Skirmishers: prod-set\n"
+  ],
+  [
+   "m 80 115,41",
+   "> m 80 115,41: moved | 80:Farmers 115,41 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 119 113,41",
+   "> m 119 113,41: moved | 119:Skirmishers 113,41 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 109 116,36",
+   "> m 109 116,36: moved | 109:Farmers 116,36 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 113 117,51",
+   "> m 113 117,51: moved | 113:Skirmishers 117,51 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 113 118,50",
+   "> m 113 118,50: moved | 113:Skirmishers 118,50 hp 10/10 mv 0\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T50 | 302 turns left | points 1/5 | gain points\nGold 75 (est. net 3) | city alerts 1 (estimates)\n  Nineveh #2 (1 pts) guards 1/2 | nearby []\nidle 1\n"
+  ],
+  [
+   "f",
+   "none\n"
+  ],
+  [
+   "e",
+   "> e:   * Nineveh built a unit\nturn 51 3010 B.C. difficulty 2 barbarians 1 gold 78 tax 4 lux 0 sci 6 cities 5 units 10\n"
+  ],
+  [
+   "u",
+   "114:Skirmishers 116,34 hp 10/10 mv 2\n115:Skirmishers 113,35 hp 10/10 mv 2\n6:Palace Guard* 113,35 hp 20/20 mv 0 F\n109:Farmers 116,36 hp 20/20 mv 1\n8:Skirmishers* 115,37 hp 10/10 mv 2 F\n92:Skirmishers 110,38 hp 10/10 mv 2 F\n110:Skirmishers 114,40 hp 10/10 mv 2 F\n119:Skirmishers 113,41 hp 10/10 mv 2\n80:Farmers 115,41 hp 20/20 mv 1\n113:Skirmishers 118,50 hp 10/10 mv 2\n"
+  ],
+  [
+   "c",
+   "2:Nineveh 113,35 size 1 food +2 sh 2 tax 2 builds Skirmishers 0/10 price 50 units 2 [Palace,City Walls]\n9:Calah 115,37 size 1 food +1 sh 1 tax 0 builds Farmers 1/40 price 154 units 1 []\n16:Khorsabad 110,38 size 2 food +2 sh 3 tax 0 builds Farmers 36/40 price 8 units 1 []\n17:Arbela 114,40 size 1 food +1 sh 2 tax 1 builds Farmers 2/40 price 148 units 1 []\n23:Ashur 116,34 size 1 food +1 sh 3 tax 1 builds Farmers 12/40 price 95 units 1 []\n"
+  ],
+  [
+   "m 80 116,42",
+   "> m 80 116,42: moved | 80:Farmers 116,42 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 119 114,42",
+   "> m 119 114,42: moved | 119:Skirmishers 114,42 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 109 118,36",
+   "> m 109 118,36: moved | 109:Farmers 118,36 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 115 114,36",
+   "> m 115 114,36: moved | 115:Skirmishers 114,36 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 115 116,36",
+   "> m 115 116,36: moved | 115:Skirmishers 116,36 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 113 119,51",
+   "> m 113 119,51: moved | 113:Skirmishers 119,51 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 113 120,52",
+   "> m 113 120,52: moved | 113:Skirmishers 120,52 hp 10/10 mv 0\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T51 | 301 turns left | points 1/5 | gain points\nGold 78 (est. net 3) | city alerts 1 (estimates)\n  Nineveh #2 (1 pts) guards 1/2 | nearby []\nrush options [('Nineveh', 'Skirmishers', 50)]\nidle 1\n"
+  ],
+  [
+   "f",
+   "none\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 52 3000 B.C. difficulty 2 barbarians 1 gold 81 tax 4 lux 0 sci 6 cities 5 units 10\n"
+  ],
+  [
+   "b 119 52 6",
+   "     107 109 111 113 115 117 119 121 123 125 127 129 131 \n 46:               f   p                               \n 47:             p   f   p                               \n 48:           p   p   f   p                           \n 49:         g   p   p   p   g                           \n 50:       ~   p   p   g   p   p                       \n 51:         ~   p   p   p   g   p                       \n 52:           ~   ~   p   p   pS  p                   \n 53:             p%  ~   p=  p   p                       \n 54:                           p                       \n 55:                                                     \n 56:                                                   \n 57:                                                     \n 58:                                                   \n"
+  ],
+  [
+   "u",
+   "114:Skirmishers 116,34 hp 10/10 mv 2\n6:Palace Guard* 113,35 hp 20/20 mv 0 F\n115:Skirmishers 116,36 hp 10/10 mv 2\n109:Farmers 118,36 hp 20/20 mv 1\n8:Skirmishers* 115,37 hp 10/10 mv 2 F\n92:Skirmishers 110,38 hp 10/10 mv 2 F\n110:Skirmishers 114,40 hp 10/10 mv 2 F\n119:Skirmishers 114,42 hp 10/10 mv 2\n80:Farmers 116,42 hp 20/20 mv 1\n113:Skirmishers 120,52 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 115 118,36",
+   "> m 115 118,36: moved | 115:Skirmishers 118,36 hp 10/10 mv 1\n"
+  ],
+  [
+   "found 109",
+   "QUESTION {\"ask\": \"city_name\", \"default\": 1, \"text\": \"Tikrit\"} -> {'answer': 1}\n> found 109: None\n"
+  ],
+  [
+   "m 80 115,43",
+   "> m 80 115,43: moved | 80:Farmers 115,43 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 119 115,43",
+   "> m 119 115,43: moved | 119:Skirmishers 115,43 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 113 120,54",
+   "> m 113 120,54: moved | 113:Skirmishers 120,54 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 113 121,55",
+   "> m 113 121,55: moved | 113:Skirmishers 121,55 hp 10/10 mv 0\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T52 | 300 turns left | points 1/5 | gain points\nGold 81 (est. net 4) | city alerts 4 (estimates)\n  Nineveh #2 (1 pts) guards 1/3 | nearby [103]\n  Calah #9 (0 pts) guards 1/2 | nearby [103]\n  Khorsabad #16 (0 pts) guards 1/2 | nearby [103]\n  Arbela #17 (0 pts) guards 1/2 | nearby [103]\nchanges [{'turn': 52, 'kind': 'acquired', 'city': 'Tikrit', 'at': (118, 36)}]\nrush options [('Nineveh', 'Skirmishers', 19), ('Calah', 'Farmers', 148), ('Khorsabad', 'Farmers', 2)]\nidle 2\n"
+  ],
+  [
+   "f",
+   "103:Skirmishers* 107,39 hp 10/10 civ 1\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"emissary\", \"civ\": 1, \"default\": 0, \"gold\": 0, \"section\": \"EMISSARY\"} -> {'answer': 1}\n[52] civ 1: PROPOSEPEACE 0 -> no\nQUESTION {\"ask\": \"emissary\", \"civ\": 1, \"default\": 0, \"gold\": 0, \"section\": \"PROPOSEPEACE\"} -> {'answer': 0}\n[52] civ 1: CASHFORPEACE 300 -> yes\nQUESTION {\"ask\": \"emissary\", \"civ\": 1, \"default\": 0, \"gold\": 300, \"section\": \"CASHFORPEACE\"} -> {'answer': 1}\n> e:   * Khorsabad built a unit\n  * civ 1 says TREATY 0 About { civ: None, advance: None, offered: None, rows: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }\nturn 53 2990 B.C. difficulty 2 barbarians 1 gold 385 tax 4 lux 0 sci 6 cities 6 units 10\n"
+  ],
+  [
+   "u",
+   "114:Skirmishers 116,34 hp 10/10 mv 2\n6:Palace Guard* 113,35 hp 20/20 mv 0 F\n115:Skirmishers 118,36 hp 10/10 mv 2\n8:Skirmishers* 115,37 hp 10/10 mv 2 F\n109:Farmers 110,38 hp 20/20 mv 1\n92:Skirmishers 110,38 hp 10/10 mv 2 F\n110:Skirmishers 114,40 hp 10/10 mv 2 F\n80:Farmers 115,43 hp 20/20 mv 1\n119:Skirmishers 115,43 hp 10/10 mv 2\n113:Skirmishers 121,55 hp 10/10 mv 2\n"
+  ],
+  [
+   "c",
+   "2:Nineveh 113,35 size 1 food +2 sh 2 tax 2 builds Skirmishers 4/10 price 13 units 1 [Palace,City Walls]\n9:Calah 115,37 size 1 food +2 sh 2 tax 0 builds Farmers 4/40 price 136 units 1 []\n16:Khorsabad 110,38 size 1 food +1 sh 1 tax 0 builds Farmers 0/40 price 320 units 2 []\n17:Arbela 114,40 size 1 food +1 sh 2 tax 1 builds Farmers 6/40 price 125 units 1 []\n23:Ashur 116,34 size 1 food +1 sh 3 tax 1 builds Farmers 18/40 price 68 units 1 []\n26:Tikrit 118,36 size 1 food +2 sh 2 tax 1 builds Farmers 2/40 price 148 units 1 []\n"
+  ],
+  [
+   "m 80 115,45",
+   "> m 80 115,45: moved | 80:Farmers 115,45 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 119 115,45",
+   "> m 119 115,45: moved | 119:Skirmishers 115,45 hp 10/10 mv 1\n"
+  ],
+  [
+   "found 80",
+   "QUESTION {\"ask\": \"city_name\", \"default\": 1, \"text\": \"Nisibis\"} -> {'answer': 1}\n> found 80: None\n"
+  ],
+  [
+   "m 113 122,56",
+   "> m 113 122,56: moved | 113:Skirmishers 122,56 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 113 123,57",
+   "> m 113 123,57: REFUSED move refused\n"
+  ],
+  [
+   "buy 2",
+   "> buy 2: production-bought\n"
+  ],
+  [
+   "s",
+   "turn 53 2990 B.C. difficulty 2 barbarians 1 gold 372 tax 4 lux 0 sci 6 cities 7 units 9\n[{\"civ\": 1, \"name\": \"Hittites\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T53 | 299 turns left | points 1/5 | gain points\nGold 372 (est. net 5) | city alerts 1 (estimates)\n  Nineveh #2 (1 pts) guards 1/2 | nearby []\nchanges [{'turn': 52, 'kind': 'acquired', 'city': 'Tikrit', 'at': (118, 36)}, {'turn': 53, 'kind': 'acquired', 'city': 'Nisibis', 'at': (115, 45)}]\nidle 5\n"
+  ],
+  [
+   "f",
+   "103:Skirmishers* 108,40 hp 10/10 civ 1\n"
+  ],
+  [
+   "e",
+   "> e:   * Nineveh built a unit\nturn 54 2980 B.C. difficulty 2 barbarians 1 gold 377 tax 4 lux 0 sci 6 cities 7 units 10\n"
+  ],
+  [
+   "u",
+   "114:Skirmishers 116,34 hp 10/10 mv 2\n80:Skirmishers 113,35 hp 10/10 mv 2\n6:Palace Guard* 113,35 hp 20/20 mv 0 F\n115:Skirmishers 118,36 hp 10/10 mv 2\n8:Skirmishers* 115,37 hp 10/10 mv 2 F\n109:Farmers 110,38 hp 20/20 mv 1\n92:Skirmishers 110,38 hp 10/10 mv 2 F\n110:Skirmishers 114,40 hp 10/10 mv 2 F\n119:Skirmishers 115,45 hp 10/10 mv 2\n113:Skirmishers 122,56 hp 10/10 mv 2\n"
+  ],
+  [
+   "c",
+   "2:Nineveh 113,35 size 1 food +2 sh 1 tax 2 builds Skirmishers 0/10 price 50 units 2 [Palace,City Walls]\n9:Calah 115,37 size 1 food +2 sh 2 tax 0 builds Farmers 6/40 price 125 units 1 []\n16:Khorsabad 110,38 size 1 food +1 sh 1 tax 0 builds Farmers 1/40 price 154 units 2 []\n17:Arbela 114,40 size 1 food +2 sh 3 tax 1 builds Farmers 9/40 price 110 units 1 []\n23:Ashur 116,34 size 1 food +1 sh 3 tax 1 builds Farmers 21/40 price 56 units 1 []\n26:Tikrit 118,36 size 1 food +2 sh 2 tax 1 builds Farmers 4/40 price 136 units 1 []\n27:Nisibis 115,45 size 1 food +2 sh 3 tax 1 builds Farmers 3/40 price 142 units 1 []\n"
+  ],
+  [
+   "m 80 112,36",
+   "> m 80 112,36: moved | 80:Skirmishers 112,36 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 80 111,37",
+   "> m 80 111,37: moved | 80:Skirmishers 111,37 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 109 111,37",
+   "> m 109 111,37: moved | 109:Farmers 111,37 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 113 122,58",
+   "> m 113 122,58: moved | 113:Skirmishers 122,58 hp 10/10 mv 1\n"
+  ],
+  [
+   "b 122 58 5",
+   "     112 114 116 118 120 122 124 126 128 130 132 \n 53:   p%  ~   p=  p   p                       \n 54:             ~   p   p                       \n 55:               p%  p   p                   \n 56:                 f   p%  g                   \n 57:                   ~   ~                   \n 58:                 p%  gS  ~                   \n 59:                   f   g                   \n 60:                     p                       \n 61:                                           \n 62:                                             \n 63:                                           \n"
+  ],
+  [
+   "q 2",
+   "{\"building\": {\"name\": \"Skirmishers\", \"unit_type\": 5}, \"can_build\": {\"improvements\": [51, 15], \"units\": [0, 5]}, \"disorder\": false, \"food\": 2, \"food_box\": 17, \"happy\": 0, \"id\": 3, \"improvements\": [{\"id\": 1, \"name\": \"Palace\", \"wonder\": false}, {\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 2, \"luxury\": 0, \"name\": \"Nineveh\", \"no_price\": null, \"price\": 50, \"required\": 10, \"science\": 2, \"shield_box\": 0, \"shields\": 1, \"size\": 1, \"specialists\": [], \"support\": 2, \"tax\": 2, \"turns\": 10, \"unhappy\": 0, \"upkeep\": 1, \"worked\": [8, 20], \"x\": 113, \"y\": 35}\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T54 | 298 turns left | points 1/5 | gain points\nGold 377 (est. net 5) | city alerts 1 (estimates)\n  Nineveh #2 (1 pts) guards 1/2 | nearby []\nchanges [{'turn': 53, 'kind': 'acquired', 'city': 'Nisibis', 'at': (115, 45)}]\nnearby risk [{'at': (111, 37), 'units': [80, 109], 'nearby': [103], 'transports': []}]\nrush options [('Nineveh', 'Skirmishers', 50)]\nidle 4\n"
+  ],
+  [
+   "f",
+   "103:Skirmishers* 108,40 hp 10/10 civ 1\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"research\", \"default\": 23} -> {'answer': 23}\n> e:   * Discovery(22)\nturn 55 2970 B.C. difficulty 2 barbarians 1 gold 382 tax 4 lux 0 sci 6 cities 7 units 10\n"
+  ],
+  [
+   "u",
+   "114:Skirmishers 116,34 hp 10/10 mv 2\n6:Palace Guard* 113,35 hp 20/20 mv 0 F\n115:Skirmishers 118,36 hp 10/10 mv 2\n109:Farmers 111,37 hp 20/20 mv 1\n80:Skirmishers 111,37 hp 10/10 mv 2\n8:Skirmishers* 115,37 hp 10/10 mv 2 F\n92:Skirmishers 110,38 hp 10/10 mv 2 F\n110:Skirmishers 114,40 hp 10/10 mv 2 F\n119:Skirmishers 115,45 hp 10/10 mv 2\n113:Skirmishers 122,58 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 80 111,35",
+   "> m 80 111,35: moved | 80:Skirmishers 111,35 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 80 110,34",
+   "> m 80 110,34: moved | 80:Skirmishers 110,34 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 109 111,35",
+   "> m 109 111,35: moved | 109:Farmers 111,35 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 113 123,59",
+   "> m 113 123,59: moved | 113:Skirmishers 123,59 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 113 124,60",
+   "> m 113 124,60: moved | 113:Skirmishers 124,60 hp 10/10 mv 0\n"
+  ],
+  [
+   "q 27",
+   "{\"building\": {\"name\": \"Farmers\", \"unit_type\": 0}, \"can_build\": {\"improvements\": [51, 15, 1], \"units\": [0, 5]}, \"disorder\": false, \"food\": 2, \"food_box\": 4, \"happy\": 0, \"id\": 22, \"improvements\": [], \"index\": 27, \"luxury\": 0, \"name\": \"Nisibis\", \"no_price\": null, \"price\": 125, \"required\": 40, \"science\": 1, \"shield_box\": 6, \"shields\": 3, \"size\": 1, \"specialists\": [], \"support\": 0, \"tax\": 1, \"turns\": 12, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [14, 20], \"x\": 115, \"y\": 45}\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T55 | 297 turns left | points 1/5 | gain points\nGold 382 (est. net 5) | city alerts 1 (estimates)\n  Nineveh #2 (1 pts) guards 1/2 | nearby []\nrush options [('Nineveh', 'Skirmishers', 22)]\nidle 3\n"
+  ],
+  [
+   "f",
+   "103:Skirmishers* 108,40 hp 10/10 civ 1\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 56 2960 B.C. difficulty 2 barbarians 1 gold 387 tax 4 lux 0 sci 6 cities 7 units 11\n"
+  ],
+  [
+   "u",
+   "80:Skirmishers 110,34 hp 10/10 mv 2\n114:Skirmishers 116,34 hp 10/10 mv 2\n109:Farmers 111,35 hp 20/20 mv 1\n6:Palace Guard* 113,35 hp 20/20 mv 0 F\n115:Skirmishers 118,36 hp 10/10 mv 2\n8:Skirmishers* 115,37 hp 10/10 mv 2 F\n92:Skirmishers 110,38 hp 10/10 mv 2 F\n110:Skirmishers 114,40 hp 10/10 mv 2 F\n119:Skirmishers 115,45 hp 10/10 mv 2\n120:Horsemen 123,59 hp 10/10 mv 4\n113:Skirmishers 124,60 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 109 110,34",
+   "> m 109 110,34: moved | 109:Farmers 110,34 hp 20/20 mv 0\n"
+  ],
+  [
+   "found 109",
+   "QUESTION {\"ask\": \"city_name\", \"default\": 1, \"text\": \"Nimit Ishtar\"} -> {'answer': 1}\n> found 109: None\n"
+  ],
+  [
+   "m 120 125,59",
+   "> m 120 125,59: moved | 120:Horsemen 125,59 hp 10/10 mv 3\n"
+  ],
+  [
+   "m 120 126,60",
+   "> m 120 126,60: REFUSED move refused\n"
+  ],
+  [
+   "m 120 127,61",
+   "> m 120 127,61: moved | 120:Horsemen 127,61 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 113 125,61",
+   "> m 113 125,61: moved | 113:Skirmishers 125,61 hp 10/10 mv 1\n"
+  ],
+  [
+   "b 126 60 6",
+   "     114 116 118 120 122 124 126 128 130 132 134 136 138 \n 54:         ~   p   p                                   \n 55:           p%  p   p                               \n 56:             f   p%  g                               \n 57:               ~   ~   p=                          \n 58:             p%  g   ~   ~                           \n 59:               f   g   g   g%                      \n 60:                 p   g   ~   g                       \n 61:                   p   gS  gH  g%                  \n 62:                     g   ~   g%                      \n 63:                       g   ~                       \n 64:                                                     \n 65:                                                   \n 66:                                                     \n"
+  ],
+  [
+   "checklist",
+   "> checklist: T56 | 296 turns left | points 1/5 | gain points\nGold 387 (est. net 5) | city alerts 1 (estimates)\n  Nineveh #2 (1 pts) guards 1/2 | nearby []\nchanges [{'turn': 56, 'kind': 'acquired', 'city': 'Nimit Ishtar', 'at': (110, 34)}]\nrush options [('Nineveh', 'Skirmishers', 19)]\nidle 6\n"
+  ],
+  [
+   "f",
+   "none\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 57 2950 B.C. difficulty 2 barbarians 1 gold 392 tax 4 lux 0 sci 6 cities 8 units 10\n"
+  ],
+  [
+   "u",
+   "80:Skirmishers 110,34 hp 10/10 mv 2\n114:Skirmishers 116,34 hp 10/10 mv 2\n6:Palace Guard* 113,35 hp 20/20 mv 0 F\n115:Skirmishers 118,36 hp 10/10 mv 2\n8:Skirmishers* 115,37 hp 10/10 mv 2 F\n92:Skirmishers 110,38 hp 10/10 mv 2 F\n110:Skirmishers 114,40 hp 10/10 mv 2 F\n119:Skirmishers 115,45 hp 10/10 mv 2\n113:Skirmishers 125,61 hp 10/10 mv 2\n120:Horsemen 127,61 hp 10/10 mv 4\n"
+  ],
+  [
+   "m 120 129,61",
+   "> m 120 129,61: moved | 120:Horsemen 129,61 hp 10/10 mv 3\n"
+  ],
+  [
+   "m 120 131,61",
+   "> m 120 131,61: moved | 120:Horsemen 131,61 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 113 124,60",
+   "> m 113 124,60: moved | 113:Skirmishers 124,60 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 113 123,59",
+   "> m 113 123,59: moved | 113:Skirmishers 123,59 hp 10/10 mv 0\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T57 | 295 turns left | points 1/5 | gain points\nGold 392 (est. net 5) | city alerts 1 (estimates)\n  Nineveh #2 (1 pts) guards 1/2 | nearby []\nchanges [{'turn': 56, 'kind': 'acquired', 'city': 'Nimit Ishtar', 'at': (110, 34)}]\nrush options [('Nineveh', 'Skirmishers', 16)]\nidle 5\n"
+  ],
+  [
+   "f",
+   "none\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 58 2940 B.C. difficulty 2 barbarians 1 gold 397 tax 4 lux 0 sci 6 cities 8 units 10\n"
+  ],
+  [
+   "u",
+   "80:Skirmishers 110,34 hp 10/10 mv 2\n114:Skirmishers 116,34 hp 10/10 mv 2\n6:Palace Guard* 113,35 hp 20/20 mv 0 F\n115:Skirmishers 118,36 hp 10/10 mv 2\n8:Skirmishers* 115,37 hp 10/10 mv 2 F\n92:Skirmishers 110,38 hp 10/10 mv 2 F\n110:Skirmishers 114,40 hp 10/10 mv 2 F\n119:Skirmishers 115,45 hp 10/10 mv 2\n113:Skirmishers 123,59 hp 10/10 mv 2\n120:Horsemen 131,61 hp 10/10 mv 4\n"
+  ],
+  [
+   "b 131 61 5",
+   "     121 123 125 127 129 131 133 135 137 139 141 \n 56:   p%  g                                   \n 57: ~   ~   p=                                  \n 58:   g   ~   ~                               \n 59: f   gS  g   g%  g   g                       \n 60:   p   g   ~   g   g   g                   \n 61:     p   g   g%  g%  gH  g                   \n 62:       g   ~   g%  g%  g                   \n 63:         g   ~   g   g%                      \n 64:                                           \n 65:                                             \n 66:                                           \n"
+  ],
+  [
+   "m 120 133,61",
+   "> m 120 133,61: moved | 120:Horsemen 133,61 hp 10/10 mv 3\n"
+  ],
+  [
+   "m 120 134,62",
+   "> m 120 134,62: moved | 120:Horsemen 134,62 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 120 135,63",
+   "> m 120 135,63: moved | 120:Horsemen 135,63 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 120 136,64",
+   "> m 120 136,64: moved | 120:Horsemen 136,64 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 113 122,58",
+   "> m 113 122,58: moved | 113:Skirmishers 122,58 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 113 120,58",
+   "> m 113 120,58: moved | 113:Skirmishers 120,58 hp 10/10 mv 0\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T58 | 294 turns left | points 1/5 | gain points\nGold 397 (est. net 5) | city alerts 1 (estimates)\n  Nineveh #2 (1 pts) guards 1/2 | nearby []\nrush options [('Nineveh', 'Skirmishers', 13)]\nidle 4\n"
+  ],
+  [
+   "f",
+   "81:Warriors* 137,65 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 59 2930 B.C. difficulty 2 barbarians 1 gold 402 tax 4 lux 0 sci 6 cities 8 units 10\n"
+  ],
+  [
+   "b 136 64 6",
+   "     124 126 128 130 132 134 136 138 140 142 144 146 148 \n 58: ~   ~                                               \n 59:   g   g%  g   g   g                               \n 60: g   ~   g   g   g   g%                              \n 61:   g   g%  g%  g   g   g%                          \n 62: g   ~   g%  g%  g   g   g%                          \n 63:   g   ~   g   g%  g   g   g%                      \n 64:                     g   gH  g%                      \n 65:                       g   g!w                     \n 66:                         g%                          \n 67:                                                   \n 68:                                                     \n 69:                                                   \n 70:                                                     \n"
+  ],
+  [
+   "u",
+   "80:Skirmishers 110,34 hp 10/10 mv 2\n114:Skirmishers 116,34 hp 10/10 mv 2\n6:Palace Guard* 113,35 hp 20/20 mv 0 F\n115:Skirmishers 118,36 hp 10/10 mv 2\n8:Skirmishers* 115,37 hp 10/10 mv 2 F\n92:Skirmishers 110,38 hp 10/10 mv 2 F\n110:Skirmishers 114,40 hp 10/10 mv 2 F\n119:Skirmishers 115,45 hp 10/10 mv 2\n113:Skirmishers 120,58 hp 10/10 mv 2\n120:Horsemen 136,64 hp 10/10 mv 4\n"
+  ],
+  [
+   "odds 120 137,65",
+   "> odds 120 137,65: {\"unit\": 120, \"target\": [137, 65], \"seen\": [81], \"win_estimate\": 0.0022, \"adjacent\": true, \"moves_left\": 16, \"stack_mates\": [], \"walls\": null, \"defender_estimate\": 81, \"attack\": 16, \"defence\": 36, \"firepower\": [1, 1], \"mean_hp_if_won\": 2.18, \"mean_hp_lost\": 10.0, \"veteran\": false, \"defender_veteran\": true, \"terrain_defence\": 2, \"river\": true, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "b 136 64 6",
+   "     124 126 128 130 132 134 136 138 140 142 144 146 148 \n 58: ~   ~                                               \n 59:   g   g%  g   g   g                               \n 60: g   ~   g   g   g   g%                              \n 61:   g   g%  g%  g   g   g%                          \n 62: g   ~   g%  g%  g   g   g%                          \n 63:   g   ~   g   g%  g   g   g%                      \n 64:                     g   gH  g%                      \n 65:                       g   g!w                     \n 66:                         g%                          \n 67:                                                   \n 68:                                                     \n 69:                                                   \n 70:                                                     \n"
+  ],
+  [
+   "q 2",
+   "{\"building\": {\"name\": \"Skirmishers\", \"unit_type\": 5}, \"can_build\": {\"improvements\": [51, 15], \"units\": [0, 5]}, \"disorder\": false, \"food\": 2, \"food_box\": 27, \"happy\": 0, \"id\": 3, \"improvements\": [{\"id\": 1, \"name\": \"Palace\", \"wonder\": false}, {\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 2, \"luxury\": 0, \"name\": \"Nineveh\", \"no_price\": null, \"price\": 11, \"required\": 10, \"science\": 2, \"shield_box\": 5, \"shields\": 1, \"size\": 1, \"specialists\": [], \"support\": 2, \"tax\": 2, \"turns\": 5, \"unhappy\": 0, \"upkeep\": 1, \"worked\": [8, 20], \"x\": 113, \"y\": 35}\n"
+  ],
+  [
+   "c",
+   "2:Nineveh 113,35 size 1 food +2 sh 1 tax 2 builds Skirmishers 5/10 price 11 units 1 [Palace,City Walls]\n9:Calah 115,37 size 1 food +2 sh 2 tax 0 builds Farmers 16/40 price 76 units 1 []\n16:Khorsabad 110,38 size 1 food +2 sh 2 tax 0 builds Farmers 9/40 price 110 units 1 []\n17:Arbela 114,40 size 1 food +2 sh 3 tax 1 builds Farmers 24/40 price 44 units 1 []\n23:Ashur 116,34 size 1 food +1 sh 3 tax 1 builds Farmers 36/40 price 8 units 1 []\n26:Tikrit 118,36 size 1 food +2 sh 2 tax 1 builds Farmers 14/40 price 85 units 1 []\n27:Nisibis 115,45 size 1 food +2 sh 3 tax 1 builds Farmers 18/40 price 68 units 1 []\n29:Nimit Ishtar 110,34 size 1 food +0 sh 4 tax 0 builds Farmers 12/40 price 95 units 1 []\n"
+  ],
+  [
+   "m 120 136,62",
+   "> m 120 136,62: moved | 120:Horsemen 136,62 hp 10/10 mv 3\n"
+  ],
+  [
+   "m 120 138,62",
+   "> m 120 138,62: moved | 120:Horsemen 138,62 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 120 139,63",
+   "> m 120 139,63: moved | 120:Horsemen 139,63 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 120 140,64",
+   "> m 120 140,64: moved | 120:Horsemen 140,64 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 113 120,56",
+   "> m 113 120,56: moved | 113:Skirmishers 120,56 hp 10/10 mv 0\n"
+  ],
+  [
+   "build 29 Skirmishers",
+   "> build 29 Skirmishers: prod-set\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T59 | 293 turns left | points 1/5 | gain points\nGold 402 (est. net 5) | city alerts 1 (estimates)\n  Nineveh #2 (1 pts) guards 1/2 | nearby []\nrush options [('Nineveh', 'Skirmishers', 11)]\nidle 4\n"
+  ],
+  [
+   "f",
+   "none\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario announces a settlement on Karpathos.\n  * Nimit Ishtar built a unit\nturn 60 2920 B.C. difficulty 2 barbarians 1 gold 407 tax 4 lux 0 sci 6 cities 8 units 11\n"
+  ],
+  [
+   "u",
+   "80:Skirmishers 110,34 hp 10/10 mv 2\n127:Skirmishers 110,34 hp 10/10 mv 2\n114:Skirmishers 116,34 hp 10/10 mv 2\n6:Palace Guard* 113,35 hp 20/20 mv 0 F\n115:Skirmishers 118,36 hp 10/10 mv 2\n8:Skirmishers* 115,37 hp 10/10 mv 2 F\n92:Skirmishers 110,38 hp 10/10 mv 2 F\n110:Skirmishers 114,40 hp 10/10 mv 2 F\n119:Skirmishers 115,45 hp 10/10 mv 2\n113:Skirmishers 120,56 hp 10/10 mv 2\n120:Horsemen 140,64 hp 10/10 mv 4\n"
+  ],
+  [
+   "m 120 142,64",
+   "> m 120 142,64: moved | 120:Horsemen 142,64 hp 10/10 mv 3\n"
+  ],
+  [
+   "m 120 143,65",
+   "> m 120 143,65: attack lost\n"
+  ],
+  [
+   "m 120 144,66",
+   "> m 120 144,66: no such unit\n"
+  ],
+  [
+   "m 120 145,67",
+   "> m 120 145,67: no such unit\n"
+  ],
+  [
+   "m 113 119,55",
+   "> m 113 119,55: moved | 113:Skirmishers 119,55 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 113 120,54",
+   "> m 113 120,54: moved | 113:Skirmishers 120,54 hp 10/10 mv 0\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T60 | 292 turns left | points 1/5 | gain points\nGold 407 (est. net 5) | city alerts 1 (estimates)\n  Nineveh #2 (1 pts) guards 1/2 | nearby []\nrush options [('Nineveh', 'Skirmishers', 8)]\nidle 5\n"
+  ],
+  [
+   "f",
+   "none\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 61 2910 B.C. difficulty 2 barbarians 1 gold 412 tax 4 lux 0 sci 6 cities 8 units 10\n"
+  ],
+  [
+   "u",
+   "80:Skirmishers 110,34 hp 10/10 mv 2\n127:Skirmishers 110,34 hp 10/10 mv 2\n114:Skirmishers 116,34 hp 10/10 mv 2\n6:Palace Guard* 113,35 hp 20/20 mv 0 F\n115:Skirmishers 118,36 hp 10/10 mv 2\n8:Skirmishers* 115,37 hp 10/10 mv 2 F\n92:Skirmishers 110,38 hp 10/10 mv 2 F\n110:Skirmishers 114,40 hp 10/10 mv 2 F\n119:Skirmishers 115,45 hp 10/10 mv 2\n113:Skirmishers 120,54 hp 10/10 mv 2\n"
+  ],
+  [
+   "u Horsemen",
+   "none\n"
+  ],
+  [
+   "b 142 64 6",
+   "     130 132 134 136 138 140 142 144 146 148 150 152 154 \n 58:                                                     \n 59:   g   g                                           \n 60: g   g   g%  g   p                                   \n 61:   g   g   g%  p   g                               \n 62: g%  g   g   g%  g   p%  g                           \n 63:   g%  g   g   g%  p   g%  g                       \n 64:         g   g   g%  g   g%  g                       \n 65:           g   g%  g   g   g%                      \n 66:             g%      p   g%                          \n 67:                                                   \n 68:                                                     \n 69:                                                   \n 70:                                                     \n"
+  ],
+  [
+   "f",
+   "none\n"
+  ],
+  [
+   "s",
+   "turn 61 2910 B.C. difficulty 2 barbarians 1 gold 412 tax 4 lux 0 sci 6 cities 8 units 10\n[{\"civ\": 1, \"name\": \"Hittites\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "losses",
+   "> losses: none\n"
+  ],
+  [
+   "history",
+   "> history: {\"turns\": [{\"turn\": 2, \"gold\": 0, \"held\": 1, \"visible\": 0}, {\"turn\": 3, \"gold\": 1, \"held\": 1, \"visible\": 0}, {\"turn\": 4, \"gold\": 2, \"held\": 1, \"visible\": 0}, {\"turn\": 5, \"gold\": 3, \"held\": 1, \"visible\": 0}, {\"turn\": 6, \"gold\": 4, \"held\": 1, \"visible\": 0}, {\"turn\": 7, \"gold\": 5, \"held\": 1, \"visible\": 0}, {\"turn\": 8, \"gold\": 6, \"held\": 1, \"visible\": 0}, {\"turn\": 9, \"gold\": 7, \"held\": 1, \"visible\": 0}, \"+52 more; use json history\"], \"events\": [{\"turn\": 2, \"kind\": \"opening guards\", \"cities\": [{\"city\": \"Nineveh\", \"defenders\": [6, 8], \"short\": 0, \"threats\": []}], \"travelling\": []}, {\"turn\": 3, \"kind\": \"opening guards\", \"cities\": [{\"city\": \"Nineveh\", \"defenders\": [6], \"short\": 1, \"threats\": []}], \"travelling\": []}, {\"turn\": 4, \"kind\": \"opening guards\", \"cities\": [{\"city\": \"Nineveh\", \"defenders\": [6], \"short\": 1, \"threats\": []}], \"travelling\": []}, {\"turn\": 4, \"kind\": \"acquired\", \"city\": \"Calah\", \"at\": [115, 37]}, {\"turn\": 5, \"kind\": \"opening guards\", \"cities\": [{\"city\": \"Nineveh\", \"defenders\": [6], \"short\": 1, \"threats\": []}, {\"city\": \"Calah\", \"defenders\": [8], \"short\": 0, \"threats\": []}], \"travelling\": []}, {\"turn\": 6, \"kind\": \"opening guards\", \"cities\": [{\"city\": \"Nineveh\", \"defenders\": [6, 92], \"short\": 0, \"threats\": []}, {\"city\": \"Calah\", \"defenders\": [8], \"short\": 0, \"threats\": []}], \"travelling\": []}, {\"turn\": 7, \"kind\": \"opening guards\", \"cities\": [{\"city\": \"Nineveh\", \"defenders\": [6, 92], \"short\": 0, \"threats\": []}, {\"city\": \"Calah\", \"defenders\": [8], \"short\": 0, \"threats\": []}], \"travelling\": []}, {\"turn\": 8, \"kind\": \"opening guards\", \"cities\": [{\"city\": \"Nineveh\", \"defenders\": [6, 92], \"short\": 0, \"threats\": []}, {\"city\": \"Calah\", \"defenders\": [8], \"short\": 0, \"threats\": []}], \"travelling\": []}, \"+65 more; use json history\"]}\n"
+  ],
+  [
+   "u",
+   "80:Skirmishers 110,34 hp 10/10 mv 2\n127:Skirmishers 110,34 hp 10/10 mv 2\n114:Skirmishers 116,34 hp 10/10 mv 2\n6:Palace Guard* 113,35 hp 20/20 mv 0 F\n115:Skirmishers 118,36 hp 10/10 mv 2\n8:Skirmishers* 115,37 hp 10/10 mv 2 F\n92:Skirmishers 110,38 hp 10/10 mv 2 F\n110:Skirmishers 114,40 hp 10/10 mv 2 F\n119:Skirmishers 115,45 hp 10/10 mv 2\n113:Skirmishers 120,54 hp 10/10 mv 2\n"
+  ]
+ ],
+ "game": {
+  "scenario": "Scenario/AE3500 Assyrians Prince Roving/AE-3500B.SCN",
+  "civ": 3,
+  "seed": 32103,
+  "policy": "original-units-1",
+  "commit": "ebcf3c06",
+  "corrections": 6194331798,
+  "difficulty": 2,
+  "barbarian_level": 1,
+  "orders": [
+   {
+    "action": "rates",
+    "tax": 4,
+    "science": 6
+   },
+   {
+    "action": "goto",
+    "unit": 7,
+    "to": [
+     115,
+     37
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 8,
+    "to": [
+     115,
+     37
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 7
+   },
+   {
+    "action": "fortify",
+    "unit": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 2,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 2
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 24
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 18,
+    "to": [
+     110,
+     38
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 92,
+    "to": [
+     110,
+     38
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 36,
+    "to": [
+     114,
+     40
+    ]
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 18
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 36
+   },
+   {
+    "action": "fortify",
+    "unit": 92
+   },
+   {
+    "action": "build",
+    "city": 17,
+    "unit_type": 5
+   },
+   {
+    "action": "build",
+    "city": 16,
+    "unit_type": 5
+   },
+   {
+    "answer": 65
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 0
+   },
+   {
+    "action": "build",
+    "city": 16,
+    "unit_type": 0
+   },
+   {
+    "action": "build",
+    "city": 17,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 13
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 110,
+    "to": [
+     114,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 110,
+    "to": [
+     114,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     114,
+     42
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 110
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     115,
+     43
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     116,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     115,
+     45
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     115,
+     47
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 113
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "wake",
+    "unit": 113
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     115,
+     49
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     116,
+     50
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     114,
+     36
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     117,
+     51
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     116,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     115,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     116,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     114,
+     34
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     116,
+     34
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 117
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     116,
+     50
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     114,
+     50
+    ]
+   },
+   {
+    "answer": 22
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     112,
+     50
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     113,
+     51
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 119,
+    "to": [
+     111,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 119,
+    "to": [
+     112,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     115,
+     51
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 2,
+    "unit_type": 5
+   },
+   {
+    "action": "move",
+    "unit": 80,
+    "to": [
+     115,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 119,
+    "to": [
+     113,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 109,
+    "to": [
+     116,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     117,
+     51
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     118,
+     50
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 80,
+    "to": [
+     116,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 119,
+    "to": [
+     114,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 109,
+    "to": [
+     118,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     114,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     116,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     119,
+     51
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     120,
+     52
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     118,
+     36
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 109
+   },
+   {
+    "action": "move",
+    "unit": 80,
+    "to": [
+     115,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 119,
+    "to": [
+     115,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     120,
+     54
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     121,
+     55
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 80,
+    "to": [
+     115,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 119,
+    "to": [
+     115,
+     45
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 80
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     122,
+     56
+    ]
+   },
+   {
+    "action": "buy",
+    "city": 2
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 80,
+    "to": [
+     112,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 80,
+    "to": [
+     111,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 109,
+    "to": [
+     111,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     122,
+     58
+    ]
+   },
+   {
+    "answer": 23
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 80,
+    "to": [
+     111,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 80,
+    "to": [
+     110,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 109,
+    "to": [
+     111,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     123,
+     59
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     124,
+     60
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 109,
+    "to": [
+     110,
+     34
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 109
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     125,
+     59
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     125,
+     61
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     127,
+     61
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     125,
+     61
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     129,
+     61
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     131,
+     61
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     124,
+     60
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     123,
+     59
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     133,
+     61
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     134,
+     62
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     135,
+     63
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     136,
+     64
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     122,
+     58
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     120,
+     58
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     136,
+     62
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     138,
+     62
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     139,
+     63
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     140,
+     64
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     120,
+     56
+    ]
+   },
+   {
+    "action": "build",
+    "city": 29,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     142,
+     64
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     143,
+     65
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     119,
+     55
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     120,
+     54
+    ]
+   },
+   {
+    "action": "end_turn"
+   }
+  ]
+ }
+}

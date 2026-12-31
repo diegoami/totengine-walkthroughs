@@ -1,5 +1,7 @@
 # Ancient Empires 3500 BC hand practice
 
+The [continuation report](ae3500-continuation.md) records later hand play and supersedes the positions and proposed first orders on this page.
+
 I continued all six non-Babylonian seats from the documented T40 starts. Each branch used individual hand orders, read-only seat checklists and the stock prompt's default answers where accepted. Exact replay prefixes used for the activity comparison are practice too. No new uninterrupted game reached an ending, and no new player or judged series ran. Each T40 start, saved child and earlier campaign tree was checked with the pinned seat.
 
 ## Verified scenario

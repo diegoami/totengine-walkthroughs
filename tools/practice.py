@@ -2,9 +2,8 @@
 import argparse
 import hashlib
 import json
-import sys
 import re
-from pathlib import Path
+import sys
 
 from walkthrough import ROOT, engine_dir, record_dir, valid_name
 
@@ -67,6 +66,14 @@ def position(p):
     return digest(p.over or p.state)
 
 
+def civic_snapshot(p):
+    info = dict(p.state["civ"])
+    info["city_science"] = sum(city["science"] for city in p.state["cities"])
+    info["research_name"] = next((tech["name"] for tech in p.hello["advances"]
+                                 if tech["id"] == info["researching"]), None)
+    return json.dumps(info, ensure_ascii=False)
+
+
 def load(folder, name):
     return json.loads((folder / (valid_name(name) + ".json")).read_text())
 
@@ -85,7 +92,7 @@ def main():
     sub = parser.add_subparsers(dest="action", required=True)
     sub.add_parser("init")
     sub.add_parser("tree")
-    for action in ("root", "fork", "show", "review"):
+    for action in ("root", "fork", "show", "review", "research"):
         cmd = sub.add_parser(action)
         cmd.add_argument("name", type=valid_name)
         if action == "root":
@@ -122,6 +129,10 @@ def main():
         p = replay(node["game"])
         if position(p) != node["visible_sha256"]:
             parser.error("visible state changed. Check installation, events and engine")
+        if args.action == "research":
+            print(p.over or civic_snapshot(p))
+            p.close()
+            return
         if args.action == "review":
             print(f"# Practice review · {args.campaign} / {args.name}\n")
             print(node["question"], "\n")
@@ -146,7 +157,7 @@ def main():
         print(p.head(), p.run("c\nu\nf"), sep="\n")
         if args.action == "show":
             return
-        print("Practice only. ? for hand commands. :keep records this child, :cancel discards it.")
+        print("Practice only. ? for hand commands, research for live research. :keep records this child, :cancel discards it.")
         for line in sys.stdin:
             line = line.strip()
             if line == ":cancel":
@@ -157,10 +168,19 @@ def main():
                 print("Use individual hand orders or :keep")
                 continue
             mission = re.fullmatch(r"mission (\d+) (\d+) (\d+) (yes|no)", line)
-            if mission:
+            improvement = re.fullmatch(r"improve (\d+) (\d+)", line)
+            if line == "research":
+                result = civic_snapshot(p)
+            elif mission:
                 unit, city, number, sure = mission.groups()
                 result = p.run("raw " + json.dumps(dict(action="mission", unit=int(unit),
                                city=int(city), mission=int(number), sure=sure == "yes")))
+            elif improvement:
+                city, item = map(int, improvement.groups())
+                available = next((c["can_build"]["improvements"] for c in p.state["cities"]
+                                  if c["index"] == city), ())
+                result = (p.result(p.act("build", city=city, improvement=item))
+                          if item in available else "REFUSED improvement unavailable")
             else:
                 result = p.run(line)
             log.append([line, result])

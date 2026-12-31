@@ -1,0 +1,49 @@
+# Ancient Empires 3500 BC hand practice continuation
+
+All six seats beyond Babylon now have replayable midgame development, raids or opposing responses, and a tested route or reinforcement decision. Each position below uses **Prince (2) / Roving Bands (1)** with its own side-specific events, the recorded seed, the original rival policy and ToTEngine `ebcf3c06`. The branch orders were entered by hand and each saved position was replayed. Each seat still owns its starting capital and needs four more for a marginal win. The [opening report](ae3500-session.md) has the fixture verification, prior settings comparisons and historical hand-game results.
+
+| Seat | Best documented position this session | What changed the strategy |
+|---|---|---|
+| Hittites · 32101 | T77 · 10 towns, 15 units, 802 gold | The eastward scout reached Nineveh while western towns kept expanding. The T52 chariot loss despite about 91% estimated odds and Kussara's recurring zero net shields favor production in several towns. The 500-gold Assyrian peace payment is a separate windfall. [Diary](hittites-prince/diary.md) · [Position](hittites-prince/kussara-east.json) |
+| Assyrians · 32103 | T73 · 7 towns, 16 units, 603 gold | A mounted scout survived the eastern detour and found Ur's veteran guard and walls. Early fortification and one 19-gold reinforcement held Nimit Ishtar through the matched attack. Tikrit subsequently fell with one guard. Bank enough for separate frontier reserves, then test a slow relief unit on the Ur approach. [Diary](assyrians-prince/diary.md) · [Position](assyrians-prince/nimit-fortified.json) |
+| Egyptians · 32104 | T76 · 9 towns, 17 units, 255 gold | Training a third Abydos guard before the raid still lost the town. Evacuating the guard and putting the reserve in Heliopolis preserved both men. The raider occupied Abydos, took 38, and stayed there through T76 while a guarded inland settlement replaced the lost town count. [Diary](egyptians-prince/diary.md) · [Position](egyptians-prince/heliopolis-screen.json) |
+| Persians · 32105 | T76 · 7 towns, 15 units, 140 gold | Changing a funded but growth-blocked Farmer queue in Rhagae produced the spear that escorted Ziwiye. Two late Godin reserves reached Behistun but could not save it. The stronger branch retained those reserves and founded Ziwiye behind the western screen. [Diary](persians-prince/diary.md) · [Position](persians-prince/western-pass.json) |
+| Greeks · 32106 | T101 · 9 towns, 31 units, 492 gold | Spending 148 a turn before the pirates appeared held Orchomenos with both spears. The Sail still completed T90 and Corinth's Early Sail T91. It landed a scout near Knossos, located the walled capital and returned the scout and ship healthy by T101. [Diary](greeks-prince/diary.md) · [Position](greeks-prince/orchomenos-walls.json) |
+| Minoans · 32107 | T86 · 10 towns, 25 units, 8 gold | The Trikonter was lost in open water. The Early Sail proved suitable for scouting and separate troop and settler deliveries. Removing a guard cost Khania, and leaving both guards changed the next response. The fortified line now has walls and four guards in Khania. [Diary](minoans-prince/diary.md) · [Position](minoans-prince/fortified-khania.json) |
+
+## What the comparisons established
+
+- **Timing matters more than the displayed purchase balance.** Egypt had sufficient shields to switch production on T68. The attempted extra unit was unavailable for the immediate attack. A T67 switch produced it in time. The three-defender variant still fell, then lost Heliopolis at T71 and Bubastis at T78. The evacuation variant kept the core, but the raider remained in captured Abydos and never tested the new Heliopolis garrison. Separately, moving a guard's support to Thebes before an identical 50-gold purchase preserved that unit at the same treasury.
+- **Preparation held two towns against attacks that destroyed them in their original lines.** At T70 Nimit Ishtar had five fortified skirmishers, one wounded, versus no town in the original. The Assyrian comparison changed both fortification and defender count. At T89 Orchomenos held with both wounded spears after a single change to production and purchase on T87. The original lost both spears and the town. A less expensive Greek defense remains untested. At T68 Khania's two guards were still healthy because Greece did not attack that round.
+- **Barbarian ownership needs a source check.** The side-specific event files confirm spawns for the Libyan, Urartian and Cycladic attacks discussed above. The Persian attacker was visible as Light Cavalry, and its spawn remains undetermined. Khania fell to the Greeks. Side and attack timing alone do not measure ordinary barbarian activity at any setting. Scenario notices in the new branches are summarized, while the actual orders and responses are preserved.
+
+## Routes toward five capitals
+
+The deadline remains **T352**, with **T351** the last actionable turn. The stock seat handles the deadline position before new orders. The Greek voyage was eleven water steps from (10,34) to (20,46), with four movement turns outward and a landing on the fifth. The complete outing took T92–101, including shore inspection and return. A single one-slot hull delivering three separate units on this route would need at least five one-way legs, or about **20 movement turns before unloading delays**, even with no losses. One occupying unit can share the voyage plan with a follow-up defender only if another hull is available or the first unit can hold. The departure date must also account for research and construction, which can run alongside staging, and for battle, occupation and recovery, which this voyage did not measure.
+
+- **Hittites and Assyrians.** Preserve the income and temporary security bought by peace while raising mobile reserves. Nineveh and Ur are useful reconnaissance targets, but a second unit should time the actual supply road before committing a siege force. Ur's visible defense estimate was 144 against 16 attack for the scouting Horsemen. The measured early unit could see the objective and return.
+- **Egyptians and Persians.** Build around defended towns with positive output and use separate field reserves. Egypt's sword could reach the northeastern approach, but the last Warrior blocked its exit and a return to the core took multiple turns. Persia's first mountain routes located barriers and supported Ziwiye; the loss of Behistun even with reinforcements argues for a higher-quality defender or a different staging town before another eastern commitment.
+- **Greeks and Minoans.** The two coastal experiments proved different lifelines, with Greeks able to return from Knossos and Minoans able to supply a mainland settlement. These support coastal expansion and guarded scouting during research. The required assault strength, losses, replacement rate and defensible occupation remain unmeasured at both Mycenae and Knossos.
+
+## Settings and result status
+
+| Settings | Evidence |
+|---|---|
+| Prince / Roving Bands | All six seats above are practice only at these seeds. Babylon's earlier uninterrupted 5/7 hand win at T352, seed 20030, is a verified victory for Babylon under these settings. Earlier unsuccessful full hand attempts stay classified separately. |
+| Prince / Villages Only | Earlier Minoan matched opening practice through T40. The other seats are untested in the evidence reviewed. |
+| Prince / Restless Tribes | Untested in the evidence reviewed. |
+| Prince / Raging Hordes | Earlier Minoan one-passenger practice through T32. The other seats are untested in the evidence reviewed. |
+| Deity / Raging Hordes | Historical Ancient Empires trials include unsuccessful hand attempts and judged automation. They establish no Deity victory. This continuation adds no Deity play. |
+| Other combinations | Untested in the evidence reviewed. Alexander received no new play and its Deity result remains open. |
+
+The historical judged automation and interrupted or completed hand attempts are tabulated separately in the [opening report](ae3500-session.md#activity-and-earlier-full-game-evidence). Three useful later benchmarks from Babylon were 16 towns at T108, Chariot Tactics at T190 and the fifth capital at T241. Their value here is comparative. The other seats still need an actual conquest followed by a defended occupation before any prediction about five capitals can be validated.
+
+## Reproduce the Greek raid and sea crossing
+
+```sh
+cd /workspace/walk
+source /workspace/scratch/ae-practice.env
+python3 tools/practice.py greeks-prince review orchomenos-walls
+```
+
+The campaign tree keeps the failed positions, source order prefixes and corresponding sibling tests. GitHub reports the named walkthrough repository as public, so the working material is committed locally in the Cloud workspace.
