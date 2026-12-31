@@ -1,5 +1,7 @@
 # Alexander · Prince practice
 
+For the verified King win, start with the [desktop walkthrough](king-desktop.md) or its [turn-by-turn checklist](king-desktop-turns.md).
+
 **Can Thebes survive without starving the coastal offensive of gold?**
 
 Resume with `python3 tools/practice.py alexander-prince show thebes`. For an independent opinion use `review thebes` before reading the other branches.
