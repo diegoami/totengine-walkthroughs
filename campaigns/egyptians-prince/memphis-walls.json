@@ -1,0 +1,5067 @@
+{
+ "practice": true,
+ "source": "ae-egyptians-abyodos-t69-32104",
+ "parent": "heliopolis-counter",
+ "question": "Will the core hold while reconnaissance makes progress northeast and Memphis reaches stronger defense?",
+ "summary": "turn 149 2030 B.C. difficulty 2 barbarians 1 gold 175 tax 4 lux 0 sci 6 cities 11 units 30",
+ "visible_sha256": "c88cecc02cb7a882a3d84285a16a22c721e16c84e325c1a803eb4f79388cedba",
+ "commands": [
+  [
+   "improve 3 8",
+   "REFUSED improvement unavailable"
+  ],
+  [
+   "build 30 Skirmishers",
+   "> build 30 Skirmishers: prod-set\n"
+  ],
+  [
+   "buy 30",
+   "> buy 30: REFUSED production is already funded\n"
+  ],
+  [
+   "m 117 61,79",
+   "> m 117 61,79: moved | 117:Skirmishers 61,79 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 117 62,78",
+   "> m 117 62,78: REFUSED no moves left\n"
+  ],
+  [
+   "m 164 63,77",
+   "> m 164 63,77: moved | 164:Farmers 63,77 hp 20/20 mv 0\n"
+  ],
+  [
+   "fort 97",
+   "> fort 97: fortified | 97:Skirmishers 63,79 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T110 | 242 turns left | points 1/5 | gain points\nGold 456 (est. net 8) | city alerts 8 (estimates)\n  Sais #30 (0 pts) guards 0/2 | nearby [10]\n  Canopus #20 (0 pts) guards 1/2 | nearby [10, 128]\n  Faiyum #33 (0 pts) guards 1/2 | nearby [10, 128]\n  Memphis #3 (1 pts) guards 3/3 | nearby [10, 128]\nrepeated losses [{'at': (54, 94), 'losses': 4, 'latest': 105}, {'at': (54, 90), 'losses': 2, 'latest': 108}, {'at': (53, 79), 'losses': 2, 'latest': 105}]\nlast seen risk [{'city': 'Memphis', 'count': 2, 'latest': 109}, {'city': 'Tanis', 'count': 2, 'latest': 109}, {'city': 'Thebes', 'count': 2, 'latest': 109}, {'city': 'Canopus', 'count': 2, 'latest': 109}] (+7 more)\nrush options [('Canopus', 'Farmers', 8), ('Faiyum', 'Skirmishers', 8)]\nidle 8\n"
+  ],
+  [
+   "e",
+   "> e:   * Sais built a unit\nturn 111 2410 B.C. difficulty 2 barbarians 1 gold 463 tax 4 lux 0 sci 6 cities 13 units 28\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n155:Trikonter 57,81 hp 10/10 civ 7\n10:Swordsmen 54,82 hp 10/10 civ 7\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 111 2410 B.C. difficulty 2 barbarians 1 gold 463 tax 4 lux 0 sci 6 cities 13 units 28\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "u",
+   "118:Skirmishers 77,75 hp 10/10 mv 2 F\n164:Farmers 63,77 hp 20/20 mv 1\n162:Farmers 64,78 hp 20/20 mv 1\n5:Skirmishers 64,78 hp 10/10 mv 2 F\n18:Skirmishers 70,78 hp 10/10 mv 2 F\n145:Skirmishers 70,78 hp 10/10 mv 2\n152:Skirmishers 70,78 hp 10/10 mv 2\n117:Skirmishers 61,79 hp 10/10 mv 2\n97:Skirmishers 63,79 hp 10/10 mv 2 F\n106:Skirmishers 54,80 hp 10/10 mv 2 F\n81:Skirmishers 60,80 hp 10/10 mv 2\n114:Swordsmen 75,81 hp 10/10 mv 1 F\n98:Skirmishers 55,83 hp 10/10 mv 2 F\n111:Skirmishers 55,83 hp 10/10 mv 2 F\n48:Skirmishers 59,83 hp 10/10 mv 2\n163:Skirmishers 59,83 hp 10/10 mv 2\n130:Skirmishers 64,84 hp 10/10 mv 2 F\n103:Skirmishers 57,85 hp 10/10 mv 2 F\n166:Farmers 61,85 hp 20/20 mv 1\n120:Skirmishers 61,85 hp 10/10 mv 2 F\n104:Skirmishers 55,87 hp 10/10 mv 2 F\n168:Skirmishers 55,87 hp 10/10 mv 2 F\n9:Palace Guard* 55,87 hp 20/20 mv 0 F\n15:Skirmishers 58,88 hp 10/10 mv 2 F\n125:Skirmishers 58,88 hp 10/10 mv 2\n113:Skirmishers 54,90 hp 10/10 mv 2 F\n129:Skirmishers 54,90 hp 10/10 mv 2\n153:Skirmishers 54,90 hp 10/10 mv 2 F\n"
+  ],
+  [
+   "b 63 77 3",
+   "     57  59  61  63  65  67  69  \n 74:                           \n 75:     j%  ~   ~   ~       ~   \n 76:   ~   ~   ~   ~   ~   ~   \n 77: p%  g%  j   pF  p   ~   ~   \n 78:   ~   j   p   pS2 p   d   \n 79: g%  g   jS  @1  p   p   p   \n 80:   ~   @1  p   d   p   p   \n"
+  ],
+  [
+   "m 117 62,78",
+   "> m 117 62,78: moved | 117:Skirmishers 62,78 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 117 63,77",
+   "> m 117 63,77: moved | 117:Skirmishers 63,77 hp 10/10 mv 0\n"
+  ],
+  [
+   "fort 117",
+   "> fort 117: fortified | 117:Skirmishers 63,77 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 162 65,77",
+   "> m 162 65,77: moved | 162:Farmers 65,77 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 166 62,86",
+   "> m 166 62,86: REFUSED move refused\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T111 | 241 turns left | points 1/5 | gain points\nGold 463 (est. net 7) | city alerts 11 (estimates)\n  Memphis #3 (1 pts) guards 3/4 | nearby [10, 128, 155]\n  Canopus #20 (0 pts) guards 1/3 | nearby [10, 128, 155]\n  Faiyum #33 (0 pts) guards 1/3 | nearby [10, 128, 155]\n  Tanis #12 (0 pts) guards 2/3 | nearby [10, 128, 155]\nrepeated losses [{'at': (54, 94), 'losses': 4, 'latest': 105}, {'at': (54, 90), 'losses': 2, 'latest': 108}, {'at': (53, 79), 'losses': 2, 'latest': 105}]\nlast seen risk [{'city': 'Memphis', 'count': 1, 'latest': 108}, {'city': 'Heliopolis', 'count': 1, 'latest': 108}, {'city': 'Tanis', 'count': 1, 'latest': 108}, {'city': 'Thebes', 'count': 1, 'latest': 108}] (+1 more)\nrush options [('Memphis', 'School of Scribes', 144), ('Canopus', 'Farmers', 4), ('Faiyum', 'Skirmishers', 2)]\nidle 9\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 7's Swordsmen attacked at 55,83: beaten off, we lost []\n  * Faiyum built a unit\nturn 112 2400 B.C. difficulty 2 barbarians 1 gold 470 tax 4 lux 0 sci 6 cities 13 units 29\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n155:Trikonter 58,78 hp 10/10 civ 7\n128:Desert Raiders 52,88 hp 20/20 civ 0\n176:Early Chariot 56,92 hp 10/10 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 112 2400 B.C. difficulty 2 barbarians 1 gold 470 tax 4 lux 0 sci 6 cities 13 units 29\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "found 164",
+   "> found 164: REFUSED too close to a city\n"
+  ],
+  [
+   "home 117",
+   "> home 117: goto-set | 117:Skirmishers 63,77 hp 10/10 mv 2 goto\n"
+  ],
+  [
+   "m 162 65,79",
+   "> m 162 65,79: moved | 162:Farmers 65,79 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 5 65,79",
+   "> m 5 65,79: moved | 5:Skirmishers 65,79 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "fort 5",
+   "> fort 5: fortified | 5:Skirmishers 65,79 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 166 62,84",
+   "> m 166 62,84: REFUSED move refused\n"
+  ],
+  [
+   "m 120 62,84",
+   "> m 120 62,84: REFUSED move refused\n"
+  ],
+  [
+   "fort 120",
+   "> fort 120: fortified | 120:Skirmishers 61,85 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "research-next 11 41",
+   "Research priorities [11, 41]"
+  ],
+  [
+   "checklist",
+   "> checklist: T112 | 240 turns left | points 1/5 | gain points\nGold 470 (est. net 7) | city alerts 10 (estimates)\n  Canopus #20 (0 pts) guards 1/3 | nearby [128, 155, 176]\n  Tanis #12 (0 pts) guards 2/3 | nearby [128, 155, 176]\n  Thebes #13 (0 pts) guards 2/3 | nearby [128, 155, 176]\n  Karnak #28 (0 pts) guards 1/2 | nearby [155]\nrepeated losses [{'at': (54, 94), 'losses': 4, 'latest': 105}, {'at': (54, 90), 'losses': 2, 'latest': 108}, {'at': (53, 79), 'losses': 2, 'latest': 105}]\nlast seen risk [{'city': 'Memphis', 'count': 1, 'latest': 111}, {'city': 'Heliopolis', 'count': 1, 'latest': 111}, {'city': 'Tanis', 'count': 1, 'latest': 111}, {'city': 'Thebes', 'count': 1, 'latest': 111}] (+5 more)\nnearby risk [{'at': (63, 77), 'units': [164, 117], 'nearby': [155], 'transports': []}]\nrush options [('Tanis', 'Farmers', 100), ('Thebes', 'Skirmishers', 16), ('Sais', 'Skirmishers', 22)]\nrepeated no progress [166]\nidle 10\n"
+  ],
+  [
+   "e",
+   "> e:   * Karnak grew\n  * Karnak built a unit\nturn 113 2390 B.C. difficulty 2 barbarians 1 gold 477 tax 4 lux 0 sci 6 cities 13 units 30\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n155:Trikonter 57,81 hp 10/10 civ 7\n128:Desert Raiders 52,88 hp 20/20 civ 0\n176:Early Chariot 57,91 hp 10/10 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 113 2390 B.C. difficulty 2 barbarians 1 gold 477 tax 4 lux 0 sci 6 cities 13 units 30\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 5, 6, 13, 22, 23, 24, 32, 46, 47, 65, 79, 88], \"gold\": 477, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 150, \"research_progress\": 130, \"researching\": 86, \"science\": 6, \"tax\": 4, \"city_science\": 16, \"research_name\": \"Organized Warfare\"}"
+  ],
+  [
+   "m 164 62,76",
+   "> m 164 62,76: REFUSED move refused\n"
+  ],
+  [
+   "m 117 62,76",
+   "> m 117 62,76: REFUSED no moves left\n"
+  ],
+  [
+   "m 162 65,81",
+   "> m 162 65,81: moved | 162:Farmers 65,81 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 5 65,81",
+   "> m 5 65,81: moved | 5:Skirmishers 65,81 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "fort 5",
+   "> fort 5: fortified | 5:Skirmishers 65,81 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "odds 153 57,91",
+   "> odds 153 57,91: {\"unit\": 153, \"target\": [57, 91], \"seen\": [176], \"win_estimate\": 0.3912, \"adjacent\": false, \"moves_left\": 8, \"stack_mates\": [113, 129], \"walls\": null, \"defender_estimate\": 176, \"attack\": 16, \"defence\": 16, \"firepower\": [1, 1], \"mean_hp_if_won\": 3.29, \"mean_hp_lost\": 8.71, \"veteran\": false, \"defender_veteran\": false, \"terrain_defence\": 4, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "build 3 Skirmishers",
+   "> build 3 Skirmishers: prod-set\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T113 | 239 turns left | points 1/5 | gain points\nGold 477 (est. net 7) | city alerts 11 (estimates)\n  Memphis #3 (1 pts) guards 3/4 | nearby [128, 155, 176]\n  Canopus #20 (0 pts) guards 1/3 | nearby [128, 155, 176]\n  Tanis #12 (0 pts) guards 2/3 | nearby [128, 155, 176]\n  Thebes #13 (0 pts) guards 2/3 | nearby [128, 155, 176]\nrepeated losses [{'at': (54, 94), 'losses': 4, 'latest': 105}, {'at': (54, 90), 'losses': 2, 'latest': 108}, {'at': (53, 79), 'losses': 2, 'latest': 105}]\nlast seen risk [{'city': 'Memphis', 'count': 1, 'latest': 111}, {'city': 'Heliopolis', 'count': 1, 'latest': 111}, {'city': 'Tanis', 'count': 1, 'latest': 111}, {'city': 'Thebes', 'count': 1, 'latest': 111}] (+5 more)\nrush options [('Memphis', 'Skirmishers', 8), ('Tanis', 'Farmers', 100), ('Thebes', 'Skirmishers', 13)]\nrepeated no progress [166]\nidle 11\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 7's Early Chariot attacked at 54,90: won, we lost [\"Skirmishers\", \"Skirmishers\", \"Skirmishers\"]\n  * civ 7 took Heliopolis, 0 gold, razed true\n  * Damietta built a unit\nturn 114 2380 B.C. difficulty 2 barbarians 1 gold 483 tax 4 lux 0 sci 6 cities 12 units 28\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n155:Trikonter 58,78 hp 10/10 civ 7\n128:Desert Raiders 52,88 hp 20/20 civ 0\n176:Early Chariot 56,90 hp 6/10 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 114 2380 B.C. difficulty 2 barbarians 1 gold 483 tax 4 lux 0 sci 6 cities 12 units 28\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 5, 6, 13, 22, 23, 24, 32, 46, 47, 65, 79, 88], \"gold\": 483, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 150, \"research_progress\": 145, \"researching\": 86, \"science\": 6, \"tax\": 4, \"city_science\": 15, \"research_name\": \"Organized Warfare\"}"
+  ],
+  [
+   "odds 104 56,90",
+   "> odds 104 56,90: {\"unit\": 104, \"target\": [56, 90], \"seen\": [176], \"win_estimate\": 0.9979, \"adjacent\": false, \"moves_left\": 8, \"stack_mates\": [9, 168], \"walls\": null, \"defender_estimate\": 176, \"attack\": 16, \"defence\": 8, \"firepower\": [1, 1], \"mean_hp_if_won\": 7.67, \"mean_hp_lost\": 2.35, \"veteran\": false, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "b 55 89 4",
+   "     47  49  51  53  55  57  59  61  63  \n 85:         p   g   g%  @1  p   @2  d   \n 86:       p   p   ~   g   p   d   ~   \n 87:     p   g   ~   @3  p   d   ~   ~   \n 88:       g   #01 g=  p   @2  d   ~   \n 89:     ~   g   ~   p   h   d   ~       \n 90:       ~   g   g%  d!e h   d       \n 91:         g   ~   p   h   d           \n 92:           ~   g   d               \n 93:         g%  p   d   h               \n"
+  ],
+  [
+   "u Skirmishers",
+   "118:Skirmishers 77,75 hp 10/10 mv 2 F\n117:Skirmishers 62,78 hp 10/10 mv 2\n18:Skirmishers 70,78 hp 10/10 mv 2 F\n145:Skirmishers 70,78 hp 10/10 mv 2\n152:Skirmishers 70,78 hp 10/10 mv 2\n97:Skirmishers 63,79 hp 10/10 mv 2 F\n106:Skirmishers 54,80 hp 10/10 mv 2 F\n116:Skirmishers 54,80 hp 10/10 mv 2\n81:Skirmishers 60,80 hp 10/10 mv 2\n5:Skirmishers 65,81 hp 10/10 mv 2 F\n98:Skirmishers* 55,83 hp 10/10 mv 2 F\n111:Skirmishers 55,83 hp 10/10 mv 2 F\n48:Skirmishers 59,83 hp 10/10 mv 2\n129:Skirmishers 59,83 hp 10/10 mv 2\n163:Skirmishers 59,83 hp 10/10 mv 2\n130:Skirmishers 64,84 hp 10/10 mv 2 F\n103:Skirmishers 57,85 hp 10/10 mv 2 F\n120:Skirmishers 61,85 hp 10/10 mv 2 F\n104:Skirmishers 55,87 hp 10/10 mv 2 F\n168:Skirmishers 55,87 hp 10/10 mv 2 F\n15:Skirmishers 58,88 hp 10/10 mv 2 F\n125:Skirmishers 58,88 hp 10/10 mv 2\n"
+  ],
+  [
+   "fort 104",
+   "> fort 104: fortified | 104:Skirmishers 55,87 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 168",
+   "> fort 168: fortified | 168:Skirmishers 55,87 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "buy 3",
+   "> buy 3: production-bought\n"
+  ],
+  [
+   "m 117 64,78",
+   "> m 117 64,78: moved | 117:Skirmishers 64,78 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 164 65,77",
+   "> m 164 65,77: moved | 164:Farmers 65,77 hp 20/20 mv 0\n"
+  ],
+  [
+   "found 162",
+   "QUESTION {\"ask\": \"city_name\", \"default\": 1, \"text\": \"Minya\"} -> {'answer': 1}\n> found 162: None\n"
+  ],
+  [
+   "home 5",
+   "> home 5: home-city-set 9 | 5:Skirmishers 65,81 hp 10/10 mv 2 F\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T114 | 238 turns left | points 1/5 | gain points\nGold 479 (est. net 6) | city alerts 10 (estimates)\n  Canopus #20 (0 pts) guards 1/3 | nearby [128, 155, 176]\n  Minya #9 (0 pts) guards 1/2 | nearby [155]\n  Tanis #12 (0 pts) guards 2/3 | nearby [128, 155, 176]\n  Thebes #13 (0 pts) guards 2/3 | nearby [128, 155, 176]\nchanges [{'turn': 114, 'kind': 'lost', 'city': 'Heliopolis', 'at': (54, 90)}, {'turn': 114, 'kind': 'acquired', 'city': 'Minya', 'at': (65, 81)}]\nrepeated losses [{'at': (54, 90), 'losses': 5, 'latest': 114}, {'at': (54, 94), 'losses': 4, 'latest': 105}, {'at': (53, 79), 'losses': 2, 'latest': 105}]\nlast seen risk [{'city': 'Memphis', 'count': 1, 'latest': 111}, {'city': 'Tanis', 'count': 1, 'latest': 111}, {'city': 'Thebes', 'count': 1, 'latest': 111}, {'city': 'Canopus', 'count': 1, 'latest': 111}] (+4 more)\nnearby risk [{'at': (64, 78), 'units': [117], 'nearby': [155], 'transports': []}]\nrush options [('Minya', 'Farmers', 320), ('Tanis', 'Farmers', 100), ('Thebes', 'Skirmishers', 11)]\nrepeated no progress [166]\nidle 11\n"
+  ],
+  [
+   "e",
+   "Research choices 11 Horse Training, 41 Leather Armor, 80 Synchronized Rowing\nQUESTION {\"ask\": \"research\", \"default\": 11} -> {'answer': 11}\n> e:   * Memphis built a unit\n  * Discovery(86)\nturn 115 2370 B.C. difficulty 2 barbarians 1 gold 485 tax 4 lux 0 sci 6 cities 13 units 28\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n155:Trikonter 57,81 hp 10/10 civ 7\n128:Desert Raiders 52,88 hp 20/20 civ 0\n176:Early Chariot 56,90 hp 7/10 civ 7\n136:Swordsmen 57,91 hp 10/10 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 115 2370 B.C. difficulty 2 barbarians 1 gold 485 tax 4 lux 0 sci 6 cities 13 units 28\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 5, 6, 13, 22, 23, 24, 32, 46, 47, 65, 79, 86, 88], \"gold\": 485, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 160, \"research_progress\": 11, \"researching\": 11, \"science\": 6, \"tax\": 4, \"city_science\": 16, \"research_name\": \"Horse Training\"}"
+  ],
+  [
+   "improve 3 8",
+   "prod-set"
+  ],
+  [
+   "buy 3",
+   "> buy 3: production-bought\n"
+  ],
+  [
+   "m 117 65,77",
+   "> m 117 65,77: moved | 117:Skirmishers 65,77 hp 10/10 mv 1\n"
+  ],
+  [
+   "fort 117",
+   "> fort 117: fortified | 117:Skirmishers 65,77 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 164 65,75",
+   "> m 164 65,75: REFUSED move refused\n"
+  ],
+  [
+   "m 166 62,86",
+   "> m 166 62,86: REFUSED move refused\n"
+  ],
+  [
+   "b 65 75 4",
+   "     57  59  61  63  65  67  69  71  73  \n 71:                                 ~   \n 72:                                   \n 73:                                     \n 74:                                   \n 75:     j%  ~   ~   ~       ~   ~       \n 76:   ~   ~   ~   ~   ~   ~   ~   p!w \n 77: p%  g%  j   p   pF2 ~   ~   g   p   \n 78:   ~   j   p   p   p   d   @3  p   \n 79: g%  g   j   @2  p   p   p   d   d   \n"
+  ],
+  [
+   "improve 13 8",
+   "prod-set"
+  ],
+  [
+   "fort 104",
+   "> fort 104: fortified | 104:Skirmishers 55,87 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 168",
+   "> fort 168: fortified | 168:Skirmishers 55,87 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "research-next 9 87 41",
+   "Research priorities [9, 87, 41]"
+  ],
+  [
+   "checklist",
+   "> checklist: T115 | 237 turns left | points 1/5 | gain points\nGold 165 (est. net 6) | city alerts 11 (estimates)\n  Canopus #20 (0 pts) guards 1/3 | nearby [128, 136, 155, 176]\n  Meidum #31 (0 pts) guards 1/3 | nearby [136, 155, 176]\n  Minya #9 (0 pts) guards 1/2 | nearby [155]\n  Tanis #12 (0 pts) guards 2/3 | nearby [128, 136, 155, 176]\nchanges [{'turn': 114, 'kind': 'lost', 'city': 'Heliopolis', 'at': (54, 90)}, {'turn': 114, 'kind': 'acquired', 'city': 'Minya', 'at': (65, 81)}]\nrepeated losses [{'at': (54, 90), 'losses': 5, 'latest': 114}]\nrush options [('Meidum', 'Farmers', 85), ('Minya', 'Farmers', 148), ('Tanis', 'Farmers', 100)]\nrepeated no progress [166]\nidle 12\n"
+  ],
+  [
+   "e",
+   "> e:   * Rosetta built a unit\n  * Memphis built City Walls\nturn 116 2360 B.C. difficulty 2 barbarians 1 gold 170 tax 4 lux 0 sci 6 cities 13 units 29\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n155:Trikonter 58,78 hp 10/10 civ 7\n128:Desert Raiders 52,88 hp 20/20 civ 0\n136:Swordsmen 56,90 hp 10/10 civ 7\n176:Early Chariot 56,90 hp 8/10 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 116 2360 B.C. difficulty 2 barbarians 1 gold 170 tax 4 lux 0 sci 6 cities 13 units 29\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "improve 28 6",
+   "prod-set"
+  ],
+  [
+   "m 117 64,78",
+   "> m 117 64,78: moved | 117:Skirmishers 64,78 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "m 117 64,80",
+   "> m 117 64,80: moved | 117:Skirmishers 64,80 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 164 65,79",
+   "> m 164 65,79: moved | 164:Farmers 65,79 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 166 62,86",
+   "> m 166 62,86: REFUSED move refused\n"
+  ],
+  [
+   "fort 120",
+   "> fort 120: fortified | 120:Skirmishers 61,85 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "q 3",
+   "{\"building\": {\"improvement\": 8, \"name\": \"City Walls\"}, \"can_build\": {\"improvements\": [67, 51, 43, 41, 30, 15, 5, 3], \"units\": [0, 5, 34]}, \"disorder\": false, \"food\": 2, \"food_box\": 53, \"happy\": 0, \"id\": 3, \"improvements\": [{\"id\": 1, \"name\": \"Palace\", \"wonder\": false}, {\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}, {\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 3, \"luxury\": 0, \"name\": \"Memphis\", \"no_price\": null, \"price\": 320, \"required\": 80, \"science\": 1, \"shield_box\": 0, \"shields\": 1, \"size\": 2, \"specialists\": [], \"support\": 1, \"tax\": 1, \"turns\": 80, \"unhappy\": 0, \"upkeep\": 2, \"worked\": [0, 7, 20], \"x\": 55, \"y\": 87}\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T116 | 236 turns left | points 1/5 | gain points\nGold 170 (est. net 5) | city alerts 10 (estimates)\n  Canopus #20 (0 pts) guards 1/3 | nearby [128, 136, 155, 176]\n  Meidum #31 (0 pts) guards 1/3 | nearby [136, 155, 176]\n  Minya #9 (0 pts) guards 1/2 | nearby [155]\n  Tanis #12 (0 pts) guards 2/3 | nearby [128, 136, 155, 176]\nrepeated losses [{'at': (54, 90), 'losses': 5, 'latest': 114}]\nrush options [('Meidum', 'Farmers', 81), ('Minya', 'Farmers', 136), ('Tanis', 'Farmers', 100)]\nrepeated no progress [166]\nidle 12\n"
+  ],
+  [
+   "e",
+   "> e:   * Faiyum built a unit\nturn 117 2350 B.C. difficulty 2 barbarians 1 gold 175 tax 4 lux 0 sci 6 cities 13 units 30\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n136:Swordsmen 56,88 hp 10/10 civ 7\n176:Early Chariot 56,90 hp 9/10 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 117 2350 B.C. difficulty 2 barbarians 1 gold 175 tax 4 lux 0 sci 6 cities 13 units 30\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "improve 33 8",
+   "prod-set"
+  ],
+  [
+   "m 117 63,79",
+   "> m 117 63,79: moved | 117:Skirmishers 63,79 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "m 117 62,78",
+   "> m 117 62,78: moved | 117:Skirmishers 62,78 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 164 65,77",
+   "> m 164 65,77: moved | 164:Farmers 65,77 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 163 58,84",
+   "> m 163 58,84: moved | 163:Skirmishers 58,84 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 163 57,85",
+   "> m 163 57,85: moved | 163:Skirmishers 57,85 hp 10/10 mv 0\n"
+  ],
+  [
+   "fort 163",
+   "> fort 163: fortified | 163:Skirmishers 57,85 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 106 54,82",
+   "> m 106 54,82: moved | 106:Skirmishers 54,82 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 106",
+   "> fort 106: fortified | 106:Skirmishers 54,82 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T117 | 235 turns left | points 1/5 | gain points\nGold 175 (est. net 5) | city alerts 7 (estimates)\n  Tanis #12 (0 pts) guards 2/3 | nearby [128, 136, 176]\n  Thebes #13 (0 pts) guards 2/3 | nearby [128, 136, 176]\n  Canopus #20 (0 pts) guards 2/3 | nearby [128, 136, 176]\n  Meidum #31 (0 pts) guards 1/2 | nearby [136, 176]\nrepeated losses [{'at': (54, 90), 'losses': 4, 'latest': 114}]\nlast seen risk [{'city': 'Minya', 'count': 1, 'latest': 116}, {'city': 'Tanis', 'count': 1, 'latest': 116}, {'city': 'Thebes', 'count': 1, 'latest': 116}, {'city': 'Canopus', 'count': 1, 'latest': 116}] (+5 more)\nrush options [('Tanis', 'Farmers', 100), ('Thebes', 'City Walls', 150), ('Meidum', 'Farmers', 76)]\nrepeated no progress [166]\nidle 12\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 7's Swordsmen attacked at 58,88: won, we lost [\"Skirmishers\", \"Skirmishers\"]\n  * civ 7 took Thebes, 0 gold, razed true\n  * Canopus grew\n  * Sais built a unit\n  * Canopus built a unit\nturn 118 2340 B.C. difficulty 2 barbarians 1 gold 180 tax 4 lux 0 sci 6 cities 12 units 30\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n136:Swordsmen* 56,88 hp 4/10 civ 7\n176:Early Chariot 56,90 hp 10/10 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 118 2340 B.C. difficulty 2 barbarians 1 gold 180 tax 4 lux 0 sci 6 cities 12 units 30\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "odds 104 56,88",
+   "> odds 104 56,88: {\"unit\": 104, \"target\": [56, 88], \"seen\": [136], \"win_estimate\": 0.6176, \"adjacent\": true, \"moves_left\": 8, \"stack_mates\": [9, 162, 168], \"walls\": null, \"defender_estimate\": 136, \"attack\": 16, \"defence\": 24, \"firepower\": [1, 1], \"mean_hp_if_won\": 4.53, \"mean_hp_lost\": 7.2, \"veteran\": false, \"defender_veteran\": true, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "odds 168 56,88",
+   "> odds 168 56,88: {\"unit\": 168, \"target\": [56, 88], \"seen\": [136], \"win_estimate\": 0.6176, \"adjacent\": true, \"moves_left\": 8, \"stack_mates\": [9, 104, 162], \"walls\": null, \"defender_estimate\": 136, \"attack\": 16, \"defence\": 24, \"firepower\": [1, 1], \"mean_hp_if_won\": 4.53, \"mean_hp_lost\": 7.2, \"veteran\": false, \"defender_veteran\": true, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "q 12",
+   "{\"building\": {\"name\": \"Farmers\", \"unit_type\": 0}, \"can_build\": {\"improvements\": [67, 51, 43, 41, 30, 15, 8, 6, 5, 3, 1], \"units\": [0, 5, 34]}, \"disorder\": false, \"food\": 1, \"food_box\": 26, \"happy\": 0, \"id\": 7, \"improvements\": [], \"index\": 12, \"luxury\": 0, \"name\": \"Tanis\", \"no_price\": null, \"price\": 100, \"required\": 40, \"science\": 2, \"shield_box\": 11, \"shields\": 0, \"size\": 1, \"specialists\": [], \"support\": 2, \"tax\": 1, \"turns\": null, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [7, 20], \"x\": 55, \"y\": 83}\n"
+  ],
+  [
+   "q 20",
+   "{\"building\": {\"name\": \"Farmers\", \"unit_type\": 0}, \"can_build\": {\"improvements\": [67, 51, 43, 41, 30, 15, 8, 6, 5, 3, 1], \"units\": [0, 5, 34]}, \"disorder\": false, \"food\": 1, \"food_box\": 1, \"happy\": 0, \"id\": 18, \"improvements\": [], \"index\": 20, \"luxury\": 0, \"name\": \"Canopus\", \"no_price\": null, \"price\": 320, \"required\": 40, \"science\": 1, \"shield_box\": 0, \"shields\": 2, \"size\": 1, \"specialists\": [], \"support\": 0, \"tax\": 0, \"turns\": 20, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [7, 20], \"x\": 57, \"y\": 85}\n"
+  ],
+  [
+   "b 56 88 4",
+   "     48  50  52  54  56  58  60  62  64  \n 84:         p   ~   ~   p   p   ~   @1  \n 85:       p   g   g%  @3  p   @2  d   \n 86:     p   p   ~   g   p   d   ~   d   \n 87:   p   g   ~   @4  p   d   ~   ~   \n 88:     g   #01 g=  p!s d   d   ~       \n 89:   ~   g   ~   p   h   d   ~       \n 90:     ~   g   g%  d!e h   d           \n 91:       g   ~   p   h   d           \n 92:         ~   g   d                   \n"
+  ],
+  [
+   "u Skirmishers",
+   "118:Skirmishers 77,75 hp 10/10 mv 2 F\n117:Skirmishers 62,78 hp 10/10 mv 2 F\n13:Skirmishers 70,78 hp 10/10 mv 2\n18:Skirmishers 70,78 hp 10/10 mv 2 F\n145:Skirmishers 70,78 hp 10/10 mv 2\n152:Skirmishers 70,78 hp 10/10 mv 2\n97:Skirmishers 63,79 hp 10/10 mv 2 F\n116:Skirmishers 54,80 hp 10/10 mv 2\n135:Skirmishers 54,80 hp 10/10 mv 2\n15:Skirmishers 60,80 hp 10/10 mv 2\n81:Skirmishers 60,80 hp 10/10 mv 2\n5:Skirmishers 65,81 hp 10/10 mv 2 F\n106:Skirmishers 54,82 hp 10/10 mv 2 F\n98:Skirmishers* 55,83 hp 10/10 mv 2 F\n111:Skirmishers 55,83 hp 10/10 mv 2 F\n48:Skirmishers 59,83 hp 10/10 mv 2\n129:Skirmishers 59,83 hp 10/10 mv 2\n130:Skirmishers 64,84 hp 10/10 mv 2 F\n103:Skirmishers 57,85 hp 10/10 mv 2 F\n163:Skirmishers 57,85 hp 10/10 mv 2 F\n120:Skirmishers 61,85 hp 10/10 mv 2 F\n104:Skirmishers 55,87 hp 10/10 mv 2 F\n162:Skirmishers 55,87 hp 10/10 mv 2\n168:Skirmishers 55,87 hp 10/10 mv 2 F\n"
+  ],
+  [
+   "odds 162 56,88",
+   "> odds 162 56,88: {\"unit\": 162, \"target\": [56, 88], \"seen\": [136], \"win_estimate\": 0.6176, \"adjacent\": true, \"moves_left\": 8, \"stack_mates\": [9, 104, 168], \"walls\": null, \"defender_estimate\": 136, \"attack\": 16, \"defence\": 24, \"firepower\": [1, 1], \"mean_hp_if_won\": 4.53, \"mean_hp_lost\": 7.2, \"veteran\": false, \"defender_veteran\": true, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "m 162 56,88",
+   "> m 162 56,88: attack won | 162:Skirmishers* 55,87 hp 3/10 mv 0\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n176:Early Chariot 56,90 hp 10/10 civ 7\n"
+  ],
+  [
+   "u 162",
+   "none\n"
+  ],
+  [
+   "improve 20 8",
+   "prod-set"
+  ],
+  [
+   "m 103 56,86",
+   "> m 103 56,86: moved | 103:Skirmishers 56,86 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "m 103 55,87",
+   "> m 103 55,87: moved | 103:Skirmishers 55,87 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 103",
+   "> fort 103: fortified | 103:Skirmishers 55,87 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 48 58,84",
+   "> m 48 58,84: moved | 48:Skirmishers 58,84 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 48 57,85",
+   "> m 48 57,85: moved | 48:Skirmishers 57,85 hp 10/10 mv 0\n"
+  ],
+  [
+   "fort 48",
+   "> fort 48: fortified | 48:Skirmishers 57,85 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 117 64,78",
+   "> m 117 64,78: moved | 117:Skirmishers 64,78 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "m 117 65,77",
+   "> m 117 65,77: moved | 117:Skirmishers 65,77 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 117",
+   "> fort 117: fortified | 117:Skirmishers 65,77 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "improve 12 8",
+   "prod-set"
+  ],
+  [
+   "checklist",
+   "> checklist: T118 | 234 turns left | points 1/5 | gain points\nGold 180 (est. net 5) | city alerts 6 (estimates)\n  Damietta #22 (0 pts) guards 1/2 | nearby [176]\n  Meidum #31 (0 pts) guards 1/2 | nearby [176]\n  Memphis #3 (1 pts) guards 5/3 | nearby [128, 176]\n  Tanis #12 (0 pts) guards 2/2 | nearby [128, 176]\nchanges [{'turn': 118, 'kind': 'lost', 'city': 'Thebes', 'at': (58, 88)}]\nrepeated losses [{'at': (54, 90), 'losses': 3, 'latest': 114}, {'at': (58, 88), 'losses': 2, 'latest': 118}]\nlast seen risk [{'city': 'Tanis', 'count': 2, 'latest': 118}, {'city': 'Canopus', 'count': 2, 'latest': 118}, {'city': 'Damietta', 'count': 2, 'latest': 118}, {'city': 'Meidum', 'count': 2, 'latest': 118}] (+5 more)\nrush options [('Damietta', 'Skirmishers', 13), ('Meidum', 'Farmers', 72)]\nrepeated no progress [166]\nidle 12\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 119 2330 B.C. difficulty 2 barbarians 1 gold 185 tax 4 lux 0 sci 6 cities 12 units 30\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n91:Ladder Tower 55,89 hp 10/10 civ 7\n176:Early Chariot 57,89 hp 10/10 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 119 2330 B.C. difficulty 2 barbarians 1 gold 185 tax 4 lux 0 sci 6 cities 12 units 30\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 5, 6, 13, 22, 23, 24, 32, 46, 47, 65, 79, 86, 88], \"gold\": 185, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 160, \"research_progress\": 73, \"researching\": 11, \"science\": 6, \"tax\": 4, \"city_science\": 15, \"research_name\": \"Horse Training\"}"
+  ],
+  [
+   "odds 103 55,89",
+   "> odds 103 55,89: {\"unit\": 103, \"target\": [55, 89], \"seen\": [91], \"win_estimate\": 0.9791, \"adjacent\": true, \"moves_left\": 8, \"stack_mates\": [9, 104, 162, 168], \"walls\": null, \"defender_estimate\": 91, \"attack\": 16, \"defence\": 8, \"firepower\": [1, 1], \"mean_hp_if_won\": 6.24, \"mean_hp_lost\": 3.89, \"veteran\": false, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "odds 168 55,89",
+   "> odds 168 55,89: {\"unit\": 168, \"target\": [55, 89], \"seen\": [91], \"win_estimate\": 0.9791, \"adjacent\": true, \"moves_left\": 8, \"stack_mates\": [9, 103, 104, 162], \"walls\": null, \"defender_estimate\": 91, \"attack\": 16, \"defence\": 8, \"firepower\": [1, 1], \"mean_hp_if_won\": 6.24, \"mean_hp_lost\": 3.89, \"veteran\": false, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "b 55 89 3",
+   "     49  51  53  55  57  59  61  \n 86:   p   p   ~   g   p   d   \n 87: p   g   ~   @5  p   d   ~   \n 88:   g   #01 g=  p   d   d   \n 89: ~   g   ~   p!l h!e d   ~   \n 90:   ~   g   g%  d   h   d   \n 91:     g   ~   p   h   d       \n 92:       ~   g   d           \n"
+  ],
+  [
+   "m 117 64,78",
+   "> m 117 64,78: moved | 117:Skirmishers 64,78 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "m 164 65,79",
+   "> m 164 65,79: moved | 164:Farmers 65,79 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 129 58,84",
+   "> m 129 58,84: moved | 129:Skirmishers 58,84 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 129 57,85",
+   "> m 129 57,85: moved | 129:Skirmishers 57,85 hp 10/10 mv 0\n"
+  ],
+  [
+   "fort 129",
+   "> fort 129: fortified | 129:Skirmishers 57,85 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T119 | 233 turns left | points 1/5 | gain points\nGold 185 (est. net 5) | city alerts 6 (estimates)\n  Damietta #22 (0 pts) guards 0/2 | nearby [91, 176]\n  Tanis #12 (0 pts) guards 2/3 | nearby [91, 128, 176]\n  Meidum #31 (0 pts) guards 1/2 | nearby [91, 176]\n  Memphis #3 (1 pts) guards 5/4 | nearby [91, 128, 176]\nchanges [{'turn': 118, 'kind': 'lost', 'city': 'Thebes', 'at': (58, 88)}]\nrepeated losses [{'at': (54, 90), 'losses': 3, 'latest': 114}, {'at': (58, 88), 'losses': 2, 'latest': 118}]\nlast seen risk [{'city': 'Tanis', 'count': 2, 'latest': 118}, {'city': 'Canopus', 'count': 2, 'latest': 118}, {'city': 'Damietta', 'count': 2, 'latest': 118}, {'city': 'Meidum', 'count': 2, 'latest': 118}] (+5 more)\nrush options [('Damietta', 'Skirmishers', 11), ('Tanis', 'City Walls', 148), ('Meidum', 'Farmers', 68)]\nrepeated no progress [166]\nidle 11\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n91:Ladder Tower 55,89 hp 10/10 civ 7\n176:Early Chariot 57,89 hp 10/10 civ 7\n"
+  ],
+  [
+   "m 103 55,89",
+   "> m 103 55,89: attack won | 103:Skirmishers* 55,87 hp 3/10 mv 0 F\n"
+  ],
+  [
+   "fort 162",
+   "> fort 162: fortified | 162:Skirmishers* 55,87 hp 3/10 mv 0 F\n"
+  ],
+  [
+   "m 117 64,80",
+   "> m 117 64,80: moved | 117:Skirmishers 64,80 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 164 65,81",
+   "> m 164 65,81: REFUSED no moves left\n"
+  ],
+  [
+   "m 166 62,86",
+   "> m 166 62,86: REFUSED move refused\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T119 | 233 turns left | points 1/5 | gain points\nGold 185 (est. net 5) | city alerts 6 (estimates)\n  Damietta #22 (0 pts) guards 0/2 | nearby [176]\n  Meidum #31 (0 pts) guards 1/2 | nearby [176]\n  Memphis #3 (1 pts) guards 5/3 | nearby [128, 176]\n  Tanis #12 (0 pts) guards 2/2 | nearby [128, 176]\nchanges [{'turn': 118, 'kind': 'lost', 'city': 'Thebes', 'at': (58, 88)}]\nrepeated losses [{'at': (54, 90), 'losses': 3, 'latest': 114}, {'at': (58, 88), 'losses': 2, 'latest': 118}]\nlast seen risk [{'city': 'Tanis', 'count': 3, 'latest': 119}, {'city': 'Canopus', 'count': 3, 'latest': 119}, {'city': 'Damietta', 'count': 3, 'latest': 119}, {'city': 'Meidum', 'count': 3, 'latest': 119}] (+5 more)\nrush options [('Damietta', 'Skirmishers', 11), ('Meidum', 'Farmers', 68)]\nrepeated no progress [166]\nidle 10\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 7's Early Chariot attacked at 57,85: won, we lost [\"Skirmishers\", \"Farmers\", \"Skirmishers\", \"Skirmishers\"]\n  * civ 7's Early Chariot attacked at 57,85: won, we lost []\n  * civ 7 took Canopus, 0 gold, razed true\nturn 120 2320 B.C. difficulty 2 barbarians 1 gold 190 tax 4 lux 0 sci 6 cities 11 units 26\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n176:Early Chariot 57,87 hp 5/10 civ 7\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 120 2320 B.C. difficulty 2 barbarians 1 gold 190 tax 4 lux 0 sci 6 cities 11 units 26\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 5, 6, 13, 22, 23, 24, 32, 46, 47, 65, 79, 86, 88], \"gold\": 190, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 160, \"research_progress\": 87, \"researching\": 11, \"science\": 6, \"tax\": 4, \"city_science\": 14, \"research_name\": \"Horse Training\"}"
+  ],
+  [
+   "odds 168 57,87",
+   "> odds 168 57,87: {\"unit\": 168, \"target\": [57, 87], \"seen\": [176], \"win_estimate\": 0.999, \"adjacent\": true, \"moves_left\": 8, \"stack_mates\": [9, 103, 104, 162], \"walls\": null, \"defender_estimate\": 176, \"attack\": 16, \"defence\": 8, \"firepower\": [1, 1], \"mean_hp_if_won\": 8.05, \"mean_hp_lost\": 1.96, \"veteran\": false, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "odds 104 57,87",
+   "> odds 104 57,87: {\"unit\": 104, \"target\": [57, 87], \"seen\": [176], \"win_estimate\": 0.999, \"adjacent\": true, \"moves_left\": 8, \"stack_mates\": [9, 103, 162, 168], \"walls\": null, \"defender_estimate\": 176, \"attack\": 16, \"defence\": 8, \"firepower\": [1, 1], \"mean_hp_if_won\": 8.05, \"mean_hp_lost\": 1.96, \"veteran\": false, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "b 61 85 3",
+   "     55  57  59  61  63  65  67  \n 82:   ~   g   d   d   h   d   \n 83: @2  g   @0  ~   p   h   d   \n 84:   ~   p   p   ~   @1  d   \n 85: g%  g   p   @2  d   h   d   \n 86:   g   p   d   ~   d   h   \n 87: @5  p!e d   ~   ~   h       \n 88:   p   d   d   ~           \n"
+  ],
+  [
+   "q 22",
+   "{\"building\": {\"name\": \"Skirmishers\", \"unit_type\": 5}, \"can_build\": {\"improvements\": [67, 51, 43, 41, 30, 15, 8, 6, 5, 3, 1], \"units\": [0, 5, 34]}, \"disorder\": false, \"food\": 1, \"food_box\": 25, \"happy\": 0, \"id\": 20, \"improvements\": [], \"index\": 22, \"luxury\": 0, \"name\": \"Damietta\", \"no_price\": null, \"price\": 2, \"required\": 10, \"science\": 2, \"shield_box\": 9, \"shields\": 4, \"size\": 2, \"specialists\": [], \"support\": 0, \"tax\": 1, \"turns\": 1, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [6, 19, 20], \"x\": 59, \"y\": 83}\n"
+  ],
+  [
+   "u Skirmishers",
+   "118:Skirmishers 77,75 hp 10/10 mv 2 F\n13:Skirmishers 70,78 hp 10/10 mv 2\n18:Skirmishers 70,78 hp 10/10 mv 2 F\n145:Skirmishers 70,78 hp 10/10 mv 2\n152:Skirmishers 70,78 hp 10/10 mv 2\n97:Skirmishers 63,79 hp 10/10 mv 2 F\n116:Skirmishers 54,80 hp 10/10 mv 2\n135:Skirmishers 54,80 hp 10/10 mv 2\n15:Skirmishers 60,80 hp 10/10 mv 2\n81:Skirmishers 60,80 hp 10/10 mv 2\n117:Skirmishers 64,80 hp 10/10 mv 2 F\n5:Skirmishers 65,81 hp 10/10 mv 2 F\n106:Skirmishers 54,82 hp 10/10 mv 2 F\n98:Skirmishers* 55,83 hp 10/10 mv 2 F\n111:Skirmishers 55,83 hp 10/10 mv 2 F\n130:Skirmishers 64,84 hp 10/10 mv 2 F\n120:Skirmishers 61,85 hp 10/10 mv 2 F\n103:Skirmishers* 55,87 hp 3/10 mv 1 F\n104:Skirmishers 55,87 hp 10/10 mv 2 F\n162:Skirmishers* 55,87 hp 7/10 mv 2 F\n168:Skirmishers 55,87 hp 10/10 mv 2 F\n"
+  ],
+  [
+   "m 168 57,87",
+   "> m 168 57,87: attack won | 168:Skirmishers* 55,87 hp 8/10 mv 1 F\n"
+  ],
+  [
+   "m 164 65,81",
+   "> m 164 65,81: moved | 164:Farmers 65,81 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 117 64,82",
+   "> m 117 64,82: moved | 117:Skirmishers 64,82 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 166 62,84",
+   "> m 166 62,84: REFUSED move refused\n"
+  ],
+  [
+   "m 166 60,86",
+   "> m 166 60,86: moved | 166:Farmers 60,86 hp 20/20 mv 0\n"
+  ],
+  [
+   "build 22 Skirmishers",
+   "> build 22 Skirmishers: prod-set\n"
+  ],
+  [
+   "fort 162",
+   "> fort 162: fortified | 162:Skirmishers* 55,87 hp 7/10 mv 0 F\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T120 | 232 turns left | points 1/5 | gain points\nGold 190 (est. net 5) | city alerts 4 (estimates)\n  Memphis #3 (1 pts) guards 5/3 | nearby [128]\n  Damietta #22 (0 pts) guards 0/1 | nearby []\n  Tanis #12 (0 pts) guards 2/2 | nearby [128]\n  Faiyum #33 (0 pts) guards 2/2 | nearby [128]\nchanges [{'turn': 120, 'kind': 'lost', 'city': 'Canopus', 'at': (57, 85)}]\nrepeated losses [{'at': (57, 85), 'losses': 4, 'latest': 120}, {'at': (54, 90), 'losses': 3, 'latest': 114}, {'at': (58, 88), 'losses': 2, 'latest': 118}]\nlast seen risk [{'city': 'Memphis', 'count': 3, 'latest': 120}, {'city': 'Tanis', 'count': 3, 'latest': 120}, {'city': 'Damietta', 'count': 3, 'latest': 120}, {'city': 'Meidum', 'count': 3, 'latest': 120}] (+3 more)\nidle 8\n"
+  ],
+  [
+   "e",
+   "> e:   * Amarna grew\n  * Memphis grew\n  * Damietta built a unit\nturn 121 2310 B.C. difficulty 2 barbarians 1 gold 195 tax 4 lux 0 sci 6 cities 11 units 27\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 121 2310 B.C. difficulty 2 barbarians 1 gold 195 tax 4 lux 0 sci 6 cities 11 units 27\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 5, 6, 13, 22, 23, 24, 32, 46, 47, 65, 79, 86, 88], \"gold\": 195, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 160, \"research_progress\": 101, \"researching\": 11, \"science\": 6, \"tax\": 4, \"city_science\": 14, \"research_name\": \"Horse Training\"}"
+  ],
+  [
+   "m 166 59,87",
+   "> m 166 59,87: moved | 166:Farmers 59,87 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 120 60,86",
+   "> m 120 60,86: moved | 120:Skirmishers 60,86 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "fort 120",
+   "> fort 120: fortified | 120:Skirmishers 60,86 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 164 65,83",
+   "> m 164 65,83: moved | 164:Farmers 65,83 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 117 65,83",
+   "> m 117 65,83: moved | 117:Skirmishers 65,83 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 117",
+   "> fort 117: fortified | 117:Skirmishers 65,83 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 168 56,86",
+   "> m 168 56,86: moved | 168:Skirmishers* 56,86 hp 8/10 mv 1 F\n"
+  ],
+  [
+   "m 168 57,85",
+   "> m 168 57,85: moved | 168:Skirmishers* 57,85 hp 8/10 mv 0 F\n"
+  ],
+  [
+   "fort 168",
+   "> fort 168: fortified | 168:Skirmishers* 57,85 hp 8/10 mv 0 F\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T121 | 231 turns left | points 1/5 | gain points\nGold 195 (est. net 5) | city alerts 4 (estimates)\n  Memphis #3 (1 pts) guards 4/3 | nearby [128]\n  Meidum #31 (0 pts) guards 0/1 | nearby []\n  Tanis #12 (0 pts) guards 2/2 | nearby [128]\n  Faiyum #33 (0 pts) guards 2/2 | nearby [128]\nchanges [{'turn': 120, 'kind': 'lost', 'city': 'Canopus', 'at': (57, 85)}]\nrepeated losses [{'at': (57, 85), 'losses': 4, 'latest': 120}, {'at': (54, 90), 'losses': 3, 'latest': 114}, {'at': (58, 88), 'losses': 2, 'latest': 118}]\nlast seen risk [{'city': 'Memphis', 'count': 3, 'latest': 120}, {'city': 'Tanis', 'count': 3, 'latest': 120}, {'city': 'Damietta', 'count': 3, 'latest': 120}, {'city': 'Meidum', 'count': 3, 'latest': 120}] (+3 more)\nidle 9\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 122 2300 B.C. difficulty 2 barbarians 1 gold 200 tax 4 lux 0 sci 6 cities 11 units 27\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n144:Early Sail 53,89 hp 10/10 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 122 2300 B.C. difficulty 2 barbarians 1 gold 200 tax 4 lux 0 sci 6 cities 11 units 27\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T122 | 230 turns left | points 1/5 | gain points\nGold 200 (est. net 5) | city alerts 4 (estimates)\n  Memphis #3 (1 pts) guards 4/3 | nearby [128]\n  Meidum #31 (0 pts) guards 0/1 | nearby []\n  Tanis #12 (0 pts) guards 2/2 | nearby [128]\n  Faiyum #33 (0 pts) guards 2/2 | nearby [128]\nrepeated losses [{'at': (57, 85), 'losses': 4, 'latest': 120}, {'at': (54, 90), 'losses': 3, 'latest': 114}, {'at': (58, 88), 'losses': 2, 'latest': 118}]\nlast seen risk [{'city': 'Memphis', 'count': 2, 'latest': 120}, {'city': 'Tanis', 'count': 2, 'latest': 120}, {'city': 'Damietta', 'count': 2, 'latest': 120}, {'city': 'Meidum', 'count': 2, 'latest': 120}] (+3 more)\nidle 11\n"
+  ],
+  [
+   "e",
+   "> e:   * Faiyum grew\nturn 123 2290 B.C. difficulty 2 barbarians 1 gold 205 tax 4 lux 0 sci 6 cities 11 units 27\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n144:Early Sail 54,84 hp 10/10 civ 7\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 123 2290 B.C. difficulty 2 barbarians 1 gold 205 tax 4 lux 0 sci 6 cities 11 units 27\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 5, 6, 13, 22, 23, 24, 32, 46, 47, 65, 79, 86, 88], \"gold\": 205, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 160, \"research_progress\": 130, \"researching\": 11, \"science\": 6, \"tax\": 4, \"city_science\": 15, \"research_name\": \"Horse Training\"}"
+  ],
+  [
+   "u Farmers",
+   "173:Farmers 63,79 hp 20/20 mv 1\n164:Farmers 65,83 hp 20/20 mv 1\n166:Farmers 59,87 hp 20/20 mv 1\n"
+  ],
+  [
+   "u Skirmishers",
+   "118:Skirmishers 77,75 hp 10/10 mv 2 F\n13:Skirmishers 70,78 hp 10/10 mv 2\n18:Skirmishers 70,78 hp 10/10 mv 2 F\n145:Skirmishers 70,78 hp 10/10 mv 2\n152:Skirmishers 70,78 hp 10/10 mv 2\n97:Skirmishers 63,79 hp 10/10 mv 2 F\n116:Skirmishers 54,80 hp 10/10 mv 2\n135:Skirmishers 54,80 hp 10/10 mv 2\n15:Skirmishers 60,80 hp 10/10 mv 2\n81:Skirmishers 60,80 hp 10/10 mv 2\n5:Skirmishers 65,81 hp 10/10 mv 2 F\n106:Skirmishers 54,82 hp 10/10 mv 2 F\n98:Skirmishers* 55,83 hp 10/10 mv 2 F\n111:Skirmishers 55,83 hp 10/10 mv 2 F\n157:Skirmishers 59,83 hp 10/10 mv 2\n117:Skirmishers 65,83 hp 10/10 mv 2 F\n130:Skirmishers 64,84 hp 10/10 mv 2 F\n168:Skirmishers* 57,85 hp 10/10 mv 2 F\n120:Skirmishers 60,86 hp 10/10 mv 2 F\n103:Skirmishers* 55,87 hp 10/10 mv 2 F\n104:Skirmishers 55,87 hp 10/10 mv 2 F\n162:Skirmishers* 55,87 hp 10/10 mv 2 F\n"
+  ],
+  [
+   "b 57 86 5",
+   "     47  49  51  53  55  57  59  61  63  65  67  \n 81:         g   ~   g%  ~   p   p   d   @1  p   \n 82:           g   jS  ~   g   d   d   h   d   \n 83:             ~   @2  g   @1  ~   p   hS2 d   \n 84:           p   ~!e ~   p   p   ~   @1  d   \n 85:         p   g   g%  gS  p   @0  d   h   d   \n 86:       p   p   ~   g   p   dS  ~   d   h   \n 87:     p   g   ~   @4  p   dF  ~   ~   h       \n 88:       g   #01 g=  p   d   d   ~           \n 89:     ~   g   ~   p   h   d   ~               \n 90:       ~   g   g%  d   h   d               \n 91:         g   ~   p   h   d                   \n"
+  ],
+  [
+   "q 22",
+   "{\"building\": {\"name\": \"Skirmishers\", \"unit_type\": 5}, \"can_build\": {\"improvements\": [67, 51, 43, 41, 30, 15, 8, 6, 5, 3, 1], \"units\": [0, 5, 34]}, \"disorder\": false, \"food\": 1, \"food_box\": 28, \"happy\": 0, \"id\": 20, \"improvements\": [], \"index\": 22, \"luxury\": 0, \"name\": \"Damietta\", \"no_price\": null, \"price\": 8, \"required\": 10, \"science\": 2, \"shield_box\": 6, \"shields\": 3, \"size\": 2, \"specialists\": [], \"support\": 1, \"tax\": 1, \"turns\": 2, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [6, 19, 20], \"x\": 59, \"y\": 83}\n"
+  ],
+  [
+   "q 28",
+   "{\"building\": {\"improvement\": 6, \"name\": \"School of Scribes\"}, \"can_build\": {\"improvements\": [67, 51, 43, 41, 30, 15, 8, 6, 5, 3, 1], \"units\": [0, 5, 34]}, \"disorder\": false, \"food\": 1, \"food_box\": 11, \"happy\": 0, \"id\": 33, \"improvements\": [], \"index\": 28, \"luxury\": 0, \"name\": \"Karnak\", \"no_price\": null, \"price\": 142, \"required\": 80, \"science\": 1, \"shield_box\": 9, \"shields\": 1, \"size\": 1, \"specialists\": [], \"support\": 1, \"tax\": 0, \"turns\": 71, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [6, 20], \"x\": 63, \"y\": 79}\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T123 | 229 turns left | points 1/5 | gain points\nGold 205 (est. net 5) | city alerts 4 (estimates)\n  Memphis #3 (1 pts) guards 4/3 | nearby [128]\n  Meidum #31 (0 pts) guards 0/1 | nearby []\n  Tanis #12 (0 pts) guards 2/2 | nearby [128]\n  Faiyum #33 (0 pts) guards 2/2 | nearby [128]\nrepeated losses [{'at': (57, 85), 'losses': 4, 'latest': 120}, {'at': (54, 90), 'losses': 3, 'latest': 114}, {'at': (58, 88), 'losses': 2, 'latest': 118}]\nlast seen risk [{'city': 'Memphis', 'count': 1, 'latest': 120}, {'city': 'Tanis', 'count': 1, 'latest': 120}, {'city': 'Damietta', 'count': 1, 'latest': 120}, {'city': 'Sais', 'count': 1, 'latest': 120}] (+3 more)\nidle 11\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 124 2280 B.C. difficulty 2 barbarians 1 gold 210 tax 4 lux 0 sci 6 cities 11 units 27\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n144:Early Sail 52,80 hp 10/10 civ 7\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 124 2280 B.C. difficulty 2 barbarians 1 gold 210 tax 4 lux 0 sci 6 cities 11 units 27\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T124 | 228 turns left | points 1/5 | gain points\nGold 210 (est. net 5) | city alerts 4 (estimates)\n  Memphis #3 (1 pts) guards 4/3 | nearby [128]\n  Meidum #31 (0 pts) guards 0/1 | nearby []\n  Tanis #12 (0 pts) guards 2/2 | nearby [128]\n  Faiyum #33 (0 pts) guards 2/2 | nearby [128]\nrepeated losses [{'at': (57, 85), 'losses': 4, 'latest': 120}, {'at': (58, 88), 'losses': 2, 'latest': 118}]\nidle 11\n"
+  ],
+  [
+   "e",
+   "Research choices 9 Ceremonial Burial, 36 Horseback Riding, 41 Leather Armor, 80 Synchronized Rowing, 87 The Wheel\nQUESTION {\"ask\": \"research\", \"default\": 9} -> {'answer': 9}\n> e:   * Sais grew\n  * Damietta built a unit\n  * Discovery(11)\nturn 125 2270 B.C. difficulty 2 barbarians 1 gold 215 tax 4 lux 0 sci 6 cities 11 units 28\n"
+  ],
+  [
+   "f",
+   "155:Trikonter 62,76 hp 10/10 civ 7\n68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n100:Skirmishers 51,79 hp 10/10 civ 7\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 125 2270 B.C. difficulty 2 barbarians 1 gold 215 tax 4 lux 0 sci 6 cities 11 units 28\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 5, 6, 11, 13, 22, 23, 24, 32, 46, 47, 65, 79, 86, 88], \"gold\": 215, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 170, \"research_progress\": 0, \"researching\": 9, \"science\": 6, \"tax\": 4, \"city_science\": 15, \"research_name\": \"Ceremonial Burial\"}"
+  ],
+  [
+   "u Farmers",
+   "173:Farmers 63,79 hp 20/20 mv 1\n164:Farmers 65,83 hp 20/20 mv 1\n166:Farmers 59,87 hp 20/20 mv 1\n"
+  ],
+  [
+   "u Skirmishers",
+   "118:Skirmishers 77,75 hp 10/10 mv 2 F\n13:Skirmishers 70,78 hp 10/10 mv 2\n18:Skirmishers 70,78 hp 10/10 mv 2 F\n145:Skirmishers 70,78 hp 10/10 mv 2\n152:Skirmishers 70,78 hp 10/10 mv 2\n97:Skirmishers 63,79 hp 10/10 mv 2 F\n116:Skirmishers 54,80 hp 10/10 mv 2\n135:Skirmishers 54,80 hp 10/10 mv 2\n15:Skirmishers 60,80 hp 10/10 mv 2\n81:Skirmishers 60,80 hp 10/10 mv 2\n5:Skirmishers 65,81 hp 10/10 mv 2 F\n106:Skirmishers 54,82 hp 10/10 mv 2 F\n98:Skirmishers* 55,83 hp 10/10 mv 2 F\n111:Skirmishers 55,83 hp 10/10 mv 2 F\n157:Skirmishers 59,83 hp 10/10 mv 2\n163:Skirmishers 59,83 hp 10/10 mv 2\n117:Skirmishers 65,83 hp 10/10 mv 2 F\n130:Skirmishers 64,84 hp 10/10 mv 2 F\n168:Skirmishers* 57,85 hp 10/10 mv 2 F\n120:Skirmishers 60,86 hp 10/10 mv 2 F\n103:Skirmishers* 55,87 hp 10/10 mv 2 F\n104:Skirmishers 55,87 hp 10/10 mv 2 F\n162:Skirmishers* 55,87 hp 10/10 mv 2 F\n"
+  ],
+  [
+   "b 59 87 4",
+   "     51  53  55  57  59  61  63  65  67  \n 83:     ~   @2  g   @2  ~   p   hS2 d   \n 84:   p   ~   ~   p   p   ~   @1  d   \n 85: p   g   g%  gS  p   @0  d   h   d   \n 86:   p   ~   g   p   dS  ~   d   h   \n 87: g   ~   @4  p   dF  ~   ~   h       \n 88:   #01 g=  p   d   d   ~           \n 89: g   ~   p   h   d   ~               \n 90:   g   g%  d   h   d               \n 91: g   ~   p   h   d                   \n"
+  ],
+  [
+   "m 164 65,85",
+   "> m 164 65,85: moved | 164:Farmers 65,85 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 117 65,85",
+   "> m 117 65,85: moved | 117:Skirmishers 65,85 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 117",
+   "> fort 117: fortified | 117:Skirmishers 65,85 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 166 57,87",
+   "> m 166 57,87: moved | 166:Farmers 57,87 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 168 57,87",
+   "> m 168 57,87: moved | 168:Skirmishers* 57,87 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "fort 168",
+   "> fort 168: fortified | 168:Skirmishers* 57,87 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "research-next 12 41",
+   "Research priorities [12, 41]"
+  ],
+  [
+   "checklist",
+   "> checklist: T125 | 227 turns left | points 1/5 | gain points\nGold 215 (est. net 5) | city alerts 10 (estimates)\n  Meidum #31 (0 pts) guards 0/2 | nearby [155]\n  Minya #9 (0 pts) guards 1/2 | nearby [155]\n  Karnak #28 (0 pts) guards 1/2 | nearby [155]\n  Asyut #40 (0 pts) guards 1/2 | nearby [155]\nrepeated losses [{'at': (57, 85), 'losses': 4, 'latest': 120}, {'at': (58, 88), 'losses': 2, 'latest': 118}]\nnearby risk [{'at': (54, 82), 'units': [106], 'nearby': [100], 'transports': []}, {'at': (57, 87), 'units': [166, 168], 'nearby': [128], 'transports': []}]\nrush options [('Meidum', 'Farmers', 44), ('Minya', 'Farmers', 52), ('Karnak', 'School of Scribes', 138)]\nidle 10\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"emissary\", \"civ\": 7, \"default\": 0, \"gold\": 0, \"section\": \"EMISSARY\"} -> {'answer': 1}\n[125] civ 7: TRIBUTE1 50 -> no\nQUESTION {\"ask\": \"emissary\", \"civ\": 7, \"default\": 0, \"gold\": 50, \"section\": \"TRIBUTE1\"} -> {'answer': 0}\n> e:   * civ 7 says REJECT0 0 About { civ: None, advance: None, offered: None, rows: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }\n  * civ 7's Skirmishers attacked at 54,80: won, we lost [\"Skirmishers\"]\n  * Sais built a unit\n  * Rosetta built a unit\nturn 126 2260 B.C. difficulty 2 barbarians 1 gold 220 tax 4 lux 0 sci 6 cities 11 units 29\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n100:Skirmishers* 53,79 hp 3/10 civ 7\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 126 2260 B.C. difficulty 2 barbarians 1 gold 220 tax 4 lux 0 sci 6 cities 11 units 29\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T126 | 226 turns left | points 1/5 | gain points\nGold 220 (est. net 5) | city alerts 7 (estimates)\n  Karnak #28 (0 pts) guards 1/2 | nearby [100]\n  Faiyum #33 (0 pts) guards 1/2 | nearby [100, 128]\n  Memphis #3 (1 pts) guards 4/3 | nearby [100, 128]\n  Meidum #31 (0 pts) guards 0/1 | nearby []\nrepeated losses [{'at': (57, 85), 'losses': 4, 'latest': 120}, {'at': (58, 88), 'losses': 2, 'latest': 118}]\nlast seen risk [{'city': 'Minya', 'count': 1, 'latest': 125}, {'city': 'Rosetta', 'count': 1, 'latest': 125}, {'city': 'Damietta', 'count': 1, 'latest': 125}, {'city': 'Karnak', 'count': 1, 'latest': 125}] (+3 more)\nnearby risk [{'at': (54, 82), 'units': [106], 'nearby': [100], 'transports': []}, {'at': (57, 87), 'units': [166, 168], 'nearby': [128], 'transports': []}]\nrush options [('Karnak', 'School of Scribes', 136), ('Faiyum', 'City Walls', 128)]\nidle 13\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 127 2250 B.C. difficulty 2 barbarians 1 gold 225 tax 4 lux 0 sci 6 cities 11 units 29\n"
+  ],
+  [
+   "f",
+   "155:Trikonter 64,76 hp 10/10 civ 7\n68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n100:Skirmishers* 51,79 hp 3/10 civ 7\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 127 2250 B.C. difficulty 2 barbarians 1 gold 225 tax 4 lux 0 sci 6 cities 11 units 29\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 5, 6, 11, 13, 22, 23, 24, 32, 46, 47, 65, 79, 86, 88], \"gold\": 225, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 170, \"research_progress\": 28, \"researching\": 9, \"science\": 6, \"tax\": 4, \"city_science\": 14, \"research_name\": \"Ceremonial Burial\"}"
+  ],
+  [
+   "found 166",
+   "> found 166: REFUSED too close to a city\n"
+  ],
+  [
+   "home 168",
+   "> home 168: goto-set | 168:Skirmishers* 57,87 hp 10/10 mv 2 goto\n"
+  ],
+  [
+   "m 164 65,83",
+   "> m 164 65,83: moved | 164:Farmers 65,83 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 117 65,83",
+   "> m 117 65,83: moved | 117:Skirmishers 65,83 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 117",
+   "> fort 117: fortified | 117:Skirmishers 65,83 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 106 54,80",
+   "> m 106 54,80: moved | 106:Skirmishers 54,80 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "fort 106",
+   "> fort 106: fortified | 106:Skirmishers 54,80 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "improve 22 6",
+   "prod-set"
+  ],
+  [
+   "checklist",
+   "> checklist: T127 | 225 turns left | points 1/5 | gain points\nGold 225 (est. net 5) | city alerts 9 (estimates)\n  Minya #9 (0 pts) guards 1/2 | nearby [155]\n  Karnak #28 (0 pts) guards 1/2 | nearby [155]\n  Asyut #40 (0 pts) guards 1/2 | nearby [155]\n  Memphis #3 (1 pts) guards 4/3 | nearby [128]\nrepeated losses [{'at': (57, 85), 'losses': 4, 'latest': 120}, {'at': (58, 88), 'losses': 2, 'latest': 118}]\nnearby risk [{'at': (57, 87), 'units': [166, 168], 'nearby': [128], 'transports': []}]\nrush options [('Minya', 'Farmers', 37), ('Karnak', 'School of Scribes', 134)]\nidle 12\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 128 2240 B.C. difficulty 2 barbarians 1 gold 230 tax 4 lux 0 sci 6 cities 11 units 29\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n100:Skirmishers* 51,79 hp 4/10 civ 7\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 128 2240 B.C. difficulty 2 barbarians 1 gold 230 tax 4 lux 0 sci 6 cities 11 units 29\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T128 | 224 turns left | points 1/5 | gain points\nGold 230 (est. net 5) | city alerts 5 (estimates)\n  Memphis #3 (1 pts) guards 5/3 | nearby [128]\n  Meidum #31 (0 pts) guards 0/1 | nearby []\n  Tanis #12 (0 pts) guards 2/2 | nearby [100, 128]\n  Sais #30 (0 pts) guards 3/2 | nearby [100]\nrepeated losses [{'at': (57, 85), 'losses': 4, 'latest': 120}]\nlast seen risk [{'city': 'Minya', 'count': 1, 'latest': 127}, {'city': 'Rosetta', 'count': 1, 'latest': 127}, {'city': 'Karnak', 'count': 1, 'latest': 127}, {'city': 'Sais', 'count': 1, 'latest': 127}] (+1 more)\nnearby risk [{'at': (57, 87), 'units': [166], 'nearby': [128], 'transports': []}]\nidle 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 129 2230 B.C. difficulty 2 barbarians 1 gold 235 tax 4 lux 0 sci 6 cities 11 units 29\n"
+  ],
+  [
+   "f",
+   "155:Trikonter 64,76 hp 10/10 civ 7\n68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n100:Skirmishers* 51,79 hp 5/10 civ 7\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 129 2230 B.C. difficulty 2 barbarians 1 gold 235 tax 4 lux 0 sci 6 cities 11 units 29\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T129 | 223 turns left | points 1/5 | gain points\nGold 235 (est. net 5) | city alerts 9 (estimates)\n  Minya #9 (0 pts) guards 1/2 | nearby [155]\n  Karnak #28 (0 pts) guards 1/2 | nearby [155]\n  Asyut #40 (0 pts) guards 1/2 | nearby [155]\n  Memphis #3 (1 pts) guards 5/3 | nearby [128]\nrepeated losses [{'at': (57, 85), 'losses': 4, 'latest': 120}]\nnearby risk [{'at': (57, 87), 'units': [166], 'nearby': [128], 'transports': []}]\nrush options [('Minya', 'Farmers', 25), ('Karnak', 'School of Scribes', 130)]\nidle 14\n"
+  ],
+  [
+   "e",
+   "> e:   * Amarna built a unit\nturn 130 2220 B.C. difficulty 2 barbarians 1 gold 240 tax 4 lux 0 sci 6 cities 11 units 30\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n100:Skirmishers* 51,79 hp 6/10 civ 7\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 130 2220 B.C. difficulty 2 barbarians 1 gold 240 tax 4 lux 0 sci 6 cities 11 units 30\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 5, 6, 11, 13, 22, 23, 24, 32, 46, 47, 65, 79, 86, 88], \"gold\": 240, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 170, \"research_progress\": 70, \"researching\": 9, \"science\": 6, \"tax\": 4, \"city_science\": 14, \"research_name\": \"Ceremonial Burial\"}"
+  ],
+  [
+   "u Farmers",
+   "187:Farmers 77,75 hp 20/20 mv 1\n173:Farmers 63,79 hp 20/20 mv 1\n164:Farmers 65,83 hp 20/20 mv 1\n166:Farmers 57,87 hp 20/20 mv 1\n"
+  ],
+  [
+   "u Skirmishers",
+   "118:Skirmishers 77,75 hp 10/10 mv 2 F\n13:Skirmishers 70,78 hp 10/10 mv 2\n18:Skirmishers 70,78 hp 10/10 mv 2 F\n116:Skirmishers 70,78 hp 10/10 mv 2\n145:Skirmishers 70,78 hp 10/10 mv 2\n152:Skirmishers 70,78 hp 10/10 mv 2\n97:Skirmishers 63,79 hp 10/10 mv 2 F\n106:Skirmishers 54,80 hp 10/10 mv 2 F\n135:Skirmishers 54,80 hp 10/10 mv 2\n4:Skirmishers 60,80 hp 10/10 mv 2\n15:Skirmishers 60,80 hp 10/10 mv 2\n81:Skirmishers 60,80 hp 10/10 mv 2\n5:Skirmishers 65,81 hp 10/10 mv 2 F\n98:Skirmishers* 55,83 hp 10/10 mv 2 F\n111:Skirmishers 55,83 hp 10/10 mv 2 F\n157:Skirmishers 59,83 hp 10/10 mv 2\n163:Skirmishers 59,83 hp 10/10 mv 2\n117:Skirmishers 65,83 hp 10/10 mv 2 F\n130:Skirmishers 64,84 hp 10/10 mv 2 F\n120:Skirmishers 60,86 hp 10/10 mv 2 F\n103:Skirmishers* 55,87 hp 10/10 mv 2 F\n104:Skirmishers 55,87 hp 10/10 mv 2 F\n162:Skirmishers* 55,87 hp 10/10 mv 2 F\n168:Skirmishers* 55,87 hp 10/10 mv 2\n"
+  ],
+  [
+   "b 65 84 4",
+   "     57  59  61  63  65  67  69  71  73  \n 80:   ~   @3  p   d   p   p   d   d   \n 81: ~   p   p   d   @1  p   d   h   h   \n 82:   g   d   d   h   d   d   h   d   \n 83: g   @2  ~   p   hS2 d       d   d   \n 84:   p   p   ~   @1  d               \n 85: g   p   @0  d   h   d               \n 86:   p   dS  ~   d   h               \n 87: pF  d   ~   ~   h                   \n 88:   d   d   ~                       \n"
+  ],
+  [
+   "m 117 64,84",
+   "> m 117 64,84: moved | 117:Skirmishers 64,84 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "fort 117",
+   "> fort 117: fortified | 117:Skirmishers 64,84 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 164 65,81",
+   "> m 164 65,81: moved | 164:Farmers 65,81 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 22 60,82",
+   "> m 22 60,82: no such unit\n"
+  ],
+  [
+   "buy 28",
+   "> buy 28: production-bought\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T130 | 222 turns left | points 1/5 | gain points\nGold 112 (est. net 5) | city alerts 5 (estimates)\n  Memphis #3 (1 pts) guards 5/3 | nearby [128]\n  Meidum #31 (0 pts) guards 0/1 | nearby []\n  Tanis #12 (0 pts) guards 2/2 | nearby [100, 128]\n  Sais #30 (0 pts) guards 3/2 | nearby [100]\nlast seen risk [{'city': 'Minya', 'count': 1, 'latest': 129}, {'city': 'Rosetta', 'count': 1, 'latest': 129}, {'city': 'Karnak', 'count': 1, 'latest': 129}, {'city': 'Sais', 'count': 1, 'latest': 129}] (+1 more)\nnearby risk [{'at': (57, 87), 'units': [166], 'nearby': [128], 'transports': []}]\nidle 14\n"
+  ],
+  [
+   "e",
+   "> e:   * Sais built a unit\n  * Karnak built School of Scribes\nturn 131 2210 B.C. difficulty 2 barbarians 1 gold 116 tax 4 lux 0 sci 6 cities 11 units 31\n"
+  ],
+  [
+   "f",
+   "155:Trikonter 64,76 hp 10/10 civ 7\n68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n100:Skirmishers* 51,79 hp 7/10 civ 7\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 131 2210 B.C. difficulty 2 barbarians 1 gold 116 tax 4 lux 0 sci 6 cities 11 units 31\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T131 | 221 turns left | points 1/5 | gain points\nGold 116 (est. net 4) | city alerts 9 (estimates)\n  Minya #9 (0 pts) guards 1/2 | nearby [155]\n  Karnak #28 (0 pts) guards 1/2 | nearby [155]\n  Memphis #3 (1 pts) guards 5/3 | nearby [128]\n  Meidum #31 (0 pts) guards 0/1 | nearby []\nnearby risk [{'at': (57, 87), 'units': [166], 'nearby': [128], 'transports': []}]\nrush options [('Minya', 'Farmers', 13), ('Karnak', 'School of Scribes', 320)]\nidle 16\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 132 2200 B.C. difficulty 2 barbarians 1 gold 120 tax 4 lux 0 sci 6 cities 11 units 31\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n100:Skirmishers* 51,79 hp 8/10 civ 7\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 132 2200 B.C. difficulty 2 barbarians 1 gold 120 tax 4 lux 0 sci 6 cities 11 units 31\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T132 | 220 turns left | points 1/5 | gain points\nGold 120 (est. net 4) | city alerts 5 (estimates)\n  Memphis #3 (1 pts) guards 5/3 | nearby [128]\n  Meidum #31 (0 pts) guards 0/1 | nearby []\n  Tanis #12 (0 pts) guards 2/2 | nearby [100, 128]\n  Sais #30 (0 pts) guards 4/2 | nearby [100]\nlast seen risk [{'city': 'Minya', 'count': 1, 'latest': 131}, {'city': 'Rosetta', 'count': 1, 'latest': 131}, {'city': 'Karnak', 'count': 1, 'latest': 131}, {'city': 'Sais', 'count': 1, 'latest': 131}] (+1 more)\nnearby risk [{'at': (57, 87), 'units': [166], 'nearby': [128], 'transports': []}]\nidle 16\n"
+  ],
+  [
+   "e",
+   "> e:   * Tanis grew\nturn 133 2190 B.C. difficulty 2 barbarians 1 gold 125 tax 4 lux 0 sci 6 cities 11 units 31\n"
+  ],
+  [
+   "f",
+   "155:Trikonter 64,76 hp 10/10 civ 7\n68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n100:Skirmishers* 51,79 hp 9/10 civ 7\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 133 2190 B.C. difficulty 2 barbarians 1 gold 125 tax 4 lux 0 sci 6 cities 11 units 31\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 5, 6, 11, 13, 22, 23, 24, 32, 46, 47, 65, 79, 86, 88], \"gold\": 125, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 170, \"research_progress\": 113, \"researching\": 9, \"science\": 6, \"tax\": 4, \"city_science\": 15, \"research_name\": \"Ceremonial Burial\"}"
+  ],
+  [
+   "b 57 87 4",
+   "     49  51  53  55  57  59  61  63  65  \n 83:         ~   @2  g   @2  ~   p   h   \n 84:       p   ~   ~   p   p   ~   @2  \n 85:     p   g   g%  g   p   @0  d   h   \n 86:   p   p   ~   g   p   dS  ~   d   \n 87: p   g   ~   @5  pF  d   ~   ~   h   \n 88:   g   #01 g=  p   d   d   ~       \n 89: ~   g   ~   p   h   d   ~           \n 90:   ~   g   g%  d   h   d           \n 91:     g   ~   p   h   d               \n"
+  ],
+  [
+   "u Farmers",
+   "187:Farmers 77,75 hp 20/20 mv 1\n173:Farmers 63,79 hp 20/20 mv 1\n164:Farmers 65,81 hp 20/20 mv 1\n166:Farmers 57,87 hp 20/20 mv 1\n"
+  ],
+  [
+   "m 168 58,88",
+   "> m 168 58,88: moved | 168:Skirmishers* 58,88 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 166 58,88",
+   "> m 166 58,88: moved | 166:Farmers 58,88 hp 20/20 mv 0\n"
+  ],
+  [
+   "fort 168",
+   "> fort 168: fortified | 168:Skirmishers* 58,88 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 164 65,83",
+   "> m 164 65,83: moved | 164:Farmers 65,83 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 117 65,83",
+   "> m 117 65,83: moved | 117:Skirmishers 65,83 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 117",
+   "> fort 117: fortified | 117:Skirmishers 65,83 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T133 | 219 turns left | points 1/5 | gain points\nGold 125 (est. net 5) | city alerts 9 (estimates)\n  Minya #9 (0 pts) guards 1/2 | nearby [155]\n  Karnak #28 (0 pts) guards 1/2 | nearby [155]\n  Asyut #40 (0 pts) guards 1/2 | nearby [155]\n  Memphis #3 (1 pts) guards 4/3 | nearby [128]\nnearby risk [{'at': (58, 88), 'units': [166, 168], 'nearby': [128], 'transports': []}]\nrush options [('Minya', 'Farmers', 4), ('Karnak', 'School of Scribes', 156)]\nidle 13\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 134 2180 B.C. difficulty 2 barbarians 1 gold 130 tax 4 lux 0 sci 6 cities 11 units 31\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n66:Warriors* 54,78 hp 10/10 civ 0\n100:Skirmishers* 51,79 hp 10/10 civ 7\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 134 2180 B.C. difficulty 2 barbarians 1 gold 130 tax 4 lux 0 sci 6 cities 11 units 31\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T134 | 218 turns left | points 1/5 | gain points\nGold 130 (est. net 5) | city alerts 5 (estimates)\n  Memphis #3 (1 pts) guards 4/3 | nearby [128]\n  Meidum #31 (0 pts) guards 0/1 | nearby []\n  Tanis #12 (0 pts) guards 2/2 | nearby [100, 128]\n  Sais #30 (0 pts) guards 4/2 | nearby [100]\nlast seen risk [{'city': 'Minya', 'count': 1, 'latest': 133}, {'city': 'Rosetta', 'count': 1, 'latest': 133}, {'city': 'Karnak', 'count': 1, 'latest': 133}, {'city': 'Sais', 'count': 1, 'latest': 133}] (+1 more)\nnearby risk [{'at': (58, 88), 'units': [166, 168], 'nearby': [128], 'transports': []}]\nidle 15\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 7's Skirmishers attacked at 54,80: won, we lost [\"Skirmishers\", \"Skirmishers\"]\n  * civ 7 took Faiyum, 0 gold, razed true\nturn 135 2170 B.C. difficulty 2 barbarians 1 gold 133 tax 4 lux 0 sci 6 cities 10 units 29\n"
+  ],
+  [
+   "f",
+   "155:Trikonter 64,76 hp 10/10 civ 7\n68:Warriors 72,76 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 135 2170 B.C. difficulty 2 barbarians 1 gold 133 tax 4 lux 0 sci 6 cities 10 units 29\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 5, 6, 11, 13, 22, 23, 24, 32, 46, 47, 65, 79, 86, 88], \"gold\": 133, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 170, \"research_progress\": 141, \"researching\": 9, \"science\": 6, \"tax\": 4, \"city_science\": 13, \"research_name\": \"Ceremonial Burial\"}"
+  ],
+  [
+   "found 166",
+   "QUESTION {\"ask\": \"city_name\", \"default\": 1, \"text\": \"Pithom\"} -> {'answer': 1}\n> found 166: None\n"
+  ],
+  [
+   "home 168",
+   "> home 168: home-city-set 33 | 168:Skirmishers* 58,88 hp 10/10 mv 2 F\n"
+  ],
+  [
+   "m 164 65,83",
+   "\n"
+  ],
+  [
+   "m 117 65,83",
+   "\n"
+  ],
+  [
+   "m 168 57,87",
+   "> m 168 57,87: moved | 168:Skirmishers* 57,87 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "fort 168",
+   "> fort 168: fortified | 168:Skirmishers* 57,87 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 15 58,82",
+   "> m 15 58,82: moved | 15:Skirmishers 58,82 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 15 59,83",
+   "> m 15 59,83: REFUSED no moves left\n"
+  ],
+  [
+   "home 15",
+   "> home 15: goto-set | 15:Skirmishers 58,82 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "fort 15",
+   "> fort 15: fortified | 15:Skirmishers 58,82 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T135 | 217 turns left | points 1/5 | gain points\nGold 133 (est. net 3) | city alerts 9 (estimates)\n  Pithom #33 (0 pts) guards 0/2 | nearby [128]\n  Minya #9 (0 pts) guards 1/2 | nearby [155]\n  Karnak #28 (0 pts) guards 1/2 | nearby [155]\n  Asyut #40 (0 pts) guards 1/2 | nearby [155]\nchanges [{'turn': 135, 'kind': 'lost', 'city': 'Faiyum', 'at': (54, 80)}, {'turn': 135, 'kind': 'acquired', 'city': 'Pithom', 'at': (58, 88)}]\nrepeated losses [{'at': (54, 80), 'losses': 3, 'latest': 135}]\nlast seen risk [{'city': 'Tanis', 'count': 1, 'latest': 134}, {'city': 'Sais', 'count': 1, 'latest': 134}]\nnearby risk [{'at': (57, 87), 'units': [168], 'nearby': [128], 'transports': []}]\nrush options [('Pithom', 'Farmers', 320), ('Karnak', 'School of Scribes', 152)]\nidle 12\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 136 2160 B.C. difficulty 2 barbarians 1 gold 136 tax 4 lux 0 sci 6 cities 11 units 28\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 136 2160 B.C. difficulty 2 barbarians 1 gold 136 tax 4 lux 0 sci 6 cities 11 units 28\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T136 | 216 turns left | points 1/5 | gain points\nGold 136 (est. net 3) | city alerts 4 (estimates)\n  Pithom #33 (0 pts) guards 0/2 | nearby [128]\n  Memphis #3 (1 pts) guards 4/3 | nearby [128]\n  Meidum #31 (0 pts) guards 0/1 | nearby []\n  Tanis #12 (0 pts) guards 2/2 | nearby [128]\nchanges [{'turn': 135, 'kind': 'lost', 'city': 'Faiyum', 'at': (54, 80)}, {'turn': 135, 'kind': 'acquired', 'city': 'Pithom', 'at': (58, 88)}]\nrepeated losses [{'at': (54, 80), 'losses': 2, 'latest': 135}]\nlast seen risk [{'city': 'Sais', 'count': 2, 'latest': 135}, {'city': 'Minya', 'count': 1, 'latest': 135}, {'city': 'Tanis', 'count': 1, 'latest': 134}, {'city': 'Rosetta', 'count': 1, 'latest': 135}] (+2 more)\nnearby risk [{'at': (57, 87), 'units': [168], 'nearby': [128], 'transports': []}]\nrush options [('Pithom', 'Farmers', 148)]\nidle 12\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 137 2150 B.C. difficulty 2 barbarians 1 gold 139 tax 4 lux 0 sci 6 cities 11 units 28\n"
+  ],
+  [
+   "f",
+   "155:Trikonter 64,76 hp 10/10 civ 7\n68:Warriors 72,76 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 137 2150 B.C. difficulty 2 barbarians 1 gold 139 tax 4 lux 0 sci 6 cities 11 units 28\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T137 | 215 turns left | points 1/5 | gain points\nGold 139 (est. net 3) | city alerts 9 (estimates)\n  Pithom #33 (0 pts) guards 0/2 | nearby [128]\n  Minya #9 (0 pts) guards 1/2 | nearby [155]\n  Karnak #28 (0 pts) guards 1/2 | nearby [155]\n  Asyut #40 (0 pts) guards 1/2 | nearby [155]\nrepeated losses [{'at': (54, 80), 'losses': 2, 'latest': 135}]\nlast seen risk [{'city': 'Tanis', 'count': 1, 'latest': 134}, {'city': 'Sais', 'count': 1, 'latest': 134}]\nnearby risk [{'at': (57, 87), 'units': [168], 'nearby': [128], 'transports': []}]\nrush options [('Pithom', 'Farmers', 136), ('Karnak', 'School of Scribes', 148)]\nidle 12\n"
+  ],
+  [
+   "e",
+   "Research choices 12 Code of Laws, 36 Horseback Riding, 41 Leather Armor, 80 Synchronized Rowing, 87 The Wheel\nQUESTION {\"ask\": \"research\", \"default\": 12} -> {'answer': 12}\n> e:   * Discovery(9)\nturn 138 2140 B.C. difficulty 2 barbarians 1 gold 142 tax 4 lux 0 sci 6 cities 11 units 28\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 138 2140 B.C. difficulty 2 barbarians 1 gold 142 tax 4 lux 0 sci 6 cities 11 units 28\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 5, 6, 9, 11, 13, 22, 23, 24, 32, 46, 47, 65, 79, 86, 88], \"gold\": 142, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 198, \"research_progress\": 13, \"researching\": 12, \"science\": 6, \"tax\": 4, \"city_science\": 14, \"research_name\": \"Code of Laws\"}"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "c",
+   "3:Memphis 55,87 size 3 food +2 sh 3 tax 1 builds City Walls 58/80 price 44 units 4 [Palace,School of Scribes,City Walls]\n9:Minya 65,81 size 1 food +0 sh 2 tax 0 builds Farmers 48/40 price None units 1 []\n12:Tanis 55,83 size 2 food +1 sh 2 tax 2 builds City Walls 18/80 price 124 units 2 []\n21:Rosetta 70,78 size 3 food +1 sh 0 tax 1 builds Skirmishers 0/10 price 50 units 5 []\n22:Damietta 59,83 size 2 food +1 sh 2 tax 1 builds School of Scribes 24/80 price 112 units 2 []\n28:Karnak 63,79 size 1 food +1 sh 1 tax 0 builds School of Scribes 7/80 price 146 units 2 [School of Scribes]\n30:Sais 60,80 size 2 food +2 sh 1 tax 1 builds Skirmishers 7/10 price 6 units 3 []\n31:Meidum 61,85 size 1 food +2 sh 2 tax 0 builds Farmers 40/40 price None units 0 []\n33:Pithom 58,88 size 1 food +1 sh 2 tax 0 builds Farmers 6/40 price 125 units 0 []\n39:Amarna 77,75 size 1 food +1 sh 1 tax 0 builds Farmers 8/40 price 115 units 2 []\n40:Asyut 64,84 size 1 food +0 sh 2 tax 0 builds Farmers 68/40 price None units 1 []\n"
+  ],
+  [
+   "m 168 58,88",
+   "> m 168 58,88: moved | 168:Skirmishers* 58,88 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "home 168",
+   "> home 168: home-city-set 33 | 168:Skirmishers* 58,88 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "fort 168",
+   "> fort 168: fortified | 168:Skirmishers* 58,88 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 117 64,84",
+   "> m 117 64,84: moved | 117:Skirmishers 64,84 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "home 117",
+   "> home 117: home-city-set 40 | 117:Skirmishers 64,84 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "fort 117",
+   "> fort 117: fortified | 117:Skirmishers 64,84 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 164 65,85",
+   "> m 164 65,85: moved | 164:Farmers 65,85 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 15 60,84",
+   "> m 15 60,84: moved | 15:Skirmishers 60,84 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 15 61,85",
+   "> m 15 61,85: REFUSED no moves left\n"
+  ],
+  [
+   "home 15",
+   "> home 15: goto-set | 15:Skirmishers 60,84 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "fort 15",
+   "> fort 15: fortified | 15:Skirmishers 60,84 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "research-next 54 41",
+   "Research priorities [54, 41]"
+  ],
+  [
+   "checklist",
+   "> checklist: T138 | 214 turns left | points 1/5 | gain points\nGold 142 (est. net 3) | city alerts 4 (estimates)\n  Pithom #33 (0 pts) guards 1/2 | nearby [128]\n  Memphis #3 (1 pts) guards 4/3 | nearby [128]\n  Meidum #31 (0 pts) guards 0/1 | nearby []\n  Tanis #12 (0 pts) guards 2/2 | nearby [128]\nrepeated losses [{'at': (54, 80), 'losses': 2, 'latest': 135}]\nlast seen risk [{'city': 'Minya', 'count': 1, 'latest': 137}, {'city': 'Rosetta', 'count': 1, 'latest': 137}, {'city': 'Karnak', 'count': 1, 'latest': 137}, {'city': 'Sais', 'count': 1, 'latest': 137}] (+1 more)\nrush options [('Pithom', 'Farmers', 125)]\nidle 11\n"
+  ],
+  [
+   "e",
+   "> e:   * Meidum grew\n  * Meidum built a unit\nturn 139 2130 B.C. difficulty 2 barbarians 1 gold 145 tax 4 lux 0 sci 6 cities 11 units 29\n"
+  ],
+  [
+   "f",
+   "155:Trikonter 64,76 hp 10/10 civ 7\n68:Warriors 72,76 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 139 2130 B.C. difficulty 2 barbarians 1 gold 145 tax 4 lux 0 sci 6 cities 11 units 29\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T139 | 213 turns left | points 1/5 | gain points\nGold 145 (est. net 3) | city alerts 9 (estimates)\n  Minya #9 (0 pts) guards 1/2 | nearby [155]\n  Karnak #28 (0 pts) guards 1/2 | nearby [155]\n  Pithom #33 (0 pts) guards 1/2 | nearby [128]\n  Memphis #3 (1 pts) guards 4/3 | nearby [128]\nrepeated losses [{'at': (54, 80), 'losses': 2, 'latest': 135}]\nrush options [('Karnak', 'School of Scribes', 144), ('Pithom', 'Farmers', 115)]\nidle 13\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 140 2120 B.C. difficulty 2 barbarians 1 gold 148 tax 4 lux 0 sci 6 cities 11 units 29\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 140 2120 B.C. difficulty 2 barbarians 1 gold 148 tax 4 lux 0 sci 6 cities 11 units 29\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T140 | 212 turns left | points 1/5 | gain points\nGold 148 (est. net 3) | city alerts 4 (estimates)\n  Pithom #33 (0 pts) guards 1/2 | nearby [128]\n  Memphis #3 (1 pts) guards 4/3 | nearby [128]\n  Meidum #31 (0 pts) guards 0/1 | nearby []\n  Tanis #12 (0 pts) guards 2/2 | nearby [128]\nrepeated losses [{'at': (54, 80), 'losses': 2, 'latest': 135}]\nlast seen risk [{'city': 'Minya', 'count': 1, 'latest': 139}, {'city': 'Rosetta', 'count': 1, 'latest': 139}, {'city': 'Karnak', 'count': 1, 'latest': 139}, {'city': 'Sais', 'count': 1, 'latest': 139}] (+1 more)\nrush options [('Pithom', 'Farmers', 105)]\nidle 13\n"
+  ],
+  [
+   "e",
+   "> e:   * Sais built a unit\nturn 141 2110 B.C. difficulty 2 barbarians 1 gold 151 tax 4 lux 0 sci 6 cities 11 units 30\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 141 2110 B.C. difficulty 2 barbarians 1 gold 151 tax 4 lux 0 sci 6 cities 11 units 30\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 5, 6, 9, 11, 13, 22, 23, 24, 32, 46, 47, 65, 79, 86, 88], \"gold\": 151, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 198, \"research_progress\": 55, \"researching\": 12, \"science\": 6, \"tax\": 4, \"city_science\": 14, \"research_name\": \"Code of Laws\"}"
+  ],
+  [
+   "improve 12 6",
+   "prod-set"
+  ],
+  [
+   "m 164 65,83",
+   "> m 164 65,83: moved | 164:Farmers 65,83 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 117 64,84",
+   "\n"
+  ],
+  [
+   "fort 117",
+   "> fort 117: fortified | 117:Skirmishers 64,84 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 15 61,85",
+   "> m 15 61,85: moved | 15:Skirmishers 61,85 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "fort 15",
+   "> fort 15: fortified | 15:Skirmishers 61,85 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T141 | 211 turns left | points 1/5 | gain points\nGold 151 (est. net 3) | city alerts 3 (estimates)\n  Pithom #33 (0 pts) guards 1/2 | nearby [128]\n  Memphis #3 (1 pts) guards 4/3 | nearby [128]\n  Tanis #12 (0 pts) guards 2/2 | nearby [128]\nrepeated losses [{'at': (54, 80), 'losses': 2, 'latest': 135}]\nlast seen risk [{'city': 'Minya', 'count': 1, 'latest': 139}, {'city': 'Rosetta', 'count': 1, 'latest': 139}, {'city': 'Karnak', 'count': 1, 'latest': 139}, {'city': 'Sais', 'count': 1, 'latest': 139}] (+1 more)\nrush options [('Pithom', 'Farmers', 95)]\nidle 13\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 142 2100 B.C. difficulty 2 barbarians 1 gold 154 tax 4 lux 0 sci 6 cities 11 units 30\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 142 2100 B.C. difficulty 2 barbarians 1 gold 154 tax 4 lux 0 sci 6 cities 11 units 30\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T142 | 210 turns left | points 1/5 | gain points\nGold 154 (est. net 3) | city alerts 3 (estimates)\n  Pithom #33 (0 pts) guards 1/2 | nearby [128]\n  Memphis #3 (1 pts) guards 4/3 | nearby [128]\n  Tanis #12 (0 pts) guards 2/2 | nearby [128]\nrepeated losses [{'at': (54, 80), 'losses': 2, 'latest': 135}]\nlast seen risk [{'city': 'Minya', 'count': 1, 'latest': 139}, {'city': 'Rosetta', 'count': 1, 'latest': 139}, {'city': 'Karnak', 'count': 1, 'latest': 139}, {'city': 'Sais', 'count': 1, 'latest': 139}] (+1 more)\nrush options [('Pithom', 'Farmers', 85)]\nidle 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 143 2090 B.C. difficulty 2 barbarians 1 gold 157 tax 4 lux 0 sci 6 cities 11 units 30\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 143 2090 B.C. difficulty 2 barbarians 1 gold 157 tax 4 lux 0 sci 6 cities 11 units 30\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T143 | 209 turns left | points 1/5 | gain points\nGold 157 (est. net 3) | city alerts 3 (estimates)\n  Pithom #33 (0 pts) guards 1/2 | nearby [128]\n  Memphis #3 (1 pts) guards 4/3 | nearby [128]\n  Tanis #12 (0 pts) guards 2/2 | nearby [128]\nrepeated losses [{'at': (54, 80), 'losses': 2, 'latest': 135}]\nrush options [('Pithom', 'Farmers', 76)]\nidle 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 144 2080 B.C. difficulty 2 barbarians 1 gold 160 tax 4 lux 0 sci 6 cities 11 units 30\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 144 2080 B.C. difficulty 2 barbarians 1 gold 160 tax 4 lux 0 sci 6 cities 11 units 30\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 5, 6, 9, 11, 13, 22, 23, 24, 32, 46, 47, 65, 79, 86, 88], \"gold\": 160, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 198, \"research_progress\": 97, \"researching\": 12, \"science\": 6, \"tax\": 4, \"city_science\": 14, \"research_name\": \"Code of Laws\"}"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "c",
+   "3:Memphis 55,87 size 3 food +2 sh 3 tax 1 builds City Walls 76/80 price 8 units 4 [Palace,School of Scribes,City Walls]\n9:Minya 65,81 size 1 food +0 sh 2 tax 0 builds Farmers 60/40 price None units 1 []\n12:Tanis 55,83 size 2 food +1 sh 2 tax 2 builds School of Scribes 30/80 price 100 units 2 []\n21:Rosetta 70,78 size 3 food +1 sh 0 tax 1 builds Skirmishers 0/10 price 50 units 5 []\n22:Damietta 59,83 size 2 food +1 sh 3 tax 1 builds School of Scribes 42/80 price 76 units 2 []\n28:Karnak 63,79 size 1 food +1 sh 1 tax 0 builds School of Scribes 13/80 price 134 units 2 [School of Scribes]\n30:Sais 60,80 size 2 food +2 sh 0 tax 1 builds Skirmishers 0/10 price 50 units 4 []\n31:Meidum 61,85 size 1 food +1 sh 1 tax 0 builds Farmers 5/40 price 131 units 2 []\n33:Pithom 58,88 size 1 food +1 sh 2 tax 0 builds Farmers 18/40 price 68 units 1 []\n39:Amarna 77,75 size 1 food +1 sh 1 tax 0 builds Farmers 14/40 price 85 units 2 []\n40:Asyut 64,84 size 1 food +0 sh 1 tax 0 builds Farmers 74/40 price None units 2 []\n"
+  ],
+  [
+   "u Farmers",
+   "187:Farmers 77,75 hp 20/20 mv 1\n173:Farmers 63,79 hp 20/20 mv 1\n164:Farmers 65,83 hp 20/20 mv 1\n196:Farmers 61,85 hp 20/20 mv 1\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T144 | 208 turns left | points 1/5 | gain points\nGold 160 (est. net 3) | city alerts 3 (estimates)\n  Pithom #33 (0 pts) guards 1/2 | nearby [128]\n  Memphis #3 (1 pts) guards 4/3 | nearby [128]\n  Tanis #12 (0 pts) guards 2/2 | nearby [128]\nrepeated losses [{'at': (54, 80), 'losses': 2, 'latest': 135}]\nrush options [('Pithom', 'Farmers', 68)]\nidle 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 145 2070 B.C. difficulty 2 barbarians 1 gold 163 tax 4 lux 0 sci 6 cities 11 units 30\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 145 2070 B.C. difficulty 2 barbarians 1 gold 163 tax 4 lux 0 sci 6 cities 11 units 30\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T145 | 207 turns left | points 1/5 | gain points\nGold 163 (est. net 3) | city alerts 3 (estimates)\n  Pithom #33 (0 pts) guards 1/2 | nearby [128]\n  Memphis #3 (1 pts) guards 4/3 | nearby [128]\n  Tanis #12 (0 pts) guards 2/2 | nearby [128]\nrush options [('Pithom', 'Farmers', 60)]\nidle 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 146 2060 B.C. difficulty 2 barbarians 1 gold 166 tax 4 lux 0 sci 6 cities 11 units 30\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 146 2060 B.C. difficulty 2 barbarians 1 gold 166 tax 4 lux 0 sci 6 cities 11 units 30\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T146 | 206 turns left | points 1/5 | gain points\nGold 166 (est. net 3) | city alerts 3 (estimates)\n  Pithom #33 (0 pts) guards 1/2 | nearby [128]\n  Memphis #3 (1 pts) guards 4/3 | nearby [128]\n  Tanis #12 (0 pts) guards 2/2 | nearby [128]\nrush options [('Pithom', 'Farmers', 52)]\nidle 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 147 2050 B.C. difficulty 2 barbarians 1 gold 169 tax 4 lux 0 sci 6 cities 11 units 30\n"
+  ],
+  [
+   "f",
+   "155:Trikonter 62,76 hp 10/10 civ 7\n68:Warriors 72,76 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n189:Farmers 54,90 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 147 2050 B.C. difficulty 2 barbarians 1 gold 169 tax 4 lux 0 sci 6 cities 11 units 30\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T147 | 205 turns left | points 1/5 | gain points\nGold 169 (est. net 3) | city alerts 10 (estimates)\n  Minya #9 (0 pts) guards 1/2 | nearby [155]\n  Karnak #28 (0 pts) guards 1/2 | nearby [155]\n  Meidum #31 (0 pts) guards 1/2 | nearby [155]\n  Pithom #33 (0 pts) guards 1/2 | nearby [128]\nrush options [('Karnak', 'School of Scribes', 128), ('Meidum', 'Farmers', 115), ('Pithom', 'Farmers', 44)]\nidle 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 148 2040 B.C. difficulty 2 barbarians 1 gold 172 tax 4 lux 0 sci 6 cities 11 units 30\n"
+  ],
+  [
+   "f",
+   "68:Warriors 72,76 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 148 2040 B.C. difficulty 2 barbarians 1 gold 172 tax 4 lux 0 sci 6 cities 11 units 30\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T148 | 204 turns left | points 1/5 | gain points\nGold 172 (est. net 3) | city alerts 3 (estimates)\n  Pithom #33 (0 pts) guards 1/2 | nearby [128]\n  Memphis #3 (1 pts) guards 4/3 | nearby [128]\n  Tanis #12 (0 pts) guards 2/2 | nearby [128]\nlast seen risk [{'city': 'Minya', 'count': 1, 'latest': 147}, {'city': 'Rosetta', 'count': 1, 'latest': 147}, {'city': 'Damietta', 'count': 1, 'latest': 147}, {'city': 'Karnak', 'count': 1, 'latest': 147}] (+3 more)\nrush options [('Pithom', 'Farmers', 37)]\nidle 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 149 2030 B.C. difficulty 2 barbarians 1 gold 175 tax 4 lux 0 sci 6 cities 11 units 30\n"
+  ],
+  [
+   "f",
+   "155:Trikonter 64,76 hp 10/10 civ 7\n68:Warriors 72,76 hp 10/10 civ 0\n194:Bronze Infantry I 78,78 hp 10/10 civ 0\n185:Royal Envoy 78,78 hp 10/10 civ 0\n128:Desert Raiders 52,88 hp 20/20 civ 0\n189:Farmers 54,90 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 149 2030 B.C. difficulty 2 barbarians 1 gold 175 tax 4 lux 0 sci 6 cities 11 units 30\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 5, 6, 9, 11, 13, 22, 23, 24, 32, 46, 47, 65, 79, 86, 88], \"gold\": 175, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 198, \"research_progress\": 167, \"researching\": 12, \"science\": 6, \"tax\": 4, \"city_science\": 14, \"research_name\": \"Code of Laws\"}"
+  ],
+  [
+   "research-next clear",
+   "Research priorities []"
+  ]
+ ],
+ "game": {
+  "scenario": "Scenario/AE3500 Egyptians Prince Roving/AE-3500B.SCN",
+  "civ": 4,
+  "seed": 32104,
+  "policy": "original-units-1",
+  "commit": "ebcf3c06",
+  "corrections": 6194331862,
+  "difficulty": 2,
+  "barbarian_level": 1,
+  "orders": [
+   {
+    "action": "rates",
+    "tax": 4,
+    "science": 6
+   },
+   {
+    "action": "goto",
+    "unit": 10,
+    "to": [
+     54,
+     90
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 11,
+    "to": [
+     54,
+     90
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 10
+   },
+   {
+    "action": "fortify",
+    "unit": 11
+   },
+   {
+    "action": "buy",
+    "city": 3
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 3,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "buy",
+    "city": 9
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 2
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 97,
+    "to": [
+     55,
+     83
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 98,
+    "to": [
+     55,
+     83
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 92,
+    "to": [
+     58,
+     88
+    ]
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 24
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 97
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 92
+   },
+   {
+    "action": "fortify",
+    "unit": 98
+   },
+   {
+    "action": "build",
+    "city": 13,
+    "unit_type": 5
+   },
+   {
+    "action": "build",
+    "city": 12,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 65
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 0
+   },
+   {
+    "action": "build",
+    "city": 12,
+    "unit_type": 0
+   },
+   {
+    "action": "build",
+    "city": 13,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 15
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     56,
+     80
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     57,
+     79
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     59,
+     79
+    ]
+   },
+   {
+    "answer": 13
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     60,
+     80
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     55,
+     89
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     56,
+     88
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     61,
+     81
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     58,
+     88
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     55,
+     87
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 103,
+    "to": [
+     57,
+     83
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 103,
+    "to": [
+     58,
+     84
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 106,
+    "to": [
+     54,
+     88
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 106,
+    "to": [
+     52,
+     88
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     62,
+     80
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     56,
+     86
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 4,
+    "to": [
+     54,
+     88
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 4,
+    "to": [
+     52,
+     88
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 103,
+    "to": [
+     57,
+     85
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 103
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     63,
+     79
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 4
+   },
+   {
+    "action": "fortify",
+    "unit": 106
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     57,
+     85
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 113
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     64,
+     78
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     65,
+     77
+    ]
+   },
+   {
+    "action": "build",
+    "city": 3,
+    "unit_type": 5
+   },
+   {
+    "action": "fortify",
+    "unit": 97
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     66,
+     78
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     59,
+     87
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     59,
+     85
+    ]
+   },
+   {
+    "answer": 22
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     59,
+     87
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     58,
+     88
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     67,
+     79
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     69,
+     79
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     70,
+     78
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 84,
+    "to": [
+     57,
+     83
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 104,
+    "to": [
+     56,
+     86
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 104,
+    "to": [
+     57,
+     85
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 84,
+    "to": [
+     58,
+     84
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 104,
+    "to": [
+     58,
+     84
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     71,
+     77
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     70,
+     78
+    ]
+   },
+   {
+    "action": "build",
+    "city": 21,
+    "unit_type": 5
+   },
+   {
+    "action": "buy",
+    "city": 21
+   },
+   {
+    "action": "move",
+    "unit": 84,
+    "to": [
+     59,
+     83
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 104,
+    "to": [
+     59,
+     83
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 84
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 18
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     72,
+     78
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 84,
+    "to": [
+     54,
+     92
+    ]
+   },
+   {
+    "answer": 23
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "home_city",
+    "unit": 97
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 5
+   },
+   {
+    "action": "buy",
+    "city": 9
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 116,
+    "to": [
+     54,
+     92
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 84,
+    "to": [
+     54,
+     94
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 104,
+    "to": [
+     60,
+     82
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     74,
+     78
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 116,
+    "to": [
+     54,
+     94
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 84
+   },
+   {
+    "action": "move",
+    "unit": 104,
+    "to": [
+     59,
+     83
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 104
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     75,
+     77
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     77,
+     77
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     72,
+     78
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     78,
+     76
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     74,
+     78
+    ]
+   },
+   {
+    "answer": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     79,
+     75
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     76,
+     78
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     79,
+     73
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     78,
+     78
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     78,
+     74
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     77,
+     73
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     79,
+     77
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     77,
+     71
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     78,
+     76
+    ]
+   },
+   {
+    "action": "build",
+    "city": 3,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 106,
+    "to": [
+     54,
+     88
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 106,
+    "to": [
+     54,
+     90
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     54,
+     88
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     54,
+     90
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 106
+   },
+   {
+    "action": "home_city",
+    "unit": 120
+   },
+   {
+    "action": "fortify",
+    "unit": 106
+   },
+   {
+    "action": "fortify",
+    "unit": 120
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     77,
+     69
+    ]
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     77,
+     71
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     57,
+     87
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     55,
+     87
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 97
+   },
+   {
+    "action": "fortify",
+    "unit": 97
+   },
+   {
+    "answer": 32
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 129,
+    "to": [
+     58,
+     84
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     77,
+     73
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 130
+   },
+   {
+    "action": "fortify",
+    "unit": 116
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 129,
+    "to": [
+     58,
+     82
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     78,
+     74
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 129,
+    "to": [
+     59,
+     81
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 130,
+    "to": [
+     54,
+     88
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 130,
+    "to": [
+     55,
+     87
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     78,
+     76
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 129,
+    "to": [
+     60,
+     80
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 130,
+    "to": [
+     56,
+     86
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 130,
+    "to": [
+     57,
+     85
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     77,
+     77
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 130,
+    "to": [
+     58,
+     84
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 130,
+    "to": [
+     58,
+     82
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     76,
+     78
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 130,
+    "to": [
+     59,
+     81
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 130,
+    "to": [
+     60,
+     80
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 129
+   },
+   {
+    "action": "home_city",
+    "unit": 130
+   },
+   {
+    "action": "fortify",
+    "unit": 130
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     74,
+     78
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 22,
+    "unit_type": 5
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 5
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     55,
+     89
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     56,
+     88
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 111,
+    "to": [
+     54,
+     82
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     59,
+     87
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     73,
+     79
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     69,
+     79
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 138,
+    "to": [
+     54,
+     88
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 138,
+    "to": [
+     55,
+     87
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 136,
+    "to": [
+     57,
+     83
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 136,
+    "to": [
+     55,
+     83
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     58,
+     88
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     60,
+     86
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     72,
+     80
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     68,
+     80
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     79,
+     75
+    ]
+   },
+   {
+    "answer": 79
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 136,
+    "to": [
+     54,
+     82
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     59,
+     87
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     60,
+     86
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     59,
+     85
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     71,
+     81
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     66,
+     80
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     80,
+     74
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 111,
+    "to": [
+     55,
+     81
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 136,
+    "to": [
+     55,
+     81
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     61,
+     85
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     61,
+     85
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     64,
+     80
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     70,
+     80
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 115
+   },
+   {
+    "action": "home_city",
+    "unit": 120
+   },
+   {
+    "action": "fortify",
+    "unit": 120
+   },
+   {
+    "action": "move",
+    "unit": 111,
+    "to": [
+     54,
+     80
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 136,
+    "to": [
+     54,
+     80
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 136
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     63,
+     79
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     69,
+     79
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 111
+   },
+   {
+    "action": "home_city",
+    "unit": 136
+   },
+   {
+    "action": "fortify",
+    "unit": 136
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     61,
+     79
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     68,
+     78
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     78,
+     74
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     66,
+     78
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     61,
+     77
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     77,
+     73
+    ]
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 146,
+    "to": [
+     56,
+     86
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     55,
+     85
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     64,
+     78
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     76,
+     72
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 146,
+    "to": [
+     57,
+     85
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     57,
+     85
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     62,
+     78
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     63,
+     79
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     75,
+     71
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 146,
+    "to": [
+     58,
+     84
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     58,
+     84
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     76,
+     70
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     62,
+     78
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 146,
+    "to": [
+     59,
+     83
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     59,
+     83
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     77,
+     69
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     63,
+     79
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 114
+   },
+   {
+    "answer": 88
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 146,
+    "to": [
+     59,
+     81
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     59,
+     81
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     78,
+     68
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 136,
+    "to": [
+     55,
+     81
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 136,
+    "to": [
+     54,
+     80
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 136
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 146,
+    "to": [
+     60,
+     82
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     60,
+     82
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     77,
+     67
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     64,
+     78
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 146,
+    "to": [
+     61,
+     81
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     61,
+     81
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 146,
+    "to": [
+     62,
+     80
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     62,
+     80
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     65,
+     77
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 146,
+    "to": [
+     63,
+     79
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 97,
+    "to": [
+     63,
+     79
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 97
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 146
+   },
+   {
+    "action": "home_city",
+    "unit": 97
+   },
+   {
+    "action": "fortify",
+    "unit": 97
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     66,
+     78
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     77,
+     69
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 119,
+    "to": [
+     58,
+     84
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     61,
+     79
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     77,
+     71
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     68,
+     78
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 46
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 162,
+    "to": [
+     61,
+     79
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 119,
+    "to": [
+     59,
+     83
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     69,
+     79
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     78,
+     72
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 118
+   },
+   {
+    "action": "move",
+    "unit": 119,
+    "to": [
+     58,
+     82
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 162,
+    "to": [
+     62,
+     78
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     62,
+     78
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 164,
+    "to": [
+     57,
+     83
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "home_city",
+    "unit": 5
+   },
+   {
+    "action": "fortify",
+    "unit": 5
+   },
+   {
+    "action": "move",
+    "unit": 165,
+    "to": [
+     77,
+     73
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     77,
+     73
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 119,
+    "to": [
+     59,
+     81
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 164,
+    "to": [
+     58,
+     82
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     70,
+     78
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 165,
+    "to": [
+     77,
+     75
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     77,
+     75
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 118
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     71,
+     79
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 165
+   },
+   {
+    "action": "home_city",
+    "unit": 118
+   },
+   {
+    "action": "fortify",
+    "unit": 118
+   },
+   {
+    "action": "move",
+    "unit": 162,
+    "to": [
+     63,
+     77
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     63,
+     77
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 119,
+    "to": [
+     60,
+     82
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 164,
+    "to": [
+     59,
+     81
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     72,
+     80
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "home_city",
+    "unit": 5
+   },
+   {
+    "action": "fortify",
+    "unit": 5
+   },
+   {
+    "action": "move",
+    "unit": 119,
+    "to": [
+     62,
+     82
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 164,
+    "to": [
+     59,
+     79
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     73,
+     81
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 130,
+    "to": [
+     61,
+     79
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 162,
+    "to": [
+     64,
+     78
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     64,
+     78
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 119,
+    "to": [
+     63,
+     83
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 130,
+    "to": [
+     61,
+     81
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 130,
+    "to": [
+     62,
+     82
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     74,
+     82
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "home_city",
+    "unit": 5
+   },
+   {
+    "action": "fortify",
+    "unit": 5
+   },
+   {
+    "action": "move",
+    "unit": 119,
+    "to": [
+     64,
+     84
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 130,
+    "to": [
+     63,
+     83
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 130,
+    "to": [
+     64,
+     84
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 164,
+    "to": [
+     59,
+     77
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 119
+   },
+   {
+    "action": "home_city",
+    "unit": 130
+   },
+   {
+    "action": "fortify",
+    "unit": 130
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     53,
+     79
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 136,
+    "to": [
+     53,
+     79
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 164,
+    "to": [
+     61,
+     77
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 114,
+    "to": [
+     75,
+     81
+    ]
+   },
+   {
+    "answer": 86
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "talk",
+    "civ": 7
+   },
+   {
+    "action": "move",
+    "unit": 104,
+    "to": [
+     58,
+     84
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 104,
+    "to": [
+     57,
+     85
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 111,
+    "to": [
+     58,
+     84
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 111,
+    "to": [
+     57,
+     85
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 138
+   },
+   {
+    "action": "build",
+    "city": 3,
+    "improvement": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "talk",
+    "civ": 7
+   },
+   {
+    "action": "move",
+    "unit": 104,
+    "to": [
+     56,
+     86
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 104,
+    "to": [
+     55,
+     87
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 104
+   },
+   {
+    "action": "move",
+    "unit": 111,
+    "to": [
+     55,
+     85
+    ]
+   },
+   {
+    "action": "build",
+    "city": 33,
+    "improvement": 6
+   },
+   {
+    "action": "buy",
+    "city": 3
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 2
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "talk",
+    "civ": 7
+   },
+   {
+    "action": "move",
+    "unit": 111,
+    "to": [
+     55,
+     83
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 111
+   },
+   {
+    "action": "fortify",
+    "unit": 111
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     58,
+     82
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 153,
+    "to": [
+     55,
+     89
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 153
+   },
+   {
+    "action": "build",
+    "city": 33,
+    "unit_type": 5
+   },
+   {
+    "action": "buy",
+    "city": 33
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 129,
+    "to": [
+     54,
+     92
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 113
+   },
+   {
+    "action": "move",
+    "unit": 153,
+    "to": [
+     54,
+     90
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 153
+   },
+   {
+    "action": "fortify",
+    "unit": 153
+   },
+   {
+    "action": "move",
+    "unit": 168,
+    "to": [
+     58,
+     84
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 168,
+    "to": [
+     57,
+     85
+    ]
+   },
+   {
+    "action": "build",
+    "city": 13,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 168,
+    "to": [
+     56,
+     86
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 168,
+    "to": [
+     55,
+     87
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 168
+   },
+   {
+    "action": "fortify",
+    "unit": 168
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     59,
+     81
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     59,
+     79
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 106
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 30,
+    "unit_type": 5
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     61,
+     79
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 164,
+    "to": [
+     63,
+     77
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 97
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     62,
+     78
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     63,
+     77
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 117
+   },
+   {
+    "action": "move",
+    "unit": 162,
+    "to": [
+     65,
+     77
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "home_city",
+    "unit": 117
+   },
+   {
+    "action": "move",
+    "unit": 162,
+    "to": [
+     65,
+     79
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     65,
+     79
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 5
+   },
+   {
+    "action": "fortify",
+    "unit": 120
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     62,
+     78
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 162,
+    "to": [
+     65,
+     81
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 5,
+    "to": [
+     65,
+     81
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 5
+   },
+   {
+    "action": "build",
+    "city": 3,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 104
+   },
+   {
+    "action": "fortify",
+    "unit": 168
+   },
+   {
+    "action": "buy",
+    "city": 3
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     64,
+     78
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 164,
+    "to": [
+     65,
+     77
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 162
+   },
+   {
+    "action": "home_city",
+    "unit": 5
+   },
+   {
+    "answer": 11
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 3,
+    "improvement": 8
+   },
+   {
+    "action": "buy",
+    "city": 3
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     65,
+     77
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 117
+   },
+   {
+    "action": "build",
+    "city": 13,
+    "improvement": 8
+   },
+   {
+    "action": "fortify",
+    "unit": 104
+   },
+   {
+    "action": "fortify",
+    "unit": 168
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 28,
+    "improvement": 6
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     64,
+     78
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     64,
+     80
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 164,
+    "to": [
+     65,
+     79
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 120
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 33,
+    "improvement": 8
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     63,
+     79
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     62,
+     78
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 164,
+    "to": [
+     65,
+     77
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 163,
+    "to": [
+     58,
+     84
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 163,
+    "to": [
+     57,
+     85
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 163
+   },
+   {
+    "action": "move",
+    "unit": 106,
+    "to": [
+     54,
+     82
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 106
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 162,
+    "to": [
+     56,
+     88
+    ]
+   },
+   {
+    "action": "build",
+    "city": 20,
+    "improvement": 8
+   },
+   {
+    "action": "move",
+    "unit": 103,
+    "to": [
+     56,
+     86
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 103,
+    "to": [
+     55,
+     87
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 103
+   },
+   {
+    "action": "move",
+    "unit": 48,
+    "to": [
+     58,
+     84
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 48,
+    "to": [
+     57,
+     85
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 48
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     64,
+     78
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     65,
+     77
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 117
+   },
+   {
+    "action": "build",
+    "city": 12,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     64,
+     78
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 164,
+    "to": [
+     65,
+     79
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 129,
+    "to": [
+     58,
+     84
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 129,
+    "to": [
+     57,
+     85
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 129
+   },
+   {
+    "action": "move",
+    "unit": 103,
+    "to": [
+     55,
+     89
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 162
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     64,
+     80
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 168,
+    "to": [
+     57,
+     87
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 164,
+    "to": [
+     65,
+     81
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     64,
+     82
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 166,
+    "to": [
+     60,
+     86
+    ]
+   },
+   {
+    "action": "build",
+    "city": 22,
+    "unit_type": 5
+   },
+   {
+    "action": "fortify",
+    "unit": 162
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 166,
+    "to": [
+     59,
+     87
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     60,
+     86
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 120
+   },
+   {
+    "action": "move",
+    "unit": 164,
+    "to": [
+     65,
+     83
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     65,
+     83
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 117
+   },
+   {
+    "action": "move",
+    "unit": 168,
+    "to": [
+     56,
+     86
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 168,
+    "to": [
+     57,
+     85
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 168
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 9
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 164,
+    "to": [
+     65,
+     85
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     65,
+     85
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 117
+   },
+   {
+    "action": "move",
+    "unit": 166,
+    "to": [
+     57,
+     87
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 168,
+    "to": [
+     57,
+     87
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 168
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "home_city",
+    "unit": 168
+   },
+   {
+    "action": "move",
+    "unit": 164,
+    "to": [
+     65,
+     83
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     65,
+     83
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 117
+   },
+   {
+    "action": "move",
+    "unit": 106,
+    "to": [
+     54,
+     80
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 106
+   },
+   {
+    "action": "build",
+    "city": 22,
+    "improvement": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     64,
+     84
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 117
+   },
+   {
+    "action": "move",
+    "unit": 164,
+    "to": [
+     65,
+     81
+    ]
+   },
+   {
+    "action": "buy",
+    "city": 28
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 168,
+    "to": [
+     56,
+     88
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 168,
+    "to": [
+     58,
+     88
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 166,
+    "to": [
+     58,
+     88
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 168
+   },
+   {
+    "action": "move",
+    "unit": 164,
+    "to": [
+     65,
+     83
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     65,
+     83
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 117
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 166
+   },
+   {
+    "action": "home_city",
+    "unit": 168
+   },
+   {
+    "action": "move",
+    "unit": 168,
+    "to": [
+     57,
+     87
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 168
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     59,
+     81
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     58,
+     82
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 15
+   },
+   {
+    "action": "fortify",
+    "unit": 15
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 12
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 168,
+    "to": [
+     58,
+     88
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 168
+   },
+   {
+    "action": "fortify",
+    "unit": 168
+   },
+   {
+    "action": "move",
+    "unit": 117,
+    "to": [
+     64,
+     84
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 117
+   },
+   {
+    "action": "fortify",
+    "unit": 117
+   },
+   {
+    "action": "move",
+    "unit": 164,
+    "to": [
+     65,
+     85
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     58,
+     84
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     60,
+     84
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 15
+   },
+   {
+    "action": "fortify",
+    "unit": 15
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 12,
+    "improvement": 6
+   },
+   {
+    "action": "move",
+    "unit": 164,
+    "to": [
+     65,
+     83
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 117
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     61,
+     85
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 15
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   }
+  ]
+ }
+}

@@ -47,3 +47,9 @@ A scripted Urartian attack razed Nimit Ishtar at T70 with four unfortified skirm
 The southern and southeastern screen supported 11 towns by T98. The first replacement mounted scout was lost after stepping toward an unverified occupant. The treaty with Persia signed on T86 lapsed and relations returned to war in this branch. [T98 development](ur-development.json)
 
 The next two escorted sites brought the count to 13. At T107 Persia offered two 100-gold payments during the exchange that restored peace. Recurring net income was 8 gold per turn before the latest schools and 6 afterward. The schools at Nineveh, Ashur, Khorsabad and Calah contributed to the research effort, which reached 18 science per turn. Organized Warfare completed at T108 and Horse Training began. Nineveh retained its Palace Guard. The active southern route still needs a reliable crossing and an occupation force for Ur. [T109 research and diplomacy checkpoint](nineveh-industry.json)
+
+### Southern staging and government
+
+I lost a second southern scout by stepping onto (125,57) after the defender disappeared from the current view. An escorted Farmer took the settlement route instead. Suri was founded at (120,46) and Wassugani at (116,50). All 15 towns had guards when the northern threat abated. The last stretch to Ur remains the next reconnaissance problem.
+
+Monarchy was learned at T142 and installed at T144. At T150, 70% science produced 26 science per turn, compared with 21 at T133. The extra 5 science per turn cost most of the recurring tax surplus. The walled capital and closer southern staging towns are in place. [T150 southern line](ur-supply.json)

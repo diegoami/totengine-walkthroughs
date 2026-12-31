@@ -1,0 +1,8262 @@
+{
+ "practice": true,
+ "source": "ae-greeks-minos-t153-32106",
+ "parent": "greek-chariot-research",
+ "question": "Can the veteran escort stop the new Trikonter and open a route north while Bronze Weapons research proceeds?",
+ "summary": "turn 216 1360 B.C. difficulty 2 barbarians 1 gold 557 tax 3 lux 0 sci 7 cities 17 units 97",
+ "visible_sha256": "f3ca5a6ef70a45ed73be0291f09bbc474ee5261c3cd0f2a60b51055300e84b02",
+ "commands": [
+  [
+   "research-next 30 36 33",
+   "Research priorities [30, 36, 33]"
+  ],
+  [
+   "b 11 39 3",
+   "     5   7   9   11  13  15  17  \n 36:   p   ~   p   ~           \n 37: ~   p   ~   ~   ~           \n 38:   ~   h   ~   ~!t ~       \n 39: ~   ~   ~   ~   ~   ~       \n 40:   ~   ~   @9  ~   ~   ~   \n 41:     ~   ~   ~   ~   ~   ~   \n 42:       ~   ~   ~   ~   ~   \n"
+  ],
+  [
+   "m 219 11,39",
+   "> m 219 11,39: moved | 219:Pentekonter* 11,39 hp 10/10 mv 3\n"
+  ],
+  [
+   "odds 219 12,38",
+   "> odds 219 12,38: {\"unit\": 219, \"target\": [12, 38], \"seen\": [348], \"win_estimate\": 1.0, \"adjacent\": true, \"moves_left\": 12, \"stack_mates\": [], \"walls\": null, \"defender_estimate\": 348, \"attack\": 48, \"defence\": 8, \"firepower\": [1, 1], \"mean_hp_if_won\": 8.97, \"mean_hp_lost\": 1.03, \"veteran\": true, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "m 219 12,38",
+   "> m 219 12,38: attack won | 219:Pentekonter* 11,39 hp 9/10 mv 2\n"
+  ],
+  [
+   "u Pentekonter",
+   "219:Pentekonter* 11,39 hp 9/10 mv 2\n"
+  ],
+  [
+   "b 11 39 3",
+   "     5   7   9   11  13  15  17  \n 36:   p   ~   p   ~           \n 37: ~   p   ~   ~   ~           \n 38:   ~   h   ~   ~   ~       \n 39: ~   ~   ~   ~P  ~   ~       \n 40:   ~   ~   @8  ~   ~   ~   \n 41:     ~   ~   ~   ~   ~   ~   \n 42:       ~   ~   ~   ~   ~   \n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 4,36 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 182 1700 B.C. difficulty 2 barbarians 1 gold 93 tax 3 lux 0 sci 7 cities 16 units 86\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "m 219 10,40",
+   "> m 219 10,40: moved | 219:Pentekonter* 10,40 hp 9/10 mv 1\n"
+  ],
+  [
+   "m 338 15,21",
+   "> m 338 15,21: REFUSED move refused\n"
+  ],
+  [
+   "m 242 15,21",
+   "> m 242 15,21: REFUSED no moves left\n"
+  ],
+  [
+   "m 201 2,28",
+   "> m 201 2,28: moved | 201:Spearmen 2,28 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 255 2,28",
+   "> m 255 2,28: moved | 255:Farmers 2,28 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 303 11,19",
+   "> m 303 11,19: moved | 303:Spearmen 11,19 hp 10/10 mv 0\n"
+  ],
+  [
+   "b 11 17 4",
+   "     3   5   7   9   11  13  15  17  19  \n 13:         h   f   h                   \n 14:           p   f   f               \n 15:             g   g   g               \n 16:               p   ~               \n 17:             h   g   ~               \n 18:               m   h               \n 19:         f   h   fS  ~               \n 20:       p   f   h   h   ~           \n 21:     p   h   p   @4  p   ~           \n"
+  ],
+  [
+   "improve 43 8",
+   "prod-set"
+  ],
+  [
+   "checklist",
+   "> checklist: T182 | 170 turns left | points 1/5 | gain points\nGold 93 (est. net 6) | city alerts 16 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Iolkos #79 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217, 251]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217, 251]\nlast seen risk [{'city': 'Mycenae', 'count': 1, 'latest': 182}, {'city': 'Corinth', 'count': 1, 'latest': 182}, {'city': 'Pylos', 'count': 1, 'latest': 182}, {'city': 'Pelion', 'count': 1, 'latest': 182}]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Argos', 'School of Scribes', 320), ('Iolkos', 'Spearmen', 37)]\nidle 51\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 183 1690 B.C. difficulty 2 barbarians 1 gold 99 tax 3 lux 0 sci 7 cities 16 units 86\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 5,37 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 183 1690 B.C. difficulty 2 barbarians 1 gold 99 tax 3 lux 0 sci 7 cities 16 units 86\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "b 16 22 4",
+   "     8   10  12  14  16  18  20  22  24  \n 18:     m   h                           \n 19:   h   fS  ~                       \n 20: f   h   h   ~                       \n 21:   p   @4  p   ~                   \n 22: @1  h   p   gF  p                   \n 23:   h   h   @6  ~                   \n 24: ~   @4  h   g   ~                   \n 25:   ~   p   p   h                   \n 26: ~   p   @6  p                       \n"
+  ],
+  [
+   "u Farmers",
+   "338:Farmers 14,22 hp 20/20 mv 1\n181:Farmers 5,27 hp 20/20 mv 1\n250:Farmers 7,27 hp 20/20 mv 1\n255:Farmers 2,28 hp 20/20 mv 1\n307:Farmers 9,29 hp 20/20 mv 1\n"
+  ],
+  [
+   "m 242 15,21",
+   "> m 242 15,21: REFUSED no moves left\n"
+  ],
+  [
+   "m 338 16,22",
+   "> m 338 16,22: moved | 338:Farmers 16,22 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 255 1,29",
+   "> m 255 1,29: moved | 255:Farmers 1,29 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 201 1,29",
+   "> m 201 1,29: moved | 201:Spearmen 1,29 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 303 11,17",
+   "> m 303 11,17: moved | 303:Spearmen 11,17 hp 10/10 mv 0\n"
+  ],
+  [
+   "fort 303",
+   "> fort 303: fortified | 303:Spearmen 11,17 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "improve 23 6",
+   "prod-set"
+  ],
+  [
+   "checklist",
+   "> checklist: T183 | 169 turns left | points 1/5 | gain points\nGold 99 (est. net 6) | city alerts 16 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Iolkos #79 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217, 251]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217, 251]\nlast seen risk [{'city': 'Mycenae', 'count': 1, 'latest': 182}, {'city': 'Corinth', 'count': 1, 'latest': 182}, {'city': 'Pylos', 'count': 1, 'latest': 182}, {'city': 'Pelion', 'count': 1, 'latest': 182}]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Argos', 'School of Scribes', 152), ('Iolkos', 'Spearmen', 28)]\nidle 50\n"
+  ],
+  [
+   "e",
+   "> e:   * Orchomenos built a unit\nturn 184 1680 B.C. difficulty 2 barbarians 1 gold 105 tax 3 lux 0 sci 7 cities 16 units 87\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 11,39 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 184 1680 B.C. difficulty 2 barbarians 1 gold 105 tax 3 lux 0 sci 7 cities 16 units 87\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 32, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 105, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 288, \"research_progress\": 100, \"researching\": 29, \"science\": 7, \"tax\": 3, \"city_science\": 37, \"research_name\": \"Ranged Fire Tactics\"}"
+  ],
+  [
+   "b 16 22 3",
+   "     10  12  14  16  18  20  22  \n 19:   f   ~                   \n 20: h   h   ~   t               \n 21:   @4  pS  ~   p           \n 22: h   p   g   pF  ~           \n 23:   h   @5  ~   h           \n 24: @4  h   g   ~               \n 25:   p   p   h               \n"
+  ],
+  [
+   "m 242 16,22",
+   "> m 242 16,22: REFUSED no moves left\n"
+  ],
+  [
+   "m 338 16,24",
+   "> m 338 16,24: REFUSED move refused\n"
+  ],
+  [
+   "m 303 11,15",
+   "> m 303 11,15: moved | 303:Spearmen 11,15 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 201 2,30",
+   "> m 201 2,30: moved | 201:Spearmen 2,30 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 255 2,30",
+   "> m 255 2,30: moved | 255:Farmers 2,30 hp 20/20 mv 0\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T184 | 168 turns left | points 1/5 | gain points\nGold 105 (est. net 6) | city alerts 16 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Iolkos #79 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217, 251]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\nlast seen risk [{'city': 'Mycenae', 'count': 1, 'latest': 182}, {'city': 'Corinth', 'count': 1, 'latest': 182}, {'city': 'Pylos', 'count': 1, 'latest': 182}, {'city': 'Pelion', 'count': 1, 'latest': 182}]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Argos', 'School of Scribes', 144), ('Iolkos', 'Spearmen', 19)]\nidle 52\n"
+  ],
+  [
+   "e",
+   "> e:   * Argos grew\n  * Olympia built a unit\n  * Elis built a unit\nturn 185 1670 B.C. difficulty 2 barbarians 1 gold 111 tax 3 lux 0 sci 7 cities 16 units 89\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 9,37 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 185 1670 B.C. difficulty 2 barbarians 1 gold 111 tax 3 lux 0 sci 7 cities 16 units 89\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 32, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 111, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 288, \"research_progress\": 140, \"researching\": 29, \"science\": 7, \"tax\": 3, \"city_science\": 40, \"research_name\": \"Ranged Fire Tactics\"}"
+  ],
+  [
+   "found 255",
+   "> found 255: REFUSED too close to a city\n"
+  ],
+  [
+   "home 201",
+   "> home 201: goto-set | 201:Spearmen 2,30 hp 10/10 mv 1 goto\n"
+  ],
+  [
+   "m 338 18,22",
+   "> m 338 18,22: REFUSED move refused\n"
+  ],
+  [
+   "m 303 11,13",
+   "> m 303 11,13: moved | 303:Spearmen 11,13 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "b 11 13 4",
+   "     3   5   7   9   11  13  15  17  19  \n  9:         h   h                       \n 10:       h   p   h                   \n 11:         f   m   ~                   \n 12:       f   h   m   ~               \n 13:         h   f   hS  ~               \n 14:           p   f   f               \n 15:             g   g   g               \n 16:               p   ~               \n 17:             h   g   ~               \n"
+  ],
+  [
+   "improve 40 6",
+   "prod-set"
+  ],
+  [
+   "checklist",
+   "> checklist: T185 | 167 turns left | points 1/5 | gain points\nGold 111 (est. net 6) | city alerts 16 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217, 251]\n  Iolkos #79 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217, 251]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\nlast seen risk [{'city': 'Mycenae', 'count': 1, 'latest': 182}, {'city': 'Corinth', 'count': 1, 'latest': 182}, {'city': 'Pylos', 'count': 1, 'latest': 182}, {'city': 'Pelion', 'count': 1, 'latest': 182}]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Argos', 'School of Scribes', 136), ('Iolkos', 'Spearmen', 11)]\nrepeated no progress [338]\nidle 56\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 186 1660 B.C. difficulty 2 barbarians 1 gold 117 tax 3 lux 0 sci 7 cities 16 units 89\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 9,43 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 186 1660 B.C. difficulty 2 barbarians 1 gold 117 tax 3 lux 0 sci 7 cities 16 units 89\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 32, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 117, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 288, \"research_progress\": 180, \"researching\": 29, \"science\": 7, \"tax\": 3, \"city_science\": 40, \"research_name\": \"Ranged Fire Tactics\"}"
+  ],
+  [
+   "checklist",
+   "> checklist: T186 | 166 turns left | points 1/5 | gain points\nGold 117 (est. net 6) | city alerts 16 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Iolkos #79 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Argos', 'School of Scribes', 128), ('Iolkos', 'Spearmen', 4)]\nrepeated no progress [338]\nidle 56\n"
+  ],
+  [
+   "e",
+   "> e:   * Iolkos built a unit\nturn 187 1650 B.C. difficulty 2 barbarians 1 gold 123 tax 3 lux 0 sci 7 cities 16 units 90\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 13,39 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 187 1650 B.C. difficulty 2 barbarians 1 gold 123 tax 3 lux 0 sci 7 cities 16 units 90\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 32, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 123, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 288, \"research_progress\": 220, \"researching\": 29, \"science\": 7, \"tax\": 3, \"city_science\": 40, \"research_name\": \"Ranged Fire Tactics\"}"
+  ],
+  [
+   "b 11 13 4",
+   "     3   5   7   9   11  13  15  17  19  \n  9:         h   h                       \n 10:       h   p   h                   \n 11:         f   m   ~                   \n 12:       f   h   m   ~               \n 13:         h   f   hS  ~               \n 14:           p   f   f               \n 15:             g   g   g               \n 16:               p   ~               \n 17:             h   g   ~               \n"
+  ],
+  [
+   "m 303 10,12",
+   "> m 303 10,12: moved | 303:Spearmen 10,12 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 338 16,22",
+   "\n"
+  ],
+  [
+   "m 242 16,22",
+   "> m 242 16,22: moved | 242:Spearmen 16,22 hp 10/10 mv 0\n"
+  ],
+  [
+   "fort 242",
+   "> fort 242: fortified | 242:Spearmen 16,22 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "improve 62 6",
+   "prod-set"
+  ],
+  [
+   "q 43",
+   "{\"building\": {\"improvement\": 8, \"name\": \"City Walls\"}, \"can_build\": {\"improvements\": [60, 57, 53, 49, 48, 30, 20, 15, 10, 8, 7, 6, 5, 4, 3, 1], \"units\": [0, 3, 4, 5, 16, 23, 34, 49]}, \"disorder\": false, \"food\": 0, \"food_box\": 0, \"happy\": 0, \"id\": 42, \"improvements\": [], \"index\": 43, \"luxury\": 0, \"name\": \"Pelion\", \"no_price\": null, \"price\": 82, \"required\": 80, \"science\": 3, \"shield_box\": 39, \"shields\": 1, \"size\": 2, \"specialists\": [], \"support\": 0, \"tax\": 2, \"turns\": 41, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [0, 1, 20], \"x\": 10, \"y\": 40}\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T187 | 165 turns left | points 1/5 | gain points\nGold 123 (est. net 6) | city alerts 16 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\n  Tiryns #17 (0 pts) guards 7/2 | nearby [217]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Argos', 'School of Scribes', 120)]\nrepeated no progress [338]\nidle 57\n"
+  ],
+  [
+   "e",
+   "> e:   * Chalcis built Harbor\nturn 188 1640 B.C. difficulty 2 barbarians 1 gold 128 tax 3 lux 0 sci 7 cities 16 units 90\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 12,38 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 188 1640 B.C. difficulty 2 barbarians 1 gold 128 tax 3 lux 0 sci 7 cities 16 units 90\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 32, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 128, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 288, \"research_progress\": 260, \"researching\": 29, \"science\": 7, \"tax\": 3, \"city_science\": 40, \"research_name\": \"Ranged Fire Tactics\"}"
+  ],
+  [
+   "checklist",
+   "> checklist: T188 | 164 turns left | points 1/5 | gain points\nGold 128 (est. net 5) | city alerts 16 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217, 251]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\n  Tiryns #17 (0 pts) guards 7/2 | nearby [217]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Argos', 'School of Scribes', 112)]\nrepeated no progress [338]\nidle 57\n"
+  ],
+  [
+   "e",
+   "Research choices 20 Currency, 26 Civic Planning, 30 Bronze Weapons, 36 Horseback Riding, 46 Map Making, 47 Masonry, 80 Synchronized Rowing\nQUESTION {\"ask\": \"research\", \"default\": 20} -> {'answer': 30}\n> e:   * Discovery(29)\nturn 189 1630 B.C. difficulty 2 barbarians 1 gold 133 tax 3 lux 0 sci 7 cities 16 units 90\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n337:Trikonter 11,39 hp 10/10 civ 7\n251:Minos* 9,41 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 189 1630 B.C. difficulty 2 barbarians 1 gold 133 tax 3 lux 0 sci 7 cities 16 units 90\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 29, 32, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 133, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 300, \"research_progress\": 4, \"researching\": 30, \"science\": 7, \"tax\": 3, \"city_science\": 40, \"research_name\": \"Bronze Weapons\"}"
+  ],
+  [
+   "odds 219 11,39",
+   "> odds 219 11,39: {\"unit\": 219, \"target\": [11, 39], \"seen\": [337], \"win_estimate\": 1.0, \"adjacent\": true, \"moves_left\": 16, \"stack_mates\": [115, 121, 126, 156, 174, 188, 193, 222], \"walls\": null, \"defender_estimate\": 337, \"attack\": 48, \"defence\": 8, \"firepower\": [1, 1], \"mean_hp_if_won\": 8.97, \"mean_hp_lost\": 1.03, \"veteran\": true, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "m 219 11,39",
+   "> m 219 11,39: attack won | 219:Pentekonter* 10,40 hp 9/10 mv 3\n"
+  ],
+  [
+   "u Pentekonter",
+   "219:Pentekonter* 10,40 hp 9/10 mv 3\n"
+  ],
+  [
+   "m 303 9,11",
+   "> m 303 9,11: moved | 303:Spearmen 9,11 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "b 9 11 4",
+   "     1   3   5   7   9   11  13  15  17  \n  7:                                 ~   \n  8:               f                   \n  9:             h   h                   \n 10:           h   p   h               \n 11:             f   mS  ~               \n 12:           f   h   m   ~           \n 13:             h   f   h   ~           \n 14:               p   f   f           \n 15:                 g   g   g           \n"
+  ],
+  [
+   "m 338 14,22",
+   "> m 338 14,22: moved | 338:Farmers 14,22 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 242 14,22",
+   "> m 242 14,22: moved | 242:Spearmen 14,22 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "research-next 36 33 83",
+   "Research priorities [36, 33, 83]"
+  ],
+  [
+   "checklist",
+   "> checklist: T189 | 163 turns left | points 1/5 | gain points\nGold 133 (est. net 5) | city alerts 16 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217, 251]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\n  Tiryns #17 (0 pts) guards 7/2 | nearby [217]\nlast seen risk [{'city': 'Mycenae', 'count': 1, 'latest': 189}, {'city': 'Corinth', 'count': 1, 'latest': 189}, {'city': 'Pylos', 'count': 1, 'latest': 189}, {'city': 'Pelion', 'count': 1, 'latest': 189}]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Argos', 'School of Scribes', 104)]\nidle 56\n"
+  ],
+  [
+   "e",
+   "> e:   * [Mursilis I takes power in Hatti]\nturn 190 1620 B.C. difficulty 2 barbarians 1 gold 138 tax 3 lux 0 sci 7 cities 16 units 90\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 9,43 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 190 1620 B.C. difficulty 2 barbarians 1 gold 138 tax 3 lux 0 sci 7 cities 16 units 90\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "m 303 8,10",
+   "> m 303 8,10: moved | 303:Spearmen 8,10 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "b 8 10 5",
+   "     -2  0   2   4   6   8   10  12  14  16  18  \n  5:                                   ~   ~E  \n  6:                                     ~   ~   \n  7:                                       ~   \n  8:                     f                   ~   \n  9:                   h   h                   \n 10:                 h   pS  h                   \n 11:                   f   m   ~               \n 12:                 f   h   m   ~               \n 13:                   h   f   h   ~           \n 14:                     p   f   f               \n 15:                       g   g   g           \n"
+  ],
+  [
+   "m 338 13,21",
+   "> m 338 13,21: moved | 338:Farmers 13,21 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 242 13,21",
+   "> m 242 13,21: moved | 242:Spearmen 13,21 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "q 9",
+   "{\"building\": {\"improvement\": 6, \"name\": \"School of Scribes\"}, \"can_build\": {\"improvements\": [60, 57, 53, 49, 48, 30, 20, 15, 10, 8, 7, 5, 4, 3, 1], \"units\": [0, 3, 4, 5, 16, 23, 34, 49]}, \"disorder\": false, \"food\": 2, \"food_box\": 12, \"happy\": 0, \"id\": 4, \"improvements\": [{\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}], \"index\": 9, \"luxury\": 0, \"name\": \"Argos\", \"no_price\": null, \"price\": 96, \"required\": 80, \"science\": 9, \"shield_box\": 32, \"shields\": 4, \"size\": 2, \"specialists\": [], \"support\": 0, \"tax\": 2, \"turns\": 12, \"unhappy\": 0, \"upkeep\": 1, \"worked\": [0, 8, 20], \"x\": 9, \"y\": 29}\n"
+  ],
+  [
+   "buy 9",
+   "> buy 9: production-bought\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T190 | 162 turns left | points 1/5 | gain points\nGold 42 (est. net 5) | city alerts 16 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\n  Tiryns #17 (0 pts) guards 7/2 | nearby [217]\nlast seen risk [{'city': 'Mycenae', 'count': 1, 'latest': 189}, {'city': 'Corinth', 'count': 1, 'latest': 189}, {'city': 'Pylos', 'count': 1, 'latest': 189}, {'city': 'Pelion', 'count': 1, 'latest': 189}]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nidle 56\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 191 1610 B.C. difficulty 2 barbarians 1 gold 47 tax 3 lux 0 sci 7 cities 16 units 90\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 12,38 hp 20/20 civ 7\n334:Trikonter 13,39 hp 10/10 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 191 1610 B.C. difficulty 2 barbarians 1 gold 47 tax 3 lux 0 sci 7 cities 16 units 90\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T191 | 161 turns left | points 1/5 | gain points\nGold 47 (est. net 5) | city alerts 16 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217, 251]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\n  Tiryns #17 (0 pts) guards 7/2 | nearby [217]\nlast seen risk [{'city': 'Mycenae', 'count': 1, 'latest': 189}, {'city': 'Corinth', 'count': 1, 'latest': 189}, {'city': 'Pylos', 'count': 1, 'latest': 189}, {'city': 'Pelion', 'count': 1, 'latest': 189}]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nidle 57\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 192 1600 B.C. difficulty 2 barbarians 1 gold 52 tax 3 lux 0 sci 7 cities 16 units 90\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 11,39 hp 20/20 civ 7\n334:Trikonter 11,39 hp 10/10 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 192 1600 B.C. difficulty 2 barbarians 1 gold 52 tax 3 lux 0 sci 7 cities 16 units 90\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 29, 32, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 52, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 300, \"research_progress\": 124, \"researching\": 30, \"science\": 7, \"tax\": 3, \"city_science\": 40, \"research_name\": \"Bronze Weapons\"}"
+  ],
+  [
+   "odds 219 11,39",
+   "> odds 219 11,39: {\"unit\": 219, \"target\": [11, 39], \"seen\": [251, 334], \"win_estimate\": 0.2644, \"adjacent\": true, \"moves_left\": 16, \"stack_mates\": [115, 121, 126, 156, 174, 188, 193, 222], \"walls\": null, \"defender_estimate\": 251, \"attack\": 48, \"defence\": 36, \"firepower\": [1, 1], \"mean_hp_if_won\": 2.73, \"mean_hp_lost\": 9.28, \"veteran\": true, \"defender_veteran\": true, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "m 338 11,21",
+   "> m 338 11,21: moved | 338:Farmers 11,21 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 242 13,19",
+   "> m 242 13,19: REFUSED move refused\n"
+  ],
+  [
+   "b 12 19 5",
+   "     2   4   6   8   10  12  14  16  18  20  22  \n 14:             p   f   f                       \n 15:               g   g   g                   \n 16:                 p   ~                       \n 17:               h   g   ~                   \n 18:                 m   h                       \n 19:           f   h   f   ~                   \n 20:         p   f   h   h   ~   t               \n 21:       p   h   p   @5  pS  ~   p           \n 22:     ~   ~   @2  h   p   g   p   ~           \n 23:   ~   ~   ~   h   h   @5  ~   h           \n 24: ~   p   ~   ~   @5  h   g   ~               \n"
+  ],
+  [
+   "m 303 8,8",
+   "> m 303 8,8: moved | 303:Spearmen 8,8 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "b 8 8 4",
+   "     0   2   4   6   8   10  12  14  16  \n  4:                                 ~   \n  5:                               ~   \n  6:                 g%              ~   \n  7:               p%  p!w             \n  8:             p%  fS  ~               \n  9:               h   h               \n 10:             h   p   h               \n 11:               f   m   ~           \n 12:             f   h   m   ~           \n"
+  ],
+  [
+   "improve 79 6",
+   "prod-set"
+  ],
+  [
+   "checklist",
+   "> checklist: T192 | 160 turns left | points 1/5 | gain points\nGold 52 (est. net 5) | city alerts 16 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/4 | nearby [217, 251, 334]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\n  Tiryns #17 (0 pts) guards 7/2 | nearby [217]\nlast seen risk [{'city': 'Mycenae', 'count': 1, 'latest': 189}, {'city': 'Corinth', 'count': 1, 'latest': 189}, {'city': 'Pylos', 'count': 1, 'latest': 189}, {'city': 'Pelion', 'count': 1, 'latest': 189}]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nidle 56\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 193 1590 B.C. difficulty 2 barbarians 1 gold 57 tax 3 lux 0 sci 7 cities 16 units 90\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n26:Warriors 9,7 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 11,43 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 193 1590 B.C. difficulty 2 barbarians 1 gold 57 tax 3 lux 0 sci 7 cities 16 units 90\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T193 | 159 turns left | points 1/5 | gain points\nGold 57 (est. net 5) | city alerts 16 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\n  Tiryns #17 (0 pts) guards 7/2 | nearby [217]\nlast seen risk [{'city': 'Mycenae', 'count': 1, 'latest': 192}, {'city': 'Corinth', 'count': 1, 'latest': 192}, {'city': 'Pylos', 'count': 1, 'latest': 192}, {'city': 'Pelion', 'count': 1, 'latest': 192}]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nidle 57\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 194 1580 B.C. difficulty 2 barbarians 1 gold 62 tax 3 lux 0 sci 7 cities 16 units 90\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n26:Warriors 9,7 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 9,37 hp 20/20 civ 7\n334:Trikonter 9,41 hp 10/10 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 194 1580 B.C. difficulty 2 barbarians 1 gold 62 tax 3 lux 0 sci 7 cities 16 units 90\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 29, 32, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 62, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 300, \"research_progress\": 204, \"researching\": 30, \"science\": 7, \"tax\": 3, \"city_science\": 40, \"research_name\": \"Bronze Weapons\"}"
+  ],
+  [
+   "odds 219 9,41",
+   "> odds 219 9,41: {\"unit\": 219, \"target\": [9, 41], \"seen\": [334], \"win_estimate\": 1.0, \"adjacent\": true, \"moves_left\": 16, \"stack_mates\": [115, 121, 126, 156, 174, 188, 193, 222], \"walls\": null, \"defender_estimate\": 334, \"attack\": 48, \"defence\": 8, \"firepower\": [1, 1], \"mean_hp_if_won\": 8.97, \"mean_hp_lost\": 1.03, \"veteran\": true, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "m 219 9,41",
+   "> m 219 9,41: attack won | 219:Pentekonter* 10,40 hp 7/10 mv 2\n"
+  ],
+  [
+   "m 303 7,9",
+   "> m 303 7,9: moved | 303:Spearmen 7,9 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 338 11,19",
+   "> m 338 11,19: moved | 338:Farmers 11,19 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 242 11,19",
+   "> m 242 11,19: REFUSED no moves left\n"
+  ],
+  [
+   "b 10 18 5",
+   "     0   2   4   6   8   10  12  14  16  18  20  \n 13:               h   f   h   ~               \n 14:                 p   f   f                   \n 15:                   g   g   g               \n 16:                     p   ~                   \n 17:                   h   g   ~               \n 18:                     m   h                   \n 19:               f   h   fF  ~               \n 20:             p   f   h   h   ~   t           \n 21:           p   h   p   @5  p   ~   p       \n 22:         ~   ~   @2  h   p   g   p   ~       \n 23:   ~   ~   ~   ~   h   h   @5  ~   h       \n"
+  ],
+  [
+   "checklist",
+   "> checklist: T194 | 158 turns left | points 1/5 | gain points\nGold 62 (est. net 5) | city alerts 16 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217, 251]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217, 251]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\n  Tiryns #17 (0 pts) guards 7/2 | nearby [217]\nlast seen risk [{'city': 'Mycenae', 'count': 1, 'latest': 194}, {'city': 'Corinth', 'count': 1, 'latest': 194}, {'city': 'Pylos', 'count': 1, 'latest': 194}, {'city': 'Pelion', 'count': 1, 'latest': 194}]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nidle 56\n"
+  ],
+  [
+   "e",
+   "> e:   * Olympia grew\nturn 195 1570 B.C. difficulty 2 barbarians 1 gold 67 tax 3 lux 0 sci 7 cities 16 units 90\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 9,43 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 195 1570 B.C. difficulty 2 barbarians 1 gold 67 tax 3 lux 0 sci 7 cities 16 units 90\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T195 | 157 turns left | points 1/5 | gain points\nGold 67 (est. net 5) | city alerts 16 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\n  Tiryns #17 (0 pts) guards 7/2 | nearby [217]\nlast seen risk [{'city': 'Mycenae', 'count': 1, 'latest': 194}, {'city': 'Corinth', 'count': 1, 'latest': 194}, {'city': 'Pylos', 'count': 1, 'latest': 194}, {'city': 'Pelion', 'count': 1, 'latest': 194}]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nidle 57\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 196 1560 B.C. difficulty 2 barbarians 1 gold 72 tax 3 lux 0 sci 7 cities 16 units 90\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 9,41 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 196 1560 B.C. difficulty 2 barbarians 1 gold 72 tax 3 lux 0 sci 7 cities 16 units 90\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 29, 32, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 72, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 300, \"research_progress\": 284, \"researching\": 30, \"science\": 7, \"tax\": 3, \"city_science\": 40, \"research_name\": \"Bronze Weapons\"}"
+  ],
+  [
+   "research-next 36 33 83",
+   "Research priorities [36, 33, 83]"
+  ],
+  [
+   "improve 17 2",
+   "REFUSED improvement unavailable"
+  ],
+  [
+   "improve 9 2",
+   "REFUSED improvement unavailable"
+  ],
+  [
+   "checklist",
+   "> checklist: T196 | 156 turns left | points 1/5 | gain points\nGold 72 (est. net 5) | city alerts 16 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217, 251]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\n  Tiryns #17 (0 pts) guards 7/2 | nearby [217]\nlast seen risk [{'city': 'Mycenae', 'count': 1, 'latest': 194}, {'city': 'Corinth', 'count': 1, 'latest': 194}, {'city': 'Pylos', 'count': 1, 'latest': 194}, {'city': 'Pelion', 'count': 1, 'latest': 194}]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nidle 57\n"
+  ],
+  [
+   "e",
+   "Research choices 20 Currency, 26 Civic Planning, 36 Horseback Riding, 46 Map Making, 47 Masonry, 77 Smelting Furnace, 80 Synchronized Rowing\nQUESTION {\"ask\": \"research\", \"default\": 20} -> {'answer': 36}\n> e:   * Discovery(30)\nturn 197 1550 B.C. difficulty 2 barbarians 1 gold 77 tax 3 lux 0 sci 7 cities 16 units 90\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 5,37 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 197 1550 B.C. difficulty 2 barbarians 1 gold 77 tax 3 lux 0 sci 7 cities 16 units 90\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 29, 30, 32, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 77, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 312, \"research_progress\": 22, \"researching\": 36, \"science\": 7, \"tax\": 3, \"city_science\": 40, \"research_name\": \"Horseback Riding\"}"
+  ],
+  [
+   "q 5",
+   "{\"building\": {\"improvement\": 6, \"name\": \"School of Scribes\"}, \"can_build\": {\"improvements\": [60, 57, 53, 49, 48, 30, 20, 15, 10, 7, 5, 4, 3, 2], \"units\": [0, 3, 4, 5, 7, 16, 23, 34, 49]}, \"disorder\": false, \"food\": 1, \"food_box\": 18, \"happy\": 0, \"id\": 3, \"improvements\": [{\"id\": 1, \"name\": \"Palace\", \"wonder\": false}, {\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}, {\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 5, \"luxury\": 0, \"name\": \"Mycenae\", \"no_price\": \"production is already funded\", \"price\": null, \"required\": 80, \"science\": 4, \"shield_box\": 92, \"shields\": 3, \"size\": 3, \"specialists\": [], \"support\": 0, \"tax\": 1, \"turns\": 0, \"unhappy\": 0, \"upkeep\": 2, \"worked\": [1, 2, 6, 20], \"x\": 8, \"y\": 32}\n"
+  ],
+  [
+   "q 23",
+   "{\"building\": {\"improvement\": 6, \"name\": \"School of Scribes\"}, \"can_build\": {\"improvements\": [60, 57, 53, 49, 48, 30, 20, 15, 10, 7, 6, 5, 4, 3, 2, 1], \"units\": [0, 3, 4, 5, 7, 16, 23, 34, 49]}, \"disorder\": false, \"food\": 1, \"food_box\": 45, \"happy\": 0, \"id\": 21, \"improvements\": [{\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 23, \"luxury\": 0, \"name\": \"Pylos\", \"no_price\": null, \"price\": 116, \"required\": 80, \"science\": 3, \"shield_box\": 22, \"shields\": 1, \"size\": 2, \"specialists\": [], \"support\": 6, \"tax\": 2, \"turns\": 58, \"unhappy\": 0, \"upkeep\": 1, \"worked\": [4, 17, 20], \"x\": 6, \"y\": 34}\n"
+  ],
+  [
+   "q 40",
+   "{\"building\": {\"improvement\": 6, \"name\": \"School of Scribes\"}, \"can_build\": {\"improvements\": [60, 57, 53, 49, 48, 30, 20, 15, 10, 7, 6, 5, 4, 3, 2, 1], \"units\": [0, 3, 4, 5, 7, 16, 23, 34, 49]}, \"disorder\": false, \"food\": 0, \"food_box\": 0, \"happy\": 0, \"id\": 39, \"improvements\": [{\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 40, \"luxury\": 0, \"name\": \"Delos\", \"no_price\": null, \"price\": 132, \"required\": 80, \"science\": 1, \"shield_box\": 14, \"shields\": 1, \"size\": 2, \"specialists\": [], \"support\": 4, \"tax\": 0, \"turns\": 66, \"unhappy\": 0, \"upkeep\": 1, \"worked\": [4, 16, 20], \"x\": 5, \"y\": 31}\n"
+  ],
+  [
+   "improve 5 2",
+   "prod-set"
+  ],
+  [
+   "improve 9 2",
+   "prod-set"
+  ],
+  [
+   "improve 17 2",
+   "prod-set"
+  ],
+  [
+   "build 24 Bronze Infantry",
+   "> build 24 Bronze Infantry: prod-set\n"
+  ],
+  [
+   "build 62 Bronze Infantry",
+   "> build 62 Bronze Infantry: prod-set\n"
+  ],
+  [
+   "build 40 Bronze Infantry",
+   "> build 40 Bronze Infantry: prod-set\n"
+  ],
+  [
+   "research-next 33 83",
+   "Research priorities [33, 83]"
+  ],
+  [
+   "m 338 11,17",
+   "> m 338 11,17: moved | 338:Farmers 11,17 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 242 11,17",
+   "> m 242 11,17: REFUSED no moves left\n"
+  ],
+  [
+   "m 303 6,8",
+   "> m 303 6,8: moved | 303:Spearmen 6,8 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T197 | 155 turns left | points 1/5 | gain points\nGold 77 (est. net 5) | city alerts 16 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217, 251]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217, 251]\n  Tiryns #17 (0 pts) guards 7/2 | nearby [217, 251]\nlast seen risk [{'city': 'Mycenae', 'count': 1, 'latest': 194}, {'city': 'Corinth', 'count': 1, 'latest': 194}, {'city': 'Pylos', 'count': 1, 'latest': 194}, {'city': 'Pelion', 'count': 1, 'latest': 194}]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nidle 56\n"
+  ],
+  [
+   "e",
+   "> e:   * Athens built a unit\n  * Argos built Barracks\n  * Mycenae built Barracks\nturn 198 1540 B.C. difficulty 2 barbarians 1 gold 80 tax 3 lux 0 sci 7 cities 16 units 91\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 4,36 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 198 1540 B.C. difficulty 2 barbarians 1 gold 80 tax 3 lux 0 sci 7 cities 16 units 91\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T198 | 154 turns left | points 1/5 | gain points\nGold 80 (est. net 3) | city alerts 16 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217, 251]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217, 251]\n  Tiryns #17 (0 pts) guards 7/2 | nearby [217, 251]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Argos', 'Barracks', 160)]\nidle 58\n"
+  ],
+  [
+   "e",
+   "> e:   * [Volcanic unrest and departure announced]\nturn 199 1530 B.C. difficulty 2 barbarians 1 gold 83 tax 3 lux 0 sci 7 cities 16 units 91\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 5,37 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 199 1530 B.C. difficulty 2 barbarians 1 gold 83 tax 3 lux 0 sci 7 cities 16 units 91\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 29, 30, 32, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 83, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 312, \"research_progress\": 102, \"researching\": 36, \"science\": 7, \"tax\": 3, \"city_science\": 40, \"research_name\": \"Horseback Riding\"}"
+  ],
+  [
+   "build 5 Bronze Infantry",
+   "> build 5 Bronze Infantry: prod-set\n"
+  ],
+  [
+   "build 9 Bronze Infantry",
+   "> build 9 Bronze Infantry: prod-set\n"
+  ],
+  [
+   "build 17 Bronze Infantry",
+   "> build 17 Bronze Infantry: prod-set\n"
+  ],
+  [
+   "m 303 5,7",
+   "> m 303 5,7: moved | 303:Spearmen 5,7 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "b 6 8 5",
+   "     -4  -2  0   2   4   6   8   10  12  14  16  \n  3:                                           \n  4:                                         ~   \n  5:                   f                   ~   \n  6:                 h   h   g%              ~   \n  7:               h%  hS  p%  p               \n  8:                 f%  p%  f   ~               \n  9:                   f%  h   h               \n 10:                     h   p   h               \n 11:                       f   m   ~           \n 12:                     f   h   m   ~           \n 13:                       h   f   h   ~       \n"
+  ],
+  [
+   "m 338 10,16",
+   "> m 338 10,16: moved | 338:Farmers 10,16 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 242 10,16",
+   "> m 242 10,16: REFUSED no moves left\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T199 | 153 turns left | points 1/5 | gain points\nGold 83 (est. net 3) | city alerts 16 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217, 251]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217, 251]\n  Tiryns #17 (0 pts) guards 7/2 | nearby [217, 251]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Argos', 'Bronze Infantry I', 95)]\nidle 57\n"
+  ],
+  [
+   "e",
+   "> e:   * [Theran eruption destroys Akrotiri]\n  * Plataea built a unit\nturn 200 1520 B.C. difficulty 2 barbarians 1 gold 86 tax 3 lux 0 sci 7 cities 16 units 92\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 4,36 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 200 1520 B.C. difficulty 2 barbarians 1 gold 86 tax 3 lux 0 sci 7 cities 16 units 92\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T200 | 152 turns left | points 1/5 | gain points\nGold 86 (est. net 3) | city alerts 16 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217, 251]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217, 251]\n  Tiryns #17 (0 pts) guards 7/2 | nearby [217, 251]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Argos', 'Bronze Infantry I', 76)]\nidle 59\n"
+  ],
+  [
+   "e",
+   "> e:   * [Eruption damages Crete and nearby islands]\n  * Chalcis grew\nturn 201 1510 B.C. difficulty 2 barbarians 1 gold 89 tax 3 lux 0 sci 7 cities 16 units 92\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 5,37 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 201 1510 B.C. difficulty 2 barbarians 1 gold 89 tax 3 lux 0 sci 7 cities 16 units 92\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 29, 30, 32, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 89, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 312, \"research_progress\": 183, \"researching\": 36, \"science\": 7, \"tax\": 3, \"city_science\": 41, \"research_name\": \"Horseback Riding\"}"
+  ],
+  [
+   "u Farmers",
+   "338:Farmers 10,16 hp 20/20 mv 1\n181:Farmers 5,27 hp 20/20 mv 1\n250:Farmers 7,27 hp 20/20 mv 1\n307:Farmers 9,29 hp 20/20 mv 1\n255:Farmers 2,30 hp 20/20 mv 1\n"
+  ],
+  [
+   "u Bronze",
+   "128:Bronze Infantry I 40,4 hp 10/10 mv 1 F\n134:Bronze Infantry I 20,6 hp 10/10 mv 1\n226:Bronze Infantry I 33,15 hp 10/10 mv 1\n370:Bronze Infantry I 2,26 hp 10/10 mv 1\n"
+  ],
+  [
+   "b 10 16 4",
+   "     2   4   6   8   10  12  14  16  18  \n 12:         f   h   m   ~               \n 13:           h   f   h   ~           \n 14:             p   f   f               \n 15:               g   g   g           \n 16:             h   pF  ~               \n 17:               h   gS  ~           \n 18:                 m   h               \n 19:           f   h   f   ~           \n 20:         p   f   h   h   ~   t       \n"
+  ],
+  [
+   "found 338",
+   "QUESTION {\"ask\": \"city_name\", \"default\": 1, \"text\": \"Thebes\"} -> {'answer': 1}\n> found 338: None\n"
+  ],
+  [
+   "home 242",
+   "> home 242: goto-set | 242:Spearmen 11,17 hp 10/10 mv 1 goto\n"
+  ],
+  [
+   "m 303 5,5",
+   "> m 303 5,5: moved | 303:Spearmen 5,5 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "b 6 6 4",
+   "     -2  0   2   4   6   8   10  12  14  \n  2:                                     \n  3:               f                   \n  4:             f   p                   \n  5:           h   fS  g               \n  6:             h   h   g%              \n  7:           h%  h   p%  p           \n  8:             f%  p%  f   ~           \n  9:               f%  h   h           \n 10:                 h   p   h           \n"
+  ],
+  [
+   "checklist",
+   "> checklist: T201 | 151 turns left | points 1/5 | gain points\nGold 89 (est. net 3) | city alerts 17 (estimates)\n  Thebes #33 (0 pts) guards 0/2 | nearby [217]\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217, 251]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217, 251]\nchanges [{'turn': 201, 'kind': 'acquired', 'city': 'Thebes', 'at': (10, 16)}]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Thebes', 'Spearmen', 120), ('Argos', 'Bronze Infantry I', 60)]\nidle 58\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 202 1500 B.C. difficulty 2 barbarians 1 gold 92 tax 3 lux 0 sci 7 cities 17 units 91\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 9,41 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 202 1500 B.C. difficulty 2 barbarians 1 gold 92 tax 3 lux 0 sci 7 cities 17 units 91\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T202 | 150 turns left | points 1/5 | gain points\nGold 92 (est. net 3) | city alerts 17 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Thebes #33 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217, 251]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\nchanges [{'turn': 201, 'kind': 'acquired', 'city': 'Thebes', 'at': (10, 16)}]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Argos', 'Bronze Infantry I', 44), ('Thebes', 'Spearmen', 52)]\nidle 58\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 203 1490 B.C. difficulty 2 barbarians 1 gold 95 tax 3 lux 0 sci 7 cities 17 units 91\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 9,43 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 203 1490 B.C. difficulty 2 barbarians 1 gold 95 tax 3 lux 0 sci 7 cities 17 units 91\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 29, 30, 32, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 95, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 312, \"research_progress\": 267, \"researching\": 36, \"science\": 7, \"tax\": 3, \"city_science\": 42, \"research_name\": \"Horseback Riding\"}"
+  ],
+  [
+   "b 6 6 5",
+   "     -4  -2  0   2   4   6   8   10  12  14  16  \n  1:                                           \n  2:                                             \n  3:                   f                       \n  4:                 f   p                   ~   \n  5:               h   fS  g               ~   \n  6:                 h   h   g%              ~   \n  7:               h%  h   p%  p               \n  8:                 f%  p%  f   ~               \n  9:                   f%  h   h               \n 10:                     h   p   h               \n 11:                       f   m   ~           \n"
+  ],
+  [
+   "b 17 5 5",
+   "     7   9   11  13  15  17  19  21  23  25  27  \n  0:                                           \n  1:                                             \n  2:                                           \n  3:                     g   p   g   h   h   h   \n  4:                   ~   p   ~   p   g   p   \n  5: g               ~   ~E  ~   ~   p   p   p%  \n  6:   g%              ~   ~   hB  ~   ~   ~   \n  7: p%  p               ~   ~   ~   ~   ~   ~   \n  8:   f   ~               ~   ~   ~   ~   ~   \n  9: h   h                           ~   ~   ~   \n 10:   p   h                           ~   ~   \n"
+  ],
+  [
+   "u Early Galley",
+   "127:Early Galley 17,5 hp 10/10 mv 3\n"
+  ],
+  [
+   "u Bronze",
+   "128:Bronze Infantry I 40,4 hp 10/10 mv 1 F\n134:Bronze Infantry I 20,6 hp 10/10 mv 1\n226:Bronze Infantry I 33,15 hp 10/10 mv 1\n370:Bronze Infantry I 2,26 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 303 5,7",
+   "> m 303 5,7: moved | 303:Spearmen 5,7 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 250 8,26",
+   "> m 250 8,26: REFUSED move refused\n"
+  ],
+  [
+   "improve 33 6",
+   "prod-set"
+  ],
+  [
+   "checklist",
+   "> checklist: T203 | 149 turns left | points 1/5 | gain points\nGold 95 (est. net 3) | city alerts 17 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Thebes #33 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Argos', 'Bronze Infantry I', 31), ('Thebes', 'School of Scribes', 156)]\nidle 59\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 204 1480 B.C. difficulty 2 barbarians 1 gold 98 tax 3 lux 0 sci 7 cities 17 units 91\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 204 1480 B.C. difficulty 2 barbarians 1 gold 98 tax 3 lux 0 sci 7 cities 17 units 91\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T204 | 148 turns left | points 1/5 | gain points\nGold 98 (est. net 3) | city alerts 17 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Thebes #33 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\nlast seen risk [{'city': 'Corinth', 'count': 1, 'latest': 203}, {'city': 'Pelion', 'count': 1, 'latest': 203}]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Argos', 'Bronze Infantry I', 19), ('Thebes', 'School of Scribes', 152)]\nidle 59\n"
+  ],
+  [
+   "e",
+   "Research choices 20 Currency, 26 Civic Planning, 33 Improved Harness, 46 Map Making, 47 Masonry, 77 Smelting Furnace, 80 Synchronized Rowing, 90 Horseback Archery\nQUESTION {\"ask\": \"research\", \"default\": 20} -> {'answer': 33}\n> e:   * Elis built a unit\n  * Discovery(36)\nturn 205 1470 B.C. difficulty 2 barbarians 1 gold 101 tax 3 lux 0 sci 7 cities 17 units 92\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 4,36 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 205 1470 B.C. difficulty 2 barbarians 1 gold 101 tax 3 lux 0 sci 7 cities 17 units 92\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 29, 30, 32, 36, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 101, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 324, \"research_progress\": 37, \"researching\": 33, \"science\": 7, \"tax\": 3, \"city_science\": 42, \"research_name\": \"Improved Harness\"}"
+  ],
+  [
+   "research-next 83 51 15",
+   "Research priorities [83, 51, 15]"
+  ],
+  [
+   "u Bronze",
+   "128:Bronze Infantry I 40,4 hp 10/10 mv 1 F\n134:Bronze Infantry I 20,6 hp 10/10 mv 1\n226:Bronze Infantry I 33,15 hp 10/10 mv 1\n370:Bronze Infantry I 2,26 hp 10/10 mv 1\n"
+  ],
+  [
+   "q 5",
+   "{\"building\": {\"name\": \"Bronze Infantry I\", \"unit_type\": 7}, \"can_build\": {\"improvements\": [60, 57, 53, 49, 48, 30, 20, 15, 10, 7, 5, 4, 3], \"units\": [0, 3, 4, 5, 7, 15, 16, 23, 34, 49]}, \"disorder\": false, \"food\": 1, \"food_box\": 26, \"happy\": 0, \"id\": 3, \"improvements\": [{\"id\": 1, \"name\": \"Palace\", \"wonder\": false}, {\"id\": 2, \"name\": \"Barracks\", \"wonder\": false}, {\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}, {\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 5, \"luxury\": 0, \"name\": \"Mycenae\", \"no_price\": null, \"price\": 25, \"required\": 30, \"science\": 4, \"shield_box\": 20, \"shields\": 3, \"size\": 3, \"specialists\": [], \"support\": 0, \"tax\": 1, \"turns\": 4, \"unhappy\": 0, \"upkeep\": 3, \"worked\": [1, 2, 6, 20], \"x\": 8, \"y\": 32}\n"
+  ],
+  [
+   "q 9",
+   "{\"building\": {\"name\": \"Bronze Infantry I\", \"unit_type\": 7}, \"can_build\": {\"improvements\": [60, 57, 53, 49, 48, 30, 20, 15, 10, 8, 7, 5, 4, 3, 1], \"units\": [0, 3, 4, 5, 7, 15, 16, 23, 34, 49]}, \"disorder\": false, \"food\": 2, \"food_box\": 42, \"happy\": 0, \"id\": 4, \"improvements\": [{\"id\": 2, \"name\": \"Barracks\", \"wonder\": false}, {\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}], \"index\": 9, \"luxury\": 0, \"name\": \"Argos\", \"no_price\": null, \"price\": 8, \"required\": 30, \"science\": 9, \"shield_box\": 26, \"shields\": 4, \"size\": 2, \"specialists\": [], \"support\": 0, \"tax\": 2, \"turns\": 1, \"unhappy\": 0, \"upkeep\": 2, \"worked\": [0, 8, 20], \"x\": 9, \"y\": 29}\n"
+  ],
+  [
+   "b 14 12 5",
+   "     4   6   8   10  12  14  16  18  20  22  24  \n  7:   hS  p%  p               ~   ~   ~   ~   \n  8: f%  p%  f   ~               ~   ~   ~   ~   \n  9:   f%  h   h                           ~   \n 10:     h   p   h                           ~   \n 11:       f   m   ~                           \n 12:     f   h   m   ~                           \n 13:       h   f   h   ~                       \n 14:         p   f   f                           \n 15:       f   g   g   g                       \n 16:         h   @1  ~                           \n 17:       f   h   g   ~                       \n"
+  ],
+  [
+   "m 303 5,7",
+   "\n"
+  ],
+  [
+   "m 307 8,30",
+   "> m 307 8,30: moved | 307:Farmers 8,30 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 250 8,24",
+   "> m 250 8,24: REFUSED no moves left\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T205 | 147 turns left | points 1/5 | gain points\nGold 101 (est. net 3) | city alerts 17 (estimates)\n  Argos #9 (0 pts) guards 1/2 | nearby [217]\n  Thebes #33 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217, 251]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217, 251]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Argos', 'Bronze Infantry I', 8), ('Thebes', 'School of Scribes', 148)]\nidle 58\n"
+  ],
+  [
+   "e",
+   "> e:   * Athens built a unit\n  * Argos built a unit\nturn 206 1460 B.C. difficulty 2 barbarians 1 gold 104 tax 3 lux 0 sci 7 cities 17 units 94\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 5,37 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 206 1460 B.C. difficulty 2 barbarians 1 gold 104 tax 3 lux 0 sci 7 cities 17 units 94\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T206 | 146 turns left | points 1/5 | gain points\nGold 104 (est. net 3) | city alerts 17 (estimates)\n  Thebes #33 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217, 251]\n  Argos #9 (0 pts) guards 2/2 | nearby [217]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217, 251]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Thebes', 'School of Scribes', 144)]\nidle 62\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 207 1450 B.C. difficulty 2 barbarians 1 gold 107 tax 3 lux 0 sci 7 cities 17 units 94\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 11,39 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 207 1450 B.C. difficulty 2 barbarians 1 gold 107 tax 3 lux 0 sci 7 cities 17 units 94\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T207 | 145 turns left | points 1/5 | gain points\nGold 107 (est. net 3) | city alerts 17 (estimates)\n  Thebes #33 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217, 251]\n  Argos #9 (0 pts) guards 2/2 | nearby [217]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Thebes', 'School of Scribes', 140)]\nidle 62\n"
+  ],
+  [
+   "e",
+   "> e:   * Orchomenos grew\nturn 208 1440 B.C. difficulty 2 barbarians 1 gold 110 tax 3 lux 0 sci 7 cities 17 units 94\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 9,37 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 208 1440 B.C. difficulty 2 barbarians 1 gold 110 tax 3 lux 0 sci 7 cities 17 units 94\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 29, 30, 32, 36, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 110, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 324, \"research_progress\": 163, \"researching\": 33, \"science\": 7, \"tax\": 3, \"city_science\": 42, \"research_name\": \"Improved Harness\"}"
+  ],
+  [
+   "u Bronze",
+   "128:Bronze Infantry I 40,4 hp 10/10 mv 1 F\n134:Bronze Infantry I 20,6 hp 10/10 mv 1\n226:Bronze Infantry I 33,15 hp 10/10 mv 1\n223:Bronze Infantry I 2,26 hp 10/10 mv 1\n370:Bronze Infantry I 2,26 hp 10/10 mv 1\n228:Bronze Infantry I* 9,29 hp 10/10 mv 1\n"
+  ],
+  [
+   "u Farmers",
+   "181:Farmers 5,27 hp 20/20 mv 1\n250:Farmers 9,27 hp 20/20 mv 1\n255:Farmers 2,30 hp 20/20 mv 1\n307:Farmers 8,30 hp 20/20 mv 1\n"
+  ],
+  [
+   "u Early Galley",
+   "127:Early Galley 17,5 hp 10/10 mv 3\n"
+  ],
+  [
+   "b 12 13 5",
+   "     2   4   6   8   10  12  14  16  18  20  22  \n  8:     f%  p%  f   ~               ~   ~   ~   \n  9:       f%  h   h                           \n 10:         h   p   h                           \n 11:           f   m   ~                       \n 12:         f   h   m   ~                       \n 13:           h   f   h   ~                   \n 14:             p   f   f                       \n 15:           f   g   g   g                   \n 16:             h   @1  ~                       \n 17:           f   h   g   ~                   \n 18:             h   m   h                       \n"
+  ],
+  [
+   "m 303 5,9",
+   "> m 303 5,9: moved | 303:Spearmen 5,9 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 250 8,22",
+   "> m 250 8,22: REFUSED no moves left\n"
+  ],
+  [
+   "m 307 10,30",
+   "> m 307 10,30: REFUSED move refused\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T208 | 144 turns left | points 1/5 | gain points\nGold 110 (est. net 3) | city alerts 17 (estimates)\n  Thebes #33 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 4/3 | nearby [217, 251]\n  Argos #9 (0 pts) guards 2/2 | nearby [217, 251]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Thebes', 'School of Scribes', 136)]\nidle 61\n"
+  ],
+  [
+   "e",
+   "> e:   * Mycenae built a unit\nturn 209 1430 B.C. difficulty 2 barbarians 1 gold 113 tax 3 lux 0 sci 7 cities 17 units 95\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 9,43 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 209 1430 B.C. difficulty 2 barbarians 1 gold 113 tax 3 lux 0 sci 7 cities 17 units 95\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T209 | 143 turns left | points 1/5 | gain points\nGold 113 (est. net 3) | city alerts 17 (estimates)\n  Thebes #33 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 5/3 | nearby [217]\n  Argos #9 (0 pts) guards 2/2 | nearby [217]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Thebes', 'School of Scribes', 132)]\nidle 63\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 210 1420 B.C. difficulty 2 barbarians 1 gold 116 tax 3 lux 0 sci 7 cities 17 units 95\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 210 1420 B.C. difficulty 2 barbarians 1 gold 116 tax 3 lux 0 sci 7 cities 17 units 95\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T210 | 142 turns left | points 1/5 | gain points\nGold 116 (est. net 3) | city alerts 17 (estimates)\n  Thebes #33 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 5/3 | nearby [217]\n  Argos #9 (0 pts) guards 2/2 | nearby [217]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\nlast seen risk [{'city': 'Corinth', 'count': 1, 'latest': 209}, {'city': 'Pelion', 'count': 1, 'latest': 209}]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Thebes', 'School of Scribes', 128)]\nidle 63\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 211 1410 B.C. difficulty 2 barbarians 1 gold 119 tax 3 lux 0 sci 7 cities 17 units 95\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n251:Minos* 9,43 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 211 1410 B.C. difficulty 2 barbarians 1 gold 119 tax 3 lux 0 sci 7 cities 17 units 95\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T211 | 141 turns left | points 1/5 | gain points\nGold 119 (est. net 3) | city alerts 17 (estimates)\n  Thebes #33 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 5/3 | nearby [217]\n  Argos #9 (0 pts) guards 2/2 | nearby [217]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Thebes', 'School of Scribes', 124)]\nidle 63\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"emissary\", \"civ\": 7, \"default\": 0, \"gold\": 0, \"section\": \"EMISSARY\"} -> {'answer': 1}\n[211] civ 7: PROPOSECEASE 0 -> no\nQUESTION {\"ask\": \"emissary\", \"civ\": 7, \"default\": 0, \"gold\": 0, \"section\": \"PROPOSECEASE\"} -> {'answer': 0}\n[211] civ 7: GIVECIV 0 -> no\nQUESTION {\"ask\": \"emissary\", \"civ\": 7, \"default\": 0, \"gold\": 0, \"section\": \"GIVECIV\"} -> {'answer': 0}\n[211] civ 7: GIVECASH 800 -> yes\nQUESTION {\"ask\": \"emissary\", \"civ\": 7, \"default\": 0, \"gold\": 800, \"section\": \"GIVECASH\"} -> {'answer': 1}\n[211] civ 7: PROPOSEPEACE 0 -> no\nQUESTION {\"ask\": \"emissary\", \"civ\": 7, \"default\": 0, \"gold\": 0, \"section\": \"PROPOSEPEACE\"} -> {'answer': 0}\n[211] civ 7: CASHFORPEACE 200 -> yes\nQUESTION {\"ask\": \"emissary\", \"civ\": 7, \"default\": 0, \"gold\": 200, \"section\": \"CASHFORPEACE\"} -> {'answer': 1}\nResearch choices 20 Currency, 26 Civic Planning, 46 Map Making, 47 Masonry, 77 Smelting Furnace, 80 Synchronized Rowing, 83 Spoked Wheels, 90 Horseback Archery\nQUESTION {\"ask\": \"research\", \"default\": 20} -> {'answer': 83}\n> e:   * civ 7 says CEASEFIRE 0 About { civ: None, advance: None, offered: None, rows: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }\n  * civ 7 says TREATY 0 About { civ: None, advance: None, offered: None, rows: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }\n  * Thebes grew\n  * Discovery(33)\nturn 212 1400 B.C. difficulty 2 barbarians 1 gold 1121 tax 3 lux 0 sci 7 cities 17 units 95\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n192:Chariot I 13,27 hp 10/10 civ 7\n217:Earthquake 7,33 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 212 1400 B.C. difficulty 2 barbarians 1 gold 1121 tax 3 lux 0 sci 7 cities 17 units 95\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 29, 30, 32, 33, 36, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 1121, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 336, \"research_progress\": 4, \"researching\": 83, \"science\": 7, \"tax\": 3, \"city_science\": 40, \"research_name\": \"Spoked Wheels\"}"
+  ],
+  [
+   "research-next 15 51",
+   "Research priorities [15, 51]"
+  ],
+  [
+   "c",
+   "5:Mycenae 8,32 size 3 food +1 sh 3 tax 1 builds Bronze Infantry I 9/30 price 64 units 5 [Palace,Barracks,School of Scribes,City Walls]\n9:Argos 9,29 size 2 food +2 sh 4 tax 2 builds Bronze Infantry I 24/30 price 13 units 2 [Barracks,School of Scribes]\n14:Sparta 6,28 size 2 food +0 sh 0 tax 0 builds Spearmen 0/20 price 120 units 3 []\n17:Tiryns 3,29 size 3 food +0 sh 1 tax 1 builds Bronze Infantry I 19/30 price 28 units 7 [City Walls]\n19:Corinth 9,35 size 2 food +1 sh 0 tax 2 builds Early Sail 0/20 price 120 units 3 [City Walls]\n23:Pylos 6,34 size 2 food +1 sh 1 tax 2 builds School of Scribes 37/80 price 86 units 9 [City Walls]\n24:Athens 2,26 size 1 food +0 sh 3 tax 0 builds Bronze Infantry I 18/30 price 31 units 4 []\n30:Orchomenos 12,26 size 5 food +0 sh 0 tax 0 builds Spearmen 4/20 price 44 units 7 [City Walls]\n32:Delphi 13,23 size 2 food +1 sh 1 tax 1 builds Farmers 11/40 price 100 units 5 []\n33:Thebes 10,16 size 2 food +4 sh 3 tax 0 builds School of Scribes 21/80 price 118 units 1 []\n40:Delos 5,31 size 2 food +0 sh 1 tax 0 builds Bronze Infantry I 22/30 price 19 units 6 [City Walls]\n42:Chalcis 5,25 size 2 food +1 sh 3 tax 2 builds Harbor 72/60 price None units 2 [School of Scribes,Harbor]\n43:Pelion 10,40 size 2 food +0 sh 1 tax 2 builds City Walls 64/80 price 32 units 9 []\n47:Elis 10,24 size 2 food +0 sh 0 tax 0 builds Spearmen 0/20 price 120 units 6 []\n56:Plataea 11,21 size 1 food +0 sh 0 tax 0 builds Spearmen 0/20 price 120 units 5 []\n62:Olympia 3,33 size 3 food +2 sh 1 tax 1 builds Bronze Infantry I 21/30 price 22 units 6 []\n79:Iolkos 8,22 size 1 food +1 sh 3 tax 0 builds School of Scribes 68/80 price 24 units 2 []\n"
+  ],
+  [
+   "u Bronze",
+   "128:Bronze Infantry I 40,4 hp 10/10 mv 1 F\n134:Bronze Infantry I 20,6 hp 10/10 mv 1\n226:Bronze Infantry I 33,15 hp 10/10 mv 1\n223:Bronze Infantry I 2,26 hp 10/10 mv 1\n370:Bronze Infantry I 2,26 hp 10/10 mv 1\n228:Bronze Infantry I* 9,29 hp 10/10 mv 1\n154:Bronze Infantry I* 8,32 hp 10/10 mv 1\n"
+  ],
+  [
+   "u Early Sail",
+   "256:Early Sail 6,34 hp 10/10 mv 3\n268:Early Sail 6,34 hp 10/10 mv 3\n287:Early Sail 6,34 hp 10/10 mv 3\n297:Early Sail 6,34 hp 10/10 mv 3\n335:Early Sail 6,34 hp 10/10 mv 3\n156:Early Sail 10,40 hp 10/10 mv 3\n174:Early Sail 10,40 hp 10/10 mv 3\n222:Early Sail 10,40 hp 10/10 mv 3\n"
+  ],
+  [
+   "q 43",
+   "{\"building\": {\"improvement\": 8, \"name\": \"City Walls\"}, \"can_build\": {\"improvements\": [60, 49, 48, 30, 20, 15, 10, 8, 7, 6, 5, 4, 3, 2, 1], \"units\": [0, 3, 4, 5, 7, 15, 16, 19, 23, 34, 49]}, \"disorder\": false, \"food\": 0, \"food_box\": 0, \"happy\": 0, \"id\": 42, \"improvements\": [], \"index\": 43, \"luxury\": 0, \"name\": \"Pelion\", \"no_price\": null, \"price\": 32, \"required\": 80, \"science\": 3, \"shield_box\": 64, \"shields\": 1, \"size\": 2, \"specialists\": [], \"support\": 0, \"tax\": 2, \"turns\": 16, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [0, 1, 20], \"x\": 10, \"y\": 40}\n"
+  ],
+  [
+   "b 12 38 6",
+   "     0   2   4   6   8   10  12  14  16  18  20  22  24  \n 32: ~   p   f%  h=  @5  p   ~                           \n 33:   ~   @6  h%  h!e ~   ~   ~                       \n 34: ~   g   gS  @9  h   ~   ~   ~                       \n 35:   ~   fS  t   ~   @3  ~   ~                       \n 36:     g   ~   p   ~   p   ~                           \n 37:       h   ~   p   ~   ~   ~                       \n 38:     ~   p   ~   h   ~   ~   ~           ~   ~       \n 39:       ~   ~   ~   ~   ~   ~   ~       ~   ~   ~   \n 40:         ~   ~   ~   @9  ~   ~   ~   ~   ~   ~   ~   \n 41:               ~   ~   ~   ~   ~   ~   ~   ~   ~   \n 42:                 ~   ~   ~   ~   ~   ~   ~   ~   ~   \n 43:                   ~   ~   ~   ~   ~   ~   ~   ~   \n 44:                         ~   ~   ~   ~   ~   ~   ~   \n"
+  ],
+  [
+   "buy 43",
+   "> buy 43: production-bought\n"
+  ],
+  [
+   "buy 33",
+   "> buy 33: production-bought\n"
+  ],
+  [
+   "buy 23",
+   "> buy 23: production-bought\n"
+  ],
+  [
+   "improve 42 2",
+   "prod-set"
+  ],
+  [
+   "improve 30 6",
+   "prod-set"
+  ],
+  [
+   "m 156 11,41",
+   "> m 156 11,41: moved | 156:Early Sail 11,41 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 115 11,41",
+   "> m 115 11,41: moved | 115:Swordsmen 11,41 hp 10/10 mv 0 sleeps\n"
+  ],
+  [
+   "m 174 11,39",
+   "> m 174 11,39: moved | 174:Early Sail 11,39 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 193 11,39",
+   "> m 193 11,39: moved | 193:Ladder Tower 11,39 hp 10/10 mv 0 sleeps\n"
+  ],
+  [
+   "m 219 12,40",
+   "> m 219 12,40: moved | 219:Pentekonter* 12,40 hp 10/10 mv 3\n"
+  ],
+  [
+   "m 219 14,40",
+   "> m 219 14,40: moved | 219:Pentekonter* 14,40 hp 10/10 mv 2\n"
+  ],
+  [
+   "b 14 41 5",
+   "     4   6   8   10  12  14  16  18  20  22  24  \n 36: ~   p   ~   p   ~                           \n 37:   ~   p   ~   ~   ~                       \n 38: p   ~   h   ~   ~   ~           ~   ~       \n 39:   ~   ~   ~   ~E2 ~   ~       ~   ~   ~   \n 40: ~   ~   ~   @4  ~   ~P  ~   ~   ~   ~   ~   \n 41:       ~   ~   ~S2 ~   ~   ~   ~   ~   ~   \n 42:         ~   ~   ~   ~   ~   ~   ~   ~   ~   \n 43:           ~   ~   ~   ~   ~   ~   ~   ~   \n 44:                 ~   ~   ~   ~   ~   ~   ~   \n 45:                       ~   ~   ~   ~   ~   \n 46:                         g=  ~   ~   ~   ~   \n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n192:Chariot I 13,27 hp 10/10 civ 7\n217:Earthquake 7,33 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 212 1400 B.C. difficulty 2 barbarians 1 gold 885 tax 3 lux 0 sci 7 cities 17 units 95\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "m 156 13,41",
+   "> m 156 13,41: moved | 156:Early Sail 13,41 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 174 13,39",
+   "> m 174 13,39: moved | 174:Early Sail 13,39 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 219 16,40",
+   "> m 219 16,40: moved | 219:Pentekonter* 16,40 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 256 7,35",
+   "> m 256 7,35: moved | 256:Early Sail 7,35 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 256 8,36",
+   "> m 256 8,36: moved | 256:Early Sail 8,36 hp 10/10 mv 1\n"
+  ],
+  [
+   "q 42",
+   "{\"building\": {\"improvement\": 2, \"name\": \"Barracks\"}, \"can_build\": {\"improvements\": [60, 49, 48, 20, 15, 10, 8, 7, 5, 4, 3, 2, 1], \"units\": [0, 3, 4, 5, 7, 15, 16, 19, 23, 34, 49]}, \"disorder\": false, \"food\": 1, \"food_box\": 12, \"happy\": 0, \"id\": 41, \"improvements\": [{\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}, {\"id\": 30, \"name\": \"Harbor\", \"wonder\": false}], \"index\": 42, \"luxury\": 0, \"name\": \"Chalcis\", \"no_price\": \"production is already funded\", \"price\": null, \"required\": 40, \"science\": 7, \"shield_box\": 72, \"shields\": 3, \"size\": 2, \"specialists\": [], \"support\": 2, \"tax\": 2, \"turns\": 0, \"unhappy\": 0, \"upkeep\": 2, \"worked\": [0, 2, 20], \"x\": 5, \"y\": 25}\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T212 | 140 turns left | points 1/5 | gain points\nGold 885 (est. net 2) | city alerts 17 (estimates)\n  Thebes #33 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 5/3 | nearby [217]\n  Argos #9 (0 pts) guards 2/2 | nearby [217]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\nchanges [{'turn': 212, 'kind': 'relation', 'contact': {'civ': 7, 'name': 'Minoans', 'relation': 'Peace', 'talks': False}}]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nidle 63\n"
+  ],
+  [
+   "e",
+   "> e:   * Pylos grew\n  * Corinth grew\n  * Pelion built City Walls\n  * Chalcis built Barracks\n  * Thebes built School of Scribes\n  * Pylos built School of Scribes\nturn 213 1390 B.C. difficulty 2 barbarians 1 gold 883 tax 3 lux 0 sci 7 cities 17 units 95\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n192:Chariot I 15,27 hp 10/10 civ 7\n217:Earthquake 7,33 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 213 1390 B.C. difficulty 2 barbarians 1 gold 883 tax 3 lux 0 sci 7 cities 17 units 95\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 29, 30, 32, 33, 36, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 883, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 336, \"research_progress\": 48, \"researching\": 83, \"science\": 7, \"tax\": 3, \"city_science\": 44, \"research_name\": \"Spoked Wheels\"}"
+  ],
+  [
+   "m 219 17,41",
+   "> m 219 17,41: moved | 219:Pentekonter* 17,41 hp 10/10 mv 3\n"
+  ],
+  [
+   "m 219 18,42",
+   "> m 219 18,42: moved | 219:Pentekonter* 18,42 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 219 19,43",
+   "> m 219 19,43: moved | 219:Pentekonter* 19,43 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 156 14,42",
+   "> m 156 14,42: moved | 156:Early Sail 14,42 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 156 15,43",
+   "> m 156 15,43: moved | 156:Early Sail 15,43 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 174 15,39",
+   "> m 174 15,39: moved | 174:Early Sail 15,39 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 174 16,40",
+   "> m 174 16,40: moved | 174:Early Sail 16,40 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 256 9,37",
+   "> m 256 9,37: moved | 256:Early Sail 9,37 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 256 10,38",
+   "> m 256 10,38: moved | 256:Early Sail 10,38 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 307 9,31",
+   "> m 307 9,31: moved | 307:Farmers 9,31 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 181 6,28",
+   "> m 181 6,28: moved | 181:Farmers 6,28 hp 20/20 mv 0\n"
+  ],
+  [
+   "build 42 Bronze Infantry",
+   "> build 42 Bronze Infantry: prod-set\n"
+  ],
+  [
+   "buy 30",
+   "> buy 30: production-bought\n"
+  ],
+  [
+   "b 19 43 5",
+   "     9   11  13  15  17  19  21  23  25  27  29  \n 38:   ~E  ~   ~   ~       ~   ~               \n 39: ~   ~   ~   ~   ~   ~   ~   ~               \n 40:   @4  ~   ~   ~E2 ~   ~   ~   ~   ~   ~   \n 41: ~   ~   ~   ~   ~   ~   ~   ~   ~   ~   #7  \n 42:   ~   ~   ~   ~   ~   ~   ~   ~   ~   ~   \n 43: ~   ~   ~   ~S2 ~   ~P  ~   ~   ~   ~   ~   \n 44:       ~   ~   ~   ~   ~   ~   ~   ~   ~   \n 45:             ~   ~   ~   ~   ~   ~   ~   ~   \n 46:               g=  ~   ~   ~   ~   ~   ~   \n 47:                 g=  p=  ~   ~   ~   ~   ~   \n 48:                   h=  f=  #7  g   f   ~   \n"
+  ],
+  [
+   "checklist",
+   "> checklist: T213 | 139 turns left | points 1/5 | gain points\nGold 727 (est. net -2) | city alerts 17 (estimates)\n  Thebes #33 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 5/3 | nearby [217]\n  Argos #9 (0 pts) guards 2/2 | nearby [217]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\nchanges [{'turn': 212, 'kind': 'relation', 'contact': {'civ': 7, 'name': 'Minoans', 'relation': 'Peace', 'talks': False}}]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Thebes', 'School of Scribes', 320)]\nidle 61\n"
+  ],
+  [
+   "e",
+   "> e:   * Orchomenos built School of Scribes\n  * Argos built a unit\nturn 214 1380 B.C. difficulty 2 barbarians 1 gold 724 tax 3 lux 0 sci 7 cities 17 units 96\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 214 1380 B.C. difficulty 2 barbarians 1 gold 724 tax 3 lux 0 sci 7 cities 17 units 96\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 29, 30, 32, 33, 36, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 724, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 336, \"research_progress\": 92, \"researching\": 83, \"science\": 7, \"tax\": 3, \"city_science\": 44, \"research_name\": \"Spoked Wheels\"}"
+  ],
+  [
+   "C",
+   "7:Knossos 22,48 size 3 civ 7\n8:Akrotiri 29,41 size 2 civ 7\n12:Phaistos 26,52 size 3 civ 7\n"
+  ],
+  [
+   "m 219 20,44",
+   "> m 219 20,44: moved | 219:Pentekonter* 20,44 hp 10/10 mv 3\n"
+  ],
+  [
+   "m 219 21,45",
+   "> m 219 21,45: moved | 219:Pentekonter* 21,45 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 219 23,45",
+   "> m 219 23,45: moved | 219:Pentekonter* 23,45 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 156 17,43",
+   "> m 156 17,43: moved | 156:Early Sail 17,43 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 156 18,44",
+   "> m 156 18,44: moved | 156:Early Sail 18,44 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 174 17,41",
+   "> m 174 17,41: moved | 174:Early Sail 17,41 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 174 18,42",
+   "> m 174 18,42: moved | 174:Early Sail 18,42 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 256 12,38",
+   "> m 256 12,38: moved | 256:Early Sail 12,38 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 256 13,39",
+   "> m 256 13,39: moved | 256:Early Sail 13,39 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 307 8,32",
+   "> m 307 8,32: moved | 307:Farmers 8,32 hp 20/20 mv 0\n"
+  ],
+  [
+   "improve 19 6",
+   "prod-set"
+  ],
+  [
+   "buy 19",
+   "> buy 19: production-bought\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n"
+  ],
+  [
+   "b 22 47 5",
+   "     12  14  16  18  20  22  24  26  28  30  32  \n 42: ~   ~   ~   ~E2 ~   ~   ~   ~   ~   ~   ~   \n 43:   ~   ~   ~   ~   ~   ~   ~   ~   ~   ~   \n 44: ~   ~   ~   ~S2 ~   ~   ~   ~   ~   ~   ~   \n 45:       ~   ~   ~   ~   ~P  ~   ~   ~   ~   \n 46:         g=  ~   ~   ~   ~   ~   ~   ~       \n 47:           g=  p=  ~   ~   ~   ~   ~   ~   \n 48:             h=  f=  #7  g   f   ~   ~       \n 49:               m=  f   m=  h=  ~   ~   ~   \n 50:                 g=              g=  ~       \n 51:                               p=  ~   ~   \n 52:                             #7  ~   ~       \n"
+  ],
+  [
+   "checklist",
+   "> checklist: T214 | 138 turns left | points 1/5 | gain points\nGold 566 (est. net -3) | city alerts 17 (estimates)\n  Thebes #33 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 5/3 | nearby [217]\n  Argos #9 (0 pts) guards 3/2 | nearby [217]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\nnearby risk [{'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}, {'at': (33, 15), 'units': [226], 'nearby': [42], 'transports': []}, {'at': (32, 14), 'units': [227], 'nearby': [42], 'transports': []}]\nrush options [('Thebes', 'School of Scribes', 154)]\nidle 63\n"
+  ],
+  [
+   "e",
+   "> e:   * Argos grew\n  * Corinth built School of Scribes\nturn 215 1370 B.C. difficulty 2 barbarians 1 gold 562 tax 3 lux 0 sci 7 cities 17 units 96\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 215 1370 B.C. difficulty 2 barbarians 1 gold 562 tax 3 lux 0 sci 7 cities 17 units 96\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 29, 30, 32, 33, 36, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 562, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 336, \"research_progress\": 137, \"researching\": 83, \"science\": 7, \"tax\": 3, \"city_science\": 45, \"research_name\": \"Spoked Wheels\"}"
+  ],
+  [
+   "C",
+   "7:Knossos 22,48 size 3 civ 7\n8:Akrotiri 29,41 size 2 civ 7\n12:Phaistos 26,52 size 3 civ 7\n"
+  ],
+  [
+   "m 219 22,46",
+   "> m 219 22,46: moved | 219:Pentekonter* 22,46 hp 10/10 mv 3\n"
+  ],
+  [
+   "m 219 21,47",
+   "> m 219 21,47: moved | 219:Pentekonter* 21,47 hp 10/10 mv 2\n"
+  ],
+  [
+   "b 22 48 4",
+   "     14  16  18  20  22  24  26  28  30  \n 44: ~   ~   ~S2 ~   ~   ~   ~   ~   ~   \n 45:   ~   ~   ~   ~   ~   ~   ~   ~   \n 46:     g=  ~   ~   ~   ~   ~   ~   ~   \n 47:       g=  p=  ~P  ~   ~   ~   ~   \n 48:         h=  f=  #73 g   f   ~   ~   \n 49:           m=  f   m=  h=  ~   ~   \n 50:             g=              g=  ~   \n 51:                           p=  ~   \n 52:                         #7  ~   ~   \n"
+  ],
+  [
+   "m 156 19,45",
+   "> m 156 19,45: moved | 156:Early Sail 19,45 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 156 20,46",
+   "> m 156 20,46: moved | 156:Early Sail 20,46 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 174 19,43",
+   "> m 174 19,43: moved | 174:Early Sail 19,43 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 174 20,44",
+   "> m 174 20,44: moved | 174:Early Sail 20,44 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 256 15,39",
+   "> m 256 15,39: moved | 256:Early Sail 15,39 hp 10/10 mv 2\n"
+  ],
+  [
+   "m 256 16,40",
+   "> m 256 16,40: moved | 256:Early Sail 16,40 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 307 7,33",
+   "> m 307 7,33: REFUSED move refused\n"
+  ],
+  [
+   "m 181 7,29",
+   "> m 181 7,29: moved | 181:Farmers 7,29 hp 20/20 mv 0\n"
+  ],
+  [
+   "u Bronze",
+   "128:Bronze Infantry I 40,4 hp 10/10 mv 1 F\n134:Bronze Infantry I 20,6 hp 10/10 mv 1\n226:Bronze Infantry I 33,15 hp 10/10 mv 1\n223:Bronze Infantry I 2,26 hp 10/10 mv 1\n370:Bronze Infantry I 2,26 hp 10/10 mv 1\n228:Bronze Infantry I* 9,29 hp 10/10 mv 1\n355:Bronze Infantry I* 9,29 hp 10/10 mv 1\n154:Bronze Infantry I* 8,32 hp 10/10 mv 1\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n217:Earthquake 7,33 hp 10/10 civ 0\n184:Spearmen 22,48 hp 10/10 civ 7\n374:Ladder Tower 22,48 hp 10/10 civ 7\n19:Palace Guard* 22,48 hp 20/20 civ 7\n"
+  ],
+  [
+   "checklist",
+   "> checklist: T215 | 137 turns left | points 1/5 | gain points\nGold 562 (est. net -4) | city alerts 17 (estimates)\n  Thebes #33 (0 pts) guards 1/2 | nearby [217]\n  Mycenae #5 (1 pts) guards 5/3 | nearby [217]\n  Argos #9 (0 pts) guards 3/2 | nearby [217]\n  Sparta #14 (0 pts) guards 3/2 | nearby [217]\nnearby risk [{'at': (20, 46), 'units': [115, 156], 'nearby': [19, 184, 374], 'transports': [156]}, {'at': (20, 44), 'units': [174, 193], 'nearby': [19, 184, 374], 'transports': [174]}, {'at': (29, 15), 'units': [218], 'nearby': [42], 'transports': []}]\nrush options [('Thebes', 'School of Scribes', 148)]\nidle 63\n"
+  ],
+  [
+   "e",
+   "> e:   * Iolkos built School of Scribes\n  * Athens built a unit\nturn 216 1360 B.C. difficulty 2 barbarians 1 gold 557 tax 3 lux 0 sci 7 cities 17 units 97\n"
+  ],
+  [
+   "f",
+   "31:Warriors 42,4 hp 10/10 civ 0\n42:Palace Guard 31,13 hp 20/20 civ 0\n43:Warriors 30,14 hp 10/10 civ 0\n192:Chariot I 15,27 hp 10/10 civ 7\n217:Earthquake 7,33 hp 10/10 civ 0\n199:Early Sail 19,45 hp 10/10 civ 7\n184:Spearmen 22,48 hp 10/10 civ 7\n374:Ladder Tower 22,48 hp 10/10 civ 7\n59:Early Sail 22,48 hp 10/10 civ 7\n19:Palace Guard* 22,48 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 216 1360 B.C. difficulty 2 barbarians 1 gold 557 tax 3 lux 0 sci 7 cities 17 units 97\n[{\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 8, 9, 11, 12, 13, 16, 22, 23, 24, 27, 29, 30, 32, 33, 36, 41, 50, 54, 65, 79, 84, 86, 87, 88], \"gold\": 557, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 336, \"research_progress\": 182, \"researching\": 83, \"science\": 7, \"tax\": 3, \"city_science\": 45, \"research_name\": \"Spoked Wheels\"}"
+  ],
+  [
+   "research-next clear",
+   "Research priorities []"
+  ]
+ ],
+ "game": {
+  "scenario": "Scenario/AE3500 Greeks Prince Roving/AE-3500B.SCN",
+  "civ": 6,
+  "seed": 32106,
+  "policy": "original-units-1",
+  "commit": "ebcf3c06",
+  "corrections": 6328549526,
+  "difficulty": 2,
+  "barbarian_level": 1,
+  "orders": [
+   {
+    "action": "rates",
+    "tax": 4,
+    "science": 6
+   },
+   {
+    "action": "goto",
+    "unit": 17,
+    "to": [
+     10,
+     28
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 18,
+    "to": [
+     10,
+     28
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 17
+   },
+   {
+    "action": "fortify",
+    "unit": 18
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 2
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 5,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 24
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "buy",
+    "city": 9
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 41
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 65
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "buy",
+    "city": 5
+   },
+   {
+    "action": "goto",
+    "unit": 56,
+    "to": [
+     6,
+     28
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 106,
+    "to": [
+     6,
+     28
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 56
+   },
+   {
+    "action": "fortify",
+    "unit": 106
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 115,
+    "to": [
+     10,
+     34
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 13
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     8,
+     32
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 112,
+    "to": [
+     7,
+     29
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 112,
+    "to": [
+     7,
+     31
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     7,
+     33
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     8,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     8,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 112,
+    "to": [
+     7,
+     33
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 105
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 112,
+    "to": [
+     8,
+     34
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 115
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 112,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 57
+   },
+   {
+    "answer": 22
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     8,
+     34
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 112
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     7,
+     33
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     7,
+     31
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     7,
+     29
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     7,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     6,
+     26
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     5,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     4,
+     28
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     8,
+     28
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 100,
+    "to": [
+     5,
+     29
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     4,
+     28
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     3,
+     29
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 100,
+    "to": [
+     3,
+     29
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     6,
+     28
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     5,
+     29
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     1,
+     29
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     2,
+     30
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 100
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     3,
+     29
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 115
+   },
+   {
+    "answer": 11
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     2,
+     32
+    ]
+   },
+   {
+    "action": "buy",
+    "city": 5
+   },
+   {
+    "action": "move",
+    "unit": 103,
+    "to": [
+     8,
+     34
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 57
+   },
+   {
+    "action": "move",
+    "unit": 30,
+    "to": [
+     7,
+     29
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     7,
+     33
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 30,
+    "to": [
+     6,
+     28
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 103,
+    "to": [
+     6,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     6,
+     34
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 115
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 30,
+    "to": [
+     4,
+     28
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     3,
+     29
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     2,
+     28
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 103
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     1,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     2,
+     26
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 30,
+    "to": [
+     3,
+     27
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     2,
+     26
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 30,
+    "to": [
+     2,
+     26
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 30
+   },
+   {
+    "action": "fortify",
+    "unit": 57
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     3,
+     25
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     5,
+     25
+    ]
+   },
+   {
+    "answer": 9
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     6,
+     26
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     7,
+     27
+    ]
+   },
+   {
+    "action": "build",
+    "city": 23,
+    "unit_type": 0
+   },
+   {
+    "action": "fortify",
+    "unit": 121
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     9,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     10,
+     26
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     8,
+     28
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 30,
+    "to": [
+     7,
+     33
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     12,
+     26
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     13,
+     25
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 30,
+    "to": [
+     8,
+     32
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 30
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     9,
+     27
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     14,
+     24
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 57
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     10,
+     26
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 28,
+    "to": [
+     9,
+     29
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     14,
+     24
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 28,
+    "to": [
+     9,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 120,
+    "to": [
+     12,
+     26
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 28,
+    "to": [
+     10,
+     26
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     14,
+     22
+    ]
+   },
+   {
+    "answer": 23
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 28,
+    "to": [
+     12,
+     26
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 28
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     13,
+     21
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     12,
+     20
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 119,
+    "to": [
+     4,
+     28
+    ]
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     11,
+     19
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 119,
+    "to": [
+     2,
+     28
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     11,
+     17
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 121,
+    "to": [
+     8,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     11,
+     15
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 121,
+    "to": [
+     6,
+     34
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 121
+   },
+   {
+    "action": "move",
+    "unit": 122,
+    "to": [
+     9,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     10,
+     14
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 122,
+    "to": [
+     10,
+     26
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     9,
+     13
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 102,
+    "to": [
+     3,
+     27
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 122,
+    "to": [
+     11,
+     25
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     8,
+     12
+    ]
+   },
+   {
+    "answer": 32
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 122,
+    "to": [
+     12,
+     24
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 124,
+    "to": [
+     11,
+     25
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     8,
+     10
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 122,
+    "to": [
+     13,
+     23
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 124,
+    "to": [
+     12,
+     24
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 128,
+    "to": [
+     22,
+     6
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 122
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     24,
+     6
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 124,
+    "to": [
+     13,
+     23
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 124
+   },
+   {
+    "action": "wake",
+    "unit": 128
+   },
+   {
+    "action": "move",
+    "unit": 128,
+    "to": [
+     23,
+     5
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     26,
+     6
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     27,
+     7
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     28,
+     8
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     29,
+     9
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 128,
+    "to": [
+     25,
+     5
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 134,
+    "to": [
+     29,
+     9
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     28,
+     8
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     27,
+     7
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 128,
+    "to": [
+     27,
+     5
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 128,
+    "to": [
+     27,
+     7
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     29,
+     7
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     28,
+     8
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     30,
+     8
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 134,
+    "to": [
+     30,
+     8
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     30,
+     6
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 79
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 128,
+    "to": [
+     32,
+     6
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     29,
+     9
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     28,
+     10
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 128,
+    "to": [
+     34,
+     6
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     27,
+     11
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     28,
+     12
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     29,
+     13
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 128,
+    "to": [
+     35,
+     5
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 128,
+    "to": [
+     37,
+     5
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     28,
+     12
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     27,
+     11
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 142,
+    "to": [
+     6,
+     32
+    ]
+   },
+   {
+    "action": "road",
+    "unit": 142
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 128,
+    "to": [
+     38,
+     4
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     26,
+     10
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     25,
+     9
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 30,
+    "to": [
+     6,
+     32
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 30,
+    "improvement": 8
+   },
+   {
+    "action": "buy",
+    "city": 30
+   },
+   {
+    "action": "move",
+    "unit": 128,
+    "to": [
+     40,
+     4
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     24,
+     8
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     23,
+     7
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 30,
+    "to": [
+     8,
+     32
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 128,
+    "to": [
+     39,
+     3
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     22,
+     6
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     21,
+     5
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 30,
+    "unit_type": 3
+   },
+   {
+    "action": "move",
+    "unit": 128,
+    "to": [
+     38,
+     4
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     20,
+     6
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     19,
+     5
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     18,
+     6
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 30
+   },
+   {
+    "action": "fortify",
+    "unit": 18
+   },
+   {
+    "answer": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 19,
+    "unit_type": 34
+   },
+   {
+    "action": "buy",
+    "city": 19
+   },
+   {
+    "action": "move",
+    "unit": 127,
+    "to": [
+     17,
+     5
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 121,
+    "to": [
+     8,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     10,
+     34
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 121,
+    "to": [
+     10,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     11,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     13,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     15,
+     41
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 121,
+    "to": [
+     19,
+     47
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     22,
+     46
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 121,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     15,
+     41
+    ]
+   },
+   {
+    "answer": 27
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     13,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     11,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     10,
+     34
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 121,
+    "to": [
+     8,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "buy",
+    "city": 19
+   },
+   {
+    "action": "build",
+    "city": 23,
+    "unit_type": 34
+   },
+   {
+    "action": "buy",
+    "city": 23
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     3,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     10,
+     34
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 121,
+    "to": [
+     10,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     11,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 165,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     8,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     9,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     4,
+     28
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 126,
+    "to": [
+     7,
+     29
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     12,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 142,
+    "to": [
+     5,
+     31
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     13,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     15,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     10,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     10,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     5,
+     29
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 126,
+    "to": [
+     8,
+     30
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 133,
+    "to": [
+     4,
+     30
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 98,
+    "to": [
+     4,
+     26
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     15,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 126,
+    "to": [
+     8,
+     32
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     5,
+     31
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 133,
+    "to": [
+     5,
+     31
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 142
+   },
+   {
+    "action": "home_city",
+    "unit": 133
+   },
+   {
+    "action": "fortify",
+    "unit": 133
+   },
+   {
+    "action": "move",
+    "unit": 98,
+    "to": [
+     5,
+     25
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     16,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     17,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     18,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 126,
+    "to": [
+     8,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     6,
+     32
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 107,
+    "to": [
+     4,
+     28
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 121,
+    "to": [
+     19,
+     47
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     6,
+     34
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 121
+   },
+   {
+    "action": "build",
+    "city": 23,
+    "improvement": 8
+   },
+   {
+    "action": "buy",
+    "city": 23
+   },
+   {
+    "action": "fortify",
+    "unit": 115
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 121,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 126,
+    "to": [
+     10,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     11,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     17,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     16,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     15,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 102,
+    "to": [
+     4,
+     26
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 107,
+    "to": [
+     5,
+     29
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     15,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 107,
+    "to": [
+     5,
+     31
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 107
+   },
+   {
+    "action": "fortify",
+    "unit": 107
+   },
+   {
+    "action": "move",
+    "unit": 102,
+    "to": [
+     5,
+     25
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 98
+   },
+   {
+    "action": "home_city",
+    "unit": 102
+   },
+   {
+    "action": "fortify",
+    "unit": 102
+   },
+   {
+    "action": "move",
+    "unit": 126,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 126
+   },
+   {
+    "action": "move",
+    "unit": 144,
+    "to": [
+     4,
+     30
+    ]
+   },
+   {
+    "action": "build",
+    "city": 23,
+    "unit_type": 3
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 165,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 165
+   },
+   {
+    "action": "home_city",
+    "unit": 126
+   },
+   {
+    "action": "fortify",
+    "unit": 126
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     10,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     9,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 121,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 121
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     10,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     9,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     8,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 144,
+    "to": [
+     6,
+     30
+    ]
+   },
+   {
+    "answer": 87
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 17,
+    "improvement": 8
+   },
+   {
+    "action": "build",
+    "city": 40,
+    "improvement": 8
+   },
+   {
+    "action": "move",
+    "unit": 119,
+    "to": [
+     3,
+     29
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 144,
+    "to": [
+     7,
+     31
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 157
+   },
+   {
+    "action": "fortify",
+    "unit": 163
+   },
+   {
+    "action": "fortify",
+    "unit": 119
+   },
+   {
+    "action": "fortify",
+    "unit": 100
+   },
+   {
+    "action": "fortify",
+    "unit": 107
+   },
+   {
+    "action": "fortify",
+    "unit": 133
+   },
+   {
+    "action": "buy",
+    "city": 17
+   },
+   {
+    "action": "buy",
+    "city": 40
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     8,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     6,
+     34
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 144,
+    "to": [
+     8,
+     32
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 144
+   },
+   {
+    "action": "build",
+    "city": 17,
+    "unit_type": 4
+   },
+   {
+    "action": "build",
+    "city": 40,
+    "unit_type": 3
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 2
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "talk",
+    "civ": 7
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     15,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 146,
+    "to": [
+     12,
+     24
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 182,
+    "to": [
+     7,
+     29
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 182,
+    "to": [
+     5,
+     29
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 146,
+    "to": [
+     11,
+     25
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 161,
+    "to": [
+     9,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     5,
+     33
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 115
+   },
+   {
+    "action": "build",
+    "city": 17,
+    "unit_type": 5
+   },
+   {
+    "action": "buy",
+    "city": 17
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 182,
+    "to": [
+     3,
+     29
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 182
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     6,
+     34
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 115
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 125,
+    "to": [
+     3,
+     31
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 161,
+    "to": [
+     10,
+     26
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 146,
+    "to": [
+     10,
+     26
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 146
+   },
+   {
+    "action": "fortify",
+    "unit": 146
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     22,
+     46
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "home_city",
+    "unit": 146
+   },
+   {
+    "action": "fortify",
+    "unit": 146
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     23,
+     47
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     25,
+     47
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 146,
+    "to": [
+     10,
+     24
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 161,
+    "to": [
+     10,
+     24
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 161
+   },
+   {
+    "action": "home_city",
+    "unit": 146
+   },
+   {
+    "action": "fortify",
+    "unit": 146
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     27,
+     47
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 188,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     8,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     9,
+     37
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     28,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     29,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     10,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 188,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 188
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     10,
+     34
+    ]
+   },
+   {
+    "action": "build",
+    "city": 17,
+    "unit_type": 4
+   },
+   {
+    "action": "build",
+    "city": 40,
+    "unit_type": 4
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     27,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     25,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     23,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 144,
+    "to": [
+     7,
+     33
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     21,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 144,
+    "to": [
+     6,
+     34
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 144
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     8,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     9,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     10,
+     38
+    ]
+   },
+   {
+    "answer": 88
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 23,
+    "unit_type": 23
+   },
+   {
+    "action": "buy",
+    "city": 23
+   },
+   {
+    "action": "build",
+    "city": 43,
+    "unit_type": 23
+   },
+   {
+    "action": "buy",
+    "city": 43
+   },
+   {
+    "action": "build",
+    "city": 17,
+    "unit_type": 23
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     15,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 115
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     10,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     9,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     8,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 193,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "buy",
+    "city": 17
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 202,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     8,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     9,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 188,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     13,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 208,
+    "to": [
+     4,
+     30
+    ]
+   },
+   {
+    "action": "build",
+    "city": 23,
+    "unit_type": 5
+   },
+   {
+    "action": "build",
+    "city": 43,
+    "improvement": 30
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     15,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     15,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     10,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 208,
+    "to": [
+     5,
+     31
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     15,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 173,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 208,
+    "to": [
+     6,
+     32
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 208,
+    "to": [
+     6,
+     34
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     21,
+     47
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "move",
+    "unit": 188,
+    "to": [
+     20,
+     48
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 193,
+    "to": [
+     20,
+     48
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 188
+   },
+   {
+    "action": "fortify",
+    "unit": 193
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 193,
+    "to": [
+     21,
+     47
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 188,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     22,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     24,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     26,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     23,
+     47
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     25,
+     47
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     27,
+     47
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     27,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     28,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     29,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     28,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     29,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     30,
+     44
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     28,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     31,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     26,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     24,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     30,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     28,
+     42
+    ]
+   },
+   {
+    "action": "build",
+    "city": 23,
+    "unit_type": 34
+   },
+   {
+    "answer": 12
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     22,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     21,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     26,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     24,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     22,
+     42
+    ]
+   },
+   {
+    "action": "buy",
+    "city": 23
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     19,
+     43
+    ]
+   },
+   {
+    "action": "build",
+    "city": 19,
+    "improvement": 8
+   },
+   {
+    "action": "buy",
+    "city": 19
+   },
+   {
+    "action": "move",
+    "unit": 215,
+    "to": [
+     8,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 147,
+    "to": [
+     7,
+     29
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     46,
+     70
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     45,
+     69
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     44,
+     68
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     20,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     21,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     20,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     23,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     22,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 215,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 215
+   },
+   {
+    "action": "move",
+    "unit": 147,
+    "to": [
+     8,
+     30
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     43,
+     67
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     42,
+     66
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     41,
+     65
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     40,
+     64
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     39,
+     63
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     38,
+     62
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 147,
+    "to": [
+     8,
+     32
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 147
+   },
+   {
+    "action": "build",
+    "city": 19,
+    "unit_type": 5
+   },
+   {
+    "action": "build",
+    "city": 42,
+    "improvement": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     37,
+     61
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     36,
+     60
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     35,
+     59
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     34,
+     58
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     33,
+     57
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     32,
+     56
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     31,
+     55
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     30,
+     54
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     29,
+     53
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     28,
+     52
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     29,
+     51
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     29,
+     49
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     28,
+     48
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     29,
+     47
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     27,
+     47
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     25,
+     47
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     23,
+     47
+    ]
+   },
+   {
+    "action": "buy",
+    "city": 42
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     22,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     21,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     20,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     20,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     22,
+     42
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     19,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     16,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     19,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     20,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     18,
+     42
+    ]
+   },
+   {
+    "answer": 54
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     15,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     15,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     15,
+     41
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 188,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 188
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 193,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 193
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     9,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     7,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     6,
+     38
+    ]
+   },
+   {
+    "action": "build",
+    "city": 42,
+    "unit_type": 0
+   },
+   {
+    "action": "move",
+    "unit": 62,
+    "to": [
+     6,
+     32
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 209,
+    "to": [
+     9,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 157,
+    "to": [
+     11,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     5,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 62,
+    "to": [
+     6,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 197,
+    "to": [
+     4,
+     30
+    ]
+   },
+   {
+    "action": "build",
+    "city": 32,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     7,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     9,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     9,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 62,
+    "to": [
+     5,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 197,
+    "to": [
+     5,
+     31
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 157,
+    "to": [
+     10,
+     26
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 209,
+    "to": [
+     10,
+     26
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 7,
+    "to": [
+     4,
+     26
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 248,
+    "to": [
+     7,
+     29
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 62,
+    "to": [
+     5,
+     33
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 197,
+    "to": [
+     5,
+     33
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 209,
+    "to": [
+     11,
+     25
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 157,
+    "to": [
+     11,
+     25
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 7,
+    "to": [
+     3,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 248,
+    "to": [
+     8,
+     30
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     9,
+     33
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 248
+   },
+   {
+    "action": "home_city",
+    "unit": 7
+   },
+   {
+    "action": "fortify",
+    "unit": 7
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 197,
+    "to": [
+     3,
+     33
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 62,
+    "to": [
+     3,
+     33
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 157,
+    "to": [
+     12,
+     24
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 209,
+    "to": [
+     12,
+     24
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 248,
+    "to": [
+     8,
+     32
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 248
+   },
+   {
+    "action": "move",
+    "unit": 7,
+    "to": [
+     2,
+     26
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 7
+   },
+   {
+    "action": "fortify",
+    "unit": 7
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 62
+   },
+   {
+    "action": "home_city",
+    "unit": 197
+   },
+   {
+    "action": "fortify",
+    "unit": 197
+   },
+   {
+    "action": "move",
+    "unit": 157,
+    "to": [
+     11,
+     23
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 209,
+    "to": [
+     11,
+     23
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 214,
+    "to": [
+     4,
+     32
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 157,
+    "to": [
+     11,
+     21
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 209,
+    "to": [
+     11,
+     21
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 160,
+    "to": [
+     4,
+     30
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 214,
+    "to": [
+     3,
+     33
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 214
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 209
+   },
+   {
+    "action": "home_city",
+    "unit": 157
+   },
+   {
+    "action": "fortify",
+    "unit": 157
+   },
+   {
+    "action": "move",
+    "unit": 160,
+    "to": [
+     5,
+     31
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 215,
+    "to": [
+     8,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 193,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     11,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     11,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     11,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 160,
+    "to": [
+     6,
+     32
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 160,
+    "to": [
+     6,
+     34
+    ]
+   },
+   {
+    "answer": 84
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "revolution",
+    "unit": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     13,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     15,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     15,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     12,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     11,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 115
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 222,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 222,
+    "to": [
+     8,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 222,
+    "to": [
+     9,
+     37
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 193,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 193
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 222,
+    "to": [
+     10,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 222,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 222,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 128,
+    "to": [
+     39,
+     3
+    ]
+   },
+   {
+    "answer": 2
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "rates",
+    "tax": 3,
+    "science": 7
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 128,
+    "to": [
+     40,
+     4
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 248,
+    "to": [
+     10,
+     32
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 215,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 215
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 128,
+    "to": [
+     39,
+     5
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 128
+   },
+   {
+    "action": "move",
+    "unit": 248,
+    "to": [
+     8,
+     32
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 248
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 50
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 5,
+    "improvement": 6
+   },
+   {
+    "action": "buy",
+    "city": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 128,
+    "to": [
+     40,
+     4
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 128
+   },
+   {
+    "action": "move",
+    "unit": 226,
+    "to": [
+     33,
+     15
+    ]
+   },
+   {
+    "answer": 16
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 181,
+    "to": [
+     4,
+     26
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 250,
+    "to": [
+     5,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 255,
+    "to": [
+     3,
+     25
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 269,
+    "to": [
+     9,
+     27
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 181,
+    "to": [
+     5,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 250,
+    "to": [
+     7,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 269,
+    "to": [
+     11,
+     27
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "buy",
+    "city": 23
+   },
+   {
+    "action": "fortify",
+    "unit": 214
+   },
+   {
+    "action": "move",
+    "unit": 274,
+    "to": [
+     3,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 292,
+    "to": [
+     4,
+     34
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 112
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     9,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     9,
+     37
+    ]
+   },
+   {
+    "action": "build",
+    "city": 23,
+    "improvement": 6
+   },
+   {
+    "action": "build",
+    "city": 42,
+    "improvement": 30
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 2
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "talk",
+    "civ": 7
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     9,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 242,
+    "to": [
+     12,
+     20
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 338,
+    "to": [
+     13,
+     21
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 319,
+    "to": [
+     10,
+     22
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 269,
+    "to": [
+     11,
+     25
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 274
+   },
+   {
+    "action": "fortify",
+    "unit": 292
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 242,
+    "to": [
+     13,
+     21
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 242
+   },
+   {
+    "action": "move",
+    "unit": 319,
+    "to": [
+     9,
+     21
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 269,
+    "to": [
+     10,
+     24
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "home_city",
+    "unit": 242
+   },
+   {
+    "action": "move",
+    "unit": 269,
+    "to": [
+     9,
+     23
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 319,
+    "to": [
+     9,
+     23
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 319
+   },
+   {
+    "action": "move",
+    "unit": 201,
+    "to": [
+     4,
+     24
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 255,
+    "to": [
+     4,
+     24
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 201
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 338,
+    "to": [
+     14,
+     22
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 269,
+    "to": [
+     8,
+     22
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 319,
+    "to": [
+     8,
+     22
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 255,
+    "to": [
+     3,
+     25
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 201,
+    "to": [
+     3,
+     25
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 242,
+    "to": [
+     14,
+     22
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 242
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 269
+   },
+   {
+    "action": "home_city",
+    "unit": 319
+   },
+   {
+    "action": "move",
+    "unit": 255,
+    "to": [
+     3,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 201,
+    "to": [
+     3,
+     27
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "home_city",
+    "unit": 242
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "improvement": 6
+   },
+   {
+    "action": "buy",
+    "city": 9
+   },
+   {
+    "action": "build",
+    "city": 19,
+    "unit_type": 34
+   },
+   {
+    "answer": 29
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 201,
+    "to": [
+     2,
+     28
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 255,
+    "to": [
+     2,
+     28
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 303,
+    "to": [
+     11,
+     19
+    ]
+   },
+   {
+    "action": "build",
+    "city": 43,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 242,
+    "to": [
+     13,
+     21
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 338,
+    "to": [
+     16,
+     22
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 255,
+    "to": [
+     1,
+     29
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 201,
+    "to": [
+     1,
+     29
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 303,
+    "to": [
+     11,
+     17
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 303
+   },
+   {
+    "action": "build",
+    "city": 23,
+    "improvement": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 242,
+    "to": [
+     14,
+     22
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 303,
+    "to": [
+     11,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 201,
+    "to": [
+     2,
+     30
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 255,
+    "to": [
+     2,
+     30
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "home_city",
+    "unit": 201
+   },
+   {
+    "action": "move",
+    "unit": 303,
+    "to": [
+     11,
+     13
+    ]
+   },
+   {
+    "action": "build",
+    "city": 40,
+    "improvement": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 303,
+    "to": [
+     10,
+     12
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 242,
+    "to": [
+     16,
+     22
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 242
+   },
+   {
+    "action": "build",
+    "city": 62,
+    "improvement": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 30
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 303,
+    "to": [
+     9,
+     11
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 338,
+    "to": [
+     14,
+     22
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 242,
+    "to": [
+     14,
+     22
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 303,
+    "to": [
+     8,
+     10
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 338,
+    "to": [
+     13,
+     21
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 242,
+    "to": [
+     13,
+     21
+    ]
+   },
+   {
+    "action": "buy",
+    "city": 9
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 338,
+    "to": [
+     11,
+     21
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 303,
+    "to": [
+     8,
+     8
+    ]
+   },
+   {
+    "action": "build",
+    "city": 79,
+    "improvement": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     9,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 303,
+    "to": [
+     7,
+     9
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 338,
+    "to": [
+     11,
+     19
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 242,
+    "to": [
+     11,
+     21
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 36
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 5,
+    "improvement": 2
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "improvement": 2
+   },
+   {
+    "action": "build",
+    "city": 17,
+    "improvement": 2
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 7
+   },
+   {
+    "action": "build",
+    "city": 62,
+    "unit_type": 7
+   },
+   {
+    "action": "build",
+    "city": 40,
+    "unit_type": 7
+   },
+   {
+    "action": "move",
+    "unit": 338,
+    "to": [
+     11,
+     17
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 242,
+    "to": [
+     11,
+     19
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 303,
+    "to": [
+     6,
+     8
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 5,
+    "unit_type": 7
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 7
+   },
+   {
+    "action": "build",
+    "city": 17,
+    "unit_type": 7
+   },
+   {
+    "action": "move",
+    "unit": 303,
+    "to": [
+     5,
+     7
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 338,
+    "to": [
+     10,
+     16
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 242,
+    "to": [
+     11,
+     17
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 338
+   },
+   {
+    "action": "home_city",
+    "unit": 242
+   },
+   {
+    "action": "move",
+    "unit": 303,
+    "to": [
+     5,
+     5
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 303,
+    "to": [
+     5,
+     7
+    ]
+   },
+   {
+    "action": "build",
+    "city": 33,
+    "improvement": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 33
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 307,
+    "to": [
+     8,
+     30
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 250,
+    "to": [
+     9,
+     27
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 303,
+    "to": [
+     5,
+     9
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 250,
+    "to": [
+     10,
+     26
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 83
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "buy",
+    "city": 43
+   },
+   {
+    "action": "buy",
+    "city": 33
+   },
+   {
+    "action": "buy",
+    "city": 23
+   },
+   {
+    "action": "build",
+    "city": 42,
+    "improvement": 2
+   },
+   {
+    "action": "build",
+    "city": 30,
+    "improvement": 6
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     11,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 115,
+    "to": [
+     11,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 193,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     13,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     16,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 256,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 256,
+    "to": [
+     8,
+     36
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     17,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     18,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     19,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     15,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     15,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     16,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 256,
+    "to": [
+     9,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 256,
+    "to": [
+     10,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 307,
+    "to": [
+     9,
+     31
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 181,
+    "to": [
+     6,
+     28
+    ]
+   },
+   {
+    "action": "build",
+    "city": 42,
+    "unit_type": 7
+   },
+   {
+    "action": "buy",
+    "city": 30
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     20,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     21,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     23,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     17,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     18,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 256,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 256,
+    "to": [
+     13,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 307,
+    "to": [
+     8,
+     32
+    ]
+   },
+   {
+    "action": "build",
+    "city": 19,
+    "improvement": 6
+   },
+   {
+    "action": "buy",
+    "city": 19
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     22,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 219,
+    "to": [
+     21,
+     47
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 156,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     19,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 174,
+    "to": [
+     20,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 256,
+    "to": [
+     15,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 256,
+    "to": [
+     16,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 181,
+    "to": [
+     7,
+     29
+    ]
+   },
+   {
+    "action": "end_turn"
+   }
+  ]
+ }
+}
