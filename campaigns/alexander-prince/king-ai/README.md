@@ -40,7 +40,9 @@ terminal.
 The launcher ships the version tested on seed **32103**. It first held Tyre
 on turn 53, Gaza on turn 63, and Pelusium on turn 102. It peaked at **17/30**
 and finished at **16/30** after losing Pelusium and Gaza. Victory required
-**21/30**. The native menu started and displayed the full run. The AI still
-has to take Memphis and hold its gains to reproduce the hand victory.
+**21/30**. The native menu started and displayed the full run.
 
-[Lab results and replayable orders](https://github.com/diegoami/totengine-lab/tree/main/results/alexander-king-ai)
+The lab follow-up includes the later 21/30 development win, a desktop script
+to run it from turn one, and the fresh-seed results.
+
+[First transfer tests](https://github.com/diegoami/totengine-lab/tree/main/results/alexander-king-ai) · [Follow-up results and desktop script](https://github.com/diegoami/totengine-lab/tree/main/results/alexander-king-ai/follow-up)

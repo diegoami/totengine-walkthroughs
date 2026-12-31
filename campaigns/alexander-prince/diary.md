@@ -253,3 +253,21 @@ Replay the [Emperor orders](../../records/alex-emperor-31901/orders.json) from t
 ```sh
 python3 "$TOTENGINE_DIR/tools/player/seat.py" replay records/alex-emperor-31901/orders.json
 ```
+
+## King AI follow-up
+
+With King (3), Restless Tribes (2) and the original rivals, the revised
+AI started development seed 32103 at T1, held Pelusium from T81, Ancyra
+from T97 and Memphis from T101, and finished with a **21/30 Marginal
+Victory** at T150. The stock replay matched board `b17528e9cf007f91`.
+The native desktop script played the game and opened the same verdict.
+
+The 14 follow-up games on unused Alexander seeds yielded no victory.
+The best finish was 17/30 on seed 32112 after a peak of 18/30. The
+later games often took Halicarnassus and Tyre too late to supply the
+Egyptian advance. An early shore fallback recovered blocked Sardis
+openings, and city-based counterfire and a reinforced Memphis garrison
+held the development victory. The launcher promotion is pending a
+fresh-seed pass.
+
+[Lab report, frozen source, desktop script, and orders](https://github.com/diegoami/totengine-lab/tree/7b8bf4a/results/alexander-king-ai/follow-up)
