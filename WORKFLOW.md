@@ -26,6 +26,8 @@ in `scenarios/README.md`.
 
 ### 1. Prepare the seat
 
+Before the first move, [initialize a campaign diary](campaigns/README.md) and define intermediate goals. Resume from its evidence and open questions on subsequent sessions.
+
 - Read `totengine/docs/play/handover/README.md`, `player.md`, `protocol.md` and the scenario's ReadMe. Check the
   used-seed tables before choosing seeds; never tune on judged seeds and never pick a seed because it won.
 - Point `CIVTOT_HOME` at a working copy of the installation with the scenario installed. Never change existing

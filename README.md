@@ -2,6 +2,7 @@
 
 Private companion to [ToTEngine](https://github.com/diegoami/totengine): scenario management, the index of walkthrough records, and working records for our own walkthroughs. The public software repository remains the home of the **canonical judged records** under [`docs/play`](https://github.com/diegoami/totengine/tree/main/docs/play); this repository keeps their list and the new records we make.
 
+- [Campaign practice](campaigns/README.md) — start a diary, reproduce a decision, try alternatives and request review.
 - [WALKTHROUGHS.md](WALKTHROUGHS.md) — generated list: canonical records with links, then working records stored under `records/`.
 - [WORKFLOW.md](WORKFLOW.md) — the full walkthrough workflow and where every file (public record, private index, working record, scenario survey) is saved.
 - [walkthroughs.json](walkthroughs.json) — the canonical record index (simple JSON now; a real database can come later).

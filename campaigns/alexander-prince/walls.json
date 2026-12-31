@@ -1,0 +1,408 @@
+{
+ "practice": true,
+ "source": "alex-convoy-31501",
+ "parent": "thebes",
+ "question": "Do walls alone change the T8 position?",
+ "summary": "turn 8 May 334 difficulty 2 (the file's 5) barbarians 2 gold 276 tax 7 lux 3 sci 0 cities 4 units 22",
+ "visible_sha256": "5e1077bd1c4320ac28aa2c104c5fed821fb82d077225607d69b58b80fdf7ff34",
+ "commands": [
+  [
+   "build 24 City Walls",
+   "> build 24 City Walls: prod-set\n"
+  ],
+  [
+   "buy 24",
+   "> buy 24: production-bought\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 2's Phalanx attacked at 13,19: won, we lost [\"Phalanx\", \"Phalanx\"]\n  * civ 2's Phalanx attacked at 2,14: won, we lost [\"Infantry\"]\n  * civ 3's Chariot attacked at 11,15: won, we lost [\"Heavy Cavalry\"]\n  * Thebes built City Walls\nturn 6 Mar 334 difficulty 2 (the file's 5) barbarians 2 gold 256 tax 7 lux 3 sci 0 cities 4 units 22\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 2's Archers attacked at 4,20: beaten off, we lost []\n  * civ 2's Phalanx attacked at 2,14: beaten off, we lost []\n  * civ 3's Heavy Cavalry attacked at 14,20: beaten off, we lost []\nturn 7 Apr 334 difficulty 2 (the file's 5) barbarians 2 gold 266 tax 7 lux 3 sci 0 cities 4 units 22\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 2's Trireme attacked at 2,14: beaten off, we lost []\n  * Ephesus grew\nturn 8 May 334 difficulty 2 (the file's 5) barbarians 2 gold 276 tax 7 lux 3 sci 0 cities 4 units 22\n"
+  ],
+  [
+   "c",
+   "0:Pella 2,4 size 3 food +3 sh 3 tax 6 builds Catapult 21/40 price 56 units 1 [Palace,Barracks,Granary,Temple,MarketPlace]\n5:Ephesus 12,20 size 3 food +5 sh 3 tax 4 builds Barracks 8/40 price 64 units 2 [MarketPlace,City Walls]\n10:Athens 4,20 size 5 food +2 sh 3 tax 10 builds Diplomat 9/30 price 64 units 6 [Granary,Temple,MarketPlace,Courthouse,City Walls,Oracle]\n24:Thebes 2,14 size 2 food +2 sh 7 tax 3 builds City Walls 14/80 price 132 units 5 [Barracks,Granary,Temple,MarketPlace,City Walls]\n"
+  ]
+ ],
+ "game": {
+  "scenario": "Scenario/ALEXANDR/Alexandr.scn",
+  "civ": 1,
+  "seed": 31501,
+  "policy": "original-units-1",
+  "commit": "ebcf3c06",
+  "corrections": 39748763796,
+  "difficulty": 2,
+  "barbarian_level": 2,
+  "orders": [
+   {
+    "action": "rates",
+    "tax": 7,
+    "science": 0
+   },
+   {
+    "action": "build",
+    "city": 10,
+    "unit_type": 23
+   },
+   {
+    "action": "build",
+    "city": 0,
+    "unit_type": 23
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 23
+   },
+   {
+    "action": "goto",
+    "unit": 109,
+    "to": [
+     4,
+     20
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 53,
+    "to": [
+     4,
+     20
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 79,
+    "to": [
+     14,
+     16
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 80,
+    "to": [
+     14,
+     16
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 3,
+    "to": [
+     14,
+     16
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 5,
+    "to": [
+     14,
+     16
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 4,
+    "to": [
+     14,
+     16
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 1,
+    "to": [
+     12,
+     20
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 2,
+    "to": [
+     12,
+     28
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 0,
+    "to": [
+     21,
+     15
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 78
+   },
+   {
+    "action": "sentry",
+    "unit": 10
+   },
+   {
+    "action": "sentry",
+    "unit": 52
+   },
+   {
+    "action": "move",
+    "unit": 13,
+    "to": [
+     4,
+     14
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 13,
+    "to": [
+     6,
+     14
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 13,
+    "to": [
+     7,
+     15
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 13,
+    "to": [
+     9,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 13,
+    "to": [
+     10,
+     16
+    ]
+   },
+   {
+    "action": "sentry",
+    "unit": 12
+   },
+   {
+    "action": "sentry",
+    "unit": 81
+   },
+   {
+    "action": "goto",
+    "unit": 14,
+    "to": [
+     10,
+     20
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "move",
+    "unit": 10,
+    "to": [
+     12,
+     16
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 52,
+    "to": [
+     12,
+     16
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 79,
+    "to": [
+     12,
+     12
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 1,
+    "to": [
+     12,
+     20
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 2,
+    "to": [
+     12,
+     28
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 0,
+    "to": [
+     21,
+     15
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 13,
+    "to": [
+     2,
+     14
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 10,
+    "to": [
+     14,
+     16
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 52,
+    "to": [
+     14,
+     16
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 80,
+    "to": [
+     14,
+     16
+    ]
+   },
+   {
+    "action": "incite",
+    "unit": 12,
+    "city": 5
+   },
+   {
+    "action": "move",
+    "unit": 81,
+    "to": [
+     12,
+     20
+    ]
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 46
+   },
+   {
+    "action": "buy",
+    "city": 24
+   },
+   {
+    "action": "build",
+    "city": 10,
+    "unit_type": 46
+   },
+   {
+    "action": "buy",
+    "city": 10
+   },
+   {
+    "action": "move",
+    "unit": 80,
+    "to": [
+     11,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 80,
+    "to": [
+     13,
+     15
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 80,
+    "to": [
+     14,
+     16
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 14,
+    "to": [
+     4,
+     20
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "improvement": 8
+   },
+   {
+    "action": "buy",
+    "city": 24
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   }
+  ]
+ }
+}

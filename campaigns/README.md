@@ -1,0 +1,34 @@
+# Campaign practice
+
+Use one private diary per scenario edition, side and difficulty. Start it before play. The diary is the working record. A private issue can link to it for an unresolved decision or a review. Register controlled trials and automation in the lab. Publish validated walkthroughs in the engine repository. Never put scenario assets or binary saves in these records.
+
+## Reopen and advise
+
+Run from the private walkthrough checkout with Python 3, TOTENGINE_DIR pointing at the engine checkout, CIVTOT_HOME at the matching private installation and SEAT at the matching release seat executable. The examples use engine ebcf3c06. To build it in that checkout run `cargo build --release -p totui --example seat`. The two examples need the Alexander scenario or the staged Minoans Prince/Roving copy with Evnt-M respectively.
+
+```sh
+python3 tools/practice.py alexander-prince tree
+python3 tools/practice.py alexander-prince show thebes
+python3 tools/practice.py alexander-prince review thebes > /tmp/review.md
+python3 tools/practice.py alexander-prince fork my-plan thebes 'Can we hold through T8 for less gold?'
+```
+
+At the prompt try `c`, `u`, `f`, `b 2 14 5`, `q 24` and `garrisons`. Enter one hand command per line. Use `e` to end a turn. Save the child with `:keep` or discard with `:cancel`. The parent remains unchanged. Fork again from any nonterminal child. Use `review my-plan` to see the resulting orders and visible position. For a second example use `minoans-prince show crossing`.
+
+The usual hand prompt help also lists automation, file, Python and raw commands disabled here. For a diplomatic mission use `mission UNIT CITY NUMBER yes|no`. Yes accepts the confirmation including any diplomatic incident. Mission 3 is industrial sabotage. The engine includes City Walls (8) among possible random targets. This seat command cannot select a specific building. Check the result before attacking. No successful wall removal has been demonstrated here.
+
+## Start a campaign
+
+```sh
+python3 tools/practice.py new-seat init
+# Fill campaigns/new-seat/diary.md, then play and finish a record using WORKFLOW.md.
+python3 tools/practice.py new-seat root crossroads RECORD_NAME 5 'Can we defend both ports?'
+```
+
+Root uses the first position of the requested turn, before new orders. Use a child for a mid-turn decision. Nodes store complete order prefixes with answers and settings. The tool replays each node before writing, checks the visible state on reopening and refuses name collisions. Use the same installation. A visible-state match does not prove hidden state or events are identical. A checkpoint in this tree is an orders replay, so no binary save is needed. The ordinary hand prompt also offers local save/load for fast private practice.
+
+## Choosing what to expand
+
+Keep the original, a cheap alternative and a materially different approach. Compare at the same turn after counterattacks. Drop infeasible lines, retain distinct tradeoffs and log why. Repeat promising decisions across new seeds. Never count sibling nodes as independent games.
+
+After a clean hand win, consider genetic search only for interacting parameters such as reserve gold, escort count and departure turn. First compare hand rules and a small grid at the same simulation budget. Mutate legal policy parameters, evaluate on matched development seeds and penalize early defeats. Keep diverse survivors. Check that improvements persist through the deadline. Exclude all tuning seeds from judgment. No genetic search is enabled by this tool.
