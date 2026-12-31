@@ -60,3 +60,11 @@ The Amorite raids destroyed Halupe at T160 and captured walled Suri at T163. I m
 ### Retaking Suri in one round
 
 The first envoy destroyed Suri's School of Scribes. Its walls remained. At T249, three Ladder Towers attacked the same defender in one turn. The first two lowered it from 20 to seven HP and were lost. The third won, a Chariot III removed the envoy, and the fresh Chariot II occupied the walled town. Six reinforcements entered before T250, when Suri still held. Suri is an ordinary town and Nineveh was the only scoring capital. The first southern scout died against a river defender despite favorable estimated odds. A second mounted unit and a ladder cleared two road blockers by T263. [Staged position](nineveh-bronze.json) · [Capture and road](suri-concentrated-assault.json)
+
+### Opening the Kabul corridor
+
+Persian positions south of Suri stopped the single scout. I founded Kirkuk at (122,54) and bought its walls using part of a 650-gold Babylonian peace payment. Six ladders reached the approach to Kabul on T290. Two defeated the visible defenders and a fresh ladder occupied Kabul. The city held its walls and survived the response despite losing a veteran Chariot I. [T290 before the assault](ur-land-approach.json)
+
+Persian Desert Raiders captured Ashur on T293. Counterattacks later destroyed three ladders and four bronze infantry in exposed stacks at separate points on the route. Kabul was still Assyrian on T298, and three veteran bronze infantry had joined the Nineveh garrison. Ashurbanipal withdrew from the approaches to Nina at 14/30 HP. The last report listed Ur at size one, so a first military occupation could raze it. Nineveh was the sole scoring capital. [T298 position](kabul-corridor.json)
+
+Cyrus caught the retreating Ashurbanipal before he could reach Kabul. Persia refused the peace proposal and retook Kabul on T300. The earlier siege branch will test an approach from north of Kabul and prioritize Battering Rams before the Persian offensive. [T300 loss](eastern-reserve.json)

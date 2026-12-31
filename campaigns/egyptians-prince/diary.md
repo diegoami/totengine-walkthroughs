@@ -64,3 +64,9 @@ Monarchy took effect at T168. Repeated raids and Minoan landings cut the campaig
 On the later recovery line, Hittite Chariot IVs took Damietta and then razed the newly founded Pelusium. At T226 four towns and Memphis remained. [Late recovery](nile-rebuilding.json)
 
 I went back to the T95 board and chose Organized Warfare after Writing. It completed at T106, nine turns before the earlier branch. Heliopolis, Thebes and Bubastis finished walls at T107 and Memphis at T108. Minoan peace at T111 added 450 gold. The next purchases completed walls at Canopus and Damietta, and Faiyum finished them from production. Bubastis lost five skirmishers defending against a Libyan unit through T116 and survived. At T124 Egypt had 13 towns and 176 gold. This comparison combines the research choice, earlier walls, and changed garrison and diplomacy outcomes. [T95 root](nile-t95.json) · [T124 defended Nile](early-nile-walls.json)
+
+### Monarchy and the Hyksos attack
+
+Monarchy took effect at T164. Pithom brought the area to 15 towns, and Asyut had walls by T167. The Hyksos broke the exposed delta screen at T177, razing Karnak and Pithom and taking Sais. Walled Tanis, Faiyum, Damietta and Memphis held. The loss of Sais removed its science and tax. Its skirmisher fell to the Chariot III. Bronze Age completed at T184, with 12 towns and 45 gold. [T184 position](walled-nile-economy.json)
+
+At T196 a swordsman defeated the Hyksos Chariot III in Sais and a second sword entered. Sais held through T197. Bronze Weapons finished at T207, and a Hittite peace offer paid 600 gold during the round leading to T214. Sais and Minya completed walls, and Faiyum and Damietta finished barracks at T216. The Wheel completed at T219, with 281 gold and all 13 towns held. [T219 position](delta-defense.json)

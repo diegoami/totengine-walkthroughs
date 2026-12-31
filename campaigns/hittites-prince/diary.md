@@ -54,3 +54,11 @@ Monarchy took effect at T144. The long quiet stretch allowed Harran, Catal Huyuk
 ### Paying the Luwian ransom
 
 At T194, I paid the 380-gold Melitene ransom from the matched board. At T195 the paying line had 15 towns, 60 units and 381 gold. The refusal line had 13 towns, 51 units and 737 gold. At T198 the paying line still held 15 towns with 63 units and 28 science per turn. The refusal line held seven with 38 units and nine science per turn. Bronze Weapons completed at T202 and The Wheel at T225. The advance party located Nineveh's walled river approach. Two exposed stacks of skirmishers fell during the T227–228 Sea Peoples attack near Kadesh, so I withdrew the local patrols and kept bronze infantry in the pass. [T228 paying line](luwian-ransom.json)
+
+### Kadesh and the approach to Nineveh
+
+Ramesses II attacked the Kadesh pass repeatedly. On T261 a veteran Chariot II dealt damage before dying and a veteran Bronze Infantry finished Ramesses II, surviving at three HP and earning 500 gold. Kadesh held on T262 and completed its barracks. By T271 the advance party had found the route south of Nineveh, and the ladders were beginning the march from Kadesh. [T271 checkpoint](nineveh-route.json)
+
+Assyria broke peace on T280 and killed the envoy. At T284 Ashurbanipal killed Mursilis and three Chariot IIIs on one exposed tile. A Battering Ram destroyed another stack the following round. The Scythians also razed unwalled Catal Huyuk, while Kadesh and Hattusas held. The next branch buys walls at Catal Huyuk before the raid and splits the assault units among separate tiles until the siege train arrives. [T285 failed concentration](nineveh-concentrated-assault.json)
+
+In the split deployment, Catal Huyuk survived through T284 and fell on T285 after losing its garrison. The isolated Mursilis also fell on T285. The branch preserved the town for one more opposing round, and it also faced a Minoan declaration and the loss of Nesa. The changes affected both diplomacy and the timing of the sieges. [T285 split line](split-nineveh-reserves.json)

@@ -88,6 +88,26 @@ def civic_snapshot(p):
     return json.dumps(info, ensure_ascii=False)
 
 
+def coast(p, points):
+    offsets = ((0, 0), (0, -2), (1, -1), (2, 0), (1, 1),
+               (0, 2), (-1, 1), (-2, 0), (-1, -1))
+    lines = []
+    for x, y in points:
+        neighbors = []
+        for dx, dy in offsets:
+            nx = x + dx if p.flat else (x + dx) % p.width
+            neighbors.append(p.squares.get((nx, y + dy)))
+        land = [f"{tile[0]},{tile[1]}" for tile in neighbors if tile and tile[2] != 10]
+        if land:
+            status = "known land at " + " ".join(land)
+        elif all(neighbors):
+            status = "open water"
+        else:
+            status = "no known land; unseen squares nearby"
+        lines.append(f"{x},{y}: {status}")
+    return "\n".join(lines)
+
+
 def load(folder, name):
     return json.loads((folder / (valid_name(name) + ".json")).read_text())
 
@@ -185,8 +205,11 @@ def main():
             improvement = re.fullmatch(r"improve (\d+) (\d+)", line)
             research = re.fullmatch(r"research-next(?: (\d+(?: \d+)*|clear))", line)
             worker = re.fullmatch(r"work (\d+) (\d+)", line)
+            shore = re.fullmatch(r"coast (\d+,\d+(?: \d+,\d+)*)", line)
             if line == "research":
                 result = civic_snapshot(p)
+            elif shore:
+                result = coast(p, (tuple(map(int, point.split(","))) for point in shore[1].split()))
             elif research:
                 options = research[1]
                 p.research_choices = () if options == "clear" else tuple(map(int, options.split()))

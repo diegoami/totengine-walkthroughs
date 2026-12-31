@@ -36,7 +36,7 @@ The deadline remains **T352**, with **T351** the last actionable turn. The stock
 | Deity / Raging Hordes | Historical Ancient Empires trials include unsuccessful hand attempts and judged automation. They establish no Deity victory. This continuation adds no Deity play. |
 | Other combinations | Untested in the evidence reviewed. Alexander received no new play and its Deity result remains open. |
 
-The historical judged automation and interrupted or completed hand attempts are tabulated separately in the [opening report](ae3500-session.md#activity-and-earlier-full-game-evidence). Three useful later benchmarks from Babylon were 16 towns at T108, Chariot Tactics at T190 and the fifth capital at T241. Their value here is comparative. The other seats still need an actual conquest followed by a defended occupation before any prediction about five capitals can be validated.
+The opening report tabulates the historical judged automation and the interrupted or completed hand attempts. Later benchmarks from Babylon were 16 towns at T108, Chariot Tactics at T190 and the fifth capital at T241. Greece has a verified foreign capital capture under the same difficulty and barbarian settings. [Opening report](ae3500-session.md#activity-and-earlier-full-game-evidence)
 
 A later Greek iteration tested the wartime landing from T101 through T140. It proved a covered forest landing and an escorted evacuation. Knossos remained Minoan. [Greek campaign diary](greeks-prince/diary.md#from-the-knossos-scout-to-a-supported-landing) · [T140 position](greeks-prince/crete-naval-cover.json)
 
@@ -56,10 +56,10 @@ This phase tracks the original scoring cities actually held together after an op
 
 | Seat and seed | Original capitals held | Replay checkpoint | Measured bottleneck |
 |---|---|---|---|
-| Hittites · 32101 | 1/7 · Hattusas | [T228](hittites-prince/luwian-ransom.json) | The 380-gold ransom preserved all 15 towns through T198. The army reached Nineveh's approaches. |
-| Assyrians · 32103 | 1/7 · Nineveh | [T263](assyrians-prince/suri-concentrated-assault.json) | Retook and held Suri, an ordinary town. Scout cleared two blockers on the southern road. |
-| Egyptians · 32104 | 1/7 · Memphis | [T124](egyptians-prince/early-nile-walls.json) | Revised research unlocked walls at T106. Thirteen towns with early Minoan peace. |
-| Persians · 32105 | 1/7 · Ecbatana | [T294](persians-prince/ur-coast-probe.json) | Scouts reached Ur. A Scythian offensive reduced the plateau to six towns. |
-| Greeks · 32106 | 2/7 · Mycenae, Knossos | [T270](greeks-prince/knossos-breach.json) | Captured Knossos on T269 and repelled the first counterattack. |
+| Hittites · 32101 | 1/7 · Hattusas | [T285](hittites-prince/nineveh-concentrated-assault.json) | Defeated Ramesses II at Kadesh. The siege convoy was still en route when the assembled chariots and Mursilis were lost. |
+| Assyrians · 32103 | 1/7 · Nineveh | [T300](assyrians-prince/eastern-reserve.json) | Took and held Kabul through T298. Cyrus killed Ashurbanipal and retook Kabul on T300. |
+| Egyptians · 32104 | 1/7 · Memphis | [T219](egyptians-prince/delta-defense.json) | Retook Sais. A 600-gold Hittite peace payment funded two walls and two barracks. |
+| Persians · 32105 | 1/7 · Ecbatana | [T161](persians-prince/fortified-plateau.json) | Five walls held through Sargon's offensive. Monarchy took effect at T160 with 12 towns. |
+| Greeks · 32106 | 2/7 · Mycenae, Knossos | [T319](greeks-prince/clear-mounted-counterattack.json) | Three Chariot IVs held the Egyptian beachhead after destroying an exposed mounted reserve. |
 
 The research prompt now displays the available advances. A scoped answer stayed in place through the Homs naming question on T106 and selected Horse Training when Organized Warfare completed on T107. Writing, Ceremony and Code of Laws lead toward Monarchy where Copper Age is in hand. Bronze Weapons and Improved Harness lead to Spoked Wheels. Civil Service and Metal Axle are on the remaining path through Empire to Chariot Tactics.

@@ -60,3 +60,9 @@ Monarchy took effect at T164. Renewed eastern raids destroyed Hasanlu at T182. T
 ### Ur reconnaissance and the Scythian offensive
 
 Bronze Weapons finished at T249. Ergili and Persepolis brought the plateau to ten towns. The coastal transport helped the envoy and infantry reach the approach at (143,75) by Ur. Ur had walls and four visible spears. Incitement was unavailable because the envoy was too close to the Babylonian Palace. I investigated the city while honoring the peace treaty. In the north, the first Scythian attack razed unwalled Persepolis. Nush-i Jan, Susa and Bactra fell by T294. Four veterans were already on the western march and Bactra's 50-gold ransom went unpaid. Ecbatana remained walled and held. [T284 production and landing](plateau-bronze.json) · [T294 reconnaissance and losses](ur-coast-probe.json)
+
+### Earlier diplomacy and walls before Sargon
+
+Starting from the T102 checkpoint, I sent the westbound spear through Babylonian and Assyrian territory. Babylon paid 500 gold at T123 and Assyria paid 400 during the round leading to T126. Ecbatana, Godin, Pasargadae, Bactra and Ziwiye finished walls before the attack described in the T130 notice. Sargon's chariots killed one Pasargadae spear and lost three attacks on T131. All ten towns remained held at T132. The treasury was 32 gold, and 50% science gave only three science per turn. [T132 checkpoint](early-plateau-economy.json)
+
+A second Babylonian peace negotiation paid 350 gold at T142. I spent part of it on schools at Ecbatana and Godin and walls at Rhagae. Monarchy took effect at T160, four turns earlier than the previous branch. Hamadan, Ctesiphon and Ergili gave Persia 13 towns at T161. Road work and tile reassignment improved some local yields. The treasury was 27 gold, and 50% science generated five science per turn. [T161 checkpoint](fortified-plateau.json)
