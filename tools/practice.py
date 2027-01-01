@@ -212,8 +212,17 @@ def main():
             if line == ":cancel":
                 return
             if line == ":keep":
+                if p.replies:
+                    print("Cannot keep while replies are queued. Use reply clear.", flush=True)
+                    continue
+                if p.research_choices:
+                    print("Cannot keep with unused research priorities. Use research-next clear.", flush=True)
+                    continue
                 break
-            if not line or p.over or line.split()[0] in ("py", "w", "d", "load", "save", "quit", "raw"):
+            if not line or line.split()[0] in ("py", "w", "d", "load", "save", "quit", "raw"):
+                print("Use individual hand orders or :keep")
+                continue
+            if p.over and line not in ("reply clear", "research-next clear"):
                 print("Use individual hand orders or :keep")
                 continue
             mission = re.fullmatch(r"mission (\d+) (\d+) (\d+) (yes|no)", line)
@@ -223,6 +232,9 @@ def main():
             shore = re.fullmatch(r"coast (\d+,\d+(?: \d+,\d+)*)", line)
             if line == "research":
                 result = civic_snapshot(p)
+            elif line == "reply clear":
+                p.replies.clear()
+                result = "Queued replies cleared"
             elif shore:
                 result = coast(p, (tuple(map(int, point.split(","))) for point in shore[1].split()))
             elif research:
@@ -249,10 +261,6 @@ def main():
             print(result, flush=True)
         else:
             parser.error("missing :keep, no branch written")
-        if p.replies:
-            parser.error("unused reply")
-        if p.research_choices:
-            parser.error("unused research priorities. Use research-next clear before saving.")
         if not p.over:
             p.look()
     record = p.recorded()
