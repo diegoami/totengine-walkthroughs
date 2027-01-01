@@ -19,27 +19,51 @@ def replay(game, turn=None):
 
     class Review(Prompt):
         research_choices = ()
+        research_plan = ()
+        check_turns = False
+        food_rows = None
+
+        def pick_answer(self, kind, options):
+            print(f"Enter {kind}-pick ID from the offered choices.", flush=True)
+            while line := sys.stdin.readline():
+                match = re.fullmatch(rf"{kind}-pick (\d+)", line.strip())
+                if match and int(match[1]) in options:
+                    return int(match[1])
+                print(f"Choose a listed ID with {kind}-pick ID.", flush=True)
+            raise SystemExit(f"No answer to {kind} question. Practice branch discarded.")
 
         def on_question(self, q):
             if self.playback:
                 return next(self.answers)
+            if self.check_turns and q.get("ask") == "government":
+                options = {option["id"]: option["text"] for option in q["options"]}
+                print("Government choices " + ", ".join(f"{i} {name}" for i, name in options.items()), flush=True)
+                self.replies.insert(0, {"answer": self.pick_answer("government", options)})
             if q.get("ask") == "research":
                 options = {option["id"]: option["text"] for option in q["options"]}
-                self.out.append("Research choices " + ", ".join(
-                    f"{number} {name}" for number, name in options.items()))
-                choices = self.research_choices
+                offered = ", ".join(f"{number} {name}" for number, name in options.items())
+                self.out.append("Research choices " + offered)
+                choices = (*self.research_choices, *self.research_plan)
                 self.research_choices = ()
-                if choices:
-                    choice = next((number for number in choices if number in options), None)
-                    if choice is None:
-                        self.out.append("No requested advance is available.")
-                    else:
-                        self.replies.insert(0, {"answer": choice})
+                choice = next((number for number in choices if number in options), None)
+                if choice is None and self.check_turns:
+                    print("Research choices " + offered, flush=True)
+                    choice = self.pick_answer("research", options)
+                if choice is not None:
+                    self.replies.insert(0, {"answer": choice})
+                elif choices:
+                    self.out.append("No requested advance is available.")
             return super().on_question(q)
 
         def on_refused(self, q, why):
             if self.playback:
                 raise ValueError(why)
+            if self.check_turns and q.get("ask") in ("research", "government"):
+                options = {option["id"]: option["text"] for option in q["options"]}
+                print(f"Refused {why}. Choices " + ", ".join(f"{i} {name}" for i, name in options.items()), flush=True)
+                answer = {"answer": self.pick_answer(q["ask"], options)}
+                self.out.append(f"Explicit replacement answer {answer}")
+                return answer
             return super().on_refused(q, why)
 
     orders = game["orders"]
@@ -86,6 +110,45 @@ def civic_snapshot(p):
     info["research_name"] = next((tech["name"] for tech in p.hello["advances"]
                                  if tech["id"] == info["researching"]), None)
     return json.dumps(info, ensure_ascii=False)
+
+
+def turn_check(p):
+    p.look()
+    state = p.state
+    blocks, cautions = [], []
+    for city in state["cities"]:
+        label = f"{city['name']} ({city['index']})"
+        if city["disorder"]:
+            blocks.append(f"{label} disorder, {city['happy']} happy and {city['unhappy']} unhappy")
+        food_box = city['food_box']
+        if food_box is not None and food_box >= 32768:
+            food_box -= 65536
+        surplus = city['food'] or 0
+        if food_box is not None and (food_box < 0 or food_box + 2 * min(surplus, 0) < 0):
+            cautions.append(f"{label} starvation watch, food {food_box} ({surplus:+d} per turn)")
+        if p.food_rows and food_box is not None and food_box >= 0:
+            capacity = (city['size'] + 1) * p.food_rows
+            if food_box + 2 * max(surplus, 0) >= capacity:
+                watch = (f"{label} growth watch, food {food_box}/{capacity} ({surplus:+d}), "
+                         f"mood {city['happy']} happy and {city['unhappy']} unhappy")
+                if food_box >= capacity and city['happy'] == city['unhappy']:
+                    blocks.append(watch + ". Review the next citizen's mood before growing.")
+                else:
+                    cautions.append(watch)
+        if city["shields"] is None or city["shields"] > 0:
+            continue
+        if city["shields"] < 0:
+            homes = ", ".join(f"{u['index']} {u['name']}" for u in state["units"]
+                              if u["home_city"] == city["index"])
+            blocks.append(f"{label} {city['shields']} net shields with {city['support']} paid support. Homed: {homes}")
+        elif city["support"]:
+            cautions.append(f"{label} has no spare shields after {city['support']} paid support")
+    civ = state["civ"]
+    research = next((a['name'] for a in p.hello['advances'] if a['id'] == civ['researching']), 'none')
+    beakers = sum(city['science'] or 0 for city in state['cities'])
+    line = (f"T{state['turn']} · government {civ['government']} · research {research} "
+            f"{civ['research_progress']}/{civ['research_cost']}, {beakers} beakers per turn")
+    return blocks, "\n".join([line, *blocks, *cautions])
 
 
 def coast(p, points):
@@ -139,7 +202,12 @@ def main():
             cmd.add_argument("turn", type=int)
         if action in ("root", "fork", "checkpoint"):
             cmd.add_argument("question")
+        if action == "fork":
+            cmd.add_argument("--check-turns", action="store_true", help="review disorder and support before ending turns")
+            cmd.add_argument("--food-rows", type=int, help="human food-box rows from the scenario's rules, for growth warnings")
     args = parser.parse_args()
+    if args.action == "fork" and args.food_rows is not None and args.food_rows <= 0:
+        parser.error("--food-rows must be positive")
     folder = BASE / args.campaign
     if args.action == "init":
         folder.mkdir()
@@ -206,7 +274,11 @@ def main():
         print(p.head(), p.run("c\nu\nf"), sep="\n")
         if args.action == "show":
             return
+        p.check_turns = args.check_turns
+        p.food_rows = args.food_rows
         print("Practice only. ? for hand commands, research for live research. :keep records this child, :cancel discards it.")
+        if p.check_turns:
+            print("Turn checks enabled. Use turn-check, research-plan ID ..., and end-reviewed REASON if a risk is accepted.", flush=True)
         for line in sys.stdin:
             line = line.strip()
             if line == ":cancel":
@@ -228,10 +300,21 @@ def main():
             mission = re.fullmatch(r"mission (\d+) (\d+) (\d+) (yes|no)", line)
             improvement = re.fullmatch(r"improve (\d+) (\d+)", line)
             research = re.fullmatch(r"research-next(?: (\d+(?: \d+)*|clear))", line)
+            plan = re.fullmatch(r"research-plan (\d+(?: \d+)*|clear)", line)
             worker = re.fullmatch(r"work (\d+) (\d+)", line)
             shore = re.fullmatch(r"coast (\d+,\d+(?: \d+,\d+)*)", line)
             if line == "research":
                 result = civic_snapshot(p)
+            elif line == "turn-check":
+                _, result = turn_check(p)
+            elif p.check_turns and (line == "e" or line.startswith("end-reviewed ")):
+                blocks, status = turn_check(p)
+                if blocks and line == "e":
+                    result = status + "\nTurn held. Resolve the city issues or use end-reviewed REASON."
+                else:
+                    result = status + "\n" + p.run("e")
+            elif p.check_turns and line.split()[0] in ("e", "end-reviewed", "end_turn"):
+                result = "Use e to check the turn or end-reviewed REASON to accept a reported risk."
             elif line == "reply clear":
                 p.replies.clear()
                 result = "Queued replies cleared"
@@ -241,6 +324,9 @@ def main():
                 options = research[1]
                 p.research_choices = () if options == "clear" else tuple(map(int, options.split()))
                 result = f"Research priorities {list(p.research_choices)}"
+            elif plan:
+                p.research_plan = () if plan[1] == "clear" else tuple(map(int, plan[1].split()))
+                result = f"Standing research priorities {list(p.research_plan)}"
             elif mission:
                 unit, city, number, sure = mission.groups()
                 result = p.run("raw " + json.dumps(dict(action="mission", unit=int(unit),

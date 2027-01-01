@@ -42,3 +42,5 @@ Greece kept the same forest approach available with a protected first landing. H
 The event scripts were active. The Persian run observed Sargon’s notice at T260 in 2220 BC, the original calendar date. The Minoan line observed the destruction of Akrotiri at T400. The Egyptian line encountered Minos, the Hyksos offensive, and the Knossos capture event. The Hittite line got Mursilis and the Egyptian marriage event. These observations verify those events in the installed variant. [Timing and engine notes](diary.md)
 
 For external review, open the Greek assault at T383, the Persian Nineveh choice at T540 or the Egyptian attack at T344. Identify the first decision you would change, the alternative orders, what they cost, and the turn or response that would falsify the proposed improvement. The linked replay JSON contains the accepted orders and answers, the practice position’s state digest and selected observations from play.
+
+[Follow-up Egyptian management trials](../egyptians-five-year/wartime-management.md) measure home-city preparation before revolution, growth without disorder, and deliberate research selection.
