@@ -1,0 +1,2581 @@
+{
+ "practice": true,
+ "source": "ae5-p-32105",
+ "parent": "matched-3120-bc",
+ "question": "Can the early horse cross the western pass alive and win early peace without exposing the walled plateau?",
+ "summary": "turn 125 2895 B.C. difficulty 2 barbarians 1 gold 186 tax 4 lux 0 sci 6 cities 10 units 21",
+ "visible_sha256": "429ce13559c0ba2721dd46746e80e7369bacbe35a19b064a4917643dc55755f2",
+ "commands": [
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 24, 36, 38, 41, 86], \"gold\": 56, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 128, \"research_progress\": 39, \"researching\": 65, \"science\": 6, \"tax\": 4, \"city_science\": 8, \"research_name\": \"Pottery\"}"
+  ],
+  [
+   "u Horsemen",
+   "59:Horsemen 131,37 hp 10/10 mv 4\n"
+  ],
+  [
+   "b 131 37 4",
+   "     123 125 127 129 131 133 135 137 139 \n 33:                                     \n 34:                                   \n 35:                 p                   \n 36:               f   p               \n 37:             f!w fH  p               \n 38:               h   f   p           \n 39:                 h   f   p           \n 40:                   h   f           \n 41:                 m   h   p   h   p   \n"
+  ],
+  [
+   "research-next 88 9 12 54 11 87",
+   "Research priorities [88, 9, 12, 54, 11, 87]"
+  ],
+  [
+   "m 59 132,36 131,35",
+   "> m 59 132,36 131,35: moved | 59:Horsemen 131,35 hp 10/10 mv 2\n"
+  ],
+  [
+   "build 9 Farmers",
+   "> build 9 Farmers: prod-set\n"
+  ],
+  [
+   "m 102 142,44",
+   "> m 102 142,44: moved | 102:Skirmishers 142,44 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "work 4 2",
+   "citizens-set"
+  ],
+  [
+   "q 4",
+   "{\"building\": {\"name\": \"Farmers\", \"unit_type\": 0}, \"can_build\": {\"improvements\": [51], \"units\": [0, 3, 5, 15]}, \"disorder\": false, \"food\": 1, \"food_box\": 15, \"happy\": 0, \"id\": 3, \"improvements\": [{\"id\": 1, \"name\": \"Palace\", \"wonder\": false}, {\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 4, \"luxury\": 0, \"name\": \"Ecbatana\", \"no_price\": null, \"price\": 22, \"required\": 40, \"science\": 1, \"shield_box\": 31, \"shields\": 2, \"size\": 1, \"specialists\": [], \"support\": 0, \"tax\": 0, \"turns\": 5, \"unhappy\": 0, \"upkeep\": 1, \"worked\": [0, 20], \"x\": 146, \"y\": 44}\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 81 3115 B.C. difficulty 2 barbarians 1 gold 57 tax 4 lux 0 sci 6 cities 8 units 13\n"
+  ],
+  [
+   "u Horsemen",
+   "59:Horsemen 131,35 hp 10/10 mv 4\n"
+  ],
+  [
+   "f",
+   "84:Warriors 141,41 hp 10/10 civ 0\n119:Light Cavalry 147,47 hp 20/20 civ 0\n"
+  ],
+  [
+   "research-next 88 13 12 54 22 11 87",
+   "Research priorities [88, 13, 12, 54, 22, 11, 87]"
+  ],
+  [
+   "m 59 129,35",
+   "> m 59 129,35: moved | 59:Horsemen 129,35 hp 10/10 mv 2\n"
+  ],
+  [
+   "b 129 35 4",
+   "     121 123 125 127 129 131 133 135 137 \n 31:                                     \n 32:                                   \n 33:                 ~   p               \n 34:               ~   p   p           \n 35:             ~   jH  p   p           \n 36:               j   f   p   h       \n 37:                 f!w f   p           \n 38:                   h   f   p       \n 39:                     h   f   p       \n"
+  ],
+  [
+   "build 10 Spearmen",
+   "> build 10 Spearmen: prod-set\n"
+  ],
+  [
+   "m 125 149,41 150,42 150,44",
+   "> m 125 149,41 150,42 150,44: REFUSED no moves left\n"
+  ],
+  [
+   "fort 14",
+   "> fort 14: fortified | 14:Skirmishers 150,44 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 102",
+   "> fort 102: fortified | 102:Skirmishers 142,44 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "e",
+   "> e:   * Behistun built a unit\nturn 82 3110 B.C. difficulty 2 barbarians 1 gold 58 tax 4 lux 0 sci 6 cities 8 units 14\n"
+  ],
+  [
+   "f",
+   "48:Warriors 129,37 hp 10/10 civ 0\n84:Warriors 141,41 hp 10/10 civ 0\n"
+  ],
+  [
+   "u Chariot",
+   "125:Chariot I 150,42 hp 10/10 mv 3\n"
+  ],
+  [
+   "m 59 130,34",
+   "> m 59 130,34: moved | 59:Horsemen 130,34 hp 10/10 mv 3\n"
+  ],
+  [
+   "b 130 34 4",
+   "     122 124 126 128 130 132 134 136 138 \n 30:                                     \n 31:                                   \n 32:                 p                   \n 33:               ~   p               \n 34:             ~   pH  p               \n 35:           ~   j   p   p           \n 36:             j   f   p   h           \n 37:               f   f   p           \n 38:                 h   f   p           \n"
+  ],
+  [
+   "m 125 150,44",
+   "> m 125 150,44: moved | 125:Chariot I 150,44 hp 10/10 mv 2\n"
+  ],
+  [
+   "fort 125",
+   "> fort 125: fortified | 125:Chariot I 150,44 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "u Spearmen",
+   "13:Spearmen 150,44 hp 10/10 mv 1\n"
+  ],
+  [
+   "q 10",
+   "{\"building\": {\"name\": \"Spearmen\", \"unit_type\": 3}, \"can_build\": {\"improvements\": [51, 8, 1], \"units\": [0, 3, 5, 15]}, \"disorder\": false, \"food\": 1, \"food_box\": 33, \"happy\": 0, \"id\": 5, \"improvements\": [], \"index\": 10, \"luxury\": 0, \"name\": \"Behistun\", \"no_price\": null, \"price\": 120, \"required\": 20, \"science\": 1, \"shield_box\": 0, \"shields\": 1, \"size\": 1, \"specialists\": [], \"support\": 1, \"tax\": 0, \"turns\": 20, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [3, 20], \"x\": 150, \"y\": 44}\n"
+  ],
+  [
+   "q 14",
+   "{\"building\": {\"name\": \"Skirmishers\", \"unit_type\": 5}, \"can_build\": {\"improvements\": [51, 8, 1], \"units\": [0, 3, 5, 15]}, \"disorder\": false, \"food\": 0, \"food_box\": 0, \"happy\": 0, \"id\": 9, \"improvements\": [], \"index\": 14, \"luxury\": 0, \"name\": \"Nush-i Jan\", \"no_price\": null, \"price\": 16, \"required\": 10, \"science\": 4, \"shield_box\": 3, \"shields\": 1, \"size\": 2, \"specialists\": [], \"support\": 0, \"tax\": 3, \"turns\": 7, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [2, 19, 20], \"x\": 143, \"y\": 43}\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 83 3105 B.C. difficulty 2 barbarians 1 gold 59 tax 4 lux 0 sci 6 cities 8 units 14\n"
+  ],
+  [
+   "u Horsemen",
+   "59:Horsemen 130,34 hp 10/10 mv 4\n"
+  ],
+  [
+   "f",
+   "84:Warriors 141,41 hp 10/10 civ 0\n"
+  ],
+  [
+   "m 59 130,32 129,31",
+   "> m 59 130,32 129,31: REFUSED move refused\n"
+  ],
+  [
+   "b 129 31 4",
+   "     121 123 125 127 129 131 133 135 137 \n 27:                                     \n 28:                                   \n 29:                                     \n 30:                   p!w             \n 31:                 ~   p               \n 32:               ~   pH  h           \n 33:                 ~   p               \n 34:               ~   p   p           \n 35:             ~   j   p   p           \n"
+  ],
+  [
+   "fort 13",
+   "> fort 13: fortified | 13:Spearmen 150,44 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "improve 10 8",
+   "prod-set"
+  ],
+  [
+   "build 24 Spearmen",
+   "> build 24 Spearmen: prod-set\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 24, 36, 38, 41, 86], \"gold\": 59, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 128, \"research_progress\": 63, \"researching\": 65, \"science\": 6, \"tax\": 4, \"city_science\": 8, \"research_name\": \"Pottery\"}"
+  ],
+  [
+   "e",
+   "> e: \nturn 84 3100 B.C. difficulty 2 barbarians 1 gold 60 tax 4 lux 0 sci 6 cities 8 units 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 85 3095 B.C. difficulty 2 barbarians 1 gold 61 tax 4 lux 0 sci 6 cities 8 units 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 86 3090 B.C. difficulty 2 barbarians 1 gold 62 tax 4 lux 0 sci 6 cities 8 units 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 87 3085 B.C. difficulty 2 barbarians 1 gold 63 tax 4 lux 0 sci 6 cities 8 units 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 88 3080 B.C. difficulty 2 barbarians 1 gold 64 tax 4 lux 0 sci 6 cities 8 units 14\n"
+  ],
+  [
+   "s",
+   "turn 88 3080 B.C. difficulty 2 barbarians 1 gold 64 tax 4 lux 0 sci 6 cities 8 units 14\n[]\n"
+  ],
+  [
+   "f",
+   "83:Warriors 130,30 hp 10/10 civ 0\n84:Warriors 141,41 hp 10/10 civ 0\n"
+  ],
+  [
+   "u Horsemen",
+   "59:Horsemen 130,32 hp 10/10 mv 4\n"
+  ],
+  [
+   "m 59 132,32 133,31",
+   "> m 59 132,32 133,31: moved | 59:Horsemen 133,31 hp 10/10 mv 0\n"
+  ],
+  [
+   "b 133 31 5",
+   "     123 125 127 129 131 133 135 137 139 141 143 \n 26:                                           \n 27:                                             \n 28:                                           \n 29:                     m                       \n 30:               p   m   m                   \n 31:             ~   p   hH  h                   \n 32:           ~   p   h   h                   \n 33:             ~   p   p                       \n 34:           ~   p   p                       \n 35:         ~   j   p   p                       \n 36:           j   f   p   h                   \n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 24, 36, 38, 41, 86], \"gold\": 64, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 128, \"research_progress\": 103, \"researching\": 65, \"science\": 6, \"tax\": 4, \"city_science\": 8, \"research_name\": \"Pottery\"}"
+  ],
+  [
+   "q 14",
+   "{\"building\": {\"name\": \"Skirmishers\", \"unit_type\": 5}, \"can_build\": {\"improvements\": [51, 8, 1], \"units\": [0, 3, 5, 15]}, \"disorder\": false, \"food\": 0, \"food_box\": 0, \"happy\": 0, \"id\": 9, \"improvements\": [], \"index\": 14, \"luxury\": 0, \"name\": \"Nush-i Jan\", \"no_price\": null, \"price\": 2, \"required\": 10, \"science\": 4, \"shield_box\": 9, \"shields\": 1, \"size\": 2, \"specialists\": [], \"support\": 0, \"tax\": 3, \"turns\": 1, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [2, 19, 20], \"x\": 143, \"y\": 43}\n"
+  ],
+  [
+   "build 14 Spearmen",
+   "> build 14 Spearmen: prod-set\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 89 3075 B.C. difficulty 2 barbarians 1 gold 65 tax 4 lux 0 sci 6 cities 8 units 14\n"
+  ],
+  [
+   "e",
+   "> e:   * Merchants from Mesopotamia bring word of a new invention called \"Ceremonial Burial\"!\n  * Behistun grew\n  * Discovery(9)\nturn 90 3070 B.C. difficulty 2 barbarians 1 gold 66 tax 4 lux 0 sci 6 cities 8 units 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 91 3065 B.C. difficulty 2 barbarians 1 gold 67 tax 4 lux 0 sci 6 cities 8 units 14\n"
+  ],
+  [
+   "e",
+   "> e:   * Godin grew\n  * Rhagae grew\n  * Godin built a unit\nturn 92 3060 B.C. difficulty 2 barbarians 1 gold 68 tax 4 lux 0 sci 6 cities 8 units 15\n"
+  ],
+  [
+   "e",
+   "> e:   * Susa grew\n  * Susa built a unit\n  * Rhagae built a unit\nturn 93 3055 B.C. difficulty 2 barbarians 1 gold 69 tax 4 lux 0 sci 6 cities 8 units 17\n"
+  ],
+  [
+   "s",
+   "turn 93 3055 B.C. difficulty 2 barbarians 1 gold 69 tax 4 lux 0 sci 6 cities 8 units 17\n[]\n"
+  ],
+  [
+   "f",
+   "84:Warriors 141,41 hp 10/10 civ 0\n"
+  ],
+  [
+   "u Horsemen",
+   "59:Horsemen 133,31 hp 10/10 mv 4\n"
+  ],
+  [
+   "m 59 134,30",
+   "> m 59 134,30: moved | 59:Horsemen 134,30 hp 10/10 mv 1\n"
+  ],
+  [
+   "b 134 30 5",
+   "     124 126 128 130 132 134 136 138 140 142 144 \n 25:                                           \n 26:                                             \n 27:                                           \n 28:                     h                       \n 29:                   m   m                   \n 30:             p   m   mH  m                   \n 31:           ~   p   h   h                   \n 32:         ~   p   h   h                       \n 33:           ~   p   p                       \n 34:         ~   p   p                           \n 35:       ~   j   p   p                       \n"
+  ],
+  [
+   "u Farmers",
+   "137:Farmers 145,41 hp 20/20 mv 1\n132:Farmers 148,42 hp 20/20 mv 1\n136:Farmers 140,44 hp 20/20 mv 1\n"
+  ],
+  [
+   "u Skirmishers",
+   "52:Skirmishers 150,40 hp 10/10 mv 2 F\n15:Skirmishers* 145,41 hp 10/10 mv 2 F\n11:Skirmishers 148,42 hp 10/10 mv 2 F\n18:Skirmishers 152,42 hp 10/10 mv 2 F\n113:Skirmishers 152,42 hp 10/10 mv 2\n117:Skirmishers 152,42 hp 10/10 mv 2\n7:Skirmishers 143,43 hp 10/10 mv 2\n104:Skirmishers 140,44 hp 10/10 mv 2 F\n102:Skirmishers 142,44 hp 10/10 mv 2 F\n14:Skirmishers 150,44 hp 10/10 mv 2 F\n"
+  ],
+  [
+   "c",
+   "4:Ecbatana 146,44 size 1 food +1 sh 2 tax 0 builds Farmers 57/40 price None units 1 [Palace,City Walls]\n9:Rhagae 145,41 size 1 food +0 sh 2 tax 0 builds Farmers 0/40 price 320 units 2 [City Walls]\n10:Behistun 150,44 size 2 food +0 sh 3 tax 0 builds City Walls 19/80 price 122 units 3 []\n14:Nush-i Jan 143,43 size 2 food +0 sh 1 tax 3 builds Spearmen 14/20 price 13 units 1 []\n16:Susa 148,42 size 1 food +1 sh 1 tax 0 builds Farmers 0/40 price 320 units 2 []\n18:Godin 140,44 size 1 food +0 sh 1 tax 0 builds Farmers 1/40 price 154 units 2 []\n24:Hasanlu 152,42 size 1 food +0 sh 1 tax 0 builds Spearmen 17/20 price 6 units 3 []\n27:Ziwiye 150,40 size 1 food +1 sh 2 tax 0 builds Farmers 36/40 price 8 units 1 []\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 9, 24, 36, 38, 41, 86], \"gold\": 69, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 162, \"research_progress\": 143, \"researching\": 65, \"science\": 6, \"tax\": 4, \"city_science\": 8, \"research_name\": \"Pottery\"}"
+  ],
+  [
+   "m 59 134,28",
+   "> m 59 134,28: moved | 59:Horsemen 134,28 hp 10/10 mv 0\n"
+  ],
+  [
+   "b 134 28 5",
+   "     124 126 128 130 132 134 136 138 140 142 144 \n 23:                                           \n 24:                                             \n 25:                                           \n 26:                     h                       \n 27:                   h   h                   \n 28:                 h   hH  h                   \n 29:                   m   m                   \n 30:             p   m   m   m                   \n 31:           ~   p   h   h                   \n 32:         ~   p   h   h                       \n 33:           ~   p   p                       \n"
+  ],
+  [
+   "g 136 137,43",
+   "> g 136 137,43: goto-set | 136:Farmers 138,44 hp 20/20 mv 0 goto\n"
+  ],
+  [
+   "g 104 137,43",
+   "> g 104 137,43: goto-set | 104:Skirmishers 140,42 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 132 147,41",
+   "> m 132 147,41: moved | 132:Farmers 147,41 hp 20/20 mv 0\n"
+  ],
+  [
+   "road 132",
+   "> road 132: job-started | 132:Farmers 147,41 hp 20/20 mv 0 order 5\n"
+  ],
+  [
+   "m 137 144,42",
+   "> m 137 144,42: moved | 137:Farmers 144,42 hp 20/20 mv 0\n"
+  ],
+  [
+   "road 137",
+   "> road 137: job-started | 137:Farmers 144,42 hp 20/20 mv 0 order 5\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 94 3050 B.C. difficulty 2 barbarians 1 gold 70 tax 4 lux 0 sci 6 cities 8 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 95 3045 B.C. difficulty 2 barbarians 1 gold 71 tax 4 lux 0 sci 6 cities 8 units 17\n"
+  ],
+  [
+   "e",
+   "Research choices 13 Copper Age, 22 Domestication, 88 Writing\nQUESTION {\"ask\": \"research\", \"default\": 13} -> {'answer': 88}\n> e:   * Scenario event reports a desert sandstorm.\n  * Hasanlu built a unit\n  * Discovery(65)\nturn 96 3040 B.C. difficulty 2 barbarians 1 gold 72 tax 4 lux 0 sci 6 cities 8 units 18\n"
+  ],
+  [
+   "u Farmers",
+   "132:Farmers 147,41 hp 20/20 mv 1\n137:Farmers 144,42 hp 20/20 mv 1\n136:Farmers 137,43 hp 20/20 mv 1\n"
+  ],
+  [
+   "u Horsemen",
+   "59:Horsemen 134,28 hp 10/10 mv 4\n"
+  ],
+  [
+   "f",
+   "84:Warriors 141,41 hp 10/10 civ 0\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 9, 24, 36, 38, 41, 65, 86], \"gold\": 72, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 180, \"research_progress\": 3, \"researching\": 88, \"science\": 6, \"tax\": 4, \"city_science\": 8, \"research_name\": \"Writing\"}"
+  ],
+  [
+   "u Skirmishers",
+   "52:Skirmishers 150,40 hp 10/10 mv 2 F\n15:Skirmishers* 145,41 hp 10/10 mv 2 F\n104:Skirmishers 140,42 hp 10/10 mv 2\n11:Skirmishers 148,42 hp 10/10 mv 2 F\n18:Skirmishers 152,42 hp 10/10 mv 2 F\n113:Skirmishers 152,42 hp 10/10 mv 2\n117:Skirmishers 152,42 hp 10/10 mv 2\n7:Skirmishers 143,43 hp 10/10 mv 2\n102:Skirmishers 142,44 hp 10/10 mv 2 F\n14:Skirmishers 150,44 hp 10/10 mv 2 F\n"
+  ],
+  [
+   "m 59 132,28 130,28",
+   "> m 59 132,28 130,28: moved | 59:Horsemen 130,28 hp 10/10 mv 1\n"
+  ],
+  [
+   "b 130 28 5",
+   "     120 122 124 126 128 130 132 134 136 138 140 \n 23:                                           \n 24:                                             \n 25:                                           \n 26:                     p   p   h               \n 27:                   p   p   h   h           \n 28:                 ~   pH  h   h   h           \n 29:                   j   p   m   m           \n 30:                     p!w m   m   m           \n 31:                   ~   p   h   h           \n 32:                 ~   p   h   h               \n 33:                   ~   p   p               \n"
+  ],
+  [
+   "u Farmers",
+   "132:Farmers 147,41 hp 20/20 mv 1\n137:Farmers 144,42 hp 20/20 mv 1\n136:Farmers 137,43 hp 20/20 mv 1\n"
+  ],
+  [
+   "q 18",
+   "{\"building\": {\"name\": \"Farmers\", \"unit_type\": 0}, \"can_build\": {\"improvements\": [51, 40, 8, 4, 1], \"units\": [0, 3, 5, 15]}, \"disorder\": false, \"food\": 0, \"food_box\": 0, \"happy\": 0, \"id\": 16, \"improvements\": [], \"index\": 18, \"luxury\": 0, \"name\": \"Godin\", \"no_price\": null, \"price\": 136, \"required\": 40, \"science\": 0, \"shield_box\": 4, \"shields\": 1, \"size\": 1, \"specialists\": [], \"support\": 1, \"tax\": 0, \"turns\": 36, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [0, 20], \"x\": 140, \"y\": 44}\n"
+  ],
+  [
+   "c",
+   "4:Ecbatana 146,44 size 1 food +1 sh 2 tax 0 builds Farmers 63/40 price None units 1 [Palace,City Walls]\n9:Rhagae 145,41 size 1 food +0 sh 2 tax 0 builds Farmers 6/40 price 125 units 1 [City Walls]\n10:Behistun 150,44 size 2 food +0 sh 3 tax 0 builds City Walls 28/80 price 104 units 3 []\n14:Nush-i Jan 143,43 size 2 food +0 sh 1 tax 3 builds Spearmen 17/20 price 6 units 1 []\n16:Susa 148,42 size 1 food +1 sh 1 tax 0 builds Farmers 3/40 price 142 units 1 []\n18:Godin 140,44 size 1 food +0 sh 1 tax 0 builds Farmers 4/40 price 136 units 0 []\n24:Hasanlu 152,42 size 1 food +0 sh 0 tax 0 builds Spearmen 0/20 price 120 units 4 []\n27:Ziwiye 150,40 size 1 food +1 sh 2 tax 0 builds Farmers 42/40 price None units 1 []\n"
+  ],
+  [
+   "f",
+   "83:Warriors 130,30 hp 10/10 civ 0\n84:Warriors 141,41 hp 10/10 civ 0\n"
+  ],
+  [
+   "m 59 129,27",
+   "> m 59 129,27: moved | 59:Horsemen 129,27 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 102 140,44",
+   "> m 102 140,44: moved | 102:Skirmishers 140,44 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 102",
+   "> fort 102: fortified | 102:Skirmishers 140,44 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 104 138,42",
+   "> m 104 138,42: moved | 104:Skirmishers 138,42 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 132 147,39",
+   "> m 132 147,39: moved | 132:Farmers 147,39 hp 20/20 mv 0\n"
+  ],
+  [
+   "road 132",
+   "> road 132: job-started | 132:Farmers 147,39 hp 20/20 mv 0 order 5\n"
+  ],
+  [
+   "m 137 144,40",
+   "> m 137 144,40: moved | 137:Farmers 144,40 hp 20/20 mv 0\n"
+  ],
+  [
+   "road 137",
+   "> road 137: job-started | 137:Farmers 144,40 hp 20/20 mv 0 order 5\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 97 3035 B.C. difficulty 2 barbarians 1 gold 73 tax 4 lux 0 sci 6 cities 8 units 18\n"
+  ],
+  [
+   "m 104 137,43",
+   "> m 104 137,43: moved | 104:Skirmishers 137,43 hp 10/10 mv 0\n"
+  ],
+  [
+   "fort 104",
+   "> fort 104: fortified | 104:Skirmishers 137,43 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "found 136",
+   "QUESTION {\"ask\": \"city_name\", \"default\": 1, \"text\": \"Pasargadae\"} -> {'answer': 1}\n> found 136: None\n"
+  ],
+  [
+   "home 104",
+   "> home 104: home-city-set 37 | 104:Skirmishers 137,43 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 59 127,27 125,27",
+   "> m 59 127,27 125,27: REFUSED move refused\n"
+  ],
+  [
+   "b 125 27 4",
+   "     117 119 121 123 125 127 129 131 133 \n 23:                                     \n 24:                                   \n 25:                         p           \n 26:                       p   p   p   \n 27:                     ~   pH  p   h   \n 28:                       ~   p   h   \n 29:                         j   p   m   \n 30:                           p   m   \n 31:                         ~   p   h   \n"
+  ],
+  [
+   "e",
+   "> e: \nturn 98 3030 B.C. difficulty 2 barbarians 1 gold 74 tax 4 lux 0 sci 6 cities 9 units 17\n"
+  ],
+  [
+   "c",
+   "4:Ecbatana 146,44 size 1 food +1 sh 2 tax 0 builds Farmers 67/40 price None units 1 [Palace,City Walls]\n9:Rhagae 145,41 size 1 food +0 sh 2 tax 0 builds Farmers 10/40 price 105 units 1 [City Walls]\n10:Behistun 150,44 size 2 food +0 sh 3 tax 0 builds City Walls 34/80 price 92 units 3 []\n14:Nush-i Jan 143,43 size 2 food +0 sh 1 tax 3 builds Spearmen 19/20 price 2 units 1 []\n16:Susa 148,42 size 1 food +1 sh 1 tax 0 builds Farmers 5/40 price 131 units 1 []\n18:Godin 140,44 size 1 food +1 sh 2 tax 0 builds Farmers 7/40 price 120 units 1 []\n24:Hasanlu 152,42 size 1 food +0 sh 0 tax 0 builds Spearmen 0/20 price 120 units 4 []\n27:Ziwiye 150,40 size 1 food +1 sh 2 tax 0 builds Farmers 46/40 price None units 1 []\n37:Pasargadae 137,43 size 1 food +1 sh 2 tax 0 builds Spearmen 2/20 price 52 units 1 []\n"
+  ],
+  [
+   "f",
+   "84:Warriors 141,41 hp 10/10 civ 0\n50:Warriors 135,45 hp 10/10 civ 0\n"
+  ],
+  [
+   "u Horsemen",
+   "59:Horsemen 129,27 hp 10/10 mv 4\n"
+  ],
+  [
+   "m 59 126,26",
+   "> m 59 126,26: moved | 59:Horsemen 126,26 hp 10/10 mv 1\n"
+  ],
+  [
+   "b 126 26 5",
+   "     116 118 120 122 124 126 128 130 132 134 136 \n 21:                                           \n 22:                                             \n 23:                                           \n 24:                     h   p                   \n 25:                   f!w p   p               \n 26:                 p   hH  p   p   p   h       \n 27:                   h   ~   p   p   h   h   \n 28:                     ~   ~   p   h   h   h   \n 29:                           j   p   m   m   \n 30:                             p   m   m   m   \n 31:                           ~   p   h   h   \n"
+  ],
+  [
+   "m 59 124,26",
+   "> m 59 124,26: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "f",
+   "47:Warriors 125,25 hp 10/10 civ 0\n84:Warriors 141,41 hp 10/10 civ 0\n50:Warriors 135,45 hp 10/10 civ 0\n"
+  ],
+  [
+   "u Spearmen",
+   "63:Spearmen 152,42 hp 10/10 mv 1\n13:Spearmen 150,44 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "q 10",
+   "{\"building\": {\"improvement\": 8, \"name\": \"City Walls\"}, \"can_build\": {\"improvements\": [51, 40, 8, 4, 1], \"units\": [0, 3, 5, 15]}, \"disorder\": false, \"food\": 0, \"food_box\": 0, \"happy\": 0, \"id\": 5, \"improvements\": [], \"index\": 10, \"luxury\": 0, \"name\": \"Behistun\", \"no_price\": null, \"price\": 92, \"required\": 80, \"science\": 1, \"shield_box\": 34, \"shields\": 3, \"size\": 2, \"specialists\": [], \"support\": 0, \"tax\": 0, \"turns\": 16, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [3, 4, 20], \"x\": 150, \"y\": 44}\n"
+  ],
+  [
+   "q 14",
+   "{\"building\": {\"name\": \"Spearmen\", \"unit_type\": 3}, \"can_build\": {\"improvements\": [51, 40, 8, 4, 1], \"units\": [0, 3, 5, 15]}, \"disorder\": false, \"food\": 0, \"food_box\": 0, \"happy\": 0, \"id\": 9, \"improvements\": [], \"index\": 14, \"luxury\": 0, \"name\": \"Nush-i Jan\", \"no_price\": null, \"price\": 2, \"required\": 20, \"science\": 4, \"shield_box\": 19, \"shields\": 1, \"size\": 2, \"specialists\": [], \"support\": 0, \"tax\": 3, \"turns\": 1, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [2, 19, 20], \"x\": 143, \"y\": 43}\n"
+  ],
+  [
+   "research-next 13 12 54 22 11 87",
+   "Research priorities [13, 12, 54, 22, 11, 87]"
+  ],
+  [
+   "e",
+   "> e:   * Nush-i Jan built a unit\nturn 99 3025 B.C. difficulty 2 barbarians 1 gold 75 tax 4 lux 0 sci 6 cities 9 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 100 3020 B.C. difficulty 2 barbarians 1 gold 76 tax 4 lux 0 sci 6 cities 9 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 101 3015 B.C. difficulty 2 barbarians 1 gold 77 tax 4 lux 0 sci 6 cities 9 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 102 3010 B.C. difficulty 2 barbarians 1 gold 78 tax 4 lux 0 sci 6 cities 9 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 103 3005 B.C. difficulty 2 barbarians 1 gold 79 tax 4 lux 0 sci 6 cities 9 units 18\n"
+  ],
+  [
+   "s",
+   "turn 103 3005 B.C. difficulty 2 barbarians 1 gold 79 tax 4 lux 0 sci 6 cities 9 units 18\n[]\n"
+  ],
+  [
+   "f",
+   "47:Warriors 125,25 hp 10/10 civ 0\n84:Warriors 141,41 hp 10/10 civ 0\n50:Warriors 135,45 hp 10/10 civ 0\n"
+  ],
+  [
+   "m 59 128,26 127,25 128,24 127,23",
+   "> m 59 128,26 127,25 128,24 127,23: moved | 59:Horsemen 127,23 hp 10/10 mv 0\n"
+  ],
+  [
+   "b 127 23 5",
+   "     117 119 121 123 125 127 129 131 133 135 137 \n 18:                                           \n 19:                                             \n 20:                                           \n 21:                     f                       \n 22:                   f   p                   \n 23:                 h   pH  f                   \n 24:                   h   p   f               \n 25:                 f   p   p                   \n 26:               p   h   p   p   p   h       \n 27:                 h   ~   p   p   h   h       \n 28:                   ~   ~   p   h   h   h   \n"
+  ],
+  [
+   "u Farmers",
+   "132:Farmers 147,39 hp 20/20 mv 1\n137:Farmers 144,40 hp 20/20 mv 1\n"
+  ],
+  [
+   "work 14 19",
+   "citizens-set"
+  ],
+  [
+   "q 14",
+   "{\"building\": {\"name\": \"Spearmen\", \"unit_type\": 3}, \"can_build\": {\"improvements\": [51, 40, 8, 4, 1], \"units\": [0, 3, 5, 15]}, \"disorder\": false, \"food\": -1, \"food_box\": -1, \"happy\": 1, \"id\": 9, \"improvements\": [], \"index\": 14, \"luxury\": 2, \"name\": \"Nush-i Jan\", \"no_price\": null, \"price\": 120, \"required\": 20, \"science\": 2, \"shield_box\": 0, \"shields\": 0, \"size\": 2, \"specialists\": [1], \"support\": 1, \"tax\": 2, \"turns\": null, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [2, 20], \"x\": 143, \"y\": 43}\n"
+  ],
+  [
+   "work 14 19",
+   "citizens-set"
+  ],
+  [
+   "build 24 Farmers",
+   "> build 24 Farmers: prod-set\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 104 3000 B.C. difficulty 2 barbarians 1 gold 80 tax 4 lux 0 sci 6 cities 9 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 105 2995 B.C. difficulty 2 barbarians 1 gold 81 tax 4 lux 0 sci 6 cities 9 units 18\n"
+  ],
+  [
+   "e",
+   "> e:   * Ecbatana grew\n  * Ecbatana built a unit\nturn 106 2990 B.C. difficulty 2 barbarians 1 gold 83 tax 4 lux 0 sci 6 cities 9 units 19\n"
+  ],
+  [
+   "e",
+   "> e:   * Pasargadae built a unit\nturn 107 2985 B.C. difficulty 2 barbarians 1 gold 85 tax 4 lux 0 sci 6 cities 9 units 20\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 108 2980 B.C. difficulty 2 barbarians 1 gold 87 tax 4 lux 0 sci 6 cities 9 units 20\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 109 2975 B.C. difficulty 2 barbarians 1 gold 89 tax 4 lux 0 sci 6 cities 9 units 20\n"
+  ],
+  [
+   "u Horsemen",
+   "59:Horsemen 127,23 hp 10/10 mv 4\n"
+  ],
+  [
+   "f",
+   "84:Warriors 141,41 hp 10/10 civ 0\n50:Warriors 135,45 hp 10/10 civ 0\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 9, 24, 36, 38, 41, 65, 86], \"gold\": 89, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 180, \"research_progress\": 107, \"researching\": 88, \"science\": 6, \"tax\": 4, \"city_science\": 8, \"research_name\": \"Writing\"}"
+  ],
+  [
+   "m 59 125,23 123,23",
+   "> m 59 125,23 123,23: moved | 59:Horsemen 123,23 hp 10/10 mv 0\n"
+  ],
+  [
+   "b 123 23 5",
+   "     113 115 117 119 121 123 125 127 129 131 133 \n 18:                                           \n 19:                                             \n 20:                                           \n 21:                     f   h   f               \n 22:                   h   f   f   p           \n 23:                 m   fH  h   p   f           \n 24:                   h   f   h   p   f       \n 25:                     f   f   p   p           \n 26:                       p   h   p   p   p   \n 27:                         h   ~   p   p   h   \n 28:                           ~   ~   p   h   \n"
+  ],
+  [
+   "u Farmers",
+   "132:Farmers 147,39 hp 20/20 mv 1\n137:Farmers 144,40 hp 20/20 mv 1\n152:Farmers 146,44 hp 20/20 mv 1\n"
+  ],
+  [
+   "u Spearmen",
+   "63:Spearmen 152,42 hp 10/10 mv 1\n153:Spearmen 137,43 hp 10/10 mv 1\n144:Spearmen 143,43 hp 10/10 mv 1\n13:Spearmen 150,44 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "q 10",
+   "{\"building\": {\"improvement\": 8, \"name\": \"City Walls\"}, \"can_build\": {\"improvements\": [51, 40, 8, 4, 1], \"units\": [0, 3, 5, 15]}, \"disorder\": false, \"food\": 0, \"food_box\": 0, \"happy\": 0, \"id\": 5, \"improvements\": [], \"index\": 10, \"luxury\": 0, \"name\": \"Behistun\", \"no_price\": null, \"price\": 26, \"required\": 80, \"science\": 1, \"shield_box\": 67, \"shields\": 3, \"size\": 2, \"specialists\": [], \"support\": 0, \"tax\": 0, \"turns\": 5, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [3, 4, 20], \"x\": 150, \"y\": 44}\n"
+  ],
+  [
+   "q 37",
+   "{\"building\": {\"name\": \"Spearmen\", \"unit_type\": 3}, \"can_build\": {\"improvements\": [51, 40, 8, 4, 1], \"units\": [0, 3, 5, 15]}, \"disorder\": false, \"food\": 1, \"food_box\": 12, \"happy\": 0, \"id\": 35, \"improvements\": [], \"index\": 37, \"luxury\": 0, \"name\": \"Pasargadae\", \"no_price\": null, \"price\": 52, \"required\": 20, \"science\": 0, \"shield_box\": 2, \"shields\": 1, \"size\": 1, \"specialists\": [], \"support\": 1, \"tax\": 0, \"turns\": 18, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [0, 20], \"x\": 137, \"y\": 43}\n"
+  ],
+  [
+   "f",
+   "84:Warriors 141,41 hp 10/10 civ 0\n50:Warriors 135,45 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 110 2970 B.C. difficulty 2 barbarians 1 gold 91 tax 4 lux 0 sci 6 cities 9 units 20\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 111 2965 B.C. difficulty 2 barbarians 1 gold 93 tax 4 lux 0 sci 6 cities 9 units 20\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 112 2960 B.C. difficulty 2 barbarians 1 gold 95 tax 4 lux 0 sci 6 cities 9 units 20\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 113 2955 B.C. difficulty 2 barbarians 1 gold 97 tax 4 lux 0 sci 6 cities 9 units 20\n"
+  ],
+  [
+   "u Horsemen",
+   "59:Horsemen 123,23 hp 10/10 mv 4\n"
+  ],
+  [
+   "f",
+   "84:Warriors 141,41 hp 10/10 civ 0\n50:Warriors 135,45 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 113 2955 B.C. difficulty 2 barbarians 1 gold 97 tax 4 lux 0 sci 6 cities 9 units 20\n[]\n"
+  ],
+  [
+   "m 59 122,24 121,25",
+   "> m 59 122,24 121,25: moved | 59:Horsemen 121,25 hp 10/10 mv 0\n"
+  ],
+  [
+   "b 121 25 4",
+   "     113 115 117 119 121 123 125 127 129 \n 21:                     f   h   f       \n 22:                   h   f   f   p   \n 23:                 m   f   h   p   f   \n 24:               m   h   f   h   p   \n 25:             h   mH  f   f   p   p   \n 26:               m   h   p   h   p   \n 27:                 m       h   ~   p   \n 28:                           ~   ~   \n 29:                                 j   \n"
+  ],
+  [
+   "buy 10",
+   "> buy 10: production-bought\n"
+  ],
+  [
+   "g 152 140,44",
+   "> g 152 140,44: goto-set | 152:Farmers 144,44 hp 20/20 mv 0 goto\n"
+  ],
+  [
+   "m 144 142,44",
+   "> m 144 142,44: moved | 144:Spearmen 142,44 hp 10/10 mv 0\n"
+  ],
+  [
+   "fort 7",
+   "> fort 7: fortified | 7:Skirmishers 143,43 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 9, 24, 36, 38, 41, 65, 86], \"gold\": 95, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 180, \"research_progress\": 139, \"researching\": 88, \"science\": 6, \"tax\": 4, \"city_science\": 8, \"research_name\": \"Writing\"}"
+  ],
+  [
+   "e",
+   "> e:   * Behistun built City Walls\nturn 114 2950 B.C. difficulty 2 barbarians 1 gold 96 tax 4 lux 0 sci 6 cities 9 units 20\n"
+  ],
+  [
+   "f",
+   "84:Warriors 141,41 hp 10/10 civ 0\n50:Warriors 135,45 hp 10/10 civ 0\n"
+  ],
+  [
+   "u Horsemen",
+   "59:Horsemen 121,25 hp 10/10 mv 4\n"
+  ],
+  [
+   "u Farmers",
+   "132:Farmers 147,39 hp 20/20 mv 1\n137:Farmers 144,40 hp 20/20 mv 1\n152:Farmers 142,44 hp 20/20 mv 0 goto\n"
+  ],
+  [
+   "m 59 120,26 119,27",
+   "> m 59 120,26 119,27: movement exhausted | 59:Horsemen 120,26 hp 10/10 mv 0\n"
+  ],
+  [
+   "b 119 27 5",
+   "     109 111 113 115 117 119 121 123 125 127 129 \n 22:                           h   f   f   p   \n 23:                         m   f   h   p   f   \n 24:                       m   h   f   h   p   \n 25:                     h   m   f   f   p   p   \n 26:                   f   mH  h   p   h   p   \n 27:                     h   m       h   ~   p   \n 28:                       m           ~   ~   \n 29:                                         j   \n 30:                                           \n 31:                                         ~   \n 32:                                       ~   \n"
+  ],
+  [
+   "m 144 140,44",
+   "> m 144 140,44: moved | 144:Spearmen 140,44 hp 10/10 mv 0\n"
+  ],
+  [
+   "fort 144",
+   "> fort 144: fortified | 144:Spearmen 140,44 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "u Farmers",
+   "132:Farmers 147,39 hp 20/20 mv 1\n137:Farmers 144,40 hp 20/20 mv 1\n152:Farmers 142,44 hp 20/20 mv 0 goto\n"
+  ],
+  [
+   "research-next 13 12 54",
+   "Research priorities [13, 12, 54]"
+  ],
+  [
+   "e",
+   "> e: \nturn 115 2945 B.C. difficulty 2 barbarians 1 gold 97 tax 4 lux 0 sci 6 cities 9 units 20\n"
+  ],
+  [
+   "e",
+   "> e:   * Ziwiye grew\n  * Ziwiye built a unit\nturn 116 2940 B.C. difficulty 2 barbarians 1 gold 98 tax 4 lux 0 sci 6 cities 9 units 21\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 117 2935 B.C. difficulty 2 barbarians 1 gold 99 tax 4 lux 0 sci 6 cities 9 units 21\n"
+  ],
+  [
+   "e",
+   "Research choices 12 Code of Laws, 13 Copper Age, 22 Domestication\nQUESTION {\"ask\": \"research\", \"default\": 12} -> {'answer': 13}\n> e:   * Scenario event reports movements by desert tribes.\n  * Discovery(88)\nturn 118 2930 B.C. difficulty 2 barbarians 1 gold 100 tax 4 lux 0 sci 6 cities 9 units 21\n"
+  ],
+  [
+   "u Horsemen",
+   "59:Horsemen 120,26 hp 10/10 mv 4\n"
+  ],
+  [
+   "f",
+   "84:Warriors 141,41 hp 10/10 civ 0\n50:Warriors 135,45 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 118 2930 B.C. difficulty 2 barbarians 1 gold 100 tax 4 lux 0 sci 6 cities 9 units 21\n[]\n"
+  ],
+  [
+   "m 59 119,27",
+   "> m 59 119,27: moved | 59:Horsemen 119,27 hp 10/10 mv 2\n"
+  ],
+  [
+   "b 119 27 5",
+   "     109 111 113 115 117 119 121 123 125 127 129 \n 22:                           h   f   f   p   \n 23:                         m   f   h   p   f   \n 24:                       m   h   f   h   p   \n 25:                     h   m   f   f   p   p   \n 26:                   f   m   h   p   h   p   \n 27:                 p!p hH  m       h   ~   p   \n 28:                   h   m           ~   ~   \n 29:                     m                   j   \n 30:                                           \n 31:                                         ~   \n 32:                                       ~   \n"
+  ],
+  [
+   "u Farmers",
+   "132:Farmers 147,39 hp 20/20 mv 1\n137:Farmers 144,40 hp 20/20 mv 1\n160:Farmers 150,40 hp 20/20 mv 1\n152:Farmers 140,44 hp 20/20 mv 1\n"
+  ],
+  [
+   "u Spearmen",
+   "63:Spearmen 152,42 hp 10/10 mv 1\n153:Spearmen 137,43 hp 10/10 mv 1\n144:Spearmen 140,44 hp 10/10 mv 1 F\n13:Spearmen 150,44 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "improve 14 6",
+   "prod-set"
+  ],
+  [
+   "buy 14",
+   "> buy 14: REFUSED not enough treasury\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event reports movements by desert tribes.\nturn 119 2925 B.C. difficulty 2 barbarians 1 gold 101 tax 4 lux 0 sci 6 cities 9 units 21\n"
+  ],
+  [
+   "u Horsemen",
+   "59:Horsemen 119,27 hp 10/10 mv 4\n"
+  ],
+  [
+   "f",
+   "44:Palace Guard 117,27 hp 20/20 civ 0\n84:Warriors 141,41 hp 10/10 civ 0\n50:Warriors 135,45 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 119 2925 B.C. difficulty 2 barbarians 1 gold 101 tax 4 lux 0 sci 6 cities 9 units 21\n[]\n"
+  ],
+  [
+   "m 59 120,28 119,29",
+   "> m 59 120,28 119,29: movement exhausted | 59:Horsemen 120,28 hp 10/10 mv 0\n"
+  ],
+  [
+   "b 119 29 5",
+   "     109 111 113 115 117 119 121 123 125 127 129 \n 24:                       m   h   f   h   p   \n 25:                     h   m   f   f   p   p   \n 26:                   f   m   h   p   h   p   \n 27:                 p   h   m       h   ~   p   \n 28:                   h   mH  h       ~   ~   \n 29:                     m   m%              j   \n 30:                       m%                  \n 31:                                         ~   \n 32:                                       ~   \n 33:                                         ~   \n 34:                                       ~   \n"
+  ],
+  [
+   "m 132 148,40",
+   "> m 132 148,40: moved | 132:Farmers 148,40 hp 20/20 mv 0\n"
+  ],
+  [
+   "road 132",
+   "> road 132: job-started | 132:Farmers 148,40 hp 20/20 mv 0 order 5\n"
+  ],
+  [
+   "m 137 145,39",
+   "> m 137 145,39: moved | 137:Farmers 145,39 hp 20/20 mv 0\n"
+  ],
+  [
+   "road 137",
+   "> road 137: job-started | 137:Farmers 145,39 hp 20/20 mv 0 order 5\n"
+  ],
+  [
+   "m 153 136,42",
+   "> m 153 136,42: moved | 153:Spearmen 136,42 hp 10/10 mv 0\n"
+  ],
+  [
+   "fort 153",
+   "> fort 153: fortified | 153:Spearmen 136,42 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "g 152 135,41",
+   "> g 152 135,41: goto-set | 152:Farmers 138,44 hp 20/20 mv 0 goto\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 120 2920 B.C. difficulty 2 barbarians 1 gold 102 tax 4 lux 0 sci 6 cities 9 units 22\n"
+  ],
+  [
+   "u Horsemen",
+   "59:Horsemen 120,28 hp 10/10 mv 4\n"
+  ],
+  [
+   "f",
+   "84:Warriors 141,41 hp 10/10 civ 0\n50:Warriors 135,45 hp 10/10 civ 0\n"
+  ],
+  [
+   "u Farmers",
+   "137:Farmers 145,39 hp 20/20 mv 1\n132:Farmers 148,40 hp 20/20 mv 1 order 5\n160:Farmers 150,40 hp 20/20 mv 1\n152:Farmers 136,44 hp 20/20 mv 0\n"
+  ],
+  [
+   "m 59 119,29",
+   "> m 59 119,29: moved | 59:Horsemen 119,29 hp 10/10 mv 1\n"
+  ],
+  [
+   "b 119 29 5",
+   "     109 111 113 115 117 119 121 123 125 127 129 \n 24:                       m   h   f   h   p   \n 25:                     h   m   f   f   p   p   \n 26:                   f   m   h   p   h   p   \n 27:                 p   h   m       h   ~   p   \n 28:                   h   m   h       ~   ~   \n 29:                 h   mH  m%              j   \n 30:                   h   m%                  \n 31:                     h                   ~   \n 32:                                       ~   \n 33:                                         ~   \n 34:                                       ~   \n"
+  ],
+  [
+   "m 153 135,41",
+   "> m 153 135,41: moved | 153:Spearmen 135,41 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 153",
+   "> fort 153: fortified | 153:Spearmen 135,41 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 152 135,41",
+   "> m 152 135,41: REFUSED no moves left\n"
+  ],
+  [
+   "found 152",
+   "> found 152: REFUSED too close to a city\n"
+  ],
+  [
+   "home 153",
+   "> home 153: goto-set | 153:Spearmen 135,41 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 121 2915 B.C. difficulty 2 barbarians 1 gold 103 tax 4 lux 0 sci 6 cities 9 units 22\n"
+  ],
+  [
+   "u Horsemen",
+   "59:Horsemen 119,29 hp 10/10 mv 4\n"
+  ],
+  [
+   "u Farmers",
+   "137:Farmers 145,39 hp 20/20 mv 1\n132:Farmers 148,40 hp 20/20 mv 1 order 5\n160:Farmers 150,40 hp 20/20 mv 1\n152:Farmers 136,44 hp 20/20 mv 1\n"
+  ],
+  [
+   "f",
+   "84:Warriors 141,41 hp 10/10 civ 0\n50:Warriors 135,45 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 121 2915 B.C. difficulty 2 barbarians 1 gold 103 tax 4 lux 0 sci 6 cities 9 units 22\n[]\n"
+  ],
+  [
+   "m 59 118,30 117,31",
+   "> m 59 118,30 117,31: moved | 59:Horsemen 117,31 hp 10/10 mv 0\n"
+  ],
+  [
+   "b 117 31 5",
+   "     107 109 111 113 115 117 119 121 123 125 127 \n 26:                       f   m   h   p   h   \n 27:                     p   h   m       h   ~   \n 28:                       h   m   h       ~   \n 29:                     h   m   m%              \n 30:                   h   h   m%              \n 31:                 m   fH  h                   \n 32:                   h   f                   \n 33:                     f                       \n 34:                                           \n 35:                                         ~   \n 36:                                           \n"
+  ],
+  [
+   "m 152 136,42",
+   "> m 152 136,42: moved | 152:Farmers 136,42 hp 20/20 mv 0\n"
+  ],
+  [
+   "fort 153",
+   "> fort 153: fortified | 153:Spearmen 137,41 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 122 2910 B.C. difficulty 2 barbarians 1 gold 104 tax 4 lux 0 sci 6 cities 9 units 22\n"
+  ],
+  [
+   "m 152 135,41",
+   "> m 152 135,41: moved | 152:Farmers 135,41 hp 20/20 mv 0\n"
+  ],
+  [
+   "found 152",
+   "QUESTION {\"ask\": \"city_name\", \"default\": 1, \"text\": \"Bactra\"} -> {'answer': 1}\n> found 152: None\n"
+  ],
+  [
+   "home 153",
+   "> home 153: goto-set | 153:Spearmen 137,41 hp 10/10 mv 1 goto\n"
+  ],
+  [
+   "b 117 31 5",
+   "     107 109 111 113 115 117 119 121 123 125 127 \n 26:                       f   m   h   p   h   \n 27:                     p   h   m       h   ~   \n 28:                       h   m   h       ~   \n 29:                     h   m   m%              \n 30:                   h   h   m%              \n 31:                 m   fH  h                   \n 32:                   h   f                   \n 33:                     f                       \n 34:                                           \n 35:                                         ~   \n 36:                                           \n"
+  ],
+  [
+   "u Horsemen",
+   "59:Horsemen 117,31 hp 10/10 mv 4\n"
+  ],
+  [
+   "f",
+   "84:Warriors 141,41 hp 10/10 civ 0\n50:Warriors 135,45 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 122 2910 B.C. difficulty 2 barbarians 1 gold 104 tax 4 lux 0 sci 6 cities 10 units 21\n[]\n"
+  ],
+  [
+   "m 153 135,41",
+   "> m 153 135,41: moved | 153:Spearmen 135,41 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "home 153",
+   "> home 153: home-city-set 45 | 153:Spearmen 135,41 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "fort 153",
+   "> fort 153: fortified | 153:Spearmen 135,41 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 59 116,32 115,33",
+   "> m 59 116,32 115,33: moved | 59:Horsemen 115,33 hp 10/10 mv 0\n"
+  ],
+  [
+   "b 113 35 4",
+   "     105 107 109 111 113 115 117 119 121 \n 31:                     m   f   h       \n 32:                   m   h   f       \n 33:                 h   tH  f           \n 34:                   f%  p%          \n 35:                     f%              \n 36:                                   \n 37:                                     \n 38:       p   p                       \n 39:     p   g   p                       \n"
+  ],
+  [
+   "C",
+   "\n"
+  ],
+  [
+   "f",
+   "84:Warriors 141,41 hp 10/10 civ 0\n50:Warriors 135,45 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 123 2905 B.C. difficulty 2 barbarians 1 gold 105 tax 4 lux 0 sci 6 cities 10 units 21\n"
+  ],
+  [
+   "u Horsemen",
+   "59:Horsemen 115,33 hp 10/10 mv 4\n"
+  ],
+  [
+   "C",
+   "\n"
+  ],
+  [
+   "f",
+   "105:Spearmen 132,40 hp 10/10 civ 3\n84:Warriors 141,41 hp 10/10 civ 0\n50:Warriors 135,45 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 123 2905 B.C. difficulty 2 barbarians 1 gold 105 tax 4 lux 0 sci 6 cities 10 units 21\n[]\n"
+  ],
+  [
+   "m 59 114,34",
+   "QUESTION {\"ask\": \"emissary\", \"civ\": 3, \"default\": 0, \"gold\": 0, \"section\": \"EMISSARY\"} -> {'answer': 1}\n[123] civ 3: EXCHANGE0 0 -> no\nQUESTION {\"ask\": \"emissary\", \"civ\": 3, \"default\": 0, \"gold\": 0, \"section\": \"EXCHANGE0\"} -> {'answer': 0}\n[123] civ 3: EXCHANGEOTHER 0 -> no\nQUESTION {\"ask\": \"emissary\", \"civ\": 3, \"default\": 0, \"gold\": 0, \"section\": \"EXCHANGEOTHER\"} -> {'answer': 0}\n[123] civ 3: PROPOSEPEACE 0 -> no\nQUESTION {\"ask\": \"emissary\", \"civ\": 3, \"default\": 0, \"gold\": 0, \"section\": \"PROPOSEPEACE\"} -> {'answer': 0}\n[123] civ 3: CASHFORPEACE 400 -> yes\nQUESTION {\"ask\": \"emissary\", \"civ\": 3, \"default\": 0, \"gold\": 400, \"section\": \"CASHFORPEACE\"} -> {'answer': 1}\n> m 59 114,34: moved | 59:Horsemen 114,34 hp 10/10 mv 2\n  * civ 3 says TREATY 0 About { civ: None, advance: None, offered: None, rows: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }\n"
+  ],
+  [
+   "b 113 35 4",
+   "     105 107 109 111 113 115 117 119 121 \n 31:                     m   f   h       \n 32:                   m   h   f       \n 33:                 h   t=  f           \n 34:               h%  fH  p%          \n 35:                 g!p f%              \n 36:                   p               \n 37:                                     \n 38:       p   p                       \n 39:     p   g   p                       \n"
+  ],
+  [
+   "m 59 113,33",
+   "> m 59 113,33: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "fort 59",
+   "> fort 59: fortified | 59:Horsemen 114,34 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 113 151,41",
+   "> m 113 151,41: moved | 113:Skirmishers 151,41 hp 10/10 mv 0\n"
+  ],
+  [
+   "fort 113",
+   "> fort 113: fortified | 113:Skirmishers 151,41 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "q 45",
+   "{\"building\": {\"name\": \"Spearmen\", \"unit_type\": 3}, \"can_build\": {\"improvements\": [51, 40, 8, 6, 4, 1], \"units\": [0, 3, 5, 15]}, \"disorder\": false, \"food\": 1, \"food_box\": 1, \"happy\": 0, \"id\": 43, \"improvements\": [], \"index\": 45, \"luxury\": 0, \"name\": \"Bactra\", \"no_price\": null, \"price\": 48, \"required\": 20, \"science\": 1, \"shield_box\": 3, \"shields\": 3, \"size\": 1, \"specialists\": [], \"support\": 0, \"tax\": 0, \"turns\": 6, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [6, 20], \"x\": 135, \"y\": 41}\n"
+  ],
+  [
+   "build 45 City Walls",
+   "> build 45 City Walls: prod-set\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 124 2900 B.C. difficulty 2 barbarians 1 gold 506 tax 4 lux 0 sci 6 cities 10 units 21\n"
+  ],
+  [
+   "C",
+   "2:Nineveh 113,35 size 1 civ 3\n"
+  ],
+  [
+   "f",
+   "56:Spearmen 112,34 hp 10/10 civ 3\n136:Spearmen 113,35 hp 7/10 civ 3\n6:Palace Guard* 113,35 hp 20/20 civ 3\n84:Warriors 141,41 hp 10/10 civ 0\n50:Warriors 135,45 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 124 2900 B.C. difficulty 2 barbarians 1 gold 506 tax 4 lux 0 sci 6 cities 10 units 21\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "u Horsemen",
+   "59:Horsemen 114,34 hp 10/10 mv 4 F\n"
+  ],
+  [
+   "q 14",
+   "{\"building\": {\"improvement\": 6, \"name\": \"School of Scribes\"}, \"can_build\": {\"improvements\": [51, 40, 8, 6, 4, 1], \"units\": [0, 3, 5, 15]}, \"disorder\": false, \"food\": 0, \"food_box\": 0, \"happy\": 0, \"id\": 9, \"improvements\": [], \"index\": 14, \"luxury\": 0, \"name\": \"Nush-i Jan\", \"no_price\": null, \"price\": 320, \"required\": 80, \"science\": 4, \"shield_box\": 0, \"shields\": 0, \"size\": 2, \"specialists\": [], \"support\": 1, \"tax\": 3, \"turns\": null, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [2, 19, 20], \"x\": 143, \"y\": 43}\n"
+  ],
+  [
+   "q 45",
+   "{\"building\": {\"improvement\": 8, \"name\": \"City Walls\"}, \"can_build\": {\"improvements\": [51, 40, 8, 6, 4, 1], \"units\": [0, 3, 5, 15]}, \"disorder\": false, \"food\": 1, \"food_box\": 2, \"happy\": 0, \"id\": 43, \"improvements\": [], \"index\": 45, \"luxury\": 0, \"name\": \"Bactra\", \"no_price\": null, \"price\": 150, \"required\": 80, \"science\": 1, \"shield_box\": 5, \"shields\": 3, \"size\": 1, \"specialists\": [], \"support\": 0, \"tax\": 0, \"turns\": 25, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [6, 20], \"x\": 135, \"y\": 41}\n"
+  ],
+  [
+   "buy 14",
+   "> buy 14: production-bought\n"
+  ],
+  [
+   "m 59 113,35",
+   "> m 59 113,35: REFUSED a treaty forbids it: confirm first\n"
+  ],
+  [
+   "C",
+   "2:Nineveh 113,35 size 1 civ 3\n"
+  ],
+  [
+   "f",
+   "56:Spearmen 112,34 hp 10/10 civ 3\n136:Spearmen 113,35 hp 7/10 civ 3\n6:Palace Guard* 113,35 hp 20/20 civ 3\n84:Warriors 141,41 hp 10/10 civ 0\n50:Warriors 135,45 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 124 2900 B.C. difficulty 2 barbarians 1 gold 186 tax 4 lux 0 sci 6 cities 10 units 21\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 9, 24, 36, 38, 41, 65, 86, 88], \"gold\": 186, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 198, \"research_progress\": 58, \"researching\": 13, \"science\": 6, \"tax\": 4, \"city_science\": 10, \"research_name\": \"Copper Age\"}"
+  ],
+  [
+   "research-next 12 54 22 11 87",
+   "Research priorities [12, 54, 22, 11, 87]"
+  ],
+  [
+   "m 59 115,35",
+   "> m 59 115,35: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "b 115 37 4",
+   "     107 109 111 113 115 117 119 121 123 \n 33:             h   t=  f               \n 34:           h!s fH  p%              \n 35:             #32 f%                  \n 36:               p                   \n 37:                                     \n 38:   p   p                           \n 39: p   g   p                           \n 40:   p   p   f=                      \n 41: f   p   p                           \n"
+  ],
+  [
+   "fort 59",
+   "> fort 59: fortified | 59:Horsemen 114,34 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "e",
+   "> e:   * Nush-i Jan built School of Scribes\nturn 125 2895 B.C. difficulty 2 barbarians 1 gold 186 tax 4 lux 0 sci 6 cities 10 units 21\n"
+  ],
+  [
+   "s",
+   "turn 125 2895 B.C. difficulty 2 barbarians 1 gold 186 tax 4 lux 0 sci 6 cities 10 units 21\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 9, 24, 36, 38, 41, 65, 86, 88], \"gold\": 186, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 198, \"research_progress\": 70, \"researching\": 13, \"science\": 6, \"tax\": 4, \"city_science\": 12, \"research_name\": \"Copper Age\"}"
+  ],
+  [
+   "q 14",
+   "{\"building\": {\"improvement\": 6, \"name\": \"School of Scribes\"}, \"can_build\": {\"improvements\": [51, 40, 8, 4, 1], \"units\": [0, 3, 5, 15]}, \"disorder\": false, \"food\": 0, \"food_box\": 0, \"happy\": 0, \"id\": 9, \"improvements\": [{\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}], \"index\": 14, \"luxury\": 0, \"name\": \"Nush-i Jan\", \"no_price\": null, \"price\": 320, \"required\": 80, \"science\": 6, \"shield_box\": 0, \"shields\": 0, \"size\": 2, \"specialists\": [], \"support\": 1, \"tax\": 3, \"turns\": null, \"unhappy\": 0, \"upkeep\": 1, \"worked\": [2, 19, 20], \"x\": 143, \"y\": 43}\n"
+  ],
+  [
+   "C",
+   "2:Nineveh 113,35 size 1 civ 3\n"
+  ],
+  [
+   "victory",
+   "> victory: {\"turn\": 125, \"remaining\": 579, \"thresholds\": {\"decisive_defeat\": 1, \"decisive_victory\": 7, \"marginal_defeat\": 3, \"marginal_victory\": 5, \"protagonist\": null}, \"held\": 1, \"target\": 5, \"margin\": -4, \"required\": 4, \"available_upper_bound\": 7, \"advice\": \"gain points\"}\n"
+  ],
+  [
+   "research-next clear",
+   "Research priorities []"
+  ],
+  [
+   "reply clear",
+   "Queued replies cleared"
+  ]
+ ],
+ "game": {
+  "scenario": "Scenario/AE3500 5Y Persians Prince Roving/AE-3500B.SCN",
+  "civ": 5,
+  "seed": 32105,
+  "policy": "original-units-1",
+  "commit": "7a85c9db",
+  "corrections": 6194331862,
+  "difficulty": 2,
+  "barbarian_level": 1,
+  "orders": [
+   {
+    "action": "rates",
+    "tax": 4,
+    "science": 6
+   },
+   {
+    "action": "goto",
+    "unit": 13,
+    "to": [
+     145,
+     41
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 15,
+    "to": [
+     145,
+     41
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 14,
+    "to": [
+     150,
+     44
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 15
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 13
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 14
+   },
+   {
+    "action": "buy",
+    "city": 4
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 4,
+    "unit_type": 0
+   },
+   {
+    "action": "build",
+    "city": 10,
+    "unit_type": 5
+   },
+   {
+    "action": "move",
+    "unit": 14,
+    "to": [
+     148,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 14,
+    "to": [
+     150,
+     44
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 15
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "home_city",
+    "unit": 14
+   },
+   {
+    "action": "fortify",
+    "unit": 14
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 10,
+    "unit_type": 0
+   },
+   {
+    "action": "move",
+    "unit": 102,
+    "to": [
+     149,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 102,
+    "to": [
+     147,
+     43
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 102,
+    "to": [
+     145,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 102,
+    "to": [
+     143,
+     43
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 102
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 22,
+    "to": [
+     143,
+     43
+    ]
+   },
+   {
+    "action": "build",
+    "city": 4,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 22
+   },
+   {
+    "action": "home_city",
+    "unit": 102
+   },
+   {
+    "action": "fortify",
+    "unit": 102
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 2
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 14,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 18
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 104,
+    "to": [
+     142,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 11,
+    "to": [
+     147,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 11,
+    "to": [
+     148,
+     46
+    ]
+   },
+   {
+    "action": "build",
+    "city": 4,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 24
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "buy",
+    "city": 4
+   },
+   {
+    "action": "move",
+    "unit": 104,
+    "to": [
+     140,
+     44
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 104
+   },
+   {
+    "action": "goto",
+    "unit": 117,
+    "to": [
+     140,
+     44
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 30,
+    "to": [
+     148,
+     42
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 11,
+    "to": [
+     148,
+     42
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 11
+   },
+   {
+    "action": "build",
+    "city": 4,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 30
+   },
+   {
+    "action": "home_city",
+    "unit": 11
+   },
+   {
+    "action": "fortify",
+    "unit": 11
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 117
+   },
+   {
+    "action": "home_city",
+    "unit": 104
+   },
+   {
+    "action": "fortify",
+    "unit": 104
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 41
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     145,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     143,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     141,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     139,
+     43
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 38,
+    "to": [
+     152,
+     42
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 18,
+    "to": [
+     152,
+     42
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     137,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     135,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 52,
+    "to": [
+     142,
+     42
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 52
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 38
+   },
+   {
+    "action": "home_city",
+    "unit": 18
+   },
+   {
+    "action": "fortify",
+    "unit": 18
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     134,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     133,
+     41
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     133,
+     39
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 52,
+    "to": [
+     150,
+     40
+    ]
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 106,
+    "to": [
+     150,
+     40
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 52
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     132,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     131,
+     37
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 106
+   },
+   {
+    "action": "home_city",
+    "unit": 52
+   },
+   {
+    "action": "fortify",
+    "unit": 52
+   },
+   {
+    "answer": 65
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     132,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     131,
+     35
+    ]
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 0
+   },
+   {
+    "action": "move",
+    "unit": 102,
+    "to": [
+     142,
+     44
+    ]
+   },
+   {
+    "action": "work",
+    "city": 4,
+    "square": 2
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     129,
+     35
+    ]
+   },
+   {
+    "action": "build",
+    "city": 10,
+    "unit_type": 3
+   },
+   {
+    "action": "move",
+    "unit": 125,
+    "to": [
+     149,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 125,
+    "to": [
+     150,
+     42
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 14
+   },
+   {
+    "action": "fortify",
+    "unit": 102
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     130,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 125,
+    "to": [
+     150,
+     44
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 125
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     130,
+     32
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 13
+   },
+   {
+    "action": "build",
+    "city": 10,
+    "improvement": 8
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 3
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     132,
+     32
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     133,
+     31
+    ]
+   },
+   {
+    "action": "build",
+    "city": 14,
+    "unit_type": 3
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     134,
+     30
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     134,
+     28
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 136,
+    "to": [
+     137,
+     43
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 104,
+    "to": [
+     137,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 132,
+    "to": [
+     147,
+     41
+    ]
+   },
+   {
+    "action": "road",
+    "unit": 132
+   },
+   {
+    "action": "move",
+    "unit": 137,
+    "to": [
+     144,
+     42
+    ]
+   },
+   {
+    "action": "road",
+    "unit": 137
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 88
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     132,
+     28
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     130,
+     28
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     129,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 102,
+    "to": [
+     140,
+     44
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 102
+   },
+   {
+    "action": "move",
+    "unit": 104,
+    "to": [
+     138,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 132,
+    "to": [
+     147,
+     39
+    ]
+   },
+   {
+    "action": "road",
+    "unit": 132
+   },
+   {
+    "action": "move",
+    "unit": 137,
+    "to": [
+     144,
+     40
+    ]
+   },
+   {
+    "action": "road",
+    "unit": 137
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 104,
+    "to": [
+     137,
+     43
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 104
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 136
+   },
+   {
+    "action": "home_city",
+    "unit": 104
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     128,
+     26
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     126,
+     26
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     128,
+     26
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     127,
+     25
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     128,
+     24
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     127,
+     23
+    ]
+   },
+   {
+    "action": "work",
+    "city": 14,
+    "square": 19
+   },
+   {
+    "action": "work",
+    "city": 14,
+    "square": 19
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     125,
+     23
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     123,
+     23
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     122,
+     24
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     121,
+     25
+    ]
+   },
+   {
+    "action": "buy",
+    "city": 10
+   },
+   {
+    "action": "goto",
+    "unit": 152,
+    "to": [
+     140,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 144,
+    "to": [
+     142,
+     44
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 7
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     120,
+     26
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     119,
+     27
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 144,
+    "to": [
+     140,
+     44
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 144
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 13
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     119,
+     27
+    ]
+   },
+   {
+    "action": "build",
+    "city": 14,
+    "improvement": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     120,
+     28
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     119,
+     29
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 132,
+    "to": [
+     148,
+     40
+    ]
+   },
+   {
+    "action": "road",
+    "unit": 132
+   },
+   {
+    "action": "move",
+    "unit": 137,
+    "to": [
+     145,
+     39
+    ]
+   },
+   {
+    "action": "road",
+    "unit": 137
+   },
+   {
+    "action": "move",
+    "unit": 153,
+    "to": [
+     136,
+     42
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 153
+   },
+   {
+    "action": "goto",
+    "unit": 152,
+    "to": [
+     135,
+     41
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     119,
+     29
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 153,
+    "to": [
+     135,
+     41
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 153
+   },
+   {
+    "action": "home_city",
+    "unit": 153
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     118,
+     30
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     117,
+     31
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 152,
+    "to": [
+     136,
+     42
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 153
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 152,
+    "to": [
+     135,
+     41
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 152
+   },
+   {
+    "action": "home_city",
+    "unit": 153
+   },
+   {
+    "action": "move",
+    "unit": 153,
+    "to": [
+     135,
+     41
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 153
+   },
+   {
+    "action": "fortify",
+    "unit": 153
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     116,
+     32
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     115,
+     33
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "move",
+    "unit": 59,
+    "to": [
+     114,
+     34
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 59
+   },
+   {
+    "action": "move",
+    "unit": 113,
+    "to": [
+     151,
+     41
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 113
+   },
+   {
+    "action": "build",
+    "city": 45,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "buy",
+    "city": 14
+   },
+   {
+    "action": "fortify",
+    "unit": 59
+   },
+   {
+    "action": "end_turn"
+   }
+  ]
+ }
+}
