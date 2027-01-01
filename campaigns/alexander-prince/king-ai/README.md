@@ -1,9 +1,9 @@
 # Watch the Macedonian King AI
 
-On the Cloud desktop, run `/workspace/walk/tools/start-totengine.sh` from Terminal
-or open [ToTEngine.desktop](../../../tools/ToTEngine.desktop) from the walkthrough's
-`tools` folder. The start screen opens with **Generated seed** set to **32103**.
-Click **Watch Alexander AI (King)** at the bottom to reproduce the win.
+Open **ToTEngine** and choose **Watch Alexander AI (King)**. It is at the
+bottom of the start screen and under **Game** on the map screen. The start
+screen prefills **32103**. The **Game** menu uses 32103 and asks you to confirm
+before leaving the current game.
 
 To try a different game, click **Generated seed**, replace its value, then
 click **Watch Alexander AI (King)** directly.
@@ -21,16 +21,17 @@ respond to threats. [Hand route](../king-desktop.md)
 ## Another Linux desktop
 
 Apply [the desktop menu patch](totdesktop.patch) in a ToTEngine checkout at
-`ebcf3c06` with the usual ToTEngine build dependencies. From that checkout run
+`ebcf3c06` with the usual ToTEngine build dependencies. Configure the scenario
+installation and AI runner when building the game.
 
 ```sh
 git apply /path/to/walk/campaigns/alexander-prince/king-ai/totdesktop.patch
-cargo build --release -p totui --example seat
-cargo build --release -p totui --features desktop --bin totdesktop
-
 export TOTENGINE_DIR="$PWD"
 export CIVTOT_HOME=/path/to/your/matching/CIVTOT
-/path/to/walk/tools/start-totengine.sh
+export TOTENGINE_ALEXANDER_KING_RUNNER=/path/to/walk/tools/run-alexander-king-ai.sh
+cargo build --release -p totui --example seat
+cargo build --release -p totui --features desktop --bin totdesktop
+target/release/totdesktop
 ```
 
 To run the AI on a chosen seed and skip directly to the result, run
