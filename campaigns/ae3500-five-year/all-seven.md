@@ -2,6 +2,8 @@
 
 [Prince follow-up with turn checks](checked-prince.md) covers the new results for all seven seats and the regressions uncovered in the retries.
 
+[Argos and Hamadan defense replays](argos-and-hamadan.md) record the two city defenses and the resulting campaigns through T425 and T428.
+
 Egypt and Persia each reached **2/7 scoring capitals**. Egypt still held Knossos at its last checkpoint. Persia lost Nineveh to Egypt after a Hittite assault stripped its garrison. The other five seats peaked at **1/7**. The clean ten-year Babylon game reached **5/7**. This set of attempts provides no evidence that the five-year rules broadly rebalance the scenario. It does show how an earlier expedition or a faster decision can turn extra turns into an actual capture. [Original Prince review](https://github.com/diegoami/totengine/blob/play/ae3500-prince-review/docs/play/ae3500-prince-review/README.md)
 
 ## Results

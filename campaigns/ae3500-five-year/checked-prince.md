@@ -1,5 +1,7 @@
 # Seeds of Greatness · Prince follow-up with turn checks
 
+[Argos and Hamadan defense replays](argos-and-hamadan.md) compare the earlier losses with prepared garrisons and follow both branches beyond the original danger.
+
 Greece improved from **1/7 to 2/7**, taking Knossos after building a walled base on Crete. Egypt and Persia also reached **2/7**. The other four seats reached **1/7**. Persia reached ram technology 20 turns earlier and the Hittites held three towns their earlier branch had lost. The practice target was 4/7, with the Minoans assessed separately. These are unfinished runs, all played by hand under five-year turns, Prince, Roving Bands and ToTEngine `7a85c9db`. Each seat used its previous seed and `original-units-1` rivals. [Previous results and setup](all-seven.md)
 
 ## Results by civilization
