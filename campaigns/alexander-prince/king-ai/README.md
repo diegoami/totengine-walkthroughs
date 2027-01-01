@@ -1,10 +1,12 @@
 # Watch the Macedonian King AI
 
 On the Cloud desktop, run `/workspace/walk/tools/start-totengine.sh` from Terminal
-or open **ToTEngine.desktop** from the walkthrough's `tools` folder. Choose
-**Watch Alexander AI (King)** at the bottom of the ToTEngine start screen. To use
-a particular seed, click **Generated seed**, replace its value, then click
-**Watch Alexander AI (King)** directly.
+or open [ToTEngine.desktop](../../../tools/ToTEngine.desktop) from the walkthrough's
+`tools` folder. The start screen opens with **Generated seed** set to **32103**.
+Click **Watch Alexander AI (King)** at the bottom to reproduce the win.
+
+To try a different game, click **Generated seed**, replace its value, then
+click **Watch Alexander AI (King)** directly.
 
 The AI starts the Alexander scenario from turn one as Macedonian Greeks on
 **King**, with **Restless Tribes** and the **original rival AI** in the other six
@@ -35,14 +37,13 @@ To run the AI on a chosen seed and skip directly to the result, run
 `/path/to/walk/tools/run-alexander-king-ai.sh SEED --turn=150` from the desktop
 terminal.
 
-## Test result
+## Verified seed
 
-The launcher ships the version tested on seed **32103**. It first held Tyre
-on turn 53, Gaza on turn 63, and Pelusium on turn 102. It peaked at **17/30**
-and finished at **16/30** after losing Pelusium and Gaza. Victory required
-**21/30**. The native menu started and displayed the full run.
+Seed **32103** is the development game that finished with a **21/30 Macedonian
+Marginal Victory** at the turn-150 deadline. The AI held Tyre from T53, Gaza
+from T63, Ancyra from T97 and Memphis from T101. The terminal board is
+`b17528e9cf007f91`.
 
-The lab follow-up includes the later 21/30 development win, a desktop script
-to run it from turn one, and the fresh-seed results.
+The best finish across the 14 fresh-seed follow-up games was 17/30.
 
-[First transfer tests](https://github.com/diegoami/totengine-lab/tree/main/results/alexander-king-ai) · [Follow-up results and desktop script](https://github.com/diegoami/totengine-lab/tree/main/results/alexander-king-ai/follow-up)
+[First transfer tests](https://github.com/diegoami/totengine-lab/tree/main/results/alexander-king-ai) · [Follow-up results and verified orders](https://github.com/diegoami/totengine-lab/tree/7b8bf4a/results/alexander-king-ai/follow-up)

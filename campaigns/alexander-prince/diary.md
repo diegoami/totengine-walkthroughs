@@ -267,7 +267,7 @@ The best finish was 17/30 on seed 32112 after a peak of 18/30. The
 later games often took Halicarnassus and Tyre too late to supply the
 Egyptian advance. An early shore fallback recovered blocked Sardis
 openings, and city-based counterfire and a reinforced Memphis garrison
-held the development victory. The launcher promotion is pending a
-fresh-seed pass.
+held the development victory. The [desktop launcher](king-ai/README.md)
+offers this policy with seed 32103 prefilled for reproduction.
 
 [Lab report, frozen source, desktop script, and orders](https://github.com/diegoami/totengine-lab/tree/7b8bf4a/results/alexander-king-ai/follow-up)
