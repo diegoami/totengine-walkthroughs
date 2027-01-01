@@ -34,3 +34,15 @@ Use the correct event set for each side. Resume each opening by hand. At turn 60
 | Minoans | Can a guarded Grotta and a verified passenger list support a repeatable crossing? |
 
 Only extend the plan to five capitals once the first target can be held through a counterattack and reinforced. Record any alternative route that solves the same problem.
+
+### Campaign closeout
+
+Babylon verified the uninterrupted Prince win at 5/7. Hittites, Assyrians, Egyptians and Greeks reached 2/7 in practice. Persia and the Minoans held 1/7. All used Roving Bands. The campaign closed with the five remaining seats below the 4/7 target. [Public review](https://github.com/diegoami/totengine/pull/1031)
+
+| Seat | Last recorded practice comparison |
+| --- | --- |
+| Hittites | Mursilis moved inside Nineveh and changed his home to that city at T273. The capital held the next response, and Assyria refused the ceasefire offer. [T274](campaigns/hittites-prince/early-eastern-depot-during-ceasefire.json) |
+| Assyrians | Kirkuk had walls and completed a defender. Two chariots crossed south while the slow rams followed. Ur was still size one when last observed. [T254](campaigns/assyrians-prince/early-western-depot-and-southern-crossing.json) |
+| Egyptians | Ramesses reached the Greek shore four turns sooner. Walled Mycenae had four defenders, and the Minoans had retaken Phaistos. [T264](campaigns/egyptians-prince/early-two-axis-muster.json) |
+| Persians | One fork secured the 350-gold peace payment, founded two towns and reached 12 science per turn with Monarchy in research. In the late matched comparison paying 99 gold kept Bactra, although switching to a spear spent its shield reserve on defense. [T146](campaigns/persians-prince/early-mounted-research-from-t132.json) · [T296](campaigns/persians-prince/pay-bactra-and-preserve-ram-production.json) |
+| Greeks | The naval research branch stopped before a new hull unlocked. The other branch spent 500-gold Minos proceeds on reinforcements, and Thebes survived another Persian response at the cost of defenders. [T188](campaigns/greeks-prince/early-sea-trade-and-tripled-lift.json) · [T301](campaigns/greeks-prince/thebes-home-reserve-and-minos-windfall.json) |
