@@ -1,0 +1,6472 @@
+{
+ "practice": true,
+ "source": "ae5-g-32106",
+ "parent": "preserve-siege-and-monarchy",
+ "question": "Deliver additional covered rams and attack when the Knossos garrison is thin.",
+ "summary": "turn 366 1690 B.C. difficulty 2 barbarians 1 gold 38 tax 3 lux 0 sci 7 cities 11 units 63",
+ "visible_sha256": "bd70d445ead3bb3671a7738497cf6fa6d5e5c417aa62267cbcac535f46422477",
+ "commands": [
+  [
+   "turn-check",
+   "T351 · government 2 · research Civil Service 540/648, 39 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 8, 9, 11, 12, 13, 16, 18, 22, 24, 27, 29, 30, 32, 41, 47, 54, 65, 79, 80, 81, 86, 87, 88, 91], \"gold\": 33, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 648, \"research_progress\": 540, \"researching\": 50, \"science\": 7, \"tax\": 3, \"city_science\": 39, \"research_name\": \"Civil Service\"}"
+  ],
+  [
+   "c",
+   "5:Mycenae 8,32 size 1 food +0 sh 1 tax 1 builds Farmers 122/40 price None units 3 [Palace,City Walls]\n9:Argos 9,29 size 1 food +0 sh 2 tax 2 builds Farmers 168/40 price None units 3 []\n14:Sparta 6,28 size 1 food +0 sh 1 tax 0 builds Battering Ram 7/50 price 178 units 3 []\n18:Corinth 9,35 size 3 food +0 sh 2 tax 2 builds Pentekonter 20/40 price 60 units 3 [Barracks,School of Scribes,City Walls]\n24:Tiryns 6,34 size 4 food +1 sh 2 tax 2 builds Pentekonter 15/40 price 81 units 1 [Barracks,City Walls,Harbor]\n28:Pylos 3,29 size 3 food +0 sh 0 tax 2 builds Battering Ram 0/50 price 450 units 8 [School of Scribes,City Walls]\n33:Athens 2,26 size 2 food +0 sh 1 tax 0 builds Spearmen 14/20 price 13 units 9 []\n36:Delphi 12,24 size 4 food +0 sh 3 tax 2 builds Battering Ram 6/50 price 184 units 2 [Barracks,School of Scribes,City Walls]\n41:Delos 5,25 size 4 food +0 sh 0 tax 2 builds Battering Ram 0/50 price 450 units 10 [School of Scribes]\n50:Chalcis 10,40 size 3 food +2 sh 1 tax 2 builds Pentekonter 13/40 price 90 units 4 [City Walls,Harbor]\n126:Pelion 12,28 size 3 food +2 sh 0 tax 1 builds Spearmen 0/20 price 120 units 9 []\n"
+  ],
+  [
+   "u Early Sail",
+   "369:Early Sail 3,29 hp 10/10 mv 3\n218:Early Sail 6,34 hp 10/10 mv 3\n460:Early Sail 19,45 hp 10/10 mv 3\n194:Early Sail 20,46 hp 10/10 mv 3\n198:Early Sail 20,46 hp 10/10 mv 1\n"
+  ],
+  [
+   "turn-check",
+   "T351 · government 2 · research Civil Service 540/648, 39 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support"
+  ],
+  [
+   "budget",
+   "> budget: {\"gold\": 33, \"tax\": 16, \"upkeep\": 15, \"estimated_net\": 1, \"projected_5_turns\": 38, \"first_priority_build_cost\": 81}\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 8, 9, 11, 12, 13, 16, 18, 22, 24, 27, 29, 30, 32, 41, 47, 54, 65, 79, 80, 81, 86, 87, 88, 91], \"gold\": 33, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 648, \"research_progress\": 540, \"researching\": 50, \"science\": 7, \"tax\": 3, \"city_science\": 39, \"research_name\": \"Civil Service\"}"
+  ],
+  [
+   "c",
+   "5:Mycenae 8,32 size 1 food +0 sh 1 tax 1 builds Farmers 122/40 price None units 3 [Palace,City Walls]\n9:Argos 9,29 size 1 food +0 sh 2 tax 2 builds Farmers 168/40 price None units 3 []\n14:Sparta 6,28 size 1 food +0 sh 1 tax 0 builds Battering Ram 7/50 price 178 units 3 []\n18:Corinth 9,35 size 3 food +0 sh 2 tax 2 builds Pentekonter 20/40 price 60 units 3 [Barracks,School of Scribes,City Walls]\n24:Tiryns 6,34 size 4 food +1 sh 2 tax 2 builds Pentekonter 15/40 price 81 units 1 [Barracks,City Walls,Harbor]\n28:Pylos 3,29 size 3 food +0 sh 0 tax 2 builds Battering Ram 0/50 price 450 units 8 [School of Scribes,City Walls]\n33:Athens 2,26 size 2 food +0 sh 1 tax 0 builds Spearmen 14/20 price 13 units 9 []\n36:Delphi 12,24 size 4 food +0 sh 3 tax 2 builds Battering Ram 6/50 price 184 units 2 [Barracks,School of Scribes,City Walls]\n41:Delos 5,25 size 4 food +0 sh 0 tax 2 builds Battering Ram 0/50 price 450 units 10 [School of Scribes]\n50:Chalcis 10,40 size 3 food +2 sh 1 tax 2 builds Pentekonter 13/40 price 90 units 4 [City Walls,Harbor]\n126:Pelion 12,28 size 3 food +2 sh 0 tax 1 builds Spearmen 0/20 price 120 units 9 []\n"
+  ],
+  [
+   "u Early Sail",
+   "369:Early Sail 3,29 hp 10/10 mv 3\n218:Early Sail 6,34 hp 10/10 mv 3\n460:Early Sail 19,45 hp 10/10 mv 3\n194:Early Sail 20,46 hp 10/10 mv 3\n198:Early Sail 20,46 hp 10/10 mv 1\n"
+  ],
+  [
+   "u Battering",
+   "448:Battering Ram* 12,24 hp 10/10 mv 1\n379:Battering Ram 5,25 hp 10/10 mv 1\n336:Battering Ram 15,27 hp 10/10 mv 1\n450:Battering Ram 6,28 hp 10/10 mv 1\n470:Battering Ram 6,28 hp 10/10 mv 1\n135:Battering Ram* 12,28 hp 10/10 mv 1\n465:Battering Ram 12,28 hp 10/10 mv 1\n478:Battering Ram 12,28 hp 10/10 mv 1\n374:Battering Ram 4,30 hp 10/10 mv 1\n458:Battering Ram* 8,34 hp 10/10 mv 1 sleeps\n378:Battering Ram 9,35 hp 10/10 mv 1\n419:Battering Ram 20,48 hp 10/10 mv 1 F\n469:Battering Ram* 20,48 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "turn-check",
+   "T351 · government 2 · research Civil Service 540/648, 39 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 8, 9, 11, 12, 13, 16, 18, 22, 24, 27, 29, 30, 32, 41, 47, 54, 65, 79, 80, 81, 86, 87, 88, 91], \"gold\": 33, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 648, \"research_progress\": 540, \"researching\": 50, \"science\": 7, \"tax\": 3, \"city_science\": 39, \"research_name\": \"Civil Service\"}"
+  ],
+  [
+   "c",
+   "5:Mycenae 8,32 size 1 food +0 sh 1 tax 1 builds Farmers 122/40 price None units 3 [Palace,City Walls]\n9:Argos 9,29 size 1 food +0 sh 2 tax 2 builds Farmers 168/40 price None units 3 []\n14:Sparta 6,28 size 1 food +0 sh 1 tax 0 builds Battering Ram 7/50 price 178 units 3 []\n18:Corinth 9,35 size 3 food +0 sh 2 tax 2 builds Pentekonter 20/40 price 60 units 3 [Barracks,School of Scribes,City Walls]\n24:Tiryns 6,34 size 4 food +1 sh 2 tax 2 builds Pentekonter 15/40 price 81 units 1 [Barracks,City Walls,Harbor]\n28:Pylos 3,29 size 3 food +0 sh 0 tax 2 builds Battering Ram 0/50 price 450 units 8 [School of Scribes,City Walls]\n33:Athens 2,26 size 2 food +0 sh 1 tax 0 builds Spearmen 14/20 price 13 units 9 []\n36:Delphi 12,24 size 4 food +0 sh 3 tax 2 builds Battering Ram 6/50 price 184 units 2 [Barracks,School of Scribes,City Walls]\n41:Delos 5,25 size 4 food +0 sh 0 tax 2 builds Battering Ram 0/50 price 450 units 10 [School of Scribes]\n50:Chalcis 10,40 size 3 food +2 sh 1 tax 2 builds Pentekonter 13/40 price 90 units 4 [City Walls,Harbor]\n126:Pelion 12,28 size 3 food +2 sh 0 tax 1 builds Spearmen 0/20 price 120 units 9 []\n"
+  ],
+  [
+   "u Early Sail",
+   "369:Early Sail 3,29 hp 10/10 mv 3\n218:Early Sail 6,34 hp 10/10 mv 3\n460:Early Sail 19,45 hp 10/10 mv 3\n194:Early Sail 20,46 hp 10/10 mv 3\n198:Early Sail 20,46 hp 10/10 mv 1\n"
+  ],
+  [
+   "u Battering",
+   "448:Battering Ram* 12,24 hp 10/10 mv 1\n379:Battering Ram 5,25 hp 10/10 mv 1\n336:Battering Ram 15,27 hp 10/10 mv 1\n450:Battering Ram 6,28 hp 10/10 mv 1\n470:Battering Ram 6,28 hp 10/10 mv 1\n135:Battering Ram* 12,28 hp 10/10 mv 1\n465:Battering Ram 12,28 hp 10/10 mv 1\n478:Battering Ram 12,28 hp 10/10 mv 1\n374:Battering Ram 4,30 hp 10/10 mv 1\n458:Battering Ram* 8,34 hp 10/10 mv 1 sleeps\n378:Battering Ram 9,35 hp 10/10 mv 1\n419:Battering Ram 20,48 hp 10/10 mv 1 F\n469:Battering Ram* 20,48 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "f",
+   "30:Warriors 2,32 hp 10/10 civ 0\n367:Earthquake 7,33 hp 10/10 civ 0\n72:Trikonter* 7,35 hp 7/10 civ 1\n258:Spearmen 22,48 hp 10/10 civ 7\n383:Spearmen 22,48 hp 10/10 civ 7\n19:Palace Guard* 22,48 hp 20/20 civ 7\n"
+  ],
+  [
+   "turn-check",
+   "T351 · government 2 · research Civil Service 540/648, 39 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support"
+  ],
+  [
+   "budget",
+   "> budget: {\"gold\": 33, \"tax\": 16, \"upkeep\": 15, \"estimated_net\": 1, \"projected_5_turns\": 38, \"first_priority_build_cost\": 81}\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 8, 9, 11, 12, 13, 16, 18, 22, 24, 27, 29, 30, 32, 41, 47, 54, 65, 79, 80, 81, 86, 87, 88, 91], \"gold\": 33, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 648, \"research_progress\": 540, \"researching\": 50, \"science\": 7, \"tax\": 3, \"city_science\": 39, \"research_name\": \"Civil Service\"}"
+  ],
+  [
+   "c",
+   "5:Mycenae 8,32 size 1 food +0 sh 1 tax 1 builds Farmers 122/40 price None units 3 [Palace,City Walls]\n9:Argos 9,29 size 1 food +0 sh 2 tax 2 builds Farmers 168/40 price None units 3 []\n14:Sparta 6,28 size 1 food +0 sh 1 tax 0 builds Battering Ram 7/50 price 178 units 3 []\n18:Corinth 9,35 size 3 food +0 sh 2 tax 2 builds Pentekonter 20/40 price 60 units 3 [Barracks,School of Scribes,City Walls]\n24:Tiryns 6,34 size 4 food +1 sh 2 tax 2 builds Pentekonter 15/40 price 81 units 1 [Barracks,City Walls,Harbor]\n28:Pylos 3,29 size 3 food +0 sh 0 tax 2 builds Battering Ram 0/50 price 450 units 8 [School of Scribes,City Walls]\n33:Athens 2,26 size 2 food +0 sh 1 tax 0 builds Spearmen 14/20 price 13 units 9 []\n36:Delphi 12,24 size 4 food +0 sh 3 tax 2 builds Battering Ram 6/50 price 184 units 2 [Barracks,School of Scribes,City Walls]\n41:Delos 5,25 size 4 food +0 sh 0 tax 2 builds Battering Ram 0/50 price 450 units 10 [School of Scribes]\n50:Chalcis 10,40 size 3 food +2 sh 1 tax 2 builds Pentekonter 13/40 price 90 units 4 [City Walls,Harbor]\n126:Pelion 12,28 size 3 food +2 sh 0 tax 1 builds Spearmen 0/20 price 120 units 9 []\n"
+  ],
+  [
+   "u Early Sail",
+   "369:Early Sail 3,29 hp 10/10 mv 3\n218:Early Sail 6,34 hp 10/10 mv 3\n460:Early Sail 19,45 hp 10/10 mv 3\n194:Early Sail 20,46 hp 10/10 mv 3\n198:Early Sail 20,46 hp 10/10 mv 1\n"
+  ],
+  [
+   "u Battering",
+   "448:Battering Ram* 12,24 hp 10/10 mv 1\n379:Battering Ram 5,25 hp 10/10 mv 1\n336:Battering Ram 15,27 hp 10/10 mv 1\n450:Battering Ram 6,28 hp 10/10 mv 1\n470:Battering Ram 6,28 hp 10/10 mv 1\n135:Battering Ram* 12,28 hp 10/10 mv 1\n465:Battering Ram 12,28 hp 10/10 mv 1\n478:Battering Ram 12,28 hp 10/10 mv 1\n374:Battering Ram 4,30 hp 10/10 mv 1\n458:Battering Ram* 8,34 hp 10/10 mv 1 sleeps\n378:Battering Ram 9,35 hp 10/10 mv 1\n419:Battering Ram 20,48 hp 10/10 mv 1 F\n469:Battering Ram* 20,48 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "f",
+   "30:Warriors 2,32 hp 10/10 civ 0\n367:Earthquake 7,33 hp 10/10 civ 0\n72:Trikonter* 7,35 hp 7/10 civ 1\n258:Spearmen 22,48 hp 10/10 civ 7\n383:Spearmen 22,48 hp 10/10 civ 7\n19:Palace Guard* 22,48 hp 20/20 civ 7\n"
+  ],
+  [
+   "C",
+   "7:Knossos 22,48 size 6 civ 7\n29:Kato Zakro 15,47 size 6 civ 7\n"
+  ],
+  [
+   "budget",
+   "> budget: {\"gold\": 33, \"tax\": 16, \"upkeep\": 15, \"estimated_net\": 1, \"projected_5_turns\": 38, \"first_priority_build_cost\": 81}\n"
+  ],
+  [
+   "q 18",
+   "{\"building\": {\"name\": \"Pentekonter\", \"unit_type\": 38}, \"can_build\": {\"improvements\": [30, 20, 15, 4, 1], \"units\": [0, 3, 4, 5, 7, 16, 23, 24, 34, 37, 38]}, \"disorder\": false, \"food\": 0, \"food_box\": 0, \"happy\": 0, \"id\": 13, \"improvements\": [{\"id\": 2, \"name\": \"Barracks\", \"wonder\": false}, {\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}, {\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 18, \"luxury\": 0, \"name\": \"Corinth\", \"no_price\": null, \"price\": 60, \"required\": 40, \"science\": 4, \"shield_box\": 20, \"shields\": 2, \"size\": 3, \"specialists\": [], \"support\": 0, \"tax\": 2, \"turns\": 10, \"unhappy\": 0, \"upkeep\": 3, \"worked\": [0, 1, 2, 20], \"x\": 9, \"y\": 35}\n"
+  ],
+  [
+   "q 50",
+   "{\"building\": {\"name\": \"Pentekonter\", \"unit_type\": 38}, \"can_build\": {\"improvements\": [20, 15, 6, 4, 2, 1], \"units\": [0, 3, 4, 5, 7, 16, 23, 24, 34, 37, 38]}, \"disorder\": false, \"food\": 2, \"food_box\": 28, \"happy\": 0, \"id\": 48, \"improvements\": [{\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}, {\"id\": 30, \"name\": \"Harbor\", \"wonder\": false}], \"index\": 50, \"luxury\": 0, \"name\": \"Chalcis\", \"no_price\": null, \"price\": 90, \"required\": 40, \"science\": 4, \"shield_box\": 13, \"shields\": 1, \"size\": 3, \"specialists\": [], \"support\": 0, \"tax\": 2, \"turns\": 27, \"unhappy\": 0, \"upkeep\": 2, \"worked\": [0, 1, 2, 20], \"x\": 10, \"y\": 40}\n"
+  ],
+  [
+   "q 126",
+   "{\"building\": {\"name\": \"Spearmen\", \"unit_type\": 3}, \"can_build\": {\"improvements\": [30, 20, 15, 8, 6, 4, 2, 1], \"units\": [0, 3, 4, 5, 7, 16, 23, 24, 34, 37, 38]}, \"disorder\": false, \"food\": 2, \"food_box\": 40, \"happy\": 0, \"id\": 145, \"improvements\": [], \"index\": 126, \"luxury\": 0, \"name\": \"Pelion\", \"no_price\": null, \"price\": 120, \"required\": 20, \"science\": 2, \"shield_box\": 0, \"shields\": 0, \"size\": 3, \"specialists\": [], \"support\": 2, \"tax\": 1, \"turns\": null, \"unhappy\": 0, \"upkeep\": 0, \"worked\": [2, 3, 9, 20], \"x\": 12, \"y\": 28}\n"
+  ],
+  [
+   "build 18 Trikonter",
+   "> build 18 Trikonter: prod-set\n"
+  ],
+  [
+   "q 18",
+   "{\"building\": {\"name\": \"Trikonter\", \"unit_type\": 37}, \"can_build\": {\"improvements\": [30, 20, 15, 4, 1], \"units\": [0, 3, 4, 5, 7, 16, 23, 24, 34, 37, 38]}, \"disorder\": false, \"food\": 0, \"food_box\": 0, \"happy\": 0, \"id\": 13, \"improvements\": [{\"id\": 2, \"name\": \"Barracks\", \"wonder\": false}, {\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}, {\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 18, \"luxury\": 0, \"name\": \"Corinth\", \"no_price\": null, \"price\": 25, \"required\": 30, \"science\": 4, \"shield_box\": 20, \"shields\": 2, \"size\": 3, \"specialists\": [], \"support\": 0, \"tax\": 2, \"turns\": 5, \"unhappy\": 0, \"upkeep\": 3, \"worked\": [0, 1, 2, 20], \"x\": 9, \"y\": 35}\n"
+  ],
+  [
+   "buy 18",
+   "> buy 18: production-bought\n"
+  ],
+  [
+   "g 458 9,35",
+   "> g 458 9,35: goto-set | 458:Battering Ram* 9,35 hp 10/10 mv 0.75\n"
+  ],
+  [
+   "g 450 9,35",
+   "> g 450 9,35: goto-set | 450:Battering Ram 6,30 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 470 9,35",
+   "> g 470 9,35: goto-set | 470:Battering Ram 6,30 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 135 10,40",
+   "> g 135 10,40: goto-set | 135:Battering Ram* 13,29 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 465 10,40",
+   "> g 465 10,40: goto-set | 465:Battering Ram 13,29 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 478 10,40",
+   "> g 478 10,40: goto-set | 478:Battering Ram 13,29 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 460 10,40",
+   "> g 460 10,40: goto-set | 460:Early Sail 13,45 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 194 10,40",
+   "> g 194 10,40: goto-set | 194:Early Sail 15,45 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 198 10,40",
+   "> g 198 10,40: goto-set | 198:Early Sail 18,46 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "research-plan 36 33 83 51 15 17 77 39 44 78 63",
+   "Standing research priorities [36, 33, 83, 51, 15, 17, 77, 39, 44, 78, 63]"
+  ],
+  [
+   "e",
+   "T351 · government 2 · research Civil Service 540/648, 39 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support\n> e: \nturn 352 1760 B.C. difficulty 2 barbarians 1 gold 9 tax 3 lux 0 sci 7 cities 11 units 71\n"
+  ],
+  [
+   "s",
+   "turn 352 1760 B.C. difficulty 2 barbarians 1 gold 9 tax 3 lux 0 sci 7 cities 11 units 71\n[{\"civ\": 1, \"name\": \"Hittites\", \"relation\": \"War\", \"talks\": true}, {\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "u Trikonter",
+   "none\n"
+  ],
+  [
+   "u Trikonter",
+   "none\n"
+  ],
+  [
+   "b 9 35 6",
+   "     -3  -1  1   3   5   7   9   11  13  15  17  19  21  \n 29:         p   @8  t   h   @3  ~   g   h               \n 30:       ~   p%  pB  h   h   ~   ~   gB3             \n 31:         ~   p%  f=  pB2 h   ~   ~                   \n 32:       ~   p!w fS2 h   @3  p   ~                   \n 33:         ~   p   h%  h!e ~   ~   ~                   \n 34:       ~   g   g   @1  hF2 ~   ~                   \n 35:         ~   f   t   ~   @4  ~   ~                   \n 36:           g   ~   p   ~!t p   ~   ~               \n 37:             h   ~   p   ~   ~   ~   ~               \n 38:           ~   p   ~   h   ~   ~   ~   ~           \n 39:             ~   ~   ~   ~   ~   ~   ~   ~           \n 40:               ~       ~   @4  ~   ~   ~   ~       \n 41:                     ~   ~   ~   ~   ~   ~   ~       \n"
+  ],
+  [
+   "u Spearmen",
+   "104:Spearmen 5,25 hp 10/10 mv 1 F\n133:Spearmen 5,25 hp 10/10 mv 1\n169:Spearmen 5,25 hp 10/10 mv 1\n188:Spearmen 5,25 hp 10/10 mv 1\n192:Spearmen 5,25 hp 10/10 mv 1\n207:Spearmen 5,25 hp 10/10 mv 1\n84:Spearmen 2,26 hp 10/10 mv 1 F\n119:Spearmen 2,26 hp 10/10 mv 1\n134:Spearmen 2,26 hp 10/10 mv 1\n327:Spearmen 2,26 hp 10/10 mv 1\n332:Spearmen 2,26 hp 10/10 mv 1\n356:Spearmen 2,26 hp 10/10 mv 1\n375:Spearmen 2,26 hp 10/10 mv 1\n487:Spearmen 2,26 hp 10/10 mv 1\n527:Spearmen 2,26 hp 10/10 mv 1\n124:Spearmen 6,28 hp 10/10 mv 1 F\n276:Spearmen 12,28 hp 10/10 mv 1\n473:Spearmen 12,28 hp 10/10 mv 1\n486:Spearmen 12,28 hp 10/10 mv 1\n489:Spearmen 12,28 hp 10/10 mv 1\n541:Spearmen 12,28 hp 10/10 mv 1\n107:Spearmen 3,29 hp 10/10 mv 1\n156:Spearmen 3,29 hp 10/10 mv 1\n166:Spearmen 3,29 hp 10/10 mv 1\n173:Spearmen 3,29 hp 10/10 mv 1\n53:Spearmen 4,32 hp 10/10 mv 1\n197:Spearmen 4,32 hp 10/10 mv 1\n159:Spearmen* 8,34 hp 10/10 mv 1\n265:Spearmen 10,40 hp 10/10 mv 1\n297:Spearmen 10,40 hp 10/10 mv 1\n145:Spearmen* 20,48 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "u Early Sail",
+   "369:Early Sail 3,29 hp 10/10 mv 3\n218:Early Sail 6,34 hp 10/10 mv 3\n460:Early Sail 10,42 hp 10/10 mv 0 goto\n194:Early Sail 11,43 hp 10/10 mv 0 goto\n198:Early Sail 13,45 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "C",
+   "7:Knossos 22,48 size 6 civ 7\n29:Kato Zakro 15,47 size 6 civ 7\n"
+  ],
+  [
+   "u Trikonter",
+   "none\n"
+  ],
+  [
+   "f",
+   "30:Warriors 2,32 hp 10/10 civ 0\n367:Earthquake 7,33 hp 10/10 civ 0\n72:Trikonter* 8,36 hp 7/10 civ 1\n258:Spearmen 22,48 hp 10/10 civ 7\n383:Spearmen 22,48 hp 10/10 civ 7\n19:Palace Guard* 22,48 hp 20/20 civ 7\n"
+  ],
+  [
+   "b 9 35 4",
+   "     1   3   5   7   9   11  13  15  17  \n 31: ~   p%  f=  pB2 h   ~   ~           \n 32:   p!w fS2 h   @3  p   ~           \n 33: ~   p   h%  h!e ~   ~   ~           \n 34:   g   g   @1  hF2 ~   ~           \n 35: ~   f   t   ~   @4  ~   ~           \n 36:   g   ~   p   ~!t p   ~   ~       \n 37:     h   ~   p   ~   ~   ~   ~       \n 38:   ~   p   ~   h   ~   ~   ~   ~   \n 39:     ~   ~   ~   ~   ~   ~   ~   ~   \n"
+  ],
+  [
+   "q 18",
+   "{\"building\": {\"name\": \"Pentekonter\", \"unit_type\": 38}, \"can_build\": {\"improvements\": [30, 20, 15, 4, 1], \"units\": [0, 3, 4, 5, 7, 16, 23, 24, 34, 37, 38]}, \"disorder\": false, \"food\": 0, \"food_box\": 0, \"happy\": 0, \"id\": 13, \"improvements\": [{\"id\": 2, \"name\": \"Barracks\", \"wonder\": false}, {\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}, {\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 18, \"luxury\": 0, \"name\": \"Corinth\", \"no_price\": null, \"price\": 19, \"required\": 40, \"science\": 4, \"shield_box\": 32, \"shields\": 2, \"size\": 3, \"specialists\": [], \"support\": 0, \"tax\": 2, \"turns\": 4, \"unhappy\": 0, \"upkeep\": 3, \"worked\": [0, 1, 2, 20], \"x\": 9, \"y\": 35}\n"
+  ],
+  [
+   "q 24",
+   "{\"building\": {\"name\": \"Pentekonter\", \"unit_type\": 38}, \"can_build\": {\"improvements\": [20, 15, 6, 4, 1], \"units\": [0, 3, 4, 5, 7, 16, 23, 24, 34, 37, 38]}, \"disorder\": false, \"food\": 1, \"food_box\": 84, \"happy\": 0, \"id\": 19, \"improvements\": [{\"id\": 2, \"name\": \"Barracks\", \"wonder\": false}, {\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}, {\"id\": 30, \"name\": \"Harbor\", \"wonder\": false}], \"index\": 24, \"luxury\": 0, \"name\": \"Tiryns\", \"no_price\": null, \"price\": 72, \"required\": 40, \"science\": 5, \"shield_box\": 17, \"shields\": 2, \"size\": 4, \"specialists\": [], \"support\": 6, \"tax\": 2, \"turns\": 12, \"unhappy\": 0, \"upkeep\": 3, \"worked\": [2, 4, 5, 19, 20], \"x\": 6, \"y\": 34}\n"
+  ],
+  [
+   "u Early Sail",
+   "369:Early Sail 3,29 hp 10/10 mv 3\n218:Early Sail 6,34 hp 10/10 mv 3\n460:Early Sail 10,42 hp 10/10 mv 0 goto\n194:Early Sail 11,43 hp 10/10 mv 0 goto\n198:Early Sail 13,45 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "sell 28 6",
+   "> sell 28 6: improvement-sold 6\n"
+  ],
+  [
+   "buy 18",
+   "> buy 18: production-bought\n"
+  ],
+  [
+   "buy 24",
+   "> buy 24: REFUSED not enough treasury\n"
+  ],
+  [
+   "research-plan 36 33 83 51 15 17 77 39 44 78 63",
+   "Standing research priorities [36, 33, 83, 51, 15, 17, 77, 39, 44, 78, 63]"
+  ],
+  [
+   "e",
+   "T352 · government 2 · research Civil Service 579/648, 37 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support\n> e:   * Corinth built a unit\nturn 353 1755 B.C. difficulty 2 barbarians 1 gold 72 tax 3 lux 0 sci 7 cities 11 units 72\n"
+  ],
+  [
+   "u Pentekonter",
+   "504:Pentekonter 9,35 hp 10/10 mv 4\n"
+  ],
+  [
+   "u Early Sail",
+   "369:Early Sail 3,29 hp 10/10 mv 3\n218:Early Sail 6,34 hp 10/10 mv 3\n194:Early Sail 10,40 hp 10/10 mv 1\n460:Early Sail 10,40 hp 10/10 mv 2\n198:Early Sail 10,42 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "f",
+   "30:Warriors 2,32 hp 10/10 civ 0\n259:Skirmishers* 14,32 hp 10/10 civ 7\n367:Earthquake 7,33 hp 10/10 civ 0\n72:Trikonter* 7,35 hp 7/10 civ 1\n258:Spearmen 22,48 hp 10/10 civ 7\n383:Spearmen 22,48 hp 10/10 civ 7\n19:Palace Guard* 22,48 hp 20/20 civ 7\n"
+  ],
+  [
+   "turn-check",
+   "T353 · government 2 · research Civil Service 616/648, 37 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support"
+  ],
+  [
+   "odds 504 7,35",
+   "> odds 504 7,35: {\"unit\": 504, \"target\": [7, 35], \"seen\": [72], \"win_estimate\": 0.9997, \"adjacent\": true, \"moves_left\": 16, \"stack_mates\": [15, 116, 378, 458], \"walls\": null, \"defender_estimate\": 72, \"attack\": 32, \"defence\": 12, \"firepower\": [1, 1], \"mean_hp_if_won\": 8.22, \"mean_hp_lost\": 1.78, \"veteran\": false, \"defender_veteran\": true, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "m 504 7,35",
+   "> m 504 7,35: attack won | 504:Pentekonter 9,35 hp 7/10 mv 2\n"
+  ],
+  [
+   "m 504 11,35",
+   "> m 504 11,35: moved | 504:Pentekonter 11,35 hp 7/10 mv 1\n"
+  ],
+  [
+   "m 460 11,39 12,38",
+   "> m 460 11,39 12,38: moved | 460:Early Sail 12,38 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 194 11,39",
+   "> m 194 11,39: moved | 194:Early Sail 11,39 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 198 10,40",
+   "> m 198 10,40: REFUSED no moves left\n"
+  ],
+  [
+   "buy 24",
+   "> buy 24: production-bought\n"
+  ],
+  [
+   "e",
+   "T353 · government 2 · research Civil Service 616/648, 37 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support\nResearch choices 23 The Plow, 26 Civic Planning, 36 Horseback Riding, 46 Map Making, 77 Smelting Furnace\nQUESTION {\"ask\": \"research\", \"default\": 23} -> {'answer': 36}\n> e:   * Tiryns built a unit\n  * Discovery(50)\nturn 354 1750 B.C. difficulty 2 barbarians 1 gold 10 tax 3 lux 0 sci 7 cities 11 units 73\n"
+  ],
+  [
+   "s",
+   "turn 354 1750 B.C. difficulty 2 barbarians 1 gold 10 tax 3 lux 0 sci 7 cities 11 units 73\n[{\"civ\": 1, \"name\": \"Hittites\", \"relation\": \"War\", \"talks\": true}, {\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "u Pentekonter",
+   "140:Pentekonter 6,34 hp 10/10 mv 4\n504:Pentekonter 11,35 hp 7/10 mv 3\n"
+  ],
+  [
+   "u Early Sail",
+   "369:Early Sail 3,29 hp 10/10 mv 3\n218:Early Sail 6,34 hp 10/10 mv 3\n460:Early Sail 12,38 hp 10/10 mv 3\n194:Early Sail 11,39 hp 10/10 mv 3\n198:Early Sail 10,40 hp 10/10 mv 2\n"
+  ],
+  [
+   "f",
+   "304:Bronze Infantry I 10,22 hp 10/10 civ 1\n30:Warriors 2,32 hp 10/10 civ 0\n367:Earthquake 7,33 hp 10/10 civ 0\n258:Spearmen 22,48 hp 10/10 civ 7\n383:Spearmen 22,48 hp 10/10 civ 7\n19:Palace Guard* 22,48 hp 20/20 civ 7\n"
+  ],
+  [
+   "m 460 11,37 12,36 11,35",
+   "> m 460 11,37 12,36 11,35: moved | 460:Early Sail 11,35 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 194 12,38 11,37 12,36",
+   "> m 194 12,38 11,37 12,36: moved | 194:Early Sail 12,36 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 504 12,36",
+   "> m 504 12,36: moved | 504:Pentekonter 12,36 hp 7/10 mv 2\n"
+  ],
+  [
+   "b 14 31 5",
+   "     4   6   8   10  12  14  16  18  20  22  24  \n 26: m   f   ~   p   p   p   ~                   \n 27:   h   p   g   t   tF  hB  ~               \n 28: fF  @1  p   ~   @6  h   ~                   \n 29:   t   h   @3  ~   g   h                   \n 30: pB  h   h   ~   ~   gB3 ~                   \n 31:   f=  pB2 h   ~   ~   h                   \n 32: fS2 h   @3  p   ~   g                       \n 33:   h%  h!e ~   ~   ~                       \n 34: g   @2  hF2 ~   ~                           \n 35:   t   ~   @4  ~E  ~                       \n 36: ~   p   ~   p   ~E2 ~                       \n"
+  ],
+  [
+   "g 448 12,27",
+   "> g 448 12,27: goto-set | 448:Battering Ram* 12,26 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 342 12,26",
+   "> g 342 12,26: REFUSED 342 is not there\n"
+  ],
+  [
+   "e",
+   "T354 · government 2 · research Horseback Riding 3/672, 37 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support\n> e: \nturn 355 1745 B.C. difficulty 2 barbarians 1 gold 12 tax 3 lux 0 sci 7 cities 11 units 73\n"
+  ],
+  [
+   "m 460 9,35",
+   "> m 460 9,35: moved | 460:Early Sail 9,35 hp 10/10 mv 2\n"
+  ],
+  [
+   "sentry 458",
+   "> sentry 458: sentried | 458:Battering Ram* 9,35 hp 10/10 mv 1 sleeps\n"
+  ],
+  [
+   "m 460 11,35 12,36",
+   "> m 460 11,35 12,36: moved | 460:Early Sail 12,36 hp 10/10 mv 0\n"
+  ],
+  [
+   "s",
+   "turn 355 1745 B.C. difficulty 2 barbarians 1 gold 12 tax 3 lux 0 sci 7 cities 11 units 73\n[{\"civ\": 1, \"name\": \"Hittites\", \"relation\": \"War\", \"talks\": true}, {\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "u Battering",
+   "379:Battering Ram 5,25 hp 10/10 mv 1\n336:Battering Ram 15,27 hp 10/10 mv 1\n448:Battering Ram* 12,28 hp 10/10 mv 0 goto\n374:Battering Ram 4,30 hp 10/10 mv 1\n135:Battering Ram* 14,30 hp 10/10 mv 1\n465:Battering Ram 14,30 hp 10/10 mv 1\n478:Battering Ram 14,30 hp 10/10 mv 1\n450:Battering Ram 7,31 hp 10/10 mv 1\n470:Battering Ram 7,31 hp 10/10 mv 1\n378:Battering Ram 9,35 hp 10/10 mv 1\n458:Battering Ram* 12,36 hp 10/10 mv 1 sleeps\n419:Battering Ram 20,48 hp 10/10 mv 1 F\n469:Battering Ram* 20,48 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "f",
+   "304:Bronze Infantry I 12,22 hp 10/10 civ 1\n30:Warriors 2,32 hp 10/10 civ 0\n367:Earthquake 7,33 hp 10/10 civ 0\n258:Spearmen 22,48 hp 10/10 civ 7\n322:Spearmen 22,48 hp 10/10 civ 7\n383:Spearmen 22,48 hp 10/10 civ 7\n477:Swordsmen 22,48 hp 10/10 civ 7\n544:Swordsmen 22,48 hp 10/10 civ 7\n318:Skirmishers 22,48 hp 10/10 civ 7\n335:Early Chariot 22,48 hp 10/10 civ 7\n492:Early Chariot 22,48 hp 10/10 civ 7\n19:Palace Guard* 22,48 hp 20/20 civ 7\n"
+  ],
+  [
+   "turn-check",
+   "T355 · government 2 · research Horseback Riding 40/672, 37 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support"
+  ],
+  [
+   "m 460 11,37 12,38 11,39",
+   "> m 460 11,37 12,38 11,39: REFUSED no moves left\n"
+  ],
+  [
+   "m 194 11,35 9,35",
+   "> m 194 11,35 9,35: moved | 194:Early Sail 9,35 hp 10/10 mv 1\n"
+  ],
+  [
+   "sentry 378",
+   "> sentry 378: sentried | 378:Battering Ram 9,35 hp 10/10 mv 1 sleeps\n"
+  ],
+  [
+   "m 194 11,35",
+   "> m 194 11,35: moved | 194:Early Sail 11,35 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 504 12,36 11,37 12,38",
+   "> m 504 12,36 11,37 12,38: moved | 504:Pentekonter 12,38 hp 7/10 mv 1\n"
+  ],
+  [
+   "e",
+   "T355 · government 2 · research Horseback Riding 40/672, 37 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support\n> e:   * civ 1's Bronze Infantry I attacked at 12,24: beaten off, we lost []\nturn 356 1740 B.C. difficulty 2 barbarians 1 gold 14 tax 3 lux 0 sci 7 cities 11 units 73\n"
+  ],
+  [
+   "m 460 12,40 13,41 14,42",
+   "> m 460 12,40 13,41 14,42: REFUSED no moves left\n"
+  ],
+  [
+   "m 194 12,36 11,37 12,38",
+   "> m 194 12,36 11,37 12,38: moved | 194:Early Sail 12,38 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 504 11,39 12,40 13,41",
+   "> m 504 11,39 12,40 13,41: moved | 504:Pentekonter 13,41 hp 7/10 mv 0\n"
+  ],
+  [
+   "e",
+   "T356 · government 2 · research Horseback Riding 77/672, 37 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support\n> e:   * Athens built a unit\nturn 357 1735 B.C. difficulty 2 barbarians 1 gold 16 tax 3 lux 0 sci 7 cities 11 units 74\n"
+  ],
+  [
+   "m 460 16,42 17,43 18,44",
+   "> m 460 16,42 17,43 18,44: REFUSED no moves left\n"
+  ],
+  [
+   "m 194 11,39 12,40 13,41",
+   "> m 194 11,39 12,40 13,41: moved | 194:Early Sail 13,41 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 504 14,42 16,42 17,43",
+   "> m 504 14,42 16,42 17,43: lost-at-sea\n"
+  ],
+  [
+   "f",
+   "83:Bronze Infantry I 10,22 hp 10/10 civ 1\n30:Warriors 2,32 hp 10/10 civ 0\n367:Earthquake 7,33 hp 10/10 civ 0\n258:Spearmen 22,48 hp 10/10 civ 7\n322:Spearmen 22,48 hp 10/10 civ 7\n383:Spearmen 22,48 hp 10/10 civ 7\n477:Swordsmen 22,48 hp 10/10 civ 7\n544:Swordsmen 22,48 hp 10/10 civ 7\n318:Skirmishers 22,48 hp 10/10 civ 7\n335:Early Chariot 22,48 hp 10/10 civ 7\n492:Early Chariot 22,48 hp 10/10 civ 7\n512:Ladder Tower 22,48 hp 10/10 civ 7\n19:Palace Guard* 22,48 hp 20/20 civ 7\n"
+  ],
+  [
+   "s",
+   "turn 357 1735 B.C. difficulty 2 barbarians 1 gold 16 tax 3 lux 0 sci 7 cities 11 units 71\n[{\"civ\": 1, \"name\": \"Hittites\", \"relation\": \"War\", \"talks\": true}, {\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "u Early Sail",
+   "369:Early Sail 3,29 hp 10/10 mv 3\n218:Early Sail 6,34 hp 10/10 mv 3\n198:Early Sail 10,40 hp 10/10 mv 3\n194:Early Sail 13,41 hp 10/10 mv 0\n"
+  ],
+  [
+   "u Pentekonter",
+   "140:Pentekonter 6,34 hp 10/10 mv 4\n"
+  ],
+  [
+   "u Battering",
+   "379:Battering Ram 5,25 hp 10/10 mv 1\n336:Battering Ram 15,27 hp 10/10 mv 1\n448:Battering Ram* 12,28 hp 10/10 mv 0 goto\n374:Battering Ram 4,30 hp 10/10 mv 1\n135:Battering Ram* 14,30 hp 10/10 mv 1\n465:Battering Ram 14,30 hp 10/10 mv 1\n478:Battering Ram 14,30 hp 10/10 mv 1\n450:Battering Ram 7,31 hp 10/10 mv 1\n470:Battering Ram 7,31 hp 10/10 mv 1\n378:Battering Ram 13,41 hp 10/10 mv 1 sleeps\n419:Battering Ram 20,48 hp 10/10 mv 1 F\n469:Battering Ram* 20,48 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "cargo",
+   "> cargo: {\"ships\": [{\"ship\": 140, \"at\": [6, 34], \"capacity\": 0, \"moves_left\": 16, \"special_cargo\": true, \"adjacent_danger\": true, \"escorts\": []}, {\"ship\": 194, \"at\": [13, 41], \"capacity\": 1, \"moves_left\": 0, \"special_cargo\": false, \"adjacent_danger\": false, \"escorts\": [], \"co_located_land\": [378]}, {\"ship\": 198, \"at\": [10, 40], \"capacity\": 1, \"moves_left\": 12, \"special_cargo\": false, \"adjacent_danger\": false, \"escorts\": [], \"co_located_land\": [7, 147, 265, 297]}, {\"ship\": 218, \"at\": [6, 34], \"capacity\": 1, \"moves_left\": 12, \"special_cargo\": false, \"adjacent_danger\": true, \"escorts\": [140], \"co_located_land\": []}, {\"ship\": 219, \"at\": [22, 6], \"capacity\": 2, \"moves_left\": 12, \"special_cargo\": false, \"adjacent_danger\": false, \"escorts\": [], \"co_located_land\": []}, {\"ship\": 369, \"at\": [3, 29], \"capacity\": 1, \"moves_left\": 12, \"special_cargo\": false, \"adjacent_danger\": false, \"escorts\": [], \"co_located_land\": [107, 115, 156, 166, 173, 414, 431]}], \"cargo\": \"assignment to individual ships unknown\", \"ports\": [[8, 32], [9, 29], [9, 35], [6, 34], [2, 26], [5, 25], [10, 40], [12, 28]], \"no_visible_lift\": []}\n"
+  ],
+  [
+   "coast 16,42 17,43 18,44 19,45 20,46",
+   "16,42: open water\n17,43: open water\n18,44: open water\n19,45: known land at 19,47\n20,46: known land at 20,48 19,47"
+  ],
+  [
+   "q 50",
+   "{\"building\": {\"name\": \"Pentekonter\", \"unit_type\": 38}, \"can_build\": {\"improvements\": [49, 20, 15, 7, 6, 4, 2, 1], \"units\": [0, 3, 4, 5, 7, 16, 23, 24, 34, 37, 38]}, \"disorder\": false, \"food\": 2, \"food_box\": 40, \"happy\": 0, \"id\": 48, \"improvements\": [{\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}, {\"id\": 30, \"name\": \"Harbor\", \"wonder\": false}], \"index\": 50, \"luxury\": 0, \"name\": \"Chalcis\", \"no_price\": null, \"price\": 64, \"required\": 40, \"science\": 4, \"shield_box\": 19, \"shields\": 1, \"size\": 3, \"specialists\": [], \"support\": 0, \"tax\": 2, \"turns\": 21, \"unhappy\": 0, \"upkeep\": 2, \"worked\": [0, 1, 2, 20], \"x\": 10, \"y\": 40}\n"
+  ],
+  [
+   "C",
+   "7:Knossos 22,48 size 6 civ 7\n29:Kato Zakro 15,47 size 6 civ 7\n"
+  ],
+  [
+   "b 20 47 5",
+   "     10  12  14  16  18  20  22  24  26  28  30  \n 42: ~   ~   ~   ~   ~   ~                       \n 43:   ~   ~   ~   ~   ~   ~                   \n 44: ~   ~   ~   ~   ~   ~   ~                   \n 45:   ~   ~   ~   ~   ~   ~   ~               \n 46:     ~   ~   g=  ~   ~   ~                   \n 47:       ~   #7  g=  p=  ~   ~               \n 48:                 h=  fS3 #710                \n 49:                   m=  f                   \n 50:                     g=                      \n 51:                                           \n 52:                                             \n"
+  ],
+  [
+   "sentry 7",
+   "> sentry 7: sentried | 7:Ladder Tower 10,40 hp 10/10 mv 1 sleeps\n"
+  ],
+  [
+   "m 198 12,40 13,41 14,42",
+   "> m 198 12,40 13,41 14,42: moved | 198:Early Sail 14,42 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 140 7,35 8,36 9,35",
+   "> m 140 7,35 8,36 9,35: moved | 140:Pentekonter 9,35 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 218 7,35 8,36 9,35",
+   "> m 218 7,35 8,36 9,35: moved | 218:Early Sail 9,35 hp 10/10 mv 0\n"
+  ],
+  [
+   "e",
+   "T357 · government 2 · research Horseback Riding 114/672, 37 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nAthens (33) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support\n> e: \nturn 358 1730 B.C. difficulty 2 barbarians 1 gold 18 tax 3 lux 0 sci 7 cities 11 units 71\n"
+  ],
+  [
+   "m 194 14,42 16,42 17,43",
+   "> m 194 14,42 16,42 17,43: moved | 194:Early Sail 17,43 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 198 16,42 17,43 18,44",
+   "> m 198 16,42 17,43 18,44: moved | 198:Early Sail 18,44 hp 10/10 mv 0\n"
+  ],
+  [
+   "e",
+   "T358 · government 2 · research Horseback Riding 151/672, 37 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nAthens (33) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support\n> e:   * civ 1's Bronze Infantry I attacked at 12,24: beaten off, we lost []\nturn 359 1725 B.C. difficulty 2 barbarians 1 gold 20 tax 3 lux 0 sci 7 cities 11 units 71\n"
+  ],
+  [
+   "m 194 18,44 19,45 20,46",
+   "> m 194 18,44 19,45 20,46: moved | 194:Early Sail 20,46 hp 10/10 mv 0\n"
+  ],
+  [
+   "wake 378",
+   "> wake 378: orders-cleared | 378:Battering Ram 20,46 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 378 20,48",
+   "> m 378 20,48: moved | 378:Battering Ram 20,48 hp 10/10 mv 0\n"
+  ],
+  [
+   "fort 378",
+   "> fort 378: fortified | 378:Battering Ram 20,48 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 198 19,45 20,46",
+   "> m 198 19,45 20,46: moved | 198:Early Sail 20,46 hp 10/10 mv 1\n"
+  ],
+  [
+   "wake 7",
+   "> wake 7: orders-cleared | 7:Ladder Tower 20,46 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 7 20,48",
+   "> m 7 20,48: moved | 7:Ladder Tower 20,48 hp 10/10 mv 0\n"
+  ],
+  [
+   "fort 7",
+   "> fort 7: fortified | 7:Ladder Tower 20,48 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "s",
+   "turn 359 1725 B.C. difficulty 2 barbarians 1 gold 20 tax 3 lux 0 sci 7 cities 11 units 71\n[{\"civ\": 1, \"name\": \"Hittites\", \"relation\": \"War\", \"talks\": true}, {\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "f",
+   "30:Warriors 2,32 hp 10/10 civ 0\n367:Earthquake 7,33 hp 10/10 civ 0\n258:Spearmen 22,48 hp 10/10 civ 7\n322:Spearmen 22,48 hp 10/10 civ 7\n383:Spearmen 22,48 hp 10/10 civ 7\n19:Palace Guard* 22,48 hp 20/20 civ 7\n"
+  ],
+  [
+   "u Early Sail",
+   "369:Early Sail 3,29 hp 10/10 mv 3\n218:Early Sail 9,35 hp 10/10 mv 3\n194:Early Sail 20,46 hp 10/10 mv 0\n198:Early Sail 20,46 hp 10/10 mv 1\n"
+  ],
+  [
+   "m 145 18,48",
+   "> m 145 18,48: moved | 145:Spearmen* 18,48 hp 10/10 mv 0.75 F\n"
+  ],
+  [
+   "fort 145",
+   "> fort 145: fortified | 145:Spearmen* 18,48 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 218 11,35 12,36 11,37",
+   "> m 218 11,35 12,36 11,37: moved | 218:Early Sail 11,37 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 450 8,32",
+   "> m 450 8,32: moved | 450:Battering Ram 8,32 hp 10/10 mv 0\n"
+  ],
+  [
+   "g 470 8,32",
+   "> g 470 8,32: goto-set | 470:Battering Ram 8,32 hp 10/10 mv 0\n"
+  ],
+  [
+   "g 448 12,24",
+   "> g 448 12,24: goto-set | 448:Battering Ram* 12,28 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "e",
+   "T359 · government 2 · research Horseback Riding 188/672, 37 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nAthens (33) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support\n> e: \nturn 360 1720 B.C. difficulty 2 barbarians 1 gold 22 tax 3 lux 0 sci 7 cities 11 units 71\n"
+  ],
+  [
+   "m 145 17,47",
+   "> m 145 17,47: moved | 145:Spearmen* 17,47 hp 10/10 mv 0.75 F\n"
+  ],
+  [
+   "fort 145",
+   "> fort 145: fortified | 145:Spearmen* 17,47 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "m 218 12,38 11,39 10,40",
+   "> m 218 12,38 11,39 10,40: moved | 218:Early Sail 10,40 hp 10/10 mv 0\n"
+  ],
+  [
+   "sentry 147",
+   "> sentry 147: sentried | 147:Ladder Tower 10,40 hp 10/10 mv 1 sleeps\n"
+  ],
+  [
+   "m 218 12,40",
+   "> m 218 12,40: REFUSED no moves left\n"
+  ],
+  [
+   "m 198 19,45 18,44 17,43",
+   "> m 198 19,45 18,44 17,43: moved | 198:Early Sail 17,43 hp 10/10 mv 0\n"
+  ],
+  [
+   "s",
+   "turn 360 1720 B.C. difficulty 2 barbarians 1 gold 22 tax 3 lux 0 sci 7 cities 11 units 71\n[{\"civ\": 1, \"name\": \"Hittites\", \"relation\": \"War\", \"talks\": true}, {\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "f",
+   "30:Warriors 2,32 hp 10/10 civ 0\n367:Earthquake 7,33 hp 10/10 civ 0\n205:Spearmen 15,47 hp 10/10 civ 7\n277:Spearmen 15,47 hp 10/10 civ 7\n449:Early Sail 15,47 hp 10/10 civ 7\n258:Spearmen 22,48 hp 10/10 civ 7\n322:Spearmen 22,48 hp 10/10 civ 7\n383:Spearmen 22,48 hp 10/10 civ 7\n19:Palace Guard* 22,48 hp 20/20 civ 7\n"
+  ],
+  [
+   "C",
+   "7:Knossos 22,48 size 6 civ 7\n29:Kato Zakro 15,47 size 7 civ 7\n"
+  ],
+  [
+   "u Battering",
+   "379:Battering Ram 5,25 hp 10/10 mv 1\n448:Battering Ram* 12,26 hp 10/10 mv 0 goto\n336:Battering Ram 15,27 hp 10/10 mv 1\n374:Battering Ram 4,30 hp 10/10 mv 1\n135:Battering Ram* 14,30 hp 10/10 mv 1\n465:Battering Ram 14,30 hp 10/10 mv 1\n478:Battering Ram 14,30 hp 10/10 mv 1\n450:Battering Ram 8,32 hp 10/10 mv 1\n470:Battering Ram 8,32 hp 10/10 mv 1\n378:Battering Ram 20,48 hp 10/10 mv 1 F\n419:Battering Ram 20,48 hp 10/10 mv 1 F\n469:Battering Ram* 20,48 hp 10/10 mv 1 F\n"
+  ],
+  [
+   "g 378 17,47",
+   "> g 378 17,47: goto-set | 378:Battering Ram 17,47 hp 10/10 mv 0.5\n"
+  ],
+  [
+   "g 419 17,47",
+   "> g 419 17,47: goto-set | 419:Battering Ram 17,47 hp 10/10 mv 0.5\n"
+  ],
+  [
+   "g 469 17,47",
+   "> g 469 17,47: goto-set | 469:Battering Ram* 17,47 hp 10/10 mv 0.5\n"
+  ],
+  [
+   "g 7 17,47",
+   "> g 7 17,47: goto-set | 7:Ladder Tower 17,47 hp 10/10 mv 0.5\n"
+  ],
+  [
+   "sentry 147",
+   "> sentry 147: sentried | 147:Ladder Tower 10,40 hp 10/10 mv 1 sleeps\n"
+  ],
+  [
+   "m 218 12,40 13,41 14,42",
+   "> m 218 12,40 13,41 14,42: REFUSED no moves left\n"
+  ],
+  [
+   "m 198 16,42 14,42 13,41",
+   "> m 198 16,42 14,42 13,41: REFUSED no moves left\n"
+  ],
+  [
+   "e",
+   "T360 · government 2 · research Horseback Riding 225/672, 37 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nAthens (33) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support\n> e: \nturn 361 1715 B.C. difficulty 2 barbarians 1 gold 24 tax 3 lux 0 sci 7 cities 11 units 71\n"
+  ],
+  [
+   "f",
+   "30:Warriors 2,32 hp 10/10 civ 0\n259:Skirmishers* 14,32 hp 10/10 civ 7\n367:Earthquake 7,33 hp 10/10 civ 0\n205:Spearmen 15,47 hp 10/10 civ 7\n277:Spearmen 15,47 hp 10/10 civ 7\n449:Early Sail 15,47 hp 10/10 civ 7\n"
+  ],
+  [
+   "u Battering",
+   "448:Battering Ram* 12,24 hp 10/10 mv 0\n379:Battering Ram 5,25 hp 10/10 mv 1\n336:Battering Ram 15,27 hp 10/10 mv 1\n374:Battering Ram 4,30 hp 10/10 mv 1\n135:Battering Ram* 14,30 hp 10/10 mv 1\n465:Battering Ram 14,30 hp 10/10 mv 1\n478:Battering Ram 14,30 hp 10/10 mv 1\n450:Battering Ram 8,32 hp 10/10 mv 1\n470:Battering Ram 8,32 hp 10/10 mv 1\n378:Battering Ram 17,47 hp 10/10 mv 1\n419:Battering Ram 17,47 hp 10/10 mv 1\n469:Battering Ram* 17,47 hp 10/10 mv 1\n"
+  ],
+  [
+   "u Ladder",
+   "352:Ladder Tower 5,25 hp 10/10 mv 1\n413:Ladder Tower 5,25 hp 10/10 mv 1\n430:Ladder Tower 5,25 hp 10/10 mv 1\n414:Ladder Tower 3,29 hp 10/10 mv 1\n431:Ladder Tower 3,29 hp 10/10 mv 1\n147:Ladder Tower 10,40 hp 10/10 mv 1 sleeps\n7:Ladder Tower 17,47 hp 10/10 mv 1\n"
+  ],
+  [
+   "odds 469 15,47",
+   "> odds 469 15,47: {\"unit\": 469, \"target\": [15, 47], \"seen\": [205, 277, 449], \"win_estimate\": 0.9999, \"adjacent\": true, \"moves_left\": 4, \"stack_mates\": [7, 145, 378, 419], \"walls\": false, \"defender_estimate\": 205, \"attack\": 84, \"defence\": 24, \"firepower\": [1, 1], \"mean_hp_if_won\": 8.25, \"mean_hp_lost\": 1.75, \"veteran\": true, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "s",
+   "turn 361 1715 B.C. difficulty 2 barbarians 1 gold 24 tax 3 lux 0 sci 7 cities 11 units 71\n[{\"civ\": 1, \"name\": \"Hittites\", \"relation\": \"War\", \"talks\": true}, {\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "turn-check",
+   "T361 · government 2 · research Horseback Riding 262/672, 37 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nAthens (33) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support"
+  ],
+  [
+   "odds 378 15,47",
+   "> odds 378 15,47: {\"unit\": 378, \"target\": [15, 47], \"seen\": [205, 277, 449], \"win_estimate\": 0.9962, \"adjacent\": true, \"moves_left\": 4, \"stack_mates\": [7, 145, 419, 469], \"walls\": false, \"defender_estimate\": 205, \"attack\": 56, \"defence\": 24, \"firepower\": [1, 1], \"mean_hp_if_won\": 7.16, \"mean_hp_lost\": 2.87, \"veteran\": false, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "x 378 15,47",
+   "> x 378 15,47: attack won | 378:Battering Ram 17,47 hp 9/10 mv 0\n"
+  ],
+  [
+   "odds 419 15,47",
+   "> odds 419 15,47: {\"unit\": 419, \"target\": [15, 47], \"seen\": [277, 449], \"win_estimate\": 0.9962, \"adjacent\": true, \"moves_left\": 4, \"stack_mates\": [7, 145, 378, 469], \"walls\": false, \"defender_estimate\": 277, \"attack\": 56, \"defence\": 24, \"firepower\": [1, 1], \"mean_hp_if_won\": 7.16, \"mean_hp_lost\": 2.87, \"veteran\": false, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "m 419 15,47",
+   "> m 419 15,47: attack won | 419:Battering Ram 17,47 hp 8/10 mv 0\n"
+  ],
+  [
+   "f",
+   "30:Warriors 2,32 hp 10/10 civ 0\n259:Skirmishers* 14,32 hp 10/10 civ 7\n367:Earthquake 7,33 hp 10/10 civ 0\n449:Early Sail 15,47 hp 10/10 civ 7\n"
+  ],
+  [
+   "m 145 15,47",
+   "> m 145 15,47: attack won | 145:Spearmen* 17,47 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "c",
+   "5:Mycenae 8,32 size 1 food +0 sh 1 tax 1 builds Farmers 132/40 price None units 5 [Palace,City Walls]\n9:Argos 9,29 size 1 food +0 sh 2 tax 2 builds Farmers 188/40 price None units 3 []\n14:Sparta 6,28 size 1 food +0 sh 1 tax 0 builds Battering Ram 17/50 price 120 units 1 []\n18:Corinth 9,35 size 3 food +0 sh 2 tax 2 builds Pentekonter 12/40 price 95 units 3 [Barracks,School of Scribes,City Walls]\n24:Tiryns 6,34 size 4 food +1 sh 2 tax 2 builds Pentekonter 11/40 price 100 units 0 [Barracks,City Walls,Harbor]\n28:Pylos 3,29 size 3 food +0 sh 0 tax 2 builds Battering Ram 0/50 price 450 units 8 [City Walls]\n33:Athens 2,26 size 2 food +0 sh 0 tax 0 builds Spearmen 0/20 price 120 units 10 []\n36:Delphi 12,24 size 4 food +0 sh 3 tax 2 builds Battering Ram 36/50 price 37 units 2 [Barracks,School of Scribes,City Walls]\n41:Delos 5,25 size 4 food +0 sh 0 tax 2 builds Battering Ram 0/50 price 450 units 10 [School of Scribes]\n50:Chalcis 10,40 size 3 food +2 sh 1 tax 2 builds Pentekonter 23/40 price 48 units 4 [City Walls,Harbor]\n126:Pelion 12,28 size 3 food +2 sh 0 tax 1 builds Spearmen 0/20 price 120 units 6 []\n"
+  ],
+  [
+   "q 29",
+   "? StopIteration \n"
+  ],
+  [
+   "victory",
+   "> victory: {\"turn\": 361, \"remaining\": 343, \"thresholds\": {\"decisive_defeat\": 1, \"decisive_victory\": 7, \"marginal_defeat\": 3, \"marginal_victory\": 5, \"protagonist\": null}, \"held\": 1, \"target\": 5, \"margin\": -4, \"required\": 4, \"available_upper_bound\": 7, \"advice\": \"gain points\"}\n"
+  ],
+  [
+   "s",
+   "turn 361 1715 B.C. difficulty 2 barbarians 1 gold 24 tax 3 lux 0 sci 7 cities 11 units 71\n[{\"civ\": 1, \"name\": \"Hittites\", \"relation\": \"War\", \"talks\": true}, {\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "m 7 15,47",
+   "> m 7 15,47: occupied 29 0 | 7:Ladder Tower 15,47 hp 10/10 mv 0.75\n"
+  ],
+  [
+   "m 469 15,47",
+   "> m 469 15,47: moved | 469:Battering Ram* 15,47 hp 10/10 mv 0.75\n"
+  ],
+  [
+   "fort 469",
+   "> fort 469: fortified | 469:Battering Ram* 15,47 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "home 469",
+   "> home 469: home-city-set 29 | 469:Battering Ram* 15,47 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 7",
+   "> fort 7: fortified | 7:Ladder Tower 15,47 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "q 29",
+   "{\"building\": {\"name\": \"Trikonter\", \"unit_type\": 37}, \"can_build\": {\"improvements\": [20, 15, 8, 7, 4, 2, 1], \"units\": [0, 3, 4, 5, 7, 16, 23, 24, 34, 37, 38]}, \"disorder\": false, \"food\": 13, \"food_box\": 100, \"happy\": 3, \"id\": 25, \"improvements\": [{\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}, {\"id\": 30, \"name\": \"Harbor\", \"wonder\": false}, {\"id\": 41, \"name\": \"Hanging Gardens\", \"wonder\": true}], \"index\": 29, \"luxury\": 0, \"name\": \"Kato Zakro\", \"no_price\": null, \"price\": 210, \"required\": 30, \"science\": 12, \"shield_box\": 0, \"shields\": 11, \"size\": 3, \"specialists\": [], \"support\": 0, \"tax\": 3, \"turns\": 3, \"unhappy\": 0, \"upkeep\": 2, \"worked\": [0, 2, 3, 4, 12, 16, 18, 20], \"x\": 15, \"y\": 47}\n"
+  ],
+  [
+   "c",
+   "5:Mycenae 8,32 size 1 food +0 sh 1 tax 1 builds Farmers 132/40 price None units 5 [Palace,City Walls]\n9:Argos 9,29 size 1 food +0 sh 2 tax 2 builds Farmers 188/40 price None units 3 []\n14:Sparta 6,28 size 1 food +0 sh 1 tax 0 builds Battering Ram 17/50 price 120 units 1 []\n18:Corinth 9,35 size 3 food +0 sh 2 tax 2 builds Pentekonter 12/40 price 95 units 3 [Barracks,School of Scribes,City Walls]\n24:Tiryns 6,34 size 4 food +1 sh 2 tax 2 builds Pentekonter 11/40 price 100 units 0 [Barracks,City Walls,Harbor]\n28:Pylos 3,29 size 3 food +0 sh 0 tax 2 builds Battering Ram 0/50 price 450 units 8 [City Walls]\n29:Kato Zakro 15,47 size 3 food +13 sh 11 tax 3 builds Trikonter 0/30 price 210 units 2 [School of Scribes,Harbor,Hanging Gardens]\n33:Athens 2,26 size 2 food +0 sh 0 tax 0 builds Spearmen 0/20 price 120 units 10 []\n36:Delphi 12,24 size 4 food +0 sh 3 tax 2 builds Battering Ram 36/50 price 37 units 2 [Barracks,School of Scribes,City Walls]\n41:Delos 5,25 size 4 food +0 sh 0 tax 2 builds Battering Ram 0/50 price 450 units 10 [School of Scribes]\n50:Chalcis 10,40 size 3 food +2 sh 1 tax 2 builds Pentekonter 23/40 price 48 units 4 [City Walls,Harbor]\n126:Pelion 12,28 size 3 food +2 sh 0 tax 1 builds Spearmen 0/20 price 120 units 6 []\n"
+  ],
+  [
+   "budget",
+   "> budget: {\"gold\": 224, \"tax\": 19, \"upkeep\": 16, \"estimated_net\": 3, \"projected_5_turns\": 239, \"first_priority_build_cost\": 100}\n"
+  ],
+  [
+   "turn-check",
+   "T361 · government 2 · research Horseback Riding 262/696, 49 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nKato Zakro (29) growth watch, food 100/80 (+13), mood 3 happy and 0 unhappy\nAthens (33) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support"
+  ],
+  [
+   "f",
+   "30:Warriors 2,32 hp 10/10 civ 0\n259:Skirmishers* 14,32 hp 10/10 civ 7\n367:Earthquake 7,33 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 361 1715 B.C. difficulty 2 barbarians 1 gold 224 tax 3 lux 0 sci 7 cities 12 units 71\n[{\"civ\": 1, \"name\": \"Hittites\", \"relation\": \"War\", \"talks\": true}, {\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "sell 24 2",
+   "> sell 24 2: improvement-sold 2\n"
+  ],
+  [
+   "improve 29 4",
+   "prod-set"
+  ],
+  [
+   "buy 29",
+   "> buy 29: production-bought\n"
+  ],
+  [
+   "improve 29 8",
+   "prod-set"
+  ],
+  [
+   "q 29",
+   "{\"building\": {\"improvement\": 8, \"name\": \"City Walls\"}, \"can_build\": {\"improvements\": [20, 15, 8, 7, 4, 2, 1], \"units\": [0, 3, 4, 5, 7, 16, 23, 24, 34, 37, 38]}, \"disorder\": false, \"food\": 13, \"food_box\": 100, \"happy\": 3, \"id\": 25, \"improvements\": [{\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}, {\"id\": 30, \"name\": \"Harbor\", \"wonder\": false}, {\"id\": 41, \"name\": \"Hanging Gardens\", \"wonder\": true}], \"index\": 29, \"luxury\": 0, \"name\": \"Kato Zakro\", \"no_price\": null, \"price\": 80, \"required\": 80, \"science\": 12, \"shield_box\": 40, \"shields\": 11, \"size\": 3, \"specialists\": [], \"support\": 0, \"tax\": 3, \"turns\": 4, \"unhappy\": 0, \"upkeep\": 2, \"worked\": [0, 2, 3, 4, 12, 16, 18, 20], \"x\": 15, \"y\": 47}\n"
+  ],
+  [
+   "buy 29",
+   "> buy 29: production-bought\n"
+  ],
+  [
+   "q 29",
+   "{\"building\": {\"improvement\": 8, \"name\": \"City Walls\"}, \"can_build\": {\"improvements\": [20, 15, 8, 7, 4, 2, 1], \"units\": [0, 3, 4, 5, 7, 16, 23, 24, 34, 37, 38]}, \"disorder\": false, \"food\": 13, \"food_box\": 100, \"happy\": 3, \"id\": 25, \"improvements\": [{\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}, {\"id\": 30, \"name\": \"Harbor\", \"wonder\": false}, {\"id\": 41, \"name\": \"Hanging Gardens\", \"wonder\": true}], \"index\": 29, \"luxury\": 0, \"name\": \"Kato Zakro\", \"no_price\": \"production is already funded\", \"price\": null, \"required\": 80, \"science\": 12, \"shield_box\": 80, \"shields\": 11, \"size\": 3, \"specialists\": [], \"support\": 0, \"tax\": 3, \"turns\": 0, \"unhappy\": 0, \"upkeep\": 2, \"worked\": [0, 2, 3, 4, 12, 16, 18, 20], \"x\": 15, \"y\": 47}\n"
+  ],
+  [
+   "s",
+   "turn 361 1715 B.C. difficulty 2 barbarians 1 gold 24 tax 3 lux 0 sci 7 cities 12 units 71\n[{\"civ\": 1, \"name\": \"Hittites\", \"relation\": \"War\", \"talks\": true}, {\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "budget",
+   "> budget: {\"gold\": 24, \"tax\": 19, \"upkeep\": 15, \"estimated_net\": 4, \"projected_5_turns\": 44, \"first_priority_build_cost\": 100}\n"
+  ],
+  [
+   "e",
+   "T361 · government 2 · research Horseback Riding 262/696, 49 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nKato Zakro (29) growth watch, food 100/80 (+13), mood 3 happy and 0 unhappy\nAthens (33) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support\nQUESTION {\"ask\": \"emissary\", \"civ\": 7, \"default\": 0, \"gold\": 0, \"section\": \"EMISSARY\"} -> {'answer': 1}\n[361] civ 7: TAKECIV2 0 -> no\nQUESTION {\"ask\": \"emissary\", \"civ\": 7, \"default\": 0, \"gold\": 0, \"section\": \"TAKECIV2\"} -> {'answer': 0}\n[361] civ 7: PROPOSECEASE 0 -> no\nQUESTION {\"ask\": \"emissary\", \"civ\": 7, \"default\": 0, \"gold\": 0, \"section\": \"PROPOSECEASE\"} -> {'answer': 0}\n> e:   * civ 7 says CONTINUEWAR 0 About { civ: None, advance: None, offered: None, rows: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }\n  * civ 7's Early Chariot attacked at 17,47: beaten off, we lost []\n  * civ 7's Early Chariot attacked at 17,47: won, we lost [\"Spearmen\", \"Battering Ram\", \"Battering Ram\"]\n  * civ 7's Skirmishers attacked at 14,30: won, we lost [\"Battering Ram\", \"Battering Ram\", \"Battering Ram\"]\n  * Kato Zakro grew\n  * City(29, KingsDay)\n  * Kato Zakro built City Walls\nturn 362 1710 B.C. difficulty 2 barbarians 1 gold 27 tax 3 lux 0 sci 7 cities 12 units 65\n"
+  ],
+  [
+   "s",
+   "turn 362 1710 B.C. difficulty 2 barbarians 1 gold 27 tax 3 lux 0 sci 7 cities 12 units 65\n[{\"civ\": 1, \"name\": \"Hittites\", \"relation\": \"War\", \"talks\": true}, {\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "c",
+   "5:Mycenae 8,32 size 1 food +0 sh 1 tax 1 builds Farmers 133/40 price None units 5 [Palace,City Walls]\n9:Argos 9,29 size 1 food +0 sh 2 tax 2 builds Farmers 190/40 price None units 3 []\n14:Sparta 6,28 size 1 food +0 sh 2 tax 0 builds Battering Ram 19/50 price 110 units 1 []\n18:Corinth 9,35 size 3 food +0 sh 2 tax 2 builds Pentekonter 14/40 price 85 units 3 [Barracks,School of Scribes,City Walls]\n24:Tiryns 6,34 size 4 food +1 sh 4 tax 2 builds Pentekonter 15/40 price 81 units 0 [City Walls,Harbor]\n28:Pylos 3,29 size 3 food +0 sh 0 tax 2 builds Battering Ram 0/50 price 450 units 8 [City Walls]\n29:Kato Zakro 15,47 size 4 food +6 sh 7 tax 4 builds City Walls 0/80 price 320 units 2 [School of Scribes,City Walls,Harbor,Hanging Gardens]\n33:Athens 2,26 size 2 food +0 sh 0 tax 0 builds Spearmen 0/20 price 120 units 10 []\n36:Delphi 12,24 size 4 food +0 sh 6 tax 2 builds Battering Ram 42/50 price 19 units 2 [Barracks,School of Scribes,City Walls]\n41:Delos 5,25 size 4 food +0 sh 0 tax 2 builds Battering Ram 0/50 price 450 units 10 [School of Scribes]\n50:Chalcis 10,40 size 3 food +2 sh 1 tax 2 builds Pentekonter 24/40 price 44 units 4 [City Walls,Harbor]\n126:Pelion 12,28 size 3 food +2 sh 0 tax 1 builds Spearmen 0/20 price 120 units 6 []\n"
+  ],
+  [
+   "f",
+   "30:Warriors 2,32 hp 10/10 civ 0\n367:Earthquake 7,33 hp 10/10 civ 0\n335:Early Chariot* 19,47 hp 10/10 civ 7\n"
+  ],
+  [
+   "turn-check",
+   "T362 · government 2 · research Horseback Riding 308/696, 50 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nAthens (33) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support"
+  ],
+  [
+   "build 29 Spearmen",
+   "> build 29 Spearmen: prod-set\n"
+  ],
+  [
+   "g 450 9,35",
+   "> g 450 9,35: goto-set | 450:Battering Ram 8,34 hp 10/10 mv 0.75\n"
+  ],
+  [
+   "g 470 9,35",
+   "> g 470 9,35: goto-set | 470:Battering Ram 8,34 hp 10/10 mv 0.75\n"
+  ],
+  [
+   "g 448 9,35",
+   "> g 448 9,35: goto-set | 448:Battering Ram* 12,26 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "u Early Sail",
+   "369:Early Sail 3,29 hp 10/10 mv 3\n218:Early Sail 10,40 hp 10/10 mv 3\n198:Early Sail 17,43 hp 10/10 mv 3\n194:Early Sail 20,46 hp 10/10 mv 3\n"
+  ],
+  [
+   "cargo",
+   "> cargo: {\"ships\": [{\"ship\": 140, \"at\": [9, 35], \"capacity\": 0, \"moves_left\": 16, \"special_cargo\": true, \"adjacent_danger\": false, \"escorts\": []}, {\"ship\": 194, \"at\": [20, 46], \"capacity\": 1, \"moves_left\": 12, \"special_cargo\": false, \"adjacent_danger\": true, \"escorts\": [], \"co_located_land\": []}, {\"ship\": 198, \"at\": [17, 43], \"capacity\": 1, \"moves_left\": 12, \"special_cargo\": false, \"adjacent_danger\": false, \"escorts\": [], \"co_located_land\": []}, {\"ship\": 218, \"at\": [10, 40], \"capacity\": 1, \"moves_left\": 12, \"special_cargo\": false, \"adjacent_danger\": false, \"escorts\": [], \"co_located_land\": [147, 265, 297]}, {\"ship\": 219, \"at\": [22, 6], \"capacity\": 2, \"moves_left\": 12, \"special_cargo\": false, \"adjacent_danger\": false, \"escorts\": [], \"co_located_land\": []}, {\"ship\": 369, \"at\": [3, 29], \"capacity\": 1, \"moves_left\": 12, \"special_cargo\": false, \"adjacent_danger\": false, \"escorts\": [], \"co_located_land\": [107, 115, 156, 166, 173, 414, 431]}], \"cargo\": \"assignment to individual ships unknown\", \"ports\": [[8, 32], [9, 29], [9, 35], [6, 34], [15, 47], [2, 26], [5, 25], [10, 40], \"+1 more; use json cargo\"], \"no_visible_lift\": []}\n"
+  ],
+  [
+   "f",
+   "30:Warriors 2,32 hp 10/10 civ 0\n367:Earthquake 7,33 hp 10/10 civ 0\n335:Early Chariot* 19,47 hp 10/10 civ 7\n"
+  ],
+  [
+   "m 218 16,42 17,43 18,44",
+   "> m 218 16,42 17,43 18,44: REFUSED no moves left\n"
+  ],
+  [
+   "m 194 19,45 18,44 17,43",
+   "> m 194 19,45 18,44 17,43: moved | 194:Early Sail 17,43 hp 10/10 mv 0\n"
+  ],
+  [
+   "m 198 12,40 11,39 10,40",
+   "> m 198 12,40 11,39 10,40: REFUSED no moves left\n"
+  ],
+  [
+   "sentry 265",
+   "> sentry 265: sentried | 265:Spearmen 10,40 hp 10/10 mv 1 sleeps\n"
+  ],
+  [
+   "e",
+   "T362 · government 2 · research Horseback Riding 308/696, 50 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nAthens (33) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\nPelion (126) has no spare shields after 2 paid support\n> e:   * Minoan units pillage at 18,48.\n  * civ 7's Early Chariot attacked at 15,47: beaten off, we lost []\nturn 363 1705 B.C. difficulty 2 barbarians 1 gold 31 tax 3 lux 0 sci 7 cities 12 units 65\n"
+  ],
+  [
+   "s",
+   "turn 363 1705 B.C. difficulty 2 barbarians 1 gold 31 tax 3 lux 0 sci 7 cities 12 units 65\n[{\"civ\": 1, \"name\": \"Hittites\", \"relation\": \"War\", \"talks\": true}, {\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "u Battering",
+   "379:Battering Ram 5,25 hp 10/10 mv 1\n448:Battering Ram* 11,27 hp 10/10 mv 0 goto\n336:Battering Ram 15,27 hp 10/10 mv 1\n374:Battering Ram 4,30 hp 10/10 mv 1\n450:Battering Ram 8,34 hp 10/10 mv 1\n470:Battering Ram 8,34 hp 10/10 mv 1\n469:Battering Ram* 15,47 hp 5/10 mv 1 F\n"
+  ],
+  [
+   "f",
+   "259:Skirmishers* 13,29 hp 8/10 civ 7\n30:Warriors 2,32 hp 10/10 civ 0\n367:Earthquake 7,33 hp 10/10 civ 0\n318:Skirmishers 17,47 hp 10/10 civ 7\n451:Ladder Tower 16,48 hp 10/10 civ 7\n512:Ladder Tower 18,48 hp 10/10 civ 7\n544:Swordsmen 17,49 hp 10/10 civ 7\n"
+  ],
+  [
+   "turn-check",
+   "T363 · government 2 · research Horseback Riding 358/696, 50 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nAthens (33) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support"
+  ],
+  [
+   "build 29 Spearmen",
+   "> build 29 Spearmen: prod-set\n"
+  ],
+  [
+   "g 450 9,35",
+   "> g 450 9,35: goto-set | 450:Battering Ram 9,35 hp 10/10 mv 0.75\n"
+  ],
+  [
+   "g 470 9,35",
+   "> g 470 9,35: goto-set | 470:Battering Ram 9,35 hp 10/10 mv 0.75\n"
+  ],
+  [
+   "u Early Sail",
+   "369:Early Sail 3,29 hp 10/10 mv 3\n198:Early Sail 14,40 hp 10/10 mv 3\n218:Early Sail 14,42 hp 10/10 mv 3\n194:Early Sail 17,43 hp 10/10 mv 3\n"
+  ],
+  [
+   "cargo",
+   "> cargo: {\"ships\": [{\"ship\": 140, \"at\": [9, 35], \"capacity\": 0, \"moves_left\": 16, \"special_cargo\": true, \"adjacent_danger\": false, \"escorts\": []}, {\"ship\": 194, \"at\": [17, 43], \"capacity\": 1, \"moves_left\": 12, \"special_cargo\": false, \"adjacent_danger\": false, \"escorts\": [], \"co_located_land\": []}, {\"ship\": 198, \"at\": [14, 40], \"capacity\": 1, \"moves_left\": 12, \"special_cargo\": false, \"adjacent_danger\": false, \"escorts\": [], \"co_located_land\": []}, {\"ship\": 218, \"at\": [14, 42], \"capacity\": 1, \"moves_left\": 12, \"special_cargo\": false, \"adjacent_danger\": false, \"escorts\": [], \"co_located_land\": [147]}, {\"ship\": 219, \"at\": [22, 6], \"capacity\": 2, \"moves_left\": 12, \"special_cargo\": false, \"adjacent_danger\": false, \"escorts\": [], \"co_located_land\": []}, {\"ship\": 369, \"at\": [3, 29], \"capacity\": 1, \"moves_left\": 12, \"special_cargo\": false, \"adjacent_danger\": false, \"escorts\": [], \"co_located_land\": [107, 115, 156, 166, 173, 414, 431]}], \"cargo\": \"assignment to individual ships unknown\", \"ports\": [[8, 32], [9, 29], [9, 35], [6, 34], [15, 47], [2, 26], [5, 25], [10, 40], \"+1 more; use json cargo\"], \"no_visible_lift\": []}\n"
+  ],
+  [
+   "s",
+   "turn 363 1705 B.C. difficulty 2 barbarians 1 gold 31 tax 3 lux 0 sci 7 cities 12 units 65\n[{\"civ\": 1, \"name\": \"Hittites\", \"relation\": \"War\", \"talks\": true}, {\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "budget",
+   "> budget: {\"gold\": 31, \"tax\": 20, \"upkeep\": 16, \"estimated_net\": 4, \"projected_5_turns\": 51, \"first_priority_build_cost\": 64}\n"
+  ],
+  [
+   "reply {\"answer\":1}",
+   "\n"
+  ],
+  [
+   "reply {\"answer\":2}",
+   "\n"
+  ],
+  [
+   "talk 7",
+   "QUESTION {\"ask\": \"talks\", \"civ\": 7, \"default\": 0, \"stage\": \"Topics\"} -> {'answer': 1}\nQUESTION {\"ask\": \"talks\", \"civ\": 7, \"default\": 0, \"stage\": \"Proposal\"} -> {'answer': 2}\nQUESTION {\"ask\": \"talks\", \"civ\": 7, \"default\": 0, \"stage\": \"Refused\"} -> {'answer': 0}\n> talk 7: None\n"
+  ],
+  [
+   "e",
+   "T363 · government 2 · research Horseback Riding 358/696, 50 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nAthens (33) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\n> e:   * Minoan units pillage at 15,49.\n  * Minoan units pillage at 16,48.\n  * civ 7's Skirmishers attacked at 15,47: beaten off, we lost []\n  * civ 7's Skirmishers attacked at 12,28: won, we lost [\"Skirmishers\"]\n  * Pelion grew\n  * Delphi built a unit\nturn 364 1700 B.C. difficulty 2 barbarians 1 gold 35 tax 3 lux 0 sci 7 cities 12 units 65\n"
+  ],
+  [
+   "e",
+   "T364 · government 2 · research Horseback Riding 408/696, 50 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nAthens (33) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\n> e:   * civ 7's Ladder Tower attacked at 15,47: won, we lost [\"Battering Ram\"]\n  * civ 7's Early Chariot attacked at 15,47: beaten off, we lost []\n  * civ 7's Ladder Tower attacked at 15,47: won, we lost [\"Ladder Tower\"]\n  * civ 7's Skirmishers attacked at 12,28: beaten off, we lost []\n  * Kato Zakro built a unit\nturn 365 1695 B.C. difficulty 2 barbarians 1 gold 39 tax 3 lux 0 sci 7 cities 12 units 64\n"
+  ],
+  [
+   "e",
+   "T365 · government 2 · research Horseback Riding 458/696, 50 beakers per turn\nPylos (28) has no spare shields after 7 paid support\nAthens (33) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support\n> e:   * civ 7's Swordsmen attacked at 15,47: beaten off, we lost []\n  * civ 7's Ladder Tower attacked at 15,47: won, we lost [\"Spearmen\"]\n  * With the city we have lost the Hanging Gardens!\n  * civ 7 took Kato Zakro, 4 gold, razed false\n  * The Minoans take the secret of Monarchy from us!\nturn 366 1690 B.C. difficulty 2 barbarians 1 gold 38 tax 3 lux 0 sci 7 cities 11 units 63\n"
+  ],
+  [
+   "s",
+   "turn 366 1690 B.C. difficulty 2 barbarians 1 gold 38 tax 3 lux 0 sci 7 cities 11 units 63\n[{\"civ\": 1, \"name\": \"Hittites\", \"relation\": \"War\", \"talks\": true}, {\"civ\": 7, \"name\": \"Minoans\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "turn-check",
+   "T366 · government 2 · research Horseback Riding 495/696, 37 beakers per turn\nTiryns (24) growth watch, food 98/100 (+1), mood 0 happy and 0 unhappy\nPylos (28) has no spare shields after 7 paid support\nAthens (33) has no spare shields after 7 paid support\nDelos (41) has no spare shields after 8 paid support"
+  ],
+  [
+   "f",
+   "30:Warriors 2,32 hp 10/10 civ 0\n367:Earthquake 7,33 hp 10/10 civ 0\n"
+  ],
+  [
+   "u Battering",
+   "460:Battering Ram* 12,24 hp 10/10 mv 1\n379:Battering Ram 5,25 hp 10/10 mv 1\n336:Battering Ram 15,27 hp 10/10 mv 1\n374:Battering Ram 4,30 hp 10/10 mv 1\n448:Battering Ram* 9,31 hp 10/10 mv 0 goto\n450:Battering Ram 9,35 hp 10/10 mv 1\n470:Battering Ram 9,35 hp 10/10 mv 1\n"
+  ],
+  [
+   "reply clear",
+   "Queued replies cleared"
+  ],
+  [
+   "research-next clear",
+   "Research priorities []"
+  ]
+ ],
+ "game": {
+  "scenario": "Scenario/AE3500 5Y Greeks Prince Roving/AE-3500B.SCN",
+  "civ": 6,
+  "seed": 32106,
+  "policy": "original-units-1",
+  "commit": "7a85c9db",
+  "corrections": 6328549526,
+  "difficulty": 2,
+  "barbarian_level": 1,
+  "orders": [
+   {
+    "action": "rates",
+    "tax": 4,
+    "science": 6
+   },
+   {
+    "action": "goto",
+    "unit": 17,
+    "to": [
+     9,
+     29
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 18,
+    "to": [
+     9,
+     29
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 18
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 17
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "home_city",
+    "unit": 18
+   },
+   {
+    "action": "buy",
+    "city": 5
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 5,
+    "unit_type": 0
+   },
+   {
+    "action": "goto",
+    "unit": 101,
+    "to": [
+     7,
+     29
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 101,
+    "to": [
+     6,
+     28
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 101
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 2
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 24
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 58,
+    "to": [
+     6,
+     28
+    ]
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 58
+   },
+   {
+    "action": "home_city",
+    "unit": 101
+   },
+   {
+    "action": "fortify",
+    "unit": 101
+   },
+   {
+    "action": "buy",
+    "city": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     7,
+     33
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     8,
+     34
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 15
+   },
+   {
+    "action": "goto",
+    "unit": 58,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "build",
+    "city": 18,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "home_city",
+    "unit": 58
+   },
+   {
+    "action": "fortify",
+    "unit": 58
+   },
+   {
+    "answer": 41
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 18,
+    "improvement": 8
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 65
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "buy",
+    "city": 5
+   },
+   {
+    "action": "goto",
+    "unit": 15,
+    "to": [
+     6,
+     34
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 17,
+    "to": [
+     6,
+     34
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 17
+   },
+   {
+    "action": "home_city",
+    "unit": 15
+   },
+   {
+    "action": "fortify",
+    "unit": 15
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 13
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 115,
+    "to": [
+     3,
+     29
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 13,
+    "to": [
+     3,
+     29
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 13
+   },
+   {
+    "action": "home_city",
+    "unit": 115
+   },
+   {
+    "action": "fortify",
+    "unit": 115
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 22
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "buy",
+    "city": 28
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     5,
+     33
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 118
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "buy",
+    "city": 18
+   },
+   {
+    "action": "goto",
+    "unit": 126,
+    "to": [
+     2,
+     26
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 11
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 84,
+    "to": [
+     2,
+     26
+    ]
+   },
+   {
+    "action": "build",
+    "city": 18,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 126
+   },
+   {
+    "action": "home_city",
+    "unit": 84
+   },
+   {
+    "action": "fortify",
+    "unit": 84
+   },
+   {
+    "action": "goto",
+    "unit": 104,
+    "to": [
+     13,
+     23
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 76,
+    "to": [
+     3,
+     33
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 118,
+    "to": [
+     3,
+     33
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 118
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 76
+   },
+   {
+    "action": "goto",
+    "unit": 101,
+    "to": [
+     13,
+     23
+    ]
+   },
+   {
+    "action": "build",
+    "city": 5,
+    "improvement": 51
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 5,
+    "unit_type": 0
+   },
+   {
+    "action": "goto",
+    "unit": 124,
+    "to": [
+     6,
+     28
+    ]
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 0
+   },
+   {
+    "action": "move",
+    "unit": 121,
+    "to": [
+     8,
+     34
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 121
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 101
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 104
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 101,
+    "to": [
+     12,
+     24
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 101
+   },
+   {
+    "action": "fortify",
+    "unit": 101
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 3
+   },
+   {
+    "action": "home_city",
+    "unit": 124
+   },
+   {
+    "action": "fortify",
+    "unit": 124
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 32
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 36,
+    "unit_type": 0
+   },
+   {
+    "action": "build",
+    "city": 34,
+    "unit_type": 0
+   },
+   {
+    "action": "build",
+    "city": 28,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "improvement": 8
+   },
+   {
+    "action": "buy",
+    "city": 24
+   },
+   {
+    "action": "move",
+    "unit": 121,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 121
+   },
+   {
+    "action": "fortify",
+    "unit": 121
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 9
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 36,
+    "improvement": 8
+   },
+   {
+    "action": "build",
+    "city": 33,
+    "unit_type": 0
+   },
+   {
+    "action": "build",
+    "city": 28,
+    "unit_type": 3
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 99,
+    "to": [
+     5,
+     25
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 104,
+    "to": [
+     5,
+     25
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 105,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 141,
+    "to": [
+     7,
+     33
+    ]
+   },
+   {
+    "action": "road",
+    "unit": 141
+   },
+   {
+    "action": "move",
+    "unit": 137,
+    "to": [
+     4,
+     32
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 79
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 99
+   },
+   {
+    "action": "home_city",
+    "unit": 104
+   },
+   {
+    "action": "fortify",
+    "unit": 104
+   },
+   {
+    "action": "move",
+    "unit": 137,
+    "to": [
+     5,
+     31
+    ]
+   },
+   {
+    "action": "road",
+    "unit": 137
+   },
+   {
+    "action": "move",
+    "unit": 141,
+    "to": [
+     8,
+     34
+    ]
+   },
+   {
+    "action": "road",
+    "unit": 141
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 3
+   },
+   {
+    "action": "work",
+    "city": 18,
+    "square": 0
+   },
+   {
+    "action": "work",
+    "city": 18,
+    "square": 5
+   },
+   {
+    "action": "work",
+    "city": 18,
+    "square": 5
+   },
+   {
+    "action": "work",
+    "city": 18,
+    "square": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 88
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 34
+   },
+   {
+    "action": "buy",
+    "city": 24
+   },
+   {
+    "action": "build",
+    "city": 18,
+    "unit_type": 34
+   },
+   {
+    "action": "buy",
+    "city": 18
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 7,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     10,
+     36
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     8,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     9,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     11,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 105,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     12,
+     36
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     13,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     15,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 121
+   },
+   {
+    "action": "build",
+    "city": 18,
+    "improvement": 30
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 7,
+    "to": [
+     19,
+     47
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 7
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "move",
+    "unit": 7,
+    "to": [
+     20,
+     48
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 7
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 7,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     15,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     11,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 7,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 7
+   },
+   {
+    "action": "move",
+    "unit": 105,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 105
+   },
+   {
+    "action": "home_city",
+    "unit": 7
+   },
+   {
+    "action": "fortify",
+    "unit": 7
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 50,
+    "improvement": 8
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     11,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     9,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "buy",
+    "city": 50
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 50,
+    "unit_type": 3
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 2
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "talk",
+    "civ": 7
+   },
+   {
+    "action": "buy",
+    "city": 24
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     9,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 116
+   },
+   {
+    "action": "build",
+    "city": 50,
+    "improvement": 30
+   },
+   {
+    "action": "fortify",
+    "unit": 7
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 87
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 28,
+    "improvement": 6
+   },
+   {
+    "action": "buy",
+    "city": 28
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 63
+   },
+   {
+    "action": "build",
+    "city": 50,
+    "unit_type": 3
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 12
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 23
+   },
+   {
+    "action": "buy",
+    "city": 24
+   },
+   {
+    "action": "build",
+    "city": 50,
+    "unit_type": 23
+   },
+   {
+    "action": "buy",
+    "city": 50
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 7,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     6,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 145,
+    "to": [
+     6,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     8,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 147,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     8,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     9,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     11,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 145,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     15,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 15,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     12,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     13,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     14,
+     38
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     8,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     9,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     10,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     13,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     12,
+     42
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 63,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     15,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     10,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     11,
+     33
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     11,
+     41
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     15,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     16,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "home_city",
+    "unit": 135
+   },
+   {
+    "action": "build",
+    "city": 50,
+    "improvement": 30
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     17,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     18,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "move",
+    "unit": 145,
+    "to": [
+     20,
+     48
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 145
+   },
+   {
+    "action": "move",
+    "unit": 147,
+    "to": [
+     20,
+     48
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     21,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     21,
+     47
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 7,
+    "to": [
+     20,
+     48
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 7,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 147,
+    "to": [
+     21,
+     47
+    ]
+   },
+   {
+    "action": "sentry",
+    "unit": 7
+   },
+   {
+    "action": "sentry",
+    "unit": 147
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 198,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 34
+   },
+   {
+    "action": "build",
+    "city": 41,
+    "improvement": 6
+   },
+   {
+    "action": "buy",
+    "city": 41
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     18,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     19,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     20,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "wake",
+    "unit": 145
+   },
+   {
+    "action": "move",
+    "unit": 145,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "sentry",
+    "unit": 145
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     11,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     11,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "answer": 54
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     11,
+     41
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 135,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 47
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "revolution",
+    "unit": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 2
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "rates",
+    "tax": 3,
+    "science": 7
+   },
+   {
+    "action": "build",
+    "city": 50,
+    "improvement": 30
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "improvement": 6
+   },
+   {
+    "action": "build",
+    "city": 18,
+    "improvement": 6
+   },
+   {
+    "action": "buy",
+    "city": 18
+   },
+   {
+    "action": "build",
+    "city": 50,
+    "unit_type": 3
+   },
+   {
+    "action": "buy",
+    "city": 50
+   },
+   {
+    "action": "fortify",
+    "unit": 145
+   },
+   {
+    "action": "build",
+    "city": 36,
+    "improvement": 6
+   },
+   {
+    "action": "buy",
+    "city": 41
+   },
+   {
+    "action": "goto",
+    "unit": 18,
+    "to": [
+     10,
+     28
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 170,
+    "to": [
+     10,
+     28
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 27
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "improvement": 30
+   },
+   {
+    "action": "goto",
+    "unit": 159,
+    "to": [
+     6,
+     34
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 170,
+    "to": [
+     10,
+     30
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 18,
+    "to": [
+     10,
+     30
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 160,
+    "to": [
+     4,
+     28
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 137,
+    "to": [
+     6,
+     30
+    ]
+   },
+   {
+    "action": "road",
+    "unit": 137
+   },
+   {
+    "action": "build",
+    "city": 28,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 29
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 33,
+    "unit_type": 3
+   },
+   {
+    "answer": 16
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 53,
+    "to": [
+     6,
+     34
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 197,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 212,
+    "to": [
+     11,
+     29
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 170,
+    "to": [
+     12,
+     28
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 18,
+    "to": [
+     12,
+     28
+    ]
+   },
+   {
+    "action": "road",
+    "unit": 160
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 18
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 197,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 41,
+    "unit_type": 23
+   },
+   {
+    "action": "build",
+    "city": 28,
+    "unit_type": 23
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 91
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 18,
+    "unit_type": 34
+   },
+   {
+    "action": "build",
+    "city": 28,
+    "unit_type": 34
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 170
+   },
+   {
+    "action": "fortify",
+    "unit": 18
+   },
+   {
+    "action": "goto",
+    "unit": 212,
+    "to": [
+     13,
+     29
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 80
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 36,
+    "unit_type": 24
+   },
+   {
+    "action": "build",
+    "city": 41,
+    "unit_type": 24
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 24
+   },
+   {
+    "action": "build",
+    "city": 18,
+    "unit_type": 24
+   },
+   {
+    "action": "build",
+    "city": 28,
+    "unit_type": 24
+   },
+   {
+    "action": "build",
+    "city": 14,
+    "unit_type": 24
+   },
+   {
+    "action": "buy",
+    "city": 18
+   },
+   {
+    "action": "buy",
+    "city": 28
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 30
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 336,
+    "to": [
+     12,
+     28
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 419,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 460,
+    "to": [
+     3,
+     29
+    ]
+   },
+   {
+    "action": "sentry",
+    "unit": 378
+   },
+   {
+    "action": "sentry",
+    "unit": 374
+   },
+   {
+    "action": "sentry",
+    "unit": 412
+   },
+   {
+    "action": "goto",
+    "unit": 411,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "build",
+    "city": 50,
+    "improvement": 30
+   },
+   {
+    "action": "buy",
+    "city": 50
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 81
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "improvement": 2
+   },
+   {
+    "action": "buy",
+    "city": 24
+   },
+   {
+    "action": "build",
+    "city": 18,
+    "improvement": 2
+   },
+   {
+    "action": "buy",
+    "city": 18
+   },
+   {
+    "action": "build",
+    "city": 36,
+    "improvement": 2
+   },
+   {
+    "action": "goto",
+    "unit": 378,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 419,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 465,
+    "to": [
+     12,
+     28
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "buy",
+    "city": 24
+   },
+   {
+    "action": "buy",
+    "city": 18
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 24
+   },
+   {
+    "action": "build",
+    "city": 18,
+    "unit_type": 24
+   },
+   {
+    "action": "build",
+    "city": 36,
+    "unit_type": 24
+   },
+   {
+    "action": "buy",
+    "city": 24
+   },
+   {
+    "action": "buy",
+    "city": 18
+   },
+   {
+    "action": "buy",
+    "city": 36
+   },
+   {
+    "action": "build",
+    "city": 50,
+    "unit_type": 37
+   },
+   {
+    "action": "buy",
+    "city": 50
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 336,
+    "to": [
+     17,
+     27
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "talk",
+    "civ": 1
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 37
+   },
+   {
+    "action": "build",
+    "city": 18,
+    "unit_type": 37
+   },
+   {
+    "action": "buy",
+    "city": 24
+   },
+   {
+    "action": "buy",
+    "city": 18
+   },
+   {
+    "action": "goto",
+    "unit": 57,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 194,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 198,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 402,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 402,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 2
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "talk",
+    "civ": 1
+   },
+   {
+    "action": "goto",
+    "unit": 57,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 531,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 535,
+    "to": [
+     10,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 535,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 535,
+    "to": [
+     11,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 402,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 402,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 378,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 419,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "sentry",
+    "unit": 469
+   },
+   {
+    "action": "goto",
+    "unit": 460,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "answer": 50
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 531,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 531,
+    "to": [
+     8,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 531,
+    "to": [
+     9,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     21,
+     47
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 198,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 194,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 531,
+    "to": [
+     9,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 531,
+    "to": [
+     10,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 531,
+    "to": [
+     9,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 57,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 194,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 198,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 458,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 38
+   },
+   {
+    "action": "build",
+    "city": 18,
+    "unit_type": 38
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 38
+   },
+   {
+    "action": "build",
+    "city": 18,
+    "unit_type": 38
+   },
+   {
+    "action": "goto",
+    "unit": 198,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 194,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 57,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "sentry",
+    "unit": 469
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     10,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     11,
+     37
+    ]
+   },
+   {
+    "action": "sentry",
+    "unit": 378
+   },
+   {
+    "action": "sentry",
+    "unit": 458
+   },
+   {
+    "action": "goto",
+    "unit": 57,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 194,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 419,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 135,
+    "to": [
+     12,
+     28
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 478,
+    "to": [
+     12,
+     28
+    ]
+   },
+   {
+    "action": "buy",
+    "city": 24
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 470,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 470,
+    "to": [
+     8,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 470,
+    "to": [
+     9,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 470,
+    "to": [
+     10,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     13,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     10,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "sentry",
+    "unit": 419
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     10,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     11,
+     37
+    ]
+   },
+   {
+    "action": "sentry",
+    "unit": 121
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     15,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     13,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     11,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     13,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     10,
+     34
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 57,
+    "to": [
+     11,
+     37
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     15,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     15,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "wake",
+    "unit": 469
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "move",
+    "unit": 469,
+    "to": [
+     20,
+     48
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 469
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "wake",
+    "unit": 419
+   },
+   {
+    "action": "move",
+    "unit": 419,
+    "to": [
+     20,
+     48
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 419
+   },
+   {
+    "action": "goto",
+    "unit": 194,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 460,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 198,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "sentry",
+    "unit": 145
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     12,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     16,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "sentry",
+    "unit": 145
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 218,
+    "to": [
+     8,
+     34
+    ]
+   },
+   {
+    "action": "sentry",
+    "unit": 458
+   },
+   {
+    "action": "sentry",
+    "unit": 374
+   },
+   {
+    "action": "move",
+    "unit": 369,
+    "to": [
+     4,
+     30
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "wake",
+    "unit": 145
+   },
+   {
+    "action": "move",
+    "unit": 145,
+    "to": [
+     20,
+     48
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 145
+   },
+   {
+    "action": "build",
+    "city": 18,
+    "unit_type": 37
+   },
+   {
+    "action": "buy",
+    "city": 18
+   },
+   {
+    "action": "goto",
+    "unit": 458,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 450,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 470,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 135,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 465,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 478,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 460,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 194,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 198,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "sell",
+    "city": 28,
+    "improvement": 6
+   },
+   {
+    "action": "buy",
+    "city": 18
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 504,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 504,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "buy",
+    "city": 24
+   },
+   {
+    "answer": 36
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     11,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     12,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     11,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     12,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 504,
+    "to": [
+     12,
+     36
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 448,
+    "to": [
+     12,
+     27
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "sentry",
+    "unit": 458
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     12,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "sentry",
+    "unit": 378
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 504,
+    "to": [
+     11,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 504,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     12,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     11,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 504,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 504,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 504,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 460,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 504,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 504,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 504,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "sentry",
+    "unit": 7
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     12,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     13,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 140,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 140,
+    "to": [
+     8,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 140,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 218,
+    "to": [
+     7,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 218,
+    "to": [
+     8,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 218,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     16,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "wake",
+    "unit": 378
+   },
+   {
+    "action": "move",
+    "unit": 378,
+    "to": [
+     20,
+     48
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 378
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     20,
+     46
+    ]
+   },
+   {
+    "action": "wake",
+    "unit": 7
+   },
+   {
+    "action": "move",
+    "unit": 7,
+    "to": [
+     20,
+     48
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 7
+   },
+   {
+    "action": "move",
+    "unit": 145,
+    "to": [
+     18,
+     48
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 145
+   },
+   {
+    "action": "move",
+    "unit": 218,
+    "to": [
+     11,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 218,
+    "to": [
+     12,
+     36
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 218,
+    "to": [
+     11,
+     37
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 450,
+    "to": [
+     8,
+     32
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 470,
+    "to": [
+     8,
+     32
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 448,
+    "to": [
+     12,
+     24
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 145,
+    "to": [
+     17,
+     47
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 145
+   },
+   {
+    "action": "move",
+    "unit": 218,
+    "to": [
+     12,
+     38
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 218,
+    "to": [
+     11,
+     39
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 218,
+    "to": [
+     10,
+     40
+    ]
+   },
+   {
+    "action": "sentry",
+    "unit": 147
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 378,
+    "to": [
+     17,
+     47
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 419,
+    "to": [
+     17,
+     47
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 469,
+    "to": [
+     17,
+     47
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 7,
+    "to": [
+     17,
+     47
+    ]
+   },
+   {
+    "action": "sentry",
+    "unit": 147
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 378,
+    "to": [
+     15,
+     47
+    ],
+    "sure": true
+   },
+   {
+    "action": "move",
+    "unit": 419,
+    "to": [
+     15,
+     47
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 145,
+    "to": [
+     15,
+     47
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 7,
+    "to": [
+     15,
+     47
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 469,
+    "to": [
+     15,
+     47
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 469
+   },
+   {
+    "action": "home_city",
+    "unit": 469
+   },
+   {
+    "action": "fortify",
+    "unit": 7
+   },
+   {
+    "action": "sell",
+    "city": 24,
+    "improvement": 2
+   },
+   {
+    "action": "build",
+    "city": 29,
+    "improvement": 4
+   },
+   {
+    "action": "buy",
+    "city": 29
+   },
+   {
+    "action": "build",
+    "city": 29,
+    "improvement": 8
+   },
+   {
+    "action": "buy",
+    "city": 29
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 29,
+    "unit_type": 3
+   },
+   {
+    "action": "goto",
+    "unit": 450,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 470,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 448,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 218,
+    "to": [
+     10,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 218,
+    "to": [
+     12,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 218,
+    "to": [
+     14,
+     42
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     19,
+     45
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     18,
+     44
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 194,
+    "to": [
+     17,
+     43
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     17,
+     41
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     16,
+     40
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 198,
+    "to": [
+     14,
+     40
+    ]
+   },
+   {
+    "action": "sentry",
+    "unit": 265
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 29,
+    "unit_type": 3
+   },
+   {
+    "action": "goto",
+    "unit": 450,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 470,
+    "to": [
+     9,
+     35
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 2
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "talk",
+    "civ": 7
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   }
+  ]
+ }
+}

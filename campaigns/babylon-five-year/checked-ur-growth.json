@@ -1,0 +1,2243 @@
+{
+ "practice": true,
+ "source": "ae5-b-20030",
+ "parent": "ur-before-second-growth",
+ "question": "Keep Ur at size four with a food surplus after growth.",
+ "summary": "turn 283 2105 B.C. difficulty 2 barbarians 1 gold 99 tax 3 lux 1 sci 6 cities 9 units 50",
+ "visible_sha256": "188c8df7bd6e690463210a33aa53c89edfb55e05ecc76d70ae1ff45340fd38fa",
+ "commands": [
+  [
+   "s",
+   "turn 276 2140 B.C. difficulty 2 barbarians 1 gold 88 tax 3 lux 0 sci 7 cities 9 units 49\n[{\"civ\": 5, \"name\": \"Persians\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "q 1",
+   "{\"building\": {\"name\": \"Chariot I\", \"unit_type\": 19}, \"can_build\": {\"improvements\": [49, 20, 15, 7, 5, 3], \"units\": [0, 5, 15, 16, 19, 23]}, \"disorder\": false, \"food\": 3, \"food_box\": 80, \"happy\": 0, \"id\": 3, \"improvements\": [{\"id\": 1, \"name\": \"Palace\", \"wonder\": false}, {\"id\": 4, \"name\": \"Temple\", \"wonder\": false}, {\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}, {\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 1, \"luxury\": 0, \"name\": \"Ur\", \"no_price\": null, \"price\": 31, \"required\": 40, \"science\": 7, \"shield_box\": 28, \"shields\": 2, \"size\": 3, \"specialists\": [], \"support\": 2, \"tax\": 2, \"turns\": 6, \"unhappy\": 0, \"upkeep\": 3, \"worked\": [0, 6, 11, 20], \"x\": 142, \"y\": 76}\n"
+  ],
+  [
+   "research-plan 36 83 51 84 15 17 27 29 47 18 91",
+   "Standing research priorities [36, 83, 51, 84, 15, 17, 27, 29, 47, 18, 91]"
+  ],
+  [
+   "work 1 11",
+   "citizens-set"
+  ],
+  [
+   "e",
+   "T276 · government 2 · research Leather Armor 72/480, 21 beakers per turn\nUr (1) growth watch, food 80/80 (+1), mood 1 happy and 0 unhappy\nUr (1) has no spare shields after 2 paid support\nNippur (14) has no spare shields after 6 paid support\nUruk (15) has no spare shields after 3 paid support\nEridu (24) has no spare shields after 3 paid support\nLarsa (25) has no spare shields after 6 paid support\nSippar (34) has City Walls queued outside its current production choices\n> e:   * Ur grew\nturn 277 2135 B.C. difficulty 2 barbarians 1 gold 91 tax 3 lux 0 sci 7 cities 9 units 49\n"
+  ],
+  [
+   "q 1",
+   "{\"building\": {\"name\": \"Chariot I\", \"unit_type\": 19}, \"can_build\": {\"improvements\": [49, 20, 15, 7, 5, 3], \"units\": [0, 5, 15, 16, 19, 23]}, \"disorder\": false, \"food\": 1, \"food_box\": 1, \"happy\": 1, \"id\": 3, \"improvements\": [{\"id\": 1, \"name\": \"Palace\", \"wonder\": false}, {\"id\": 4, \"name\": \"Temple\", \"wonder\": false}, {\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}, {\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 1, \"luxury\": 2, \"name\": \"Ur\", \"no_price\": null, \"price\": 25, \"required\": 40, \"science\": 7, \"shield_box\": 30, \"shields\": 2, \"size\": 4, \"specialists\": [1], \"support\": 2, \"tax\": 2, \"turns\": 5, \"unhappy\": 0, \"upkeep\": 3, \"worked\": [0, 6, 11, 20], \"x\": 142, \"y\": 76}\n"
+  ],
+  [
+   "work 1 11",
+   "citizens-set"
+  ],
+  [
+   "e",
+   "T277 · government 2 · research Leather Armor 96/480, 21 beakers per turn\nUr (1) starvation watch, food 1 (-1 per turn)\nUr (1) has no spare shields after 2 paid support\nNippur (14) has no spare shields after 6 paid support\nUruk (15) has no spare shields after 3 paid support\nEridu (24) has no spare shields after 3 paid support\nLarsa (25) has no spare shields after 6 paid support\nSippar (34) has City Walls queued outside its current production choices\n> e:   * City(1, FoodLow)\n  * City(1, KingsDay)\n  * Kish built a unit\nturn 278 2130 B.C. difficulty 2 barbarians 1 gold 93 tax 3 lux 0 sci 7 cities 9 units 50\n"
+  ],
+  [
+   "work 1 11",
+   "citizens-set"
+  ],
+  [
+   "q 1",
+   "{\"building\": {\"name\": \"Chariot I\", \"unit_type\": 19}, \"can_build\": {\"improvements\": [49, 20, 15, 7, 5, 3], \"units\": [0, 5, 15, 16, 19, 23]}, \"disorder\": false, \"food\": 1, \"food_box\": 0, \"happy\": 1, \"id\": 3, \"improvements\": [{\"id\": 1, \"name\": \"Palace\", \"wonder\": false}, {\"id\": 4, \"name\": \"Temple\", \"wonder\": false}, {\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}, {\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 1, \"luxury\": 2, \"name\": \"Ur\", \"no_price\": null, \"price\": 25, \"required\": 40, \"science\": 12, \"shield_box\": 30, \"shields\": 2, \"size\": 4, \"specialists\": [1], \"support\": 2, \"tax\": 3, \"turns\": 5, \"unhappy\": 0, \"upkeep\": 3, \"worked\": [0, 6, 11, 20], \"x\": 142, \"y\": 76}\n"
+  ],
+  [
+   "e",
+   "T278 · government 2 · research Leather Armor 117/480, 29 beakers per turn\nKish (9) has no spare shields after 2 paid support\nNippur (14) has no spare shields after 6 paid support\nUruk (15) has no spare shields after 3 paid support\nEridu (24) has no spare shields after 3 paid support\nLarsa (25) growth watch, food 96/100 (+2), mood 0 happy and 0 unhappy\nLarsa (25) has no spare shields after 6 paid support\nSippar (34) has City Walls queued outside its current production choices\n> e:   * City(1, KingsDayOver)\nturn 279 2125 B.C. difficulty 2 barbarians 1 gold 97 tax 3 lux 0 sci 7 cities 9 units 50\n"
+  ],
+  [
+   "q 1",
+   "{\"building\": {\"name\": \"Chariot I\", \"unit_type\": 19}, \"can_build\": {\"improvements\": [49, 20, 15, 7, 5, 3], \"units\": [0, 5, 15, 16, 19, 23]}, \"disorder\": false, \"food\": 1, \"food_box\": 1, \"happy\": 1, \"id\": 3, \"improvements\": [{\"id\": 1, \"name\": \"Palace\", \"wonder\": false}, {\"id\": 4, \"name\": \"Temple\", \"wonder\": false}, {\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}, {\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 1, \"luxury\": 2, \"name\": \"Ur\", \"no_price\": null, \"price\": 19, \"required\": 40, \"science\": 7, \"shield_box\": 32, \"shields\": 2, \"size\": 4, \"specialists\": [1], \"support\": 2, \"tax\": 2, \"turns\": 4, \"unhappy\": 0, \"upkeep\": 3, \"worked\": [0, 6, 11, 20], \"x\": 142, \"y\": 76}\n"
+  ],
+  [
+   "s",
+   "turn 279 2125 B.C. difficulty 2 barbarians 1 gold 97 tax 3 lux 0 sci 7 cities 9 units 50\n[{\"civ\": 5, \"name\": \"Persians\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "turn-check",
+   "T279 · government 2 · research Leather Armor 146/480, 24 beakers per turn\nKish (9) has no spare shields after 2 paid support\nNippur (14) has no spare shields after 6 paid support\nUruk (15) has no spare shields after 3 paid support\nEridu (24) has no spare shields after 3 paid support\nLarsa (25) growth watch, food 98/100 (+2), mood 0 happy and 0 unhappy\nLarsa (25) has no spare shields after 6 paid support\nSippar (34) has City Walls queued outside its current production choices"
+  ],
+  [
+   "q 25",
+   "{\"building\": {\"name\": \"Ladder Tower\", \"unit_type\": 23}, \"can_build\": {\"improvements\": [49, 20, 15, 7, 6, 5, 4, 3, 1], \"units\": [0, 5, 15, 16, 19, 23]}, \"disorder\": false, \"food\": 2, \"food_box\": 98, \"happy\": 0, \"id\": 21, \"improvements\": [{\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 25, \"luxury\": 0, \"name\": \"Larsa\", \"no_price\": null, \"price\": 120, \"required\": 20, \"science\": 4, \"shield_box\": 0, \"shields\": 0, \"size\": 4, \"specialists\": [], \"support\": 6, \"tax\": 2, \"turns\": null, \"unhappy\": 0, \"upkeep\": 1, \"worked\": [7, 11, 12, 19, 20], \"x\": 135, \"y\": 75}\n"
+  ],
+  [
+   "q 1",
+   "{\"building\": {\"name\": \"Chariot I\", \"unit_type\": 19}, \"can_build\": {\"improvements\": [49, 20, 15, 7, 5, 3], \"units\": [0, 5, 15, 16, 19, 23]}, \"disorder\": false, \"food\": 1, \"food_box\": 1, \"happy\": 1, \"id\": 3, \"improvements\": [{\"id\": 1, \"name\": \"Palace\", \"wonder\": false}, {\"id\": 4, \"name\": \"Temple\", \"wonder\": false}, {\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}, {\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 1, \"luxury\": 2, \"name\": \"Ur\", \"no_price\": null, \"price\": 19, \"required\": 40, \"science\": 7, \"shield_box\": 32, \"shields\": 2, \"size\": 4, \"specialists\": [1], \"support\": 2, \"tax\": 2, \"turns\": 4, \"unhappy\": 0, \"upkeep\": 3, \"worked\": [0, 6, 11, 20], \"x\": 142, \"y\": 76}\n"
+  ],
+  [
+   "buy 25",
+   "> buy 25: REFUSED not enough treasury\n"
+  ],
+  [
+   "work 25 11",
+   "citizens-set"
+  ],
+  [
+   "turn-check",
+   "T279 · government 2 · research Leather Armor 146/480, 23 beakers per turn\nLarsa (25) -1 net shields with 6 paid support. Homed: 13 Skirmishers, 35 Swordsmen, 111 Skirmishers, 124 Farmers, 140 Skirmishers, 157 Skirmishers, 162 Skirmishers, 184 Skirmishers, 292 Ladder Tower\nKish (9) has no spare shields after 2 paid support\nNippur (14) has no spare shields after 6 paid support\nUruk (15) has no spare shields after 3 paid support\nEridu (24) has no spare shields after 3 paid support\nSippar (34) has City Walls queued outside its current production choices"
+  ],
+  [
+   "q 25",
+   "{\"building\": {\"name\": \"Ladder Tower\", \"unit_type\": 23}, \"can_build\": {\"improvements\": [49, 20, 15, 7, 6, 5, 4, 3, 1], \"units\": [0, 5, 15, 16, 19, 23]}, \"disorder\": false, \"food\": 0, \"food_box\": 98, \"happy\": 1, \"id\": 21, \"improvements\": [{\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 25, \"luxury\": 2, \"name\": \"Larsa\", \"no_price\": null, \"price\": 120, \"required\": 20, \"science\": 3, \"shield_box\": 0, \"shields\": -1, \"size\": 4, \"specialists\": [1], \"support\": 6, \"tax\": 2, \"turns\": null, \"unhappy\": 0, \"upkeep\": 1, \"worked\": [7, 12, 19, 20], \"x\": 135, \"y\": 75}\n"
+  ],
+  [
+   "e",
+   "T279 · government 2 · research Leather Armor 146/480, 23 beakers per turn\nLarsa (25) -1 net shields with 6 paid support. Homed: 13 Skirmishers, 35 Swordsmen, 111 Skirmishers, 124 Farmers, 140 Skirmishers, 157 Skirmishers, 162 Skirmishers, 184 Skirmishers, 292 Ladder Tower\nKish (9) has no spare shields after 2 paid support\nNippur (14) has no spare shields after 6 paid support\nUruk (15) has no spare shields after 3 paid support\nEridu (24) has no spare shields after 3 paid support\nSippar (34) has City Walls queued outside its current production choices\nTurn held. Resolve the city issues or use end-reviewed REASON."
+  ],
+  [
+   "q 25",
+   "{\"building\": {\"name\": \"Ladder Tower\", \"unit_type\": 23}, \"can_build\": {\"improvements\": [49, 20, 15, 7, 6, 5, 4, 3, 1], \"units\": [0, 5, 15, 16, 19, 23]}, \"disorder\": false, \"food\": 0, \"food_box\": 98, \"happy\": 1, \"id\": 21, \"improvements\": [{\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 25, \"luxury\": 2, \"name\": \"Larsa\", \"no_price\": null, \"price\": 120, \"required\": 20, \"science\": 3, \"shield_box\": 0, \"shields\": -1, \"size\": 4, \"specialists\": [1], \"support\": 6, \"tax\": 2, \"turns\": null, \"unhappy\": 0, \"upkeep\": 1, \"worked\": [7, 12, 19, 20], \"x\": 135, \"y\": 75}\n"
+  ],
+  [
+   "q 1",
+   "{\"building\": {\"name\": \"Chariot I\", \"unit_type\": 19}, \"can_build\": {\"improvements\": [49, 20, 15, 7, 5, 3], \"units\": [0, 5, 15, 16, 19, 23]}, \"disorder\": false, \"food\": 1, \"food_box\": 1, \"happy\": 1, \"id\": 3, \"improvements\": [{\"id\": 1, \"name\": \"Palace\", \"wonder\": false}, {\"id\": 4, \"name\": \"Temple\", \"wonder\": false}, {\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}, {\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 1, \"luxury\": 2, \"name\": \"Ur\", \"no_price\": null, \"price\": 19, \"required\": 40, \"science\": 7, \"shield_box\": 32, \"shields\": 2, \"size\": 4, \"specialists\": [1], \"support\": 2, \"tax\": 2, \"turns\": 4, \"unhappy\": 0, \"upkeep\": 3, \"worked\": [0, 6, 11, 20], \"x\": 142, \"y\": 76}\n"
+  ],
+  [
+   "work 25 11",
+   "citizens-set"
+  ],
+  [
+   "work 25 19",
+   "citizens-set"
+  ],
+  [
+   "q 25",
+   "{\"building\": {\"name\": \"Ladder Tower\", \"unit_type\": 23}, \"can_build\": {\"improvements\": [49, 20, 15, 7, 6, 5, 4, 3, 1], \"units\": [0, 5, 15, 16, 19, 23]}, \"disorder\": false, \"food\": 0, \"food_box\": 98, \"happy\": 1, \"id\": 21, \"improvements\": [{\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 25, \"luxury\": 2, \"name\": \"Larsa\", \"no_price\": null, \"price\": 120, \"required\": 20, \"science\": 2, \"shield_box\": 0, \"shields\": -2, \"size\": 4, \"specialists\": [1], \"support\": 6, \"tax\": 1, \"turns\": null, \"unhappy\": 0, \"upkeep\": 1, \"worked\": [7, 11, 12, 20], \"x\": 135, \"y\": 75}\n"
+  ],
+  [
+   "turn-check",
+   "T279 · government 2 · research Leather Armor 146/480, 22 beakers per turn\nLarsa (25) -2 net shields with 6 paid support. Homed: 13 Skirmishers, 35 Swordsmen, 111 Skirmishers, 124 Farmers, 140 Skirmishers, 157 Skirmishers, 162 Skirmishers, 184 Skirmishers, 292 Ladder Tower\nKish (9) has no spare shields after 2 paid support\nNippur (14) has no spare shields after 6 paid support\nUruk (15) has no spare shields after 3 paid support\nEridu (24) has no spare shields after 3 paid support\nSippar (34) has City Walls queued outside its current production choices"
+  ],
+  [
+   "s",
+   "turn 279 2125 B.C. difficulty 2 barbarians 1 gold 97 tax 3 lux 0 sci 7 cities 9 units 50\n[{\"civ\": 5, \"name\": \"Persians\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "work 25 19",
+   "citizens-set"
+  ],
+  [
+   "rates 3 6",
+   "> rates 3 6: rates-set\n"
+  ],
+  [
+   "q 25",
+   "{\"building\": {\"name\": \"Ladder Tower\", \"unit_type\": 23}, \"can_build\": {\"improvements\": [49, 20, 15, 7, 6, 5, 4, 3, 1], \"units\": [0, 5, 15, 16, 19, 23]}, \"disorder\": false, \"food\": 2, \"food_box\": 98, \"happy\": 0, \"id\": 21, \"improvements\": [{\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 25, \"luxury\": 1, \"name\": \"Larsa\", \"no_price\": null, \"price\": 120, \"required\": 20, \"science\": 4, \"shield_box\": 0, \"shields\": 0, \"size\": 4, \"specialists\": [], \"support\": 6, \"tax\": 1, \"turns\": null, \"unhappy\": 0, \"upkeep\": 1, \"worked\": [7, 11, 12, 19, 20], \"x\": 135, \"y\": 75}\n"
+  ],
+  [
+   "q 1",
+   "{\"building\": {\"name\": \"Chariot I\", \"unit_type\": 19}, \"can_build\": {\"improvements\": [49, 20, 15, 7, 5, 3], \"units\": [0, 5, 15, 16, 19, 23]}, \"disorder\": false, \"food\": 1, \"food_box\": 1, \"happy\": 1, \"id\": 3, \"improvements\": [{\"id\": 1, \"name\": \"Palace\", \"wonder\": false}, {\"id\": 4, \"name\": \"Temple\", \"wonder\": false}, {\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}, {\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 1, \"luxury\": 3, \"name\": \"Ur\", \"no_price\": null, \"price\": 19, \"required\": 40, \"science\": 6, \"shield_box\": 32, \"shields\": 2, \"size\": 4, \"specialists\": [1], \"support\": 2, \"tax\": 2, \"turns\": 4, \"unhappy\": 0, \"upkeep\": 3, \"worked\": [0, 6, 11, 20], \"x\": 142, \"y\": 76}\n"
+  ],
+  [
+   "turn-check",
+   "T279 · government 2 · research Leather Armor 146/480, 23 beakers per turn\nKish (9) has no spare shields after 2 paid support\nNippur (14) has no spare shields after 6 paid support\nUruk (15) has no spare shields after 3 paid support\nEridu (24) has no spare shields after 3 paid support\nLarsa (25) growth watch, food 98/100 (+2), mood 0 happy and 0 unhappy\nLarsa (25) has no spare shields after 6 paid support\nSippar (34) has City Walls queued outside its current production choices"
+  ],
+  [
+   "e",
+   "T279 · government 2 · research Leather Armor 146/480, 23 beakers per turn\nKish (9) has no spare shields after 2 paid support\nNippur (14) has no spare shields after 6 paid support\nUruk (15) has no spare shields after 3 paid support\nEridu (24) has no spare shields after 3 paid support\nLarsa (25) growth watch, food 98/100 (+2), mood 0 happy and 0 unhappy\nLarsa (25) has no spare shields after 6 paid support\nSippar (34) has City Walls queued outside its current production choices\n> e: \nturn 280 2120 B.C. difficulty 2 barbarians 1 gold 98 tax 3 lux 1 sci 6 cities 9 units 50\n"
+  ],
+  [
+   "turn-check",
+   "T280 · government 2 · research Leather Armor 169/480, 23 beakers per turn\nLarsa (25) growth watch, food 100/100 (+2), mood 0 happy and 0 unhappy. Review the next citizen's mood before growing.\nKish (9) has no spare shields after 2 paid support\nNippur (14) growth watch, food 116/120 (+2), mood 0 happy and 0 unhappy\nNippur (14) has no spare shields after 6 paid support\nUruk (15) has no spare shields after 3 paid support\nEridu (24) has no spare shields after 3 paid support\nLarsa (25) has no spare shields after 6 paid support\nSippar (34) has City Walls queued outside its current production choices"
+  ],
+  [
+   "q 25",
+   "{\"building\": {\"name\": \"Ladder Tower\", \"unit_type\": 23}, \"can_build\": {\"improvements\": [49, 20, 15, 7, 6, 5, 4, 3, 1], \"units\": [0, 5, 15, 16, 19, 23]}, \"disorder\": false, \"food\": 2, \"food_box\": 100, \"happy\": 0, \"id\": 21, \"improvements\": [{\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 25, \"luxury\": 1, \"name\": \"Larsa\", \"no_price\": null, \"price\": 120, \"required\": 20, \"science\": 4, \"shield_box\": 0, \"shields\": 0, \"size\": 4, \"specialists\": [], \"support\": 6, \"tax\": 1, \"turns\": null, \"unhappy\": 0, \"upkeep\": 1, \"worked\": [7, 11, 12, 19, 20], \"x\": 135, \"y\": 75}\n"
+  ],
+  [
+   "disband 292",
+   "> disband 292: disbanded 10\n"
+  ],
+  [
+   "work 25 11",
+   "citizens-set"
+  ],
+  [
+   "turn-check",
+   "T280 · government 2 · research Leather Armor 169/480, 22 beakers per turn\nKish (9) has no spare shields after 2 paid support\nNippur (14) growth watch, food 116/120 (+2), mood 0 happy and 0 unhappy\nNippur (14) has no spare shields after 6 paid support\nUruk (15) has no spare shields after 3 paid support\nEridu (24) has no spare shields after 3 paid support\nLarsa (25) growth watch, food 100/100 (+0), mood 1 happy and 0 unhappy\nLarsa (25) has no spare shields after 5 paid support\nSippar (34) has City Walls queued outside its current production choices"
+  ],
+  [
+   "q 25",
+   "{\"building\": {\"name\": \"Ladder Tower\", \"unit_type\": 23}, \"can_build\": {\"improvements\": [49, 20, 15, 7, 6, 5, 4, 3, 1], \"units\": [0, 5, 15, 16, 19, 23]}, \"disorder\": false, \"food\": 0, \"food_box\": 100, \"happy\": 1, \"id\": 21, \"improvements\": [{\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 25, \"luxury\": 2, \"name\": \"Larsa\", \"no_price\": null, \"price\": 25, \"required\": 20, \"science\": 3, \"shield_box\": 10, \"shields\": 0, \"size\": 4, \"specialists\": [1], \"support\": 5, \"tax\": 2, \"turns\": null, \"unhappy\": 0, \"upkeep\": 1, \"worked\": [7, 12, 19, 20], \"x\": 135, \"y\": 75}\n"
+  ],
+  [
+   "e",
+   "T280 · government 2 · research Leather Armor 169/480, 22 beakers per turn\nKish (9) has no spare shields after 2 paid support\nNippur (14) growth watch, food 116/120 (+2), mood 0 happy and 0 unhappy\nNippur (14) has no spare shields after 6 paid support\nUruk (15) has no spare shields after 3 paid support\nEridu (24) has no spare shields after 3 paid support\nLarsa (25) growth watch, food 100/100 (+0), mood 1 happy and 0 unhappy\nLarsa (25) has no spare shields after 5 paid support\nSippar (34) has City Walls queued outside its current production choices\n> e:   * Larsa grew\nturn 281 2115 B.C. difficulty 2 barbarians 1 gold 99 tax 3 lux 1 sci 6 cities 9 units 49\n"
+  ],
+  [
+   "q 25",
+   "{\"building\": {\"name\": \"Ladder Tower\", \"unit_type\": 23}, \"can_build\": {\"improvements\": [49, 20, 15, 7, 6, 5, 4, 3, 1], \"units\": [0, 5, 15, 16, 19, 23]}, \"disorder\": false, \"food\": 0, \"food_box\": 0, \"happy\": 1, \"id\": 21, \"improvements\": [{\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 25, \"luxury\": 3, \"name\": \"Larsa\", \"no_price\": null, \"price\": 22, \"required\": 20, \"science\": 4, \"shield_box\": 11, \"shields\": 1, \"size\": 5, \"specialists\": [1], \"support\": 5, \"tax\": 1, \"turns\": 9, \"unhappy\": 0, \"upkeep\": 1, \"worked\": [7, 11, 12, 19, 20], \"x\": 135, \"y\": 75}\n"
+  ],
+  [
+   "turn-check",
+   "T281 · government 2 · research Leather Armor 192/480, 23 beakers per turn\nKish (9) has no spare shields after 2 paid support\nNippur (14) growth watch, food 118/120 (+2), mood 0 happy and 0 unhappy\nNippur (14) has no spare shields after 6 paid support\nUruk (15) has no spare shields after 3 paid support\nEridu (24) has no spare shields after 3 paid support\nSippar (34) has City Walls queued outside its current production choices"
+  ],
+  [
+   "build 34 Temple",
+   "> build 34 Temple: prod-set\n"
+  ],
+  [
+   "build 25 Temple",
+   "> build 25 Temple: prod-set\n"
+  ],
+  [
+   "e",
+   "T281 · government 2 · research Leather Armor 192/480, 23 beakers per turn\nKish (9) has no spare shields after 2 paid support\nNippur (14) growth watch, food 118/120 (+2), mood 0 happy and 0 unhappy\nNippur (14) has no spare shields after 6 paid support\nUruk (15) has no spare shields after 3 paid support\nEridu (24) has no spare shields after 3 paid support\n> e:   * Sippar built Temple\nturn 282 2110 B.C. difficulty 2 barbarians 1 gold 99 tax 3 lux 1 sci 6 cities 9 units 49\n"
+  ],
+  [
+   "q 14",
+   "{\"building\": {\"name\": \"Chariot I\", \"unit_type\": 19}, \"can_build\": {\"improvements\": [49, 20, 15, 8, 7, 6, 5, 3, 1], \"units\": [0, 5, 15, 16, 19, 23]}, \"disorder\": false, \"food\": 2, \"food_box\": 120, \"happy\": 0, \"id\": 9, \"improvements\": [{\"id\": 4, \"name\": \"Temple\", \"wonder\": false}], \"index\": 14, \"luxury\": 0, \"name\": \"Nippur\", \"no_price\": null, \"price\": 320, \"required\": 40, \"science\": 3, \"shield_box\": 0, \"shields\": 0, \"size\": 5, \"specialists\": [], \"support\": 6, \"tax\": 2, \"turns\": null, \"unhappy\": 0, \"upkeep\": 1, \"worked\": [2, 5, 6, 8, 17, 20], \"x\": 139, \"y\": 75}\n"
+  ],
+  [
+   "turn-check",
+   "T282 · government 2 · research Leather Armor 215/480, 23 beakers per turn\nNippur (14) growth watch, food 120/120 (+2), mood 0 happy and 0 unhappy. Review the next citizen's mood before growing.\nKish (9) has no spare shields after 2 paid support\nNippur (14) has no spare shields after 6 paid support\nUruk (15) has no spare shields after 3 paid support\nEridu (24) has no spare shields after 3 paid support\nNina (33) growth watch, food 96/100 (+2), mood 0 happy and 0 unhappy\nSippar (34) has Temple queued outside its current production choices"
+  ],
+  [
+   "s",
+   "turn 282 2110 B.C. difficulty 2 barbarians 1 gold 99 tax 3 lux 1 sci 6 cities 9 units 49\n[{\"civ\": 5, \"name\": \"Persians\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "end-reviewed Nippur has a Temple, a two-food surplus and no current unrest. Check the new citizen immediately.",
+   "T282 · government 2 · research Leather Armor 215/480, 23 beakers per turn\nNippur (14) growth watch, food 120/120 (+2), mood 0 happy and 0 unhappy. Review the next citizen's mood before growing.\nKish (9) has no spare shields after 2 paid support\nNippur (14) has no spare shields after 6 paid support\nUruk (15) has no spare shields after 3 paid support\nEridu (24) has no spare shields after 3 paid support\nNina (33) growth watch, food 96/100 (+2), mood 0 happy and 0 unhappy\nSippar (34) has Temple queued outside its current production choices\n> e:   * Nippur grew\n  * Ur built a unit\nturn 283 2105 B.C. difficulty 2 barbarians 1 gold 99 tax 3 lux 1 sci 6 cities 9 units 50\n"
+  ],
+  [
+   "q 14",
+   "{\"building\": {\"name\": \"Chariot I\", \"unit_type\": 19}, \"can_build\": {\"improvements\": [49, 20, 15, 8, 7, 6, 5, 3, 1], \"units\": [0, 5, 15, 16, 19, 23]}, \"disorder\": false, \"food\": 2, \"food_box\": 2, \"happy\": 0, \"id\": 9, \"improvements\": [{\"id\": 4, \"name\": \"Temple\", \"wonder\": false}], \"index\": 14, \"luxury\": 0, \"name\": \"Nippur\", \"no_price\": null, \"price\": 154, \"required\": 40, \"science\": 3, \"shield_box\": 1, \"shields\": 1, \"size\": 6, \"specialists\": [], \"support\": 6, \"tax\": 2, \"turns\": 39, \"unhappy\": 0, \"upkeep\": 1, \"worked\": [2, 5, 6, 8, 17, 19, 20], \"x\": 139, \"y\": 75}\n"
+  ],
+  [
+   "q 1",
+   "{\"building\": {\"name\": \"Chariot I\", \"unit_type\": 19}, \"can_build\": {\"improvements\": [49, 20, 15, 7, 5, 3], \"units\": [0, 5, 15, 16, 19, 23]}, \"disorder\": false, \"food\": 1, \"food_box\": 5, \"happy\": 1, \"id\": 3, \"improvements\": [{\"id\": 1, \"name\": \"Palace\", \"wonder\": false}, {\"id\": 4, \"name\": \"Temple\", \"wonder\": false}, {\"id\": 6, \"name\": \"School of Scribes\", \"wonder\": false}, {\"id\": 8, \"name\": \"City Walls\", \"wonder\": false}], \"index\": 1, \"luxury\": 3, \"name\": \"Ur\", \"no_price\": null, \"price\": 320, \"required\": 40, \"science\": 6, \"shield_box\": 0, \"shields\": 1, \"size\": 4, \"specialists\": [1], \"support\": 3, \"tax\": 2, \"turns\": 40, \"unhappy\": 0, \"upkeep\": 3, \"worked\": [0, 6, 11, 20], \"x\": 142, \"y\": 76}\n"
+  ],
+  [
+   "turn-check",
+   "T283 · government 2 · research Leather Armor 238/480, 23 beakers per turn\nKish (9) has no spare shields after 2 paid support\nUruk (15) has no spare shields after 3 paid support\nEridu (24) has no spare shields after 3 paid support\nNina (33) growth watch, food 98/100 (+2), mood 0 happy and 0 unhappy\nSippar (34) has Temple queued outside its current production choices"
+  ],
+  [
+   "s",
+   "turn 283 2105 B.C. difficulty 2 barbarians 1 gold 99 tax 3 lux 1 sci 6 cities 9 units 50\n[{\"civ\": 5, \"name\": \"Persians\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ]
+ ],
+ "game": {
+  "scenario": "Scenario/AE3500 5Y Babylon Prince Roving/AE-3500B.SCN",
+  "civ": 2,
+  "seed": 20030,
+  "policy": "original-units-1",
+  "commit": "7a85c9db",
+  "corrections": 6194331798,
+  "difficulty": 2,
+  "barbarian_level": 1,
+  "orders": [
+   {
+    "action": "rates",
+    "tax": 4,
+    "science": 6
+   },
+   {
+    "action": "goto",
+    "unit": 4,
+    "to": [
+     146,
+     76
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 5,
+    "to": [
+     146,
+     76
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 4
+   },
+   {
+    "action": "fortify",
+    "unit": 5
+   },
+   {
+    "action": "build",
+    "city": 1,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 2
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 24
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 28,
+    "to": [
+     139,
+     75
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 109,
+    "to": [
+     143,
+     79
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 5,
+    "to": [
+     143,
+     79
+    ]
+   },
+   {
+    "action": "build",
+    "city": 1,
+    "unit_type": 5
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 110,
+    "to": [
+     139,
+     75
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 115
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 28
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 109
+   },
+   {
+    "action": "fortify",
+    "unit": 5
+   },
+   {
+    "action": "build",
+    "city": 1,
+    "unit_type": 0
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 110
+   },
+   {
+    "action": "build",
+    "city": 15,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 65
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 107,
+    "to": [
+     141,
+     71
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 120,
+    "to": [
+     149,
+     77
+    ]
+   },
+   {
+    "action": "build",
+    "city": 15,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 13
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 101,
+    "to": [
+     141,
+     71
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 106,
+    "to": [
+     149,
+     77
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 110,
+    "to": [
+     135,
+     75
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 128,
+    "to": [
+     135,
+     75
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 22
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 101
+   },
+   {
+    "action": "fortify",
+    "unit": 107
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 106
+   },
+   {
+    "action": "fortify",
+    "unit": 120
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 128
+   },
+   {
+    "action": "fortify",
+    "unit": 110
+   },
+   {
+    "action": "build",
+    "city": 14,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 106,
+    "to": [
+     139,
+     71
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 107,
+    "to": [
+     139,
+     71
+    ]
+   },
+   {
+    "action": "build",
+    "city": 14,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 23
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 107
+   },
+   {
+    "action": "goto",
+    "unit": 101,
+    "to": [
+     141,
+     71
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 122
+   },
+   {
+    "action": "build",
+    "city": 15,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 106,
+    "to": [
+     141,
+     71
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 140,
+    "to": [
+     138,
+     78
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 35,
+    "to": [
+     149,
+     73
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 122,
+    "to": [
+     149,
+     73
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 106
+   },
+   {
+    "action": "goto",
+    "unit": 107,
+    "to": [
+     141,
+     71
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 140
+   },
+   {
+    "action": "goto",
+    "unit": 115,
+    "to": [
+     147,
+     73
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 35
+   },
+   {
+    "action": "goto",
+    "unit": 121,
+    "to": [
+     132,
+     78
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 110,
+    "to": [
+     132,
+     78
+    ]
+   },
+   {
+    "action": "build",
+    "city": 14,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 121
+   },
+   {
+    "action": "fortify",
+    "unit": 110
+   },
+   {
+    "action": "fortify",
+    "unit": 107
+   },
+   {
+    "action": "fortify",
+    "unit": 115
+   },
+   {
+    "action": "goto",
+    "unit": 131,
+    "to": [
+     146,
+     76
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 133,
+    "to": [
+     138,
+     78
+    ]
+   },
+   {
+    "action": "build",
+    "city": 15,
+    "unit_type": 0
+   },
+   {
+    "action": "build",
+    "city": 25,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 86
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 131
+   },
+   {
+    "action": "fortify",
+    "unit": 133
+   },
+   {
+    "action": "fortify",
+    "unit": 122
+   },
+   {
+    "action": "build",
+    "city": 25,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 88
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 86,
+    "to": [
+     141,
+     71
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 84,
+    "to": [
+     150,
+     72
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 34,
+    "improvement": 8
+   },
+   {
+    "action": "buy",
+    "city": 34
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "improvement": 8
+   },
+   {
+    "action": "build",
+    "city": 14,
+    "improvement": 8
+   },
+   {
+    "action": "build",
+    "city": 25,
+    "improvement": 8
+   },
+   {
+    "action": "build",
+    "city": 33,
+    "improvement": 8
+   },
+   {
+    "action": "fortify",
+    "unit": 142
+   },
+   {
+    "action": "goto",
+    "unit": 28,
+    "to": [
+     136,
+     74
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 28
+   },
+   {
+    "answer": 11
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 140,
+    "to": [
+     141,
+     71
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 98,
+    "to": [
+     141,
+     71
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 28,
+    "to": [
+     133,
+     73
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 9
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "buy",
+    "city": 25
+   },
+   {
+    "action": "goto",
+    "unit": 106,
+    "to": [
+     135,
+     75
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 142,
+    "to": [
+     135,
+     75
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 35,
+    "to": [
+     135,
+     75
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 32,
+    "to": [
+     135,
+     75
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 124,
+    "to": [
+     137,
+     75
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 106
+   },
+   {
+    "action": "fortify",
+    "unit": 142
+   },
+   {
+    "action": "fortify",
+    "unit": 35
+   },
+   {
+    "action": "fortify",
+    "unit": 32
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 84
+   },
+   {
+    "action": "goto",
+    "unit": 115,
+    "to": [
+     150,
+     70
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 122,
+    "to": [
+     150,
+     70
+    ]
+   },
+   {
+    "action": "build",
+    "city": 34,
+    "improvement": 6
+   },
+   {
+    "action": "build",
+    "city": 1,
+    "improvement": 6
+   },
+   {
+    "action": "build",
+    "city": 14,
+    "improvement": 6
+   },
+   {
+    "action": "buy",
+    "city": 9
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 12
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 140,
+    "to": [
+     140,
+     72
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 98,
+    "to": [
+     140,
+     72
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 140
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 0
+   },
+   {
+    "action": "build",
+    "city": 14,
+    "unit_type": 5
+   },
+   {
+    "action": "build",
+    "city": 25,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 54
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 87
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "revolution",
+    "unit": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 5
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 0
+   },
+   {
+    "action": "build",
+    "city": 15,
+    "unit_type": 5
+   },
+   {
+    "action": "build",
+    "city": 14,
+    "improvement": 6
+   },
+   {
+    "action": "move",
+    "unit": 142,
+    "to": [
+     134,
+     76
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 142,
+    "to": [
+     139,
+     75
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 2
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 32
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "rates",
+    "tax": 3,
+    "science": 7
+   },
+   {
+    "action": "goto",
+    "unit": 142,
+    "to": [
+     142,
+     76
+    ]
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 0
+   },
+   {
+    "action": "build",
+    "city": 14,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 36
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 14,
+    "improvement": 4
+   },
+   {
+    "action": "buy",
+    "city": 14
+   },
+   {
+    "action": "build",
+    "city": 1,
+    "unit_type": 23
+   },
+   {
+    "action": "build",
+    "city": 33,
+    "unit_type": 16
+   },
+   {
+    "action": "build",
+    "city": 25,
+    "unit_type": 23
+   },
+   {
+    "action": "build",
+    "city": 15,
+    "unit_type": 23
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 5
+   },
+   {
+    "action": "road",
+    "unit": 124
+   },
+   {
+    "action": "move",
+    "unit": 234,
+    "to": [
+     145,
+     77
+    ]
+   },
+   {
+    "action": "road",
+    "unit": 234
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 133
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 33
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 16
+   },
+   {
+    "action": "build",
+    "city": 14,
+    "unit_type": 0
+   },
+   {
+    "action": "goto",
+    "unit": 267,
+    "to": [
+     147,
+     74
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 98,
+    "to": [
+     147,
+     74
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 140,
+    "to": [
+     147,
+     74
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 156,
+    "to": [
+     147,
+     74
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 172,
+    "to": [
+     147,
+     74
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 216,
+    "to": [
+     143,
+     73
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 285,
+    "to": [
+     148,
+     74
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 348,
+    "to": [
+     148,
+     74
+    ]
+   },
+   {
+    "action": "build",
+    "city": 1,
+    "unit_type": 23
+   },
+   {
+    "action": "buy",
+    "city": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 1,
+    "improvement": 4
+   },
+   {
+    "action": "work",
+    "city": 1,
+    "square": 11
+   },
+   {
+    "action": "buy",
+    "city": 1
+   },
+   {
+    "action": "goto",
+    "unit": 4,
+    "to": [
+     145,
+     73
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 247,
+    "to": [
+     145,
+     73
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 330,
+    "to": [
+     145,
+     73
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "work",
+    "city": 1,
+    "square": 11
+   },
+   {
+    "action": "build",
+    "city": 1,
+    "unit_type": 16
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "work",
+    "city": 1,
+    "square": 11
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 4,
+    "to": [
+     145,
+     73
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 247,
+    "to": [
+     143,
+     73
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 98
+   },
+   {
+    "action": "fortify",
+    "unit": 140
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 247,
+    "to": [
+     145,
+     73
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 330,
+    "to": [
+     145,
+     73
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 340,
+    "to": [
+     146,
+     74
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 340,
+    "to": [
+     145,
+     73
+    ]
+   },
+   {
+    "answer": 50
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 4,
+    "to": [
+     147,
+     73
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 247,
+    "to": [
+     147,
+     73
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 98,
+    "to": [
+     147,
+     73
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 98
+   },
+   {
+    "action": "move",
+    "unit": 140,
+    "to": [
+     147,
+     73
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 140
+   },
+   {
+    "action": "build",
+    "city": 1,
+    "unit_type": 16
+   },
+   {
+    "action": "build",
+    "city": 34,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 98
+   },
+   {
+    "action": "fortify",
+    "unit": 140
+   },
+   {
+    "action": "build",
+    "city": 14,
+    "unit_type": 16
+   },
+   {
+    "action": "goto",
+    "unit": 216,
+    "to": [
+     143,
+     73
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 267,
+    "to": [
+     143,
+     73
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "buy",
+    "city": 34
+   },
+   {
+    "action": "buy",
+    "city": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 15,
+    "improvement": 4
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 41
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "work",
+    "city": 1,
+    "square": 11
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "work",
+    "city": 1,
+    "square": 11
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "work",
+    "city": 1,
+    "square": 11
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "work",
+    "city": 25,
+    "square": 11
+   },
+   {
+    "action": "work",
+    "city": 25,
+    "square": 11
+   },
+   {
+    "action": "work",
+    "city": 25,
+    "square": 19
+   },
+   {
+    "action": "work",
+    "city": 25,
+    "square": 19
+   },
+   {
+    "action": "rates",
+    "tax": 3,
+    "science": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "disband",
+    "unit": 292
+   },
+   {
+    "action": "work",
+    "city": 25,
+    "square": 11
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 34,
+    "improvement": 4
+   },
+   {
+    "action": "build",
+    "city": 25,
+    "improvement": 4
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   }
+  ]
+ }
+}

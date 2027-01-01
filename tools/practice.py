@@ -125,7 +125,11 @@ def turn_check(p):
             food_box -= 65536
         surplus = city['food'] or 0
         if food_box is not None and (food_box < 0 or food_box + 2 * min(surplus, 0) < 0):
-            cautions.append(f"{label} starvation watch, food {food_box} ({surplus:+d} per turn)")
+            watch = f"{label} starvation watch, food {food_box} ({surplus:+d} per turn)"
+            if food_box >= 0 and food_box + surplus <= 0:
+                blocks.append(watch + ". No food reserve at the current surplus.")
+            else:
+                cautions.append(watch)
         if p.food_rows and food_box is not None and food_box >= 0:
             capacity = (city['size'] + 1) * p.food_rows
             if food_box + 2 * max(surplus, 0) >= capacity:
@@ -135,6 +139,10 @@ def turn_check(p):
                     blocks.append(watch + ". Review the next citizen's mood before growing.")
                 else:
                     cautions.append(watch)
+        build = city['building'] or {}
+        for key, group in (("unit_type", "units"), ("improvement", "improvements")):
+            if key in build and build[key] not in city['can_build'][group]:
+                cautions.append(f"{label} has {build['name']} queued outside its current production choices")
         if city["shields"] is None or city["shields"] > 0:
             continue
         if city["shields"] < 0:
@@ -148,6 +156,10 @@ def turn_check(p):
     beakers = sum(city['science'] or 0 for city in state['cities'])
     line = (f"T{state['turn']} · government {civ['government']} · research {research} "
             f"{civ['research_progress']}/{civ['research_cost']}, {beakers} beakers per turn")
+    if all(city['tax'] is not None and city['upkeep'] is not None for city in state['cities']):
+        balance = sum(city['tax'] - city['upkeep'] for city in state['cities'])
+        if balance < 0:
+            cautions.append(f"Treasury {civ['gold']} gold, city budget {balance:+d} per turn")
     return blocks, "\n".join([line, *blocks, *cautions])
 
 
