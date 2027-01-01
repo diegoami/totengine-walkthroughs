@@ -1,0 +1,4706 @@
+{
+ "practice": true,
+ "source": "ae5-h-32101",
+ "parent": "before-kanesh-ransom",
+ "question": "Keep the Kanesh staging town and equip a mobile response",
+ "summary": "turn 425 1395 B.C. difficulty 2 barbarians 1 gold 226 tax 5 lux 0 sci 5 cities 3 units 16",
+ "visible_sha256": "bba4e255a1ab98405e5fc128c361b92f7649f45b46b7f42283e77b3368596958",
+ "commands": [
+  [
+   "s",
+   "turn 179 2625 B.C. difficulty 2 barbarians 1 gold 316 tax 4 lux 0 sci 6 cities 13 units 19\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n219:Bronze Infantry I 81,17 hp 10/10 civ 0\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "budget",
+   "> budget: {\"gold\": 316, \"tax\": 11, \"upkeep\": 13, \"estimated_net\": -2, \"projected_5_turns\": 306, \"first_priority_build_cost\": 4}\n"
+  ],
+  [
+   "reply {\"answer\":1}",
+   "\n"
+  ],
+  [
+   "revolution 0",
+   "> revolution 0: revolution-started | 0:Palace Guard* 73,15 hp 20/20 mv 0 F\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"government\", \"default\": 2} -> {'answer': 1}\nQUESTION {\"ask\": \"rates\", \"default\": 0, \"luxury\": 0, \"science\": 6, \"tax\": 4} -> {'answer': 0}\n> e:   * civ 0 took Alalakh, 0 gold, razed true\nturn 180 2620 B.C. difficulty 2 barbarians 1 gold 316 tax 4 lux 0 sci 6 cities 12 units 17\n"
+  ],
+  [
+   "s",
+   "turn 180 2620 B.C. difficulty 2 barbarians 1 gold 316 tax 4 lux 0 sci 6 cities 12 units 17\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 3 food +1 sh 4 tax 1 builds School of Scribes 212/80 price None units 1 [Palace,School of Scribes,City Walls]\n9:Ancyra 69,15 size 2 food +1 sh 4 tax 2 builds School of Scribes 172/80 price None units 0 [School of Scribes]\n14:Goreme 70,12 size 2 food +1 sh 3 tax 1 builds School of Scribes 99/80 price None units 1 [School of Scribes]\n15:Kussara 73,19 size 1 food +0 sh 1 tax 1 builds Skirmishers 0/10 price 50 units 3 []\n24:Kanesh 75,17 size 2 food +0 sh 5 tax 0 builds School of Scribes 310/80 price None units 0 [School of Scribes,City Walls]\n25:Alishar 67,13 size 2 food +0 sh 3 tax 0 builds City Walls 81/80 price None units 1 [City Walls]\n26:Melitene 73,11 size 4 food +1 sh 4 tax 1 builds School of Scribes 143/80 price None units 3 [School of Scribes,City Walls]\n46:Karatepe 65,15 size 2 food +0 sh 3 tax 0 builds City Walls 33/80 price 94 units 2 [City Walls]\n47:Senjirli 68,10 size 2 food +0 sh 3 tax 0 builds City Walls 33/80 price 94 units 1 [City Walls]\n48:Tarsus 63,13 size 2 food +0 sh 5 tax 2 builds School of Scribes 209/80 price None units 1 [School of Scribes]\n62:Aleppo 71,9 size 1 food +0 sh 2 tax 1 builds Farmers 36/40 price 8 units 2 []\n63:Carchemish 67,17 size 2 food +0 sh 2 tax 2 builds City Walls 8/80 price 144 units 0 [City Walls]\n"
+  ],
+  [
+   "u Skirmishers",
+   "99:Skirmishers 71,9 hp 10/10 mv 2 F\n5:Skirmishers 73,11 hp 10/10 mv 2\n85:Skirmishers 73,11 hp 10/10 mv 2\n115:Skirmishers* 73,11 hp 10/10 mv 2\n2:Skirmishers* 70,12 hp 10/10 mv 2 F\n64:Skirmishers 63,13 hp 10/10 mv 2\n112:Skirmishers 65,15 hp 10/10 mv 2\n28:Skirmishers 73,17 hp 10/10 mv 2 F\n1:Skirmishers 73,19 hp 10/10 mv 2 F\n25:Skirmishers 73,19 hp 10/10 mv 2\n84:Skirmishers 73,19 hp 10/10 mv 2\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 9, 11, 12, 13, 22, 23, 24, 47, 54, 65, 86, 88], \"gold\": 316, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 300, \"research_progress\": 208, \"researching\": 6, \"science\": 6, \"tax\": 4, \"city_science\": 22, \"research_name\": \"Food Surplus\"}"
+  ],
+  [
+   "g 28 75,17",
+   "> g 28 75,17: goto-set | 28:Skirmishers 75,17 hp 10/10 mv 0\n"
+  ],
+  [
+   "g 25 75,17",
+   "> g 25 75,17: goto-set | 25:Skirmishers 73,17 hp 10/10 mv 0\n"
+  ],
+  [
+   "g 84 75,17",
+   "> g 84 75,17: goto-set | 84:Skirmishers 73,17 hp 10/10 mv 0\n"
+  ],
+  [
+   "build 24 Skirmishers",
+   "> build 24 Skirmishers: prod-set\n"
+  ],
+  [
+   "research-next 87 41",
+   "Research priorities [87, 41]"
+  ],
+  [
+   "e",
+   "> e:   * Kanesh built a unit\nturn 181 2615 B.C. difficulty 2 barbarians 1 gold 314 tax 4 lux 0 sci 6 cities 12 units 18\n"
+  ],
+  [
+   "fort 28",
+   "> fort 28: fortified | 28:Skirmishers 75,17 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 25",
+   "> fort 25: fortified | 25:Skirmishers 73,17 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 84",
+   "> fort 84: fortified | 84:Skirmishers 73,17 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 0's unit attacked at 81,23: won, we lost [\"Early Chariot\"]\nturn 182 2610 B.C. difficulty 2 barbarians 1 gold 312 tax 4 lux 0 sci 6 cities 12 units 17\n"
+  ],
+  [
+   "e",
+   "> e:   * Kanesh built a unit\nturn 183 2605 B.C. difficulty 2 barbarians 1 gold 310 tax 4 lux 0 sci 6 cities 12 units 18\n"
+  ],
+  [
+   "s",
+   "turn 183 2605 B.C. difficulty 2 barbarians 1 gold 310 tax 4 lux 0 sci 6 cities 12 units 18\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 3 food +1 sh 4 tax 1 builds School of Scribes 224/80 price None units 1 [Palace,School of Scribes,City Walls]\n9:Ancyra 69,15 size 2 food +1 sh 4 tax 2 builds School of Scribes 184/80 price None units 0 [School of Scribes]\n14:Goreme 70,12 size 2 food +1 sh 3 tax 1 builds School of Scribes 108/80 price None units 1 [School of Scribes]\n15:Kussara 73,19 size 1 food +0 sh 1 tax 1 builds Skirmishers 3/10 price 16 units 1 []\n24:Kanesh 75,17 size 2 food +0 sh 5 tax 0 builds Skirmishers 0/10 price 50 units 3 [School of Scribes,City Walls]\n25:Alishar 67,13 size 2 food +0 sh 3 tax 0 builds City Walls 90/80 price None units 1 [City Walls]\n26:Melitene 73,11 size 4 food +1 sh 4 tax 1 builds School of Scribes 155/80 price None units 3 [School of Scribes,City Walls]\n46:Karatepe 65,15 size 2 food +0 sh 3 tax 0 builds City Walls 42/80 price 76 units 2 [City Walls]\n47:Senjirli 68,10 size 2 food +0 sh 3 tax 0 builds City Walls 42/80 price 76 units 1 [City Walls]\n48:Tarsus 63,13 size 2 food +0 sh 5 tax 2 builds School of Scribes 224/80 price None units 1 [School of Scribes]\n62:Aleppo 71,9 size 1 food +0 sh 2 tax 1 builds Farmers 42/40 price None units 2 []\n63:Carchemish 67,17 size 2 food +0 sh 2 tax 2 builds City Walls 14/80 price 132 units 0 [City Walls]\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n165:Storm 74,18 hp 10/10 civ 0\n219:Bronze Infantry I 76,18 hp 4/10 civ 0\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 9, 11, 12, 13, 22, 23, 24, 47, 54, 65, 86, 88], \"gold\": 310, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 300, \"research_progress\": 274, \"researching\": 6, \"science\": 6, \"tax\": 4, \"city_science\": 22, \"research_name\": \"Food Surplus\"}"
+  ],
+  [
+   "revolution 0",
+   "> revolution 0: revolution-started | 0:Palace Guard* 73,15 hp 20/20 mv 0 F\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"government\", \"default\": 2} -> {'answer': 2}\nQUESTION {\"ask\": \"rates\", \"default\": 0, \"luxury\": 0, \"science\": 6, \"tax\": 4} -> {'answer': 0}\n> e: \nturn 184 2600 B.C. difficulty 2 barbarians 1 gold 310 tax 4 lux 0 sci 6 cities 12 units 18\n"
+  ],
+  [
+   "e",
+   "Research choices 32 Fishing, 36 Horseback Riding, 41 Leather Armor, 50 Civil Service, 84 Land Trade, 87 The Wheel\nQUESTION {\"ask\": \"research\", \"default\": 32} -> {'answer': 87}\n> e:   * Kanesh built a unit\n  * Discovery(6)\nturn 185 2595 B.C. difficulty 2 barbarians 1 gold 309 tax 4 lux 0 sci 6 cities 12 units 19\n"
+  ],
+  [
+   "e",
+   "> e:   * Kussara built a unit\nturn 186 2590 B.C. difficulty 2 barbarians 1 gold 308 tax 4 lux 0 sci 6 cities 12 units 20\n"
+  ],
+  [
+   "rates 3 7",
+   "> rates 3 7: rates-set\n"
+  ],
+  [
+   "research-next 41 36 27",
+   "Research priorities [41, 36, 27]"
+  ],
+  [
+   "e",
+   "> e:   * Kanesh built a unit\nturn 187 2585 B.C. difficulty 2 barbarians 1 gold 305 tax 3 lux 0 sci 7 cities 12 units 21\n"
+  ],
+  [
+   "e",
+   "> e:   * Goreme grew\nturn 188 2580 B.C. difficulty 2 barbarians 1 gold 302 tax 3 lux 0 sci 7 cities 12 units 21\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 189 2575 B.C. difficulty 2 barbarians 1 gold 299 tax 3 lux 0 sci 7 cities 12 units 21\n"
+  ],
+  [
+   "e",
+   "> e:   * Kanesh built a unit\nturn 190 2570 B.C. difficulty 2 barbarians 1 gold 296 tax 3 lux 0 sci 7 cities 12 units 22\n"
+  ],
+  [
+   "e",
+   "> e:   * Kussara built a unit\nturn 191 2565 B.C. difficulty 2 barbarians 1 gold 293 tax 3 lux 0 sci 7 cities 12 units 23\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 192 2560 B.C. difficulty 2 barbarians 1 gold 290 tax 3 lux 0 sci 7 cities 12 units 23\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 193 2555 B.C. difficulty 2 barbarians 1 gold 287 tax 3 lux 0 sci 7 cities 12 units 23\n"
+  ],
+  [
+   "e",
+   "> e:   * Ancyra grew\n  * Kanesh built a unit\nturn 194 2550 B.C. difficulty 2 barbarians 1 gold 284 tax 3 lux 0 sci 7 cities 12 units 24\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 195 2545 B.C. difficulty 2 barbarians 1 gold 281 tax 3 lux 0 sci 7 cities 12 units 24\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 196 2540 B.C. difficulty 2 barbarians 1 gold 278 tax 3 lux 0 sci 7 cities 12 units 24\n"
+  ],
+  [
+   "e",
+   "Research choices 32 Fishing, 36 Horseback Riding, 41 Leather Armor, 50 Civil Service, 84 Land Trade\nQUESTION {\"ask\": \"research\", \"default\": 32} -> {'answer': 41}\n> e:   * Discovery(87)\nturn 197 2535 B.C. difficulty 2 barbarians 1 gold 275 tax 3 lux 0 sci 7 cities 12 units 24\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 198 2530 B.C. difficulty 2 barbarians 1 gold 272 tax 3 lux 0 sci 7 cities 12 units 24\n"
+  ],
+  [
+   "e",
+   "> e:   * Kanesh built a unit\nturn 199 2525 B.C. difficulty 2 barbarians 1 gold 269 tax 3 lux 0 sci 7 cities 12 units 25\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 200 2520 B.C. difficulty 2 barbarians 1 gold 266 tax 3 lux 0 sci 7 cities 12 units 25\n"
+  ],
+  [
+   "e",
+   "> e:   * Kussara built a unit\nturn 201 2515 B.C. difficulty 2 barbarians 1 gold 263 tax 3 lux 0 sci 7 cities 12 units 26\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 202 2510 B.C. difficulty 2 barbarians 1 gold 260 tax 3 lux 0 sci 7 cities 12 units 26\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 9, 11, 12, 13, 22, 23, 24, 47, 54, 65, 86, 87, 88], \"gold\": 260, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 340, \"research_progress\": 154, \"researching\": 41, \"science\": 7, \"tax\": 3, \"city_science\": 28, \"research_name\": \"Leather Armor\"}"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 3 food +1 sh 4 tax 1 builds School of Scribes 300/80 price None units 1 [Palace,School of Scribes,City Walls]\n9:Ancyra 69,15 size 3 food +0 sh 5 tax 2 builds School of Scribes 269/80 price None units 0 [School of Scribes]\n14:Goreme 70,12 size 3 food +2 sh 4 tax 1 builds School of Scribes 180/80 price None units 1 [School of Scribes]\n15:Kussara 73,19 size 1 food +0 sh 0 tax 1 builds Skirmishers 0/10 price 50 units 4 []\n24:Kanesh 75,17 size 2 food +0 sh 1 tax 0 builds Skirmishers 3/10 price 16 units 8 [School of Scribes,City Walls]\n25:Alishar 67,13 size 2 food +1 sh 3 tax 0 builds City Walls 147/80 price None units 1 [City Walls]\n26:Melitene 73,11 size 4 food +2 sh 3 tax 1 builds School of Scribes 213/80 price None units 3 [School of Scribes,City Walls]\n46:Karatepe 65,15 size 2 food +1 sh 3 tax 0 builds City Walls 99/80 price None units 2 [City Walls]\n47:Senjirli 68,10 size 2 food +1 sh 3 tax 0 builds City Walls 99/80 price None units 1 [City Walls]\n48:Tarsus 63,13 size 2 food +0 sh 7 tax 2 builds School of Scribes 354/80 price None units 1 [School of Scribes]\n62:Aleppo 71,9 size 1 food +0 sh 2 tax 1 builds Farmers 80/40 price None units 2 []\n63:Carchemish 67,17 size 2 food +0 sh 2 tax 1 builds City Walls 52/80 price 56 units 0 [City Walls]\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "research-next 41 36 27",
+   "Research priorities [41, 36, 27]"
+  ],
+  [
+   "u Farmers",
+   "14:Farmers 71,9 hp 20/20 mv 1\n113:Farmers 68,10 hp 20/20 mv 1\n136:Farmers 67,13 hp 20/20 mv 1\n167:Farmers 65,15 hp 20/20 mv 1\n"
+  ],
+  [
+   "u Skirmishers",
+   "99:Skirmishers 71,9 hp 10/10 mv 2 F\n5:Skirmishers 73,11 hp 10/10 mv 2\n85:Skirmishers 73,11 hp 10/10 mv 2\n115:Skirmishers* 73,11 hp 10/10 mv 2\n2:Skirmishers* 70,12 hp 10/10 mv 2 F\n64:Skirmishers 63,13 hp 10/10 mv 2\n112:Skirmishers 65,15 hp 10/10 mv 2\n25:Skirmishers 73,17 hp 10/10 mv 2 F\n84:Skirmishers 73,17 hp 10/10 mv 2 F\n4:Skirmishers 75,17 hp 10/10 mv 2\n18:Skirmishers 75,17 hp 10/10 mv 2\n26:Skirmishers 75,17 hp 10/10 mv 2\n28:Skirmishers 75,17 hp 10/10 mv 2 F\n63:Skirmishers 75,17 hp 10/10 mv 2\n79:Skirmishers 75,17 hp 10/10 mv 2\n81:Skirmishers 75,17 hp 10/10 mv 2\n98:Skirmishers 75,17 hp 10/10 mv 2\n1:Skirmishers* 73,19 hp 10/10 mv 2 F\n56:Skirmishers 73,19 hp 10/10 mv 2\n68:Skirmishers 73,19 hp 10/10 mv 2\n82:Skirmishers 73,19 hp 10/10 mv 2\n"
+  ],
+  [
+   "g 139 79,17",
+   "> g 139 79,17: REFUSED 139 is not there\n"
+  ],
+  [
+   "g 63 79,17",
+   "> g 63 79,17: goto-set | 63:Skirmishers 77,17 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "build 24 Ladder Tower",
+   "> build 24 Ladder Tower: prod-set\n"
+  ],
+  [
+   "improve 36 2",
+   "REFUSED improvement unavailable"
+  ],
+  [
+   "build 48 Ladder Tower",
+   "> build 48 Ladder Tower: prod-set\n"
+  ],
+  [
+   "g 167 60,14",
+   "> g 167 60,14: goto-set | 167:Farmers 63,15 hp 20/20 mv 0 goto\n"
+  ],
+  [
+   "g 113 68,6",
+   "> g 113 68,6: goto-set | 113:Farmers 68,8 hp 20/20 mv 0 goto\n"
+  ],
+  [
+   "g 136 63,17",
+   "> g 136 63,17: goto-set | 136:Farmers 67,15 hp 20/20 mv 0 goto\n"
+  ],
+  [
+   "e",
+   "> e:   * Tarsus built a unit\nturn 203 2505 B.C. difficulty 2 barbarians 1 gold 257 tax 3 lux 0 sci 7 cities 12 units 28\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 204 2500 B.C. difficulty 2 barbarians 1 gold 254 tax 3 lux 0 sci 7 cities 12 units 28\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 205 2495 B.C. difficulty 2 barbarians 1 gold 251 tax 3 lux 0 sci 7 cities 12 units 28\n"
+  ],
+  [
+   "e",
+   "> e:   * Tarsus built a unit\nturn 206 2490 B.C. difficulty 2 barbarians 1 gold 248 tax 3 lux 0 sci 7 cities 12 units 29\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 207 2485 B.C. difficulty 2 barbarians 1 gold 245 tax 3 lux 0 sci 7 cities 12 units 29\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 208 2480 B.C. difficulty 2 barbarians 1 gold 242 tax 3 lux 0 sci 7 cities 12 units 29\n"
+  ],
+  [
+   "e",
+   "Research choices 27 Sickle Sword, 32 Fishing, 36 Horseback Riding, 50 Civil Service, 84 Land Trade\nQUESTION {\"ask\": \"research\", \"default\": 27} -> {'answer': 36}\n> e:   * Tarsus built a unit\n  * Discovery(41)\nturn 209 2475 B.C. difficulty 2 barbarians 1 gold 239 tax 3 lux 0 sci 7 cities 12 units 30\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 210 2470 B.C. difficulty 2 barbarians 1 gold 236 tax 3 lux 0 sci 7 cities 12 units 30\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 211 2465 B.C. difficulty 2 barbarians 1 gold 233 tax 3 lux 0 sci 7 cities 12 units 30\n"
+  ],
+  [
+   "e",
+   "> e:   * Tarsus built a unit\nturn 212 2460 B.C. difficulty 2 barbarians 1 gold 230 tax 3 lux 0 sci 7 cities 12 units 31\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 213 2455 B.C. difficulty 2 barbarians 1 gold 227 tax 3 lux 0 sci 7 cities 12 units 31\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 214 2450 B.C. difficulty 2 barbarians 1 gold 224 tax 3 lux 0 sci 7 cities 12 units 31\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 215 2445 B.C. difficulty 2 barbarians 1 gold 221 tax 3 lux 0 sci 7 cities 12 units 31\n"
+  ],
+  [
+   "e",
+   "> e:   * Tarsus built a unit\nturn 216 2440 B.C. difficulty 2 barbarians 1 gold 218 tax 3 lux 0 sci 7 cities 12 units 32\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event message recorded in play.\nturn 217 2435 B.C. difficulty 2 barbarians 1 gold 215 tax 3 lux 0 sci 7 cities 12 units 32\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 218 2430 B.C. difficulty 2 barbarians 1 gold 212 tax 3 lux 0 sci 7 cities 12 units 32\n"
+  ],
+  [
+   "e",
+   "> e:   * Kanesh built a unit\nturn 219 2425 B.C. difficulty 2 barbarians 1 gold 209 tax 3 lux 0 sci 7 cities 12 units 33\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event introduces a Kaskan attack.\n  * Hattusas grew\n  * Tarsus built a unit\nturn 220 2420 B.C. difficulty 2 barbarians 1 gold 206 tax 3 lux 0 sci 7 cities 12 units 34\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 0's unit attacked at 73,11: won, we lost [\"Skirmishers\"]\n  * civ 0's unit attacked at 73,11: won, we lost [\"Skirmishers\"]\n  * Melitene grew\nturn 221 2415 B.C. difficulty 2 barbarians 1 gold 203 tax 3 lux 0 sci 7 cities 12 units 32\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"ransom\", \"city\": 26, \"default\": 0, \"gold\": 125} -> {'answer': 0}\n> e:   * Scenario event reports the Hittite response to the Kaskans.\n  * civ 0's unit attacked at 73,11: won, we lost [\"Skirmishers\"]\n  * civ 0 took Melitene, 33 gold, razed false\n  * Lost with Melitene: Skirmishers.\nturn 222 2410 B.C. difficulty 2 barbarians 1 gold 167 tax 3 lux 0 sci 7 cities 11 units 32\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 9, 11, 12, 13, 22, 23, 24, 41, 47, 54, 65, 86, 87, 88], \"gold\": 167, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 396, \"research_progress\": 383, \"researching\": 36, \"science\": 7, \"tax\": 3, \"city_science\": 27, \"research_name\": \"Horseback Riding\"}"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 4 food +0 sh 6 tax 1 builds School of Scribes 386/80 price None units 3 [Palace,School of Scribes,City Walls]\n9:Ancyra 69,15 size 3 food +0 sh 5 tax 2 builds School of Scribes 369/80 price None units 0 [School of Scribes]\n14:Goreme 70,12 size 3 food +2 sh 4 tax 1 builds School of Scribes 260/80 price None units 1 [School of Scribes]\n15:Kussara 73,19 size 1 food +0 sh 0 tax 1 builds Skirmishers 0/10 price 50 units 4 []\n24:Kanesh 75,17 size 2 food +0 sh 0 tax 0 builds Ladder Tower 0/20 price 120 units 8 [School of Scribes,City Walls]\n25:Alishar 67,13 size 2 food +1 sh 3 tax 0 builds City Walls 207/80 price None units 0 [City Walls]\n46:Karatepe 65,15 size 2 food +1 sh 3 tax 0 builds City Walls 159/80 price None units 1 [City Walls]\n47:Senjirli 68,10 size 2 food +1 sh 3 tax 0 builds City Walls 159/80 price None units 0 [City Walls]\n48:Tarsus 63,13 size 2 food +0 sh 4 tax 2 builds Ladder Tower 8/20 price 31 units 7 [School of Scribes]\n62:Aleppo 71,9 size 1 food +0 sh 2 tax 1 builds Farmers 120/40 price None units 1 []\n63:Carchemish 67,17 size 2 food +0 sh 2 tax 1 builds City Walls 92/80 price None units 0 [City Walls]\n"
+  ],
+  [
+   "u Ladder",
+   "30:Ladder Tower 63,13 hp 10/10 mv 1\n70:Ladder Tower 63,13 hp 10/10 mv 1\n71:Ladder Tower 63,13 hp 10/10 mv 1\n92:Ladder Tower 63,13 hp 10/10 mv 1\n130:Ladder Tower 63,13 hp 10/10 mv 1\n231:Ladder Tower 63,13 hp 10/10 mv 1\n142:Ladder Tower 75,17 hp 10/10 mv 1\n"
+  ],
+  [
+   "f",
+   "324:Bronze Infantry II* 73,9 hp 14/20 civ 0\n36:Warriors 66,10 hp 10/10 civ 0\n323:Bronze Infantry II* 73,11 hp 20/20 civ 0\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "research-next 27 29 18",
+   "Research priorities [27, 29, 18]"
+  ],
+  [
+   "found 167",
+   "QUESTION {\"ask\": \"city_name\", \"default\": 1, \"text\": \"Ugarit\"} -> {'answer': 1}\n> found 167: None\n"
+  ],
+  [
+   "found 113",
+   "QUESTION {\"ask\": \"city_name\", \"default\": 1, \"text\": \"Kadesh\"} -> {'answer': 1}\n> found 113: None\n"
+  ],
+  [
+   "found 136",
+   "QUESTION {\"ask\": \"city_name\", \"default\": 1, \"text\": \"Hamath\"} -> {'answer': 1}\n> found 136: None\n"
+  ],
+  [
+   "g 64 63,17",
+   "> g 64 63,17: goto-set | 64:Skirmishers 63,15 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 112 60,14",
+   "> g 112 60,14: goto-set | 112:Skirmishers 61,15 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 99 68,6",
+   "> g 99 68,6: REFUSED 99 is not there\n"
+  ],
+  [
+   "g 63 81,23",
+   "> g 63 81,23: goto-set | 63:Skirmishers 80,20 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "build 24 Early Chariot",
+   "> build 24 Early Chariot: prod-set\n"
+  ],
+  [
+   "build 48 Early Chariot",
+   "> build 48 Early Chariot: prod-set\n"
+  ],
+  [
+   "e",
+   "Research choices 27 Sickle Sword, 32 Fishing, 33 Improved Harness, 50 Civil Service, 84 Land Trade\nQUESTION {\"ask\": \"research\", \"default\": 27} -> {'answer': 27}\n> e:   * civ 0 took Aleppo, 0 gold, razed true\n  * Discovery(36)\nturn 223 2405 B.C. difficulty 2 barbarians 1 gold 165 tax 3 lux 0 sci 7 cities 13 units 28\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 224 2400 B.C. difficulty 2 barbarians 1 gold 162 tax 3 lux 0 sci 7 cities 13 units 28\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 225 2395 B.C. difficulty 2 barbarians 1 gold 159 tax 3 lux 0 sci 7 cities 13 units 28\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 0's unit attacked at 70,12: won, we lost [\"Skirmishers\"]\n  * Tarsus built a unit\nturn 226 2390 B.C. difficulty 2 barbarians 1 gold 156 tax 3 lux 0 sci 7 cities 13 units 28\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"ransom\", \"city\": 14, \"default\": 0, \"gold\": 76} -> {'answer': 0}\n> e:   * Goreme grew\n  * civ 0 took Goreme, 17 gold, razed false\nturn 227 2385 B.C. difficulty 2 barbarians 1 gold 136 tax 3 lux 0 sci 7 cities 12 units 28\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 228 2380 B.C. difficulty 2 barbarians 1 gold 133 tax 3 lux 0 sci 7 cities 12 units 28\n"
+  ],
+  [
+   "e",
+   "> e:   * Kadesh built a unit\n  * Ugarit built a unit\nturn 229 2375 B.C. difficulty 2 barbarians 1 gold 130 tax 3 lux 0 sci 7 cities 12 units 30\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 230 2370 B.C. difficulty 2 barbarians 1 gold 127 tax 3 lux 0 sci 7 cities 12 units 30\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 231 2365 B.C. difficulty 2 barbarians 1 gold 124 tax 3 lux 0 sci 7 cities 12 units 30\n"
+  ],
+  [
+   "e",
+   "> e:   * Hamath built a unit\nturn 232 2360 B.C. difficulty 2 barbarians 1 gold 121 tax 3 lux 0 sci 7 cities 12 units 31\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 233 2355 B.C. difficulty 2 barbarians 1 gold 118 tax 3 lux 0 sci 7 cities 12 units 31\n"
+  ],
+  [
+   "e",
+   "> e:   * Senjirli grew\n  * Karatepe grew\n  * Alishar grew\nturn 234 2350 B.C. difficulty 2 barbarians 1 gold 116 tax 3 lux 0 sci 7 cities 12 units 31\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 235 2345 B.C. difficulty 2 barbarians 1 gold 114 tax 3 lux 0 sci 7 cities 12 units 31\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"emissary\", \"civ\": 6, \"default\": 0, \"gold\": 0, \"section\": \"EMISSARY\"} -> {'answer': 1}\n[235] civ 6: TAKECIV0 0 -> no\nQUESTION {\"ask\": \"emissary\", \"civ\": 6, \"default\": 0, \"gold\": 0, \"section\": \"TAKECIV0\"} -> {'answer': 0}\n> e:   * civ 6 says REJECT0 0 About { civ: None, advance: None, offered: None, rows: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }\n  * Kadesh built a unit\n  * Ugarit built a unit\n  * Tarsus built a unit\nturn 236 2340 B.C. difficulty 2 barbarians 1 gold 112 tax 3 lux 0 sci 7 cities 12 units 34\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Swordsmen attacked at 60,14: beaten off, we lost []\nturn 237 2335 B.C. difficulty 2 barbarians 1 gold 110 tax 3 lux 0 sci 7 cities 12 units 34\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 238 2330 B.C. difficulty 2 barbarians 1 gold 108 tax 3 lux 0 sci 7 cities 12 units 34\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 239 2325 B.C. difficulty 2 barbarians 1 gold 106 tax 3 lux 0 sci 7 cities 12 units 34\n"
+  ],
+  [
+   "e",
+   "Research choices 16 Use of Tin, 29 Ranged Fire Tactics, 32 Fishing, 33 Improved Harness, 50 Civil Service, 84 Land Trade\nQUESTION {\"ask\": \"research\", \"default\": 16} -> {'answer': 16}\n> e:   * Discovery(27)\nturn 240 2320 B.C. difficulty 2 barbarians 1 gold 104 tax 3 lux 0 sci 7 cities 12 units 34\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 241 2315 B.C. difficulty 2 barbarians 1 gold 102 tax 3 lux 0 sci 7 cities 12 units 34\n"
+  ],
+  [
+   "e",
+   "> e:   * Hamath built a unit\nturn 242 2310 B.C. difficulty 2 barbarians 1 gold 100 tax 3 lux 0 sci 7 cities 12 units 35\n"
+  ],
+  [
+   "s",
+   "turn 242 2310 B.C. difficulty 2 barbarians 1 gold 100 tax 3 lux 0 sci 7 cities 12 units 35\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}, {\"civ\": 6, \"name\": \"Greeks\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 9, 11, 12, 13, 22, 23, 24, 27, 36, 41, 47, 54, 65, 86, 87, 88], \"gold\": 100, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 480, \"research_progress\": 51, \"researching\": 16, \"science\": 7, \"tax\": 3, \"city_science\": 24, \"research_name\": \"Use of Tin\"}"
+  ],
+  [
+   "u Chariot",
+   "62:Early Chariot 63,13 hp 10/10 mv 3\n246:Early Chariot 63,13 hp 10/10 mv 3\n220:Chariot II 73,15 hp 10/10 mv 4\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 4 food +0 sh 6 tax 1 builds School of Scribes 506/80 price None units 3 [Palace,School of Scribes,City Walls]\n9:Ancyra 69,15 size 3 food +0 sh 5 tax 2 builds School of Scribes 469/80 price None units 0 [School of Scribes]\n15:Kussara 73,19 size 1 food +0 sh 0 tax 1 builds Skirmishers 0/10 price 50 units 4 []\n24:Kanesh 75,17 size 2 food +0 sh 0 tax 0 builds Early Chariot 0/20 price 120 units 8 [School of Scribes,City Walls]\n25:Alishar 67,13 size 3 food +1 sh 4 tax 0 builds City Walls 276/80 price None units 0 [City Walls]\n46:Karatepe 65,15 size 3 food +1 sh 3 tax 1 builds City Walls 219/80 price None units 0 [City Walls]\n47:Senjirli 68,10 size 3 food +1 sh 4 tax 0 builds City Walls 228/80 price None units 0 [City Walls]\n48:Tarsus 63,13 size 2 food +0 sh 1 tax 2 builds Early Chariot 6/20 price 37 units 8 [School of Scribes]\n63:Carchemish 67,17 size 2 food +0 sh 2 tax 1 builds City Walls 132/80 price None units 0 [City Walls]\n99:Ugarit 60,14 size 1 food +2 sh 3 tax 0 builds Spearmen 18/20 price 4 units 3 []\n100:Kadesh 68,6 size 1 food +1 sh 3 tax 0 builds Spearmen 18/20 price 4 units 2 []\n101:Hamath 63,17 size 1 food +1 sh 2 tax 0 builds Spearmen 0/20 price 120 units 3 []\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n329:Horsemen 58,12 hp 10/10 civ 6\n324:Bronze Infantry II* 70,12 hp 20/20 civ 0\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "research-next 29 18 91",
+   "Research priorities [29, 18, 91]"
+  ],
+  [
+   "g 30 73,11",
+   "> g 30 73,11: goto-set | 30:Ladder Tower 65,13 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 70 73,11",
+   "> g 70 73,11: goto-set | 70:Ladder Tower 65,13 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 71 73,11",
+   "> g 71 73,11: goto-set | 71:Ladder Tower 65,13 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 92 73,11",
+   "> g 92 73,11: goto-set | 92:Ladder Tower 65,13 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 231 73,11",
+   "> g 231 73,11: goto-set | 231:Ladder Tower 65,13 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 142 73,11",
+   "> g 142 73,11: goto-set | 142:Ladder Tower 75,15 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 28 73,11",
+   "> g 28 73,11: goto-set | 28:Skirmishers 75,15 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "build 48 Early Chariot",
+   "> build 48 Early Chariot: prod-set\n"
+  ],
+  [
+   "u Chariot",
+   "62:Early Chariot 63,13 hp 10/10 mv 3\n246:Early Chariot 63,13 hp 10/10 mv 3\n220:Chariot II 73,15 hp 10/10 mv 4\n"
+  ],
+  [
+   "improve 15 8",
+   "prod-set"
+  ],
+  [
+   "buy 15",
+   "> buy 15: REFUSED not enough treasury\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Horsemen attacked at 60,14: beaten off, we lost []\n  * Ugarit grew\n  * Kadesh built a unit\n  * Ugarit built a unit\nturn 243 2305 B.C. difficulty 2 barbarians 1 gold 98 tax 3 lux 0 sci 7 cities 12 units 37\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 244 2300 B.C. difficulty 2 barbarians 1 gold 96 tax 3 lux 0 sci 7 cities 12 units 37\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 245 2295 B.C. difficulty 2 barbarians 1 gold 94 tax 3 lux 0 sci 7 cities 12 units 37\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 246 2290 B.C. difficulty 2 barbarians 1 gold 92 tax 3 lux 0 sci 7 cities 12 units 37\n"
+  ],
+  [
+   "e",
+   "> e:   * Ugarit built a unit\nturn 247 2285 B.C. difficulty 2 barbarians 1 gold 90 tax 3 lux 0 sci 7 cities 12 units 38\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 248 2280 B.C. difficulty 2 barbarians 1 gold 88 tax 3 lux 0 sci 7 cities 12 units 38\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 249 2275 B.C. difficulty 2 barbarians 1 gold 86 tax 3 lux 0 sci 7 cities 12 units 38\n"
+  ],
+  [
+   "e",
+   "> e:   * Kadesh built a unit\nturn 250 2270 B.C. difficulty 2 barbarians 1 gold 84 tax 3 lux 0 sci 7 cities 12 units 39\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 251 2265 B.C. difficulty 2 barbarians 1 gold 82 tax 3 lux 0 sci 7 cities 12 units 39\n"
+  ],
+  [
+   "e",
+   "> e:   * Hamath built a unit\n  * Ugarit built a unit\nturn 252 2260 B.C. difficulty 2 barbarians 1 gold 80 tax 3 lux 0 sci 7 cities 12 units 41\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 253 2255 B.C. difficulty 2 barbarians 1 gold 78 tax 3 lux 0 sci 7 cities 12 units 41\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 254 2250 B.C. difficulty 2 barbarians 1 gold 76 tax 3 lux 0 sci 7 cities 12 units 41\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 255 2245 B.C. difficulty 2 barbarians 1 gold 74 tax 3 lux 0 sci 7 cities 12 units 41\n"
+  ],
+  [
+   "e",
+   "> e:   * Tarsus built a unit\nturn 256 2240 B.C. difficulty 2 barbarians 1 gold 72 tax 3 lux 0 sci 7 cities 12 units 42\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 257 2235 B.C. difficulty 2 barbarians 1 gold 70 tax 3 lux 0 sci 7 cities 12 units 42\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 258 2230 B.C. difficulty 2 barbarians 1 gold 68 tax 3 lux 0 sci 7 cities 12 units 42\n"
+  ],
+  [
+   "e",
+   "> e:   * Ugarit built a unit\nturn 259 2225 B.C. difficulty 2 barbarians 1 gold 66 tax 3 lux 0 sci 7 cities 12 units 43\n"
+  ],
+  [
+   "e",
+   "Research choices 8 Bronze Age, 29 Ranged Fire Tactics, 32 Fishing, 33 Improved Harness, 50 Civil Service, 84 Land Trade\nQUESTION {\"ask\": \"research\", \"default\": 8} -> {'answer': 29}\n> e:   * Kadesh built a unit\n  * Discovery(16)\nturn 260 2220 B.C. difficulty 2 barbarians 1 gold 64 tax 3 lux 0 sci 7 cities 12 units 44\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 261 2215 B.C. difficulty 2 barbarians 1 gold 62 tax 3 lux 0 sci 7 cities 12 units 44\n"
+  ],
+  [
+   "e",
+   "> e:   * Hamath built a unit\nturn 262 2210 B.C. difficulty 2 barbarians 1 gold 60 tax 3 lux 0 sci 7 cities 12 units 45\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 9, 11, 12, 13, 16, 22, 23, 24, 27, 36, 41, 47, 54, 65, 86, 87, 88], \"gold\": 60, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 504, \"research_progress\": 51, \"researching\": 29, \"science\": 7, \"tax\": 3, \"city_science\": 24, \"research_name\": \"Ranged Fire Tactics\"}"
+  ],
+  [
+   "victory",
+   "> victory: {\"turn\": 262, \"remaining\": 442, \"thresholds\": {\"decisive_defeat\": 1, \"decisive_victory\": 7, \"marginal_defeat\": 3, \"marginal_victory\": 5, \"protagonist\": null}, \"held\": 1, \"target\": 5, \"margin\": -4, \"required\": 4, \"available_upper_bound\": 7, \"advice\": \"gain points\"}\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 4 food +0 sh 6 tax 1 builds School of Scribes 626/80 price None units 3 [Palace,School of Scribes,City Walls]\n9:Ancyra 69,15 size 3 food +0 sh 5 tax 2 builds School of Scribes 569/80 price None units 0 [School of Scribes]\n15:Kussara 73,19 size 1 food +0 sh 0 tax 1 builds City Walls 0/80 price 320 units 4 []\n24:Kanesh 75,17 size 2 food +0 sh 0 tax 0 builds Early Chariot 0/20 price 120 units 6 [School of Scribes,City Walls]\n25:Alishar 67,13 size 3 food +1 sh 4 tax 0 builds City Walls 356/80 price None units 0 [City Walls]\n46:Karatepe 65,15 size 3 food +1 sh 3 tax 1 builds City Walls 279/80 price None units 0 [City Walls]\n47:Senjirli 68,10 size 3 food +1 sh 4 tax 0 builds City Walls 308/80 price None units 0 [City Walls]\n48:Tarsus 63,13 size 2 food +0 sh 0 tax 2 builds Early Chariot 0/20 price 120 units 4 [School of Scribes]\n63:Carchemish 67,17 size 2 food +0 sh 2 tax 1 builds City Walls 172/80 price None units 0 [City Walls]\n99:Ugarit 60,14 size 2 food +1 sh 2 tax 0 builds Spearmen 6/20 price 37 units 7 []\n100:Kadesh 68,6 size 1 food +1 sh 1 tax 0 builds Spearmen 2/20 price 52 units 5 []\n101:Hamath 63,17 size 1 food +1 sh 1 tax 0 builds Spearmen 0/20 price 120 units 5 []\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n323:Bronze Infantry II* 73,11 hp 20/20 civ 0\n324:Bronze Infantry II* 70,12 hp 20/20 civ 0\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "research-next 29 18 91",
+   "Research priorities [29, 18, 91]"
+  ],
+  [
+   "g 220 71,11",
+   "> g 220 71,11: goto-set | 220:Chariot II 72,12 hp 10/10 mv 2\n"
+  ],
+  [
+   "g 62 71,11",
+   "> g 62 71,11: goto-set | 62:Early Chariot 69,13 hp 10/10 mv 0\n"
+  ],
+  [
+   "g 246 71,11",
+   "> g 246 71,11: goto-set | 246:Early Chariot 69,13 hp 10/10 mv 0\n"
+  ],
+  [
+   "u Ladder",
+   "130:Ladder Tower 63,13 hp 10/10 mv 1\n30:Ladder Tower 69,13 hp 10/10 mv 1\n70:Ladder Tower 69,13 hp 10/10 mv 1\n71:Ladder Tower 69,13 hp 10/10 mv 1\n92:Ladder Tower 69,13 hp 10/10 mv 1\n231:Ladder Tower 69,13 hp 10/10 mv 1\n142:Ladder Tower 73,13 hp 10/10 mv 1\n"
+  ],
+  [
+   "C",
+   "13:Khorsabad 103,33 size 2 civ 3\n14:Goreme 70,12 size 3 civ 0\n26:Melitene 73,11 size 4 civ 0\n"
+  ],
+  [
+   "b 73 11 5",
+   "     63  65  67  69  71  73  75  77  79  81  83  \n  6:       h   @5  h   h                       \n  7:     h   p   p   p   h                       \n  8:       p   p   p   p   p%                  \n  9:     p   p   p   p   p%  p%                  \n 10:   p   p!w @0  p   p%  h   p%              \n 11: p   g   h   p   p%  #01 g   h               \n 12:   h   h   p   #01 pC  p   p   h           \n 13: @2  p   @0  pL7 p%  gS2 p   p   p           \n 14:   h   p   p   p%  p   h   f   p   h       \n 15: p   @0  p   @0  g   @2  h   h   h   h       \n 16:   h   pS  p%  p   p   f   h   h   f   p   \n"
+  ],
+  [
+   "e",
+   "> e:   * Hamath grew\n  * Kadesh grew\nturn 263 2205 B.C. difficulty 2 barbarians 1 gold 58 tax 3 lux 0 sci 7 cities 12 units 45\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 264 2200 B.C. difficulty 2 barbarians 1 gold 56 tax 3 lux 0 sci 7 cities 12 units 45\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 265 2195 B.C. difficulty 2 barbarians 1 gold 54 tax 3 lux 0 sci 7 cities 12 units 45\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 266 2190 B.C. difficulty 2 barbarians 1 gold 52 tax 3 lux 0 sci 7 cities 12 units 45\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 267 2185 B.C. difficulty 2 barbarians 1 gold 50 tax 3 lux 0 sci 7 cities 12 units 45\n"
+  ],
+  [
+   "e",
+   "> e:   * Kadesh built a unit\nturn 268 2180 B.C. difficulty 2 barbarians 1 gold 48 tax 3 lux 0 sci 7 cities 12 units 46\n"
+  ],
+  [
+   "u Ladder",
+   "130:Ladder Tower 63,13 hp 10/10 mv 1\n30:Ladder Tower 69,13 hp 10/10 mv 1\n70:Ladder Tower 69,13 hp 10/10 mv 1\n71:Ladder Tower 69,13 hp 10/10 mv 1\n92:Ladder Tower 69,13 hp 10/10 mv 1\n231:Ladder Tower 69,13 hp 10/10 mv 1\n142:Ladder Tower 73,13 hp 10/10 mv 1\n"
+  ],
+  [
+   "u Chariot",
+   "220:Chariot II 72,12 hp 10/10 mv 4\n14:Early Chariot 63,13 hp 10/10 mv 3\n62:Early Chariot 69,13 hp 10/10 mv 3\n246:Early Chariot 69,13 hp 10/10 mv 3\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n323:Bronze Infantry II* 73,11 hp 20/20 civ 0\n324:Bronze Infantry II* 70,12 hp 20/20 civ 0\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 4 food +0 sh 6 tax 1 builds School of Scribes 662/80 price None units 2 [Palace,School of Scribes,City Walls]\n9:Ancyra 69,15 size 3 food +0 sh 5 tax 2 builds School of Scribes 599/80 price None units 0 [School of Scribes]\n15:Kussara 73,19 size 1 food +0 sh 0 tax 1 builds City Walls 0/80 price 320 units 4 []\n24:Kanesh 75,17 size 2 food +0 sh 0 tax 0 builds Early Chariot 0/20 price 120 units 6 [School of Scribes,City Walls]\n25:Alishar 67,13 size 3 food +1 sh 4 tax 0 builds City Walls 380/80 price None units 0 [City Walls]\n46:Karatepe 65,15 size 3 food +1 sh 3 tax 1 builds City Walls 297/80 price None units 0 [City Walls]\n47:Senjirli 68,10 size 3 food +1 sh 4 tax 0 builds City Walls 332/80 price None units 0 [City Walls]\n48:Tarsus 63,13 size 2 food +0 sh 0 tax 2 builds Early Chariot 0/20 price 120 units 2 [School of Scribes]\n63:Carchemish 67,17 size 2 food +0 sh 2 tax 1 builds City Walls 184/80 price None units 0 [City Walls]\n99:Ugarit 60,14 size 2 food +1 sh 2 tax 0 builds Spearmen 18/20 price 4 units 7 []\n100:Kadesh 68,6 size 2 food +0 sh 2 tax 0 builds Spearmen 0/20 price 120 units 6 []\n101:Hamath 63,17 size 2 food +0 sh 2 tax 0 builds Spearmen 12/20 price 19 units 5 []\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 9, 11, 12, 13, 16, 22, 23, 24, 27, 36, 41, 47, 54, 65, 86, 87, 88], \"gold\": 48, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 504, \"research_progress\": 195, \"researching\": 29, \"science\": 7, \"tax\": 3, \"city_science\": 24, \"research_name\": \"Ranged Fire Tactics\"}"
+  ],
+  [
+   "b 73 11 5",
+   "     63  65  67  69  71  73  75  77  79  81  83  \n  6:       h   @6  h   h                       \n  7:     h   p   p   p   h                       \n  8:       p   p   p   p   p%                  \n  9:     p   p   p   p   p%  p%                  \n 10:   p   p!w @0  p   p%  h   p%              \n 11: p   g   h   p   p%  #01 g   h               \n 12:   h   h   p   #01 pC  p   p   h           \n 13: @2  p   @0  pL7 p%  gS2 p   p   p           \n 14:   h   p   p   p%  p   h   f   p   h       \n 15: p   @0  p   @0  g   @2  h   h   h   h       \n 16:   h   pS  p%  p   p   f   h   h   f   p   \n"
+  ],
+  [
+   "u Ladder",
+   "130:Ladder Tower 63,13 hp 10/10 mv 1\n30:Ladder Tower 69,13 hp 10/10 mv 1\n70:Ladder Tower 69,13 hp 10/10 mv 1\n71:Ladder Tower 69,13 hp 10/10 mv 1\n92:Ladder Tower 69,13 hp 10/10 mv 1\n231:Ladder Tower 69,13 hp 10/10 mv 1\n142:Ladder Tower 73,13 hp 10/10 mv 1\n"
+  ],
+  [
+   "u Chariot",
+   "220:Chariot II 72,12 hp 10/10 mv 4\n14:Early Chariot 63,13 hp 10/10 mv 3\n62:Early Chariot 69,13 hp 10/10 mv 3\n246:Early Chariot 69,13 hp 10/10 mv 3\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n323:Bronze Infantry II* 73,11 hp 20/20 civ 0\n324:Bronze Infantry II* 70,12 hp 20/20 civ 0\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "odds 220 70,12",
+   "> odds 220 70,12: {\"unit\": 220, \"target\": [70, 12], \"seen\": [324], \"win_estimate\": 0.0, \"adjacent\": true, \"moves_left\": 16, \"stack_mates\": [], \"walls\": false, \"defender_estimate\": 324, \"attack\": 40, \"defence\": 54, \"firepower\": [1, 2], \"mean_hp_if_won\": 2.62, \"mean_hp_lost\": 10.0, \"veteran\": false, \"defender_veteran\": true, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "research-next 18 91",
+   "Research priorities [18, 91]"
+  ],
+  [
+   "g 220 71,13",
+   "> g 220 71,13: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "g 142 71,13",
+   "> g 142 71,13: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "g 30 71,13",
+   "> g 30 71,13: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "g 70 71,13",
+   "> g 70 71,13: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "g 71 71,13",
+   "> g 71 71,13: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "g 92 71,13",
+   "> g 92 71,13: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "g 231 71,13",
+   "> g 231 71,13: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "g 62 71,13",
+   "> g 62 71,13: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "g 246 71,13",
+   "> g 246 71,13: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "buy 99",
+   "> buy 99: production-bought\n"
+  ],
+  [
+   "rates 4 6",
+   "> rates 4 6: rates-set\n"
+  ],
+  [
+   "e",
+   "> e:   * Ugarit built a unit\nturn 269 2175 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 47\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 270 2170 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 47\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 271 2165 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 47\n"
+  ],
+  [
+   "e",
+   "> e:   * Hamath built a unit\nturn 272 2160 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 48\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 273 2155 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 48\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 274 2150 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 48\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 275 2145 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 48\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 276 2140 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 48\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 277 2135 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 48\n"
+  ],
+  [
+   "e",
+   "> e:   * Kadesh built a unit\nturn 278 2130 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 49\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 279 2125 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 49\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 280 2120 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 49\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 281 2115 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 49\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 282 2110 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 49\n"
+  ],
+  [
+   "e",
+   "Research choices 8 Bronze Age, 18 Fortifications, 32 Fishing, 33 Improved Harness, 50 Civil Service, 84 Land Trade, 90 Horseback Archery\nQUESTION {\"ask\": \"research\", \"default\": 8} -> {'answer': 18}\n> e:   * Discovery(29)\nturn 283 2105 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 49\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 284 2100 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 49\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 285 2095 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 49\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 286 2090 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 49\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 287 2085 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 49\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event reports steppe horsemen moving south.\nturn 288 2080 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 49\n"
+  ],
+  [
+   "s",
+   "turn 288 2080 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 49\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}, {\"civ\": 6, \"name\": \"Greeks\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 9, 11, 12, 13, 16, 22, 23, 24, 27, 29, 36, 41, 47, 54, 65, 86, 87, 88], \"gold\": 44, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 528, \"research_progress\": 130, \"researching\": 18, \"science\": 6, \"tax\": 4, \"city_science\": 22, \"research_name\": \"Fortifications\"}"
+  ],
+  [
+   "u Ladder",
+   "130:Ladder Tower 63,13 hp 10/10 mv 1\n30:Ladder Tower 69,13 hp 10/10 mv 1\n70:Ladder Tower 69,13 hp 10/10 mv 1\n71:Ladder Tower 69,13 hp 10/10 mv 1\n92:Ladder Tower 69,13 hp 10/10 mv 1\n231:Ladder Tower 69,13 hp 10/10 mv 1\n142:Ladder Tower 73,13 hp 10/10 mv 1\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n323:Bronze Infantry II* 73,11 hp 20/20 civ 0\n324:Bronze Infantry II* 70,12 hp 20/20 civ 0\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "odds 30 70,12",
+   "> odds 30 70,12: {\"unit\": 30, \"target\": [70, 12], \"seen\": [324], \"win_estimate\": 0.0001, \"adjacent\": true, \"moves_left\": 4, \"stack_mates\": [62, 70, 71, 92, 231, 246], \"walls\": false, \"defender_estimate\": 324, \"attack\": 32, \"defence\": 36, \"firepower\": [1, 2], \"mean_hp_if_won\": 2.71, \"mean_hp_lost\": 10.0, \"veteran\": false, \"defender_veteran\": true, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "s",
+   "turn 288 2080 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 49\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}, {\"civ\": 6, \"name\": \"Greeks\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 9, 11, 12, 13, 16, 22, 23, 24, 27, 29, 36, 41, 47, 54, 65, 86, 87, 88], \"gold\": 44, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 528, \"research_progress\": 130, \"researching\": 18, \"science\": 6, \"tax\": 4, \"city_science\": 22, \"research_name\": \"Fortifications\"}"
+  ],
+  [
+   "u Ladder",
+   "130:Ladder Tower 63,13 hp 10/10 mv 1\n30:Ladder Tower 69,13 hp 10/10 mv 1\n70:Ladder Tower 69,13 hp 10/10 mv 1\n71:Ladder Tower 69,13 hp 10/10 mv 1\n92:Ladder Tower 69,13 hp 10/10 mv 1\n231:Ladder Tower 69,13 hp 10/10 mv 1\n142:Ladder Tower 73,13 hp 10/10 mv 1\n"
+  ],
+  [
+   "b 73 11 5",
+   "     63  65  67  69  71  73  75  77  79  81  83  \n  6:       h   @7  h   h                       \n  7:     h   p   p   p   h                       \n  8:       p   p   p   p   p%                  \n  9:     p   p   p   p   p%  p%                  \n 10:   p   p!w @0  p   p%  h   p%              \n 11: p   g   h   p   p%  #01 g   h               \n 12:   h   h   p   #01 pC  p   p   h           \n 13: @2  p   @0  pL7 p%  gS2 p   p   p           \n 14:   h   p   p   p%  p   h   f   p   h       \n 15: p   @0  p   @0  g   @2  h   h   h   h       \n 16:   h   pS  p%  p   p   f   h   h   f   p   \n"
+  ],
+  [
+   "garrisons",
+   "> garrisons: {\"city\": \"Hattusas\", \"index\": 0, \"points\": 1, \"defenders\": [0], \"need\": 4, \"short\": 3, \"threats\": [165, 323, 324], \"spare\": [], \"shield_estimate\": 6.0, \"other\": [268], \"counterattack\": []}\n{\"city\": \"Ancyra\", \"index\": 9, \"points\": 0, \"defenders\": [], \"need\": 3, \"short\": 3, \"threats\": [165, 323, 324], \"spare\": [], \"shield_estimate\": 0, \"other\": [], \"counterattack\": []}\n{\"city\": \"Alishar\", \"index\": 25, \"points\": 0, \"defenders\": [], \"need\": 3, \"short\": 3, \"threats\": [165, 323, 324], \"spare\": [], \"shield_estimate\": 0, \"other\": [], \"counterattack\": []}\n{\"city\": \"Senjirli\", \"index\": 47, \"points\": 0, \"defenders\": [], \"need\": 3, \"short\": 3, \"threats\": [165, 323, 324], \"spare\": [], \"shield_estimate\": 0, \"other\": [], \"counterattack\": []}\n{\"city\": \"Karatepe\", \"index\": 46, \"points\": 0, \"defenders\": [], \"need\": 2, \"short\": 2, \"threats\": [165, 324], \"spare\": [], \"shield_estimate\": 0, \"other\": [], \"counterattack\": []}\n{\"city\": \"Carchemish\", \"index\": 63, \"points\": 0, \"defenders\": [], \"need\": 2, \"short\": 2, \"threats\": [165, 324], \"spare\": [], \"shield_estimate\": 0, \"other\": [], \"counterattack\": []}\n{\"city\": \"Kussara\", \"index\": 15, \"points\": 0, \"defenders\": [1, 56, 68, 82], \"need\": 3, \"short\": 0, \"threats\": [165, 323, 324], \"spare\": [82], \"shield_estimate\": 4.5, \"other\": [], \"counterattack\": [1, 56, 68, 82]}\n{\"city\": \"Kanesh\", \"index\": 24, \"points\": 0, \"defenders\": [4, 18, 26, 79, 81, 98], \"need\": 3, \"short\": 0, \"threats\": [165, 323, 324], \"spare\": [79, 81, 98], \"shield_estimate\": 6.0, \"other\": [], \"counterattack\": [4, 18, 26, 79, 81, 98]}\n{\"city\": \"Tarsus\", \"index\": 48, \"points\": 0, \"defenders\": [14, 130], \"need\": 2, \"short\": 0, \"threats\": [165, 324], \"spare\": [], \"shield_estimate\": 2.0, \"other\": [], \"counterattack\": [14, 130]}\n{\"city\": \"Ugarit\", \"index\": 99, \"points\": 0, \"defenders\": [54, 113, 129, 136, 192, 202, 288, 112], \"need\": 2, \"short\": 0, \"threats\": [165], \"spare\": [129, 136, 192, 202, 288, 112], \"shield_estimate\": 16.0, \"other\": [], \"counterattack\": [54, 112, 113, 129, 136, 192, 202, 288]}\n{\"city\": \"Kadesh\", \"index\": 100, \"points\": 0, \"defenders\": [2, 20, 55, 109, 116, 159, 297], \"need\": 3, \"short\": 0, \"threats\": [165, 323, 324], \"spare\": [109, 116, 159, 297], \"shield_estimate\": 14.0, \"other\": [], \"counterattack\": [2, 20, 55, 109, 116, 159, 297]}\n{\"city\": \"Hamath\", \"index\": 101, \"points\": 0, \"defenders\": [21, 58, 59, 100, 167, 64], \"need\": 2, \"short\": 0, \"threats\": [165], \"spare\": [59, 100, 167, 64], \"shield_estimate\": 11.0, \"other\": [], \"counterattack\": [21, 58, 59, 64, 100, 167]}\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n323:Bronze Infantry II* 73,11 hp 20/20 civ 0\n324:Bronze Infantry II* 70,12 hp 20/20 civ 0\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "research-next 91 8 30",
+   "Research priorities [91, 8, 30]"
+  ],
+  [
+   "g 79 73,15",
+   "> g 79 73,15: goto-set | 79:Skirmishers 73,17 hp 10/10 mv 0\n"
+  ],
+  [
+   "g 81 73,15",
+   "> g 81 73,15: goto-set | 81:Skirmishers 73,17 hp 10/10 mv 0\n"
+  ],
+  [
+   "g 98 73,15",
+   "> g 98 73,15: goto-set | 98:Skirmishers 73,17 hp 10/10 mv 0\n"
+  ],
+  [
+   "g 54 69,15",
+   "> g 54 69,15: goto-set | 54:Spearmen* 62,14 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 129 63,13",
+   "> g 129 63,13: goto-set | 129:Spearmen 61,13 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 167 67,17",
+   "> g 167 67,17: goto-set | 167:Spearmen 65,17 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 109 68,10",
+   "> g 109 68,10: goto-set | 109:Spearmen 68,8 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "build 0 Swordsmen",
+   "> build 0 Swordsmen: prod-set\n"
+  ],
+  [
+   "build 14 Swordsmen",
+   "> build 14 Swordsmen: ? StopIteration \n"
+  ],
+  [
+   "build 48 Swordsmen",
+   "> build 48 Swordsmen: prod-set\n"
+  ],
+  [
+   "rates 4 6",
+   "> rates 4 6: rates-set\n"
+  ],
+  [
+   "e",
+   "> e:   * Ugarit built a unit\n  * Hattusas built a unit\nturn 289 2075 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 51\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 290 2070 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 51\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 291 2065 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 51\n"
+  ],
+  [
+   "e",
+   "> e:   * Hamath built a unit\nturn 292 2060 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 52\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 293 2055 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 52\n"
+  ],
+  [
+   "e",
+   "> e:   * Hattusas built a unit\nturn 294 2050 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 53\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 295 2045 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 53\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 296 2040 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 53\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 297 2035 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 53\n"
+  ],
+  [
+   "e",
+   "> e:   * Kadesh built a unit\nturn 298 2030 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 54\n"
+  ],
+  [
+   "e",
+   "> e:   * Hattusas built a unit\nturn 299 2025 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 55\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event introduces Minos.\nturn 300 2020 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 55\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 301 2015 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 55\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 302 2010 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 55\n"
+  ],
+  [
+   "e",
+   "> e:   * Ugarit grew\nturn 303 2005 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 55\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 304 2000 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 55\n"
+  ],
+  [
+   "e",
+   "> e:   * Hattusas built a unit\nturn 305 1995 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 56\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 306 1990 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 56\n"
+  ],
+  [
+   "e",
+   "Research choices 8 Bronze Age, 32 Fishing, 33 Improved Harness, 50 Civil Service, 84 Land Trade, 90 Horseback Archery, 91 Battering Ram\nQUESTION {\"ask\": \"research\", \"default\": 8} -> {'answer': 91}\n> e:   * Discovery(18)\nturn 307 1985 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 56\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 308 1980 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 56\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 9, 11, 12, 13, 16, 18, 22, 23, 24, 27, 29, 36, 41, 47, 54, 65, 86, 87, 88], \"gold\": 44, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 552, \"research_progress\": 42, \"researching\": 91, \"science\": 6, \"tax\": 4, \"city_science\": 22, \"research_name\": \"Battering Ram\"}"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 4 food +0 sh 4 tax 1 builds Swordsmen 12/30 price 52 units 6 [Palace,School of Scribes,City Walls]\n9:Ancyra 69,15 size 3 food +0 sh 5 tax 2 builds School of Scribes 799/80 price None units 1 [School of Scribes]\n15:Kussara 73,19 size 1 food +0 sh 0 tax 1 builds City Walls 0/80 price 320 units 4 []\n24:Kanesh 75,17 size 2 food +0 sh 0 tax 0 builds Early Chariot 0/20 price 120 units 3 [School of Scribes,City Walls]\n25:Alishar 67,13 size 3 food +1 sh 4 tax 0 builds City Walls 540/80 price None units 0 [City Walls]\n46:Karatepe 65,15 size 3 food +1 sh 3 tax 1 builds City Walls 417/80 price None units 0 [City Walls]\n47:Senjirli 68,10 size 3 food +1 sh 4 tax 0 builds City Walls 492/80 price None units 1 [City Walls]\n48:Tarsus 63,13 size 2 food +0 sh 0 tax 3 builds Swordsmen 0/30 price 210 units 3 [School of Scribes]\n63:Carchemish 67,17 size 2 food +0 sh 2 tax 2 builds City Walls 264/80 price None units 1 [City Walls]\n99:Ugarit 60,14 size 3 food +0 sh 2 tax 0 builds Spearmen 12/20 price 19 units 7 []\n100:Kadesh 68,6 size 2 food +0 sh 0 tax 0 builds Spearmen 0/20 price 120 units 7 []\n101:Hamath 63,17 size 2 food +0 sh 0 tax 0 builds Spearmen 0/20 price 120 units 6 []\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n323:Bronze Infantry II* 73,11 hp 20/20 civ 0\n324:Bronze Infantry II* 70,12 hp 20/20 civ 0\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "u Ladder",
+   "130:Ladder Tower 63,13 hp 10/10 mv 1\n30:Ladder Tower 69,13 hp 10/10 mv 1\n70:Ladder Tower 69,13 hp 10/10 mv 1\n71:Ladder Tower 69,13 hp 10/10 mv 1\n92:Ladder Tower 69,13 hp 10/10 mv 1\n231:Ladder Tower 69,13 hp 10/10 mv 1\n142:Ladder Tower 73,13 hp 10/10 mv 1\n"
+  ],
+  [
+   "research-next 91 8 30",
+   "Research priorities [91, 8, 30]"
+  ],
+  [
+   "u Swordsmen",
+   "52:Swordsmen 73,15 hp 10/10 mv 1\n69:Swordsmen 73,15 hp 10/10 mv 1\n309:Swordsmen 73,15 hp 10/10 mv 1\n383:Swordsmen 73,15 hp 10/10 mv 1\n258:Swordsmen 66,16 hp 10/10 mv 1\n"
+  ],
+  [
+   "g 220 73,15",
+   "> g 220 73,15: goto-set | 220:Chariot II 73,13 hp 10/10 mv 3\n"
+  ],
+  [
+   "g 62 73,15",
+   "> g 62 73,15: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "g 246 73,15",
+   "> g 246 73,15: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "g 30 71,11",
+   "> g 30 71,11: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "g 70 71,11",
+   "> g 70 71,11: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "g 71 71,11",
+   "> g 71 71,11: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "g 92 71,11",
+   "> g 92 71,11: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "g 231 71,11",
+   "> g 231 71,11: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "g 142 73,15",
+   "> g 142 73,15: goto-set | 142:Ladder Tower 73,15 hp 10/10 mv 0\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 309 1975 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 56\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 310 1970 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 56\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 311 1965 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 56\n"
+  ],
+  [
+   "e",
+   "> e:   * Ugarit built a unit\nturn 312 1960 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 57\n"
+  ],
+  [
+   "e",
+   "> e:   * Hattusas built a unit\nturn 313 1955 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 58\n"
+  ],
+  [
+   "e",
+   "> e:   * Senjirli grew\n  * Karatepe grew\n  * Alishar grew\nturn 314 1950 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 58\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 315 1945 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 58\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 316 1940 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 58\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 317 1935 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 12 units 58\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"emissary\", \"civ\": 6, \"default\": 0, \"gold\": 0, \"section\": \"EMISSARY\"} -> {'answer': 1}\n[317] civ 6: TAKECIV1 0 -> no\nQUESTION {\"ask\": \"emissary\", \"civ\": 6, \"default\": 0, \"gold\": 0, \"section\": \"TAKECIV1\"} -> {'answer': 0}\n> e:   * civ 6 says REJECT0 0 About { civ: None, advance: None, offered: None, rows: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }\n  * civ 6's Early Chariot attacked at 60,14: won, we lost [\"Spearmen\"]\n  * civ 6's Early Chariot attacked at 60,14: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 60,14: won, we lost [\"Spearmen\", \"Spearmen\", \"Spearmen\", \"Spearmen\", \"Spearmen\", \"Spearmen\"]\n  * civ 6's Early Chariot attacked at 60,14: won, we lost []\n  * civ 6 took Ugarit, 0 gold, razed true\n  * Lost with Ugarit: Spearmen, Spearmen.\nturn 318 1930 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 11 units 49\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Early Chariot attacked at 60,14: won, we lost [\"Skirmishers\"]\nturn 319 1925 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 11 units 48\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 320 1920 B.C. difficulty 2 barbarians 1 gold 44 tax 4 lux 0 sci 6 cities 11 units 48\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"emissary\", \"civ\": 6, \"default\": 0, \"gold\": 0, \"section\": \"EMISSARY\"} -> {'answer': 1}\n[320] civ 6: TAKECIV0 0 -> no\nQUESTION {\"ask\": \"emissary\", \"civ\": 6, \"default\": 0, \"gold\": 0, \"section\": \"TAKECIV0\"} -> {'answer': 0}\n> e:   * civ 6's Early Chariot attacked at 63,13: won, we lost [\"Early Chariot\", \"Ladder Tower\"]\n  * civ 6's Early Chariot attacked at 63,13: won, we lost []\n  * civ 6 took Tarsus, 0 gold, razed true\n  * Lost with Tarsus: Ladder Tower, Early Chariot, Ladder Tower, Ladder Tower, Ladder Tower, Ladder Tower, Early Chariot.\n  * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\n  * civ 6 took Karatepe, 5 gold, razed false\n  * The Greeks take the secret of Fortifications from us!\n  * civ 6 says REJECT0 0 About { civ: None, advance: None, offered: None, rows: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }\nturn 321 1915 B.C. difficulty 2 barbarians 1 gold 37 tax 4 lux 0 sci 6 cities 9 units 39\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"emissary\", \"civ\": 6, \"default\": 0, \"gold\": 0, \"section\": \"EMISSARY\"} -> {'answer': 1}\n> e:   * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 66,16: won, we lost [\"Swordsmen\"]\n  * civ 6 took Alishar, 5 gold, razed false\n  * The Greeks take the secret of Use of Tin from us!\n  * civ 6 says RID0 0 About { civ: None, advance: None, offered: None, rows: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }\n  * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 63,17: won, we lost [\"Spearmen\"]\nturn 322 1910 B.C. difficulty 2 barbarians 1 gold 31 tax 4 lux 0 sci 6 cities 8 units 37\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"emissary\", \"civ\": 6, \"default\": 0, \"gold\": 0, \"section\": \"EMISSARY\"} -> {'answer': 1}\n> e:   * civ 6 took Ancyra, 4 gold, razed false\n  * civ 6 says RID0 0 About { civ: None, advance: None, offered: None, rows: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }\n  * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\n  * Hattusas built a unit\nturn 323 1905 B.C. difficulty 2 barbarians 1 gold 25 tax 4 lux 0 sci 6 cities 7 units 38\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 68,10: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\nturn 324 1900 B.C. difficulty 2 barbarians 1 gold 23 tax 4 lux 0 sci 6 cities 7 units 38\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\nturn 325 1895 B.C. difficulty 2 barbarians 1 gold 21 tax 4 lux 0 sci 6 cities 7 units 38\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\nturn 326 1890 B.C. difficulty 2 barbarians 1 gold 19 tax 4 lux 0 sci 6 cities 7 units 38\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\nturn 327 1885 B.C. difficulty 2 barbarians 1 gold 17 tax 4 lux 0 sci 6 cities 7 units 38\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Ladder Tower attacked at 63,17: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\nturn 328 1880 B.C. difficulty 2 barbarians 1 gold 15 tax 4 lux 0 sci 6 cities 7 units 38\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 9, 11, 12, 13, 16, 18, 22, 23, 24, 27, 29, 36, 41, 47, 54, 65, 86, 87, 88], \"gold\": 15, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 552, \"research_progress\": 383, \"researching\": 91, \"science\": 6, \"tax\": 4, \"city_science\": 8, \"research_name\": \"Battering Ram\"}"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 4 food +0 sh 2 tax 1 builds Swordsmen 10/30 price 60 units 9 [Palace,School of Scribes,City Walls]\n15:Kussara 73,19 size 1 food +0 sh 0 tax 1 builds City Walls 0/80 price 320 units 4 []\n24:Kanesh 75,17 size 2 food +0 sh 0 tax 0 builds Early Chariot 0/20 price 120 units 3 [School of Scribes,City Walls]\n47:Senjirli 68,10 size 4 food +0 sh 5 tax 0 builds City Walls 587/80 price None units 1 [City Walls]\n63:Carchemish 67,17 size 2 food +0 sh 2 tax 2 builds City Walls 304/80 price None units 1 [City Walls]\n100:Kadesh 68,6 size 2 food +0 sh 0 tax 0 builds Spearmen 0/20 price 120 units 7 []\n101:Hamath 63,17 size 1 food +1 sh 0 tax 0 builds Spearmen 0/20 price 120 units 5 []\n"
+  ],
+  [
+   "f",
+   "323:Bronze Infantry II* 73,11 hp 20/20 civ 0\n324:Bronze Infantry II* 70,12 hp 20/20 civ 0\n582:Spearmen 67,13 hp 10/10 civ 6\n518:Early Chariot 62,14 hp 10/10 civ 6\n597:Ladder Tower 62,14 hp 10/10 civ 6\n598:Ladder Tower 63,15 hp 10/10 civ 6\n622:Spearmen 65,15 hp 10/10 civ 6\n623:Spearmen 69,15 hp 10/10 civ 6\n593:Early Chariot 71,17 hp 10/10 civ 6\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "u Chariot",
+   "220:Chariot II 73,13 hp 10/10 mv 4\n"
+  ],
+  [
+   "research-next 8 30 33",
+   "Research priorities [8, 30, 33]"
+  ],
+  [
+   "u Swordsmen",
+   "14:Swordsmen 73,15 hp 10/10 mv 1\n52:Swordsmen 73,15 hp 10/10 mv 1\n69:Swordsmen 73,15 hp 10/10 mv 1\n309:Swordsmen 73,15 hp 10/10 mv 1\n315:Swordsmen 73,15 hp 10/10 mv 1\n383:Swordsmen 73,15 hp 10/10 mv 1\n"
+  ],
+  [
+   "u Chariot",
+   "220:Chariot II 73,13 hp 10/10 mv 4\n"
+  ],
+  [
+   "u Ladder",
+   "142:Ladder Tower 73,15 hp 10/10 mv 1\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 4 food +0 sh 2 tax 1 builds Swordsmen 10/30 price 60 units 9 [Palace,School of Scribes,City Walls]\n15:Kussara 73,19 size 1 food +0 sh 0 tax 1 builds City Walls 0/80 price 320 units 4 []\n24:Kanesh 75,17 size 2 food +0 sh 0 tax 0 builds Early Chariot 0/20 price 120 units 3 [School of Scribes,City Walls]\n47:Senjirli 68,10 size 4 food +0 sh 5 tax 0 builds City Walls 587/80 price None units 1 [City Walls]\n63:Carchemish 67,17 size 2 food +0 sh 2 tax 2 builds City Walls 304/80 price None units 1 [City Walls]\n100:Kadesh 68,6 size 2 food +0 sh 0 tax 0 builds Spearmen 0/20 price 120 units 7 []\n101:Hamath 63,17 size 1 food +1 sh 0 tax 0 builds Spearmen 0/20 price 120 units 5 []\n"
+  ],
+  [
+   "f",
+   "323:Bronze Infantry II* 73,11 hp 20/20 civ 0\n324:Bronze Infantry II* 70,12 hp 20/20 civ 0\n582:Spearmen 67,13 hp 10/10 civ 6\n518:Early Chariot 62,14 hp 10/10 civ 6\n597:Ladder Tower 62,14 hp 10/10 civ 6\n598:Ladder Tower 63,15 hp 10/10 civ 6\n622:Spearmen 65,15 hp 10/10 civ 6\n623:Spearmen 69,15 hp 10/10 civ 6\n593:Early Chariot 71,17 hp 10/10 civ 6\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Ladder Tower attacked at 63,17: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 73,17: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\nturn 329 1875 B.C. difficulty 2 barbarians 1 gold 13 tax 4 lux 0 sci 6 cities 7 units 38\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Ladder Tower attacked at 63,17: beaten off, we lost []\nturn 330 1870 B.C. difficulty 2 barbarians 1 gold 11 tax 4 lux 0 sci 6 cities 7 units 38\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 331 1865 B.C. difficulty 2 barbarians 1 gold 9 tax 4 lux 0 sci 6 cities 7 units 38\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Ladder Tower attacked at 63,17: beaten off, we lost []\nturn 332 1860 B.C. difficulty 2 barbarians 1 gold 7 tax 4 lux 0 sci 6 cities 7 units 38\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\nturn 333 1855 B.C. difficulty 2 barbarians 1 gold 5 tax 4 lux 0 sci 6 cities 7 units 38\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\nturn 334 1850 B.C. difficulty 2 barbarians 1 gold 3 tax 4 lux 0 sci 6 cities 7 units 38\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\nturn 335 1845 B.C. difficulty 2 barbarians 1 gold 1 tax 4 lux 0 sci 6 cities 7 units 38\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Ladder Tower attacked at 63,17: beaten off, we lost []\n  * City(24, Sold(8, 80))\nturn 336 1840 B.C. difficulty 2 barbarians 1 gold 80 tax 4 lux 0 sci 6 cities 7 units 38\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Ladder Tower attacked at 63,17: beaten off, we lost []\nturn 337 1835 B.C. difficulty 2 barbarians 1 gold 79 tax 4 lux 0 sci 6 cities 7 units 38\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Ladder Tower attacked at 63,17: beaten off, we lost []\n  * Hattusas built a unit\nturn 338 1830 B.C. difficulty 2 barbarians 1 gold 78 tax 4 lux 0 sci 6 cities 7 units 39\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\n  * civ 6's Ladder Tower attacked at 63,17: beaten off, we lost []\nturn 339 1825 B.C. difficulty 2 barbarians 1 gold 77 tax 4 lux 0 sci 6 cities 7 units 39\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Early Chariot attacked at 63,17: beaten off, we lost []\n  * civ 6's Ladder Tower attacked at 63,17: beaten off, we lost []\nturn 340 1820 B.C. difficulty 2 barbarians 1 gold 76 tax 4 lux 0 sci 6 cities 7 units 39\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 341 1815 B.C. difficulty 2 barbarians 1 gold 75 tax 4 lux 0 sci 6 cities 7 units 39\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event introduces Hammurabi.\nturn 342 1810 B.C. difficulty 2 barbarians 1 gold 74 tax 4 lux 0 sci 6 cities 7 units 39\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 343 1805 B.C. difficulty 2 barbarians 1 gold 73 tax 4 lux 0 sci 6 cities 7 units 39\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 344 1800 B.C. difficulty 2 barbarians 1 gold 72 tax 4 lux 0 sci 6 cities 7 units 39\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 345 1795 B.C. difficulty 2 barbarians 1 gold 71 tax 4 lux 0 sci 6 cities 7 units 39\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 346 1790 B.C. difficulty 2 barbarians 1 gold 70 tax 4 lux 0 sci 6 cities 7 units 39\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Bronze Infantry I attacked at 63,17: beaten off, we lost []\nturn 347 1785 B.C. difficulty 2 barbarians 1 gold 69 tax 4 lux 0 sci 6 cities 7 units 39\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 348 1780 B.C. difficulty 2 barbarians 1 gold 68 tax 4 lux 0 sci 6 cities 7 units 39\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 9, 11, 12, 13, 16, 18, 22, 23, 24, 27, 29, 36, 41, 47, 54, 65, 86, 87, 88], \"gold\": 68, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 552, \"research_progress\": 543, \"researching\": 91, \"science\": 6, \"tax\": 4, \"city_science\": 8, \"research_name\": \"Battering Ram\"}"
+  ],
+  [
+   "budget",
+   "> budget: {\"gold\": 68, \"tax\": 4, \"upkeep\": 5, \"estimated_net\": -1, \"projected_5_turns\": 63, \"first_priority_build_cost\": null}\n"
+  ],
+  [
+   "f",
+   "323:Bronze Infantry II* 73,11 hp 20/20 civ 0\n324:Bronze Infantry II* 70,12 hp 20/20 civ 0\n582:Spearmen 67,13 hp 10/10 civ 6\n414:Bronze Infantry I* 62,14 hp 10/10 civ 6\n439:Bronze Infantry I* 63,15 hp 10/10 civ 6\n622:Spearmen 65,15 hp 10/10 civ 6\n623:Spearmen 69,15 hp 10/10 civ 6\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "victory",
+   "> victory: {\"turn\": 348, \"remaining\": 356, \"thresholds\": {\"decisive_defeat\": 1, \"decisive_victory\": 7, \"marginal_defeat\": 3, \"marginal_victory\": 5, \"protagonist\": null}, \"held\": 1, \"target\": 5, \"margin\": -4, \"required\": 4, \"available_upper_bound\": 7, \"advice\": \"gain points\"}\n"
+  ],
+  [
+   "research-next 8 30 33",
+   "Research priorities [8, 30, 33]"
+  ],
+  [
+   "g 220 73,15",
+   "> g 220 73,15: goto-set | 220:Chariot II 73,15 hp 10/10 mv 3\n"
+  ],
+  [
+   "fort 142",
+   "> fort 142: fortified | 142:Ladder Tower 73,15 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "g 69 73,15",
+   "> g 69 73,15: REFUSED already there\n"
+  ],
+  [
+   "fort 383",
+   "> fort 383: fortified | 383:Swordsmen 73,15 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "rates 5 5",
+   "> rates 5 5: rates-set\n"
+  ],
+  [
+   "garrisons",
+   "> garrisons: {\"city\": \"Senjirli\", \"index\": 47, \"points\": 0, \"defenders\": [109], \"need\": 4, \"short\": 3, \"threats\": [165, 323, 324, 414, 439, 582, 622, 623], \"spare\": [], \"shield_estimate\": 2.0, \"other\": [], \"counterattack\": [109]}\n{\"city\": \"Carchemish\", \"index\": 63, \"points\": 0, \"defenders\": [167], \"need\": 4, \"short\": 3, \"threats\": [165, 324, 414, 439, 582, 622, 623], \"spare\": [], \"shield_estimate\": 2.0, \"other\": [], \"counterattack\": [167]}\n{\"city\": \"Hattusas\", \"index\": 0, \"points\": 1, \"defenders\": [0, 14, 52, 69, 72, 220, 309, 315, 383, 142], \"need\": 5, \"short\": 0, \"threats\": [165, 323, 324, 439, 582, 622, 623], \"spare\": [220, 309, 315, 383, 142], \"shield_estimate\": 23.0, \"other\": [268], \"counterattack\": [14, 52, 69, 72, 220, 309, 315]}\n{\"city\": \"Kussara\", \"index\": 15, \"points\": 0, \"defenders\": [1, 56, 68, 82], \"need\": 3, \"short\": 0, \"threats\": [165, 323, 324, 623], \"spare\": [82], \"shield_estimate\": 4.5, \"other\": [], \"counterattack\": [1, 56, 68, 82]}\n{\"city\": \"Kanesh\", \"index\": 24, \"points\": 0, \"defenders\": [4, 18, 26], \"need\": 3, \"short\": 0, \"threats\": [165, 323, 324, 623], \"spare\": [], \"shield_estimate\": 3.0, \"other\": [], \"counterattack\": [4, 18, 26]}\n{\"city\": \"Kadesh\", \"index\": 100, \"points\": 0, \"defenders\": [2, 20, 53, 55, 116, 159, 297], \"need\": 3, \"short\": 0, \"threats\": [165, 323, 324, 582, 623], \"spare\": [55, 116, 159, 297], \"shield_estimate\": 14.0, \"other\": [], \"counterattack\": [2, 20, 53, 55, 116, 159, 297]}\n{\"city\": \"Hamath\", \"index\": 101, \"points\": 0, \"defenders\": [58, 100, 261, 21, 64], \"need\": 4, \"short\": 0, \"threats\": [165, 414, 439, 582, 622, 623], \"spare\": [64], \"shield_estimate\": 12.0, \"other\": [], \"counterattack\": [21, 58, 64, 100, 261]}\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Bronze Infantry I attacked at 63,17: beaten off, we lost []\nturn 349 1775 B.C. difficulty 2 barbarians 1 gold 70 tax 5 lux 0 sci 5 cities 7 units 39\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Bronze Infantry I attacked at 63,17: beaten off, we lost []\nturn 350 1770 B.C. difficulty 2 barbarians 1 gold 72 tax 5 lux 0 sci 5 cities 7 units 39\n"
+  ],
+  [
+   "e",
+   "Research choices 8 Bronze Age, 32 Fishing, 33 Improved Harness, 50 Civil Service, 84 Land Trade, 90 Horseback Archery\nQUESTION {\"ask\": \"research\", \"default\": 8} -> {'answer': 8}\n> e:   * civ 6's Bronze Infantry I attacked at 63,17: beaten off, we lost []\n  * Discovery(91)\nturn 351 1765 B.C. difficulty 2 barbarians 1 gold 74 tax 5 lux 0 sci 5 cities 7 units 39\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Bronze Infantry I attacked at 63,17: beaten off, we lost []\nturn 352 1760 B.C. difficulty 2 barbarians 1 gold 76 tax 5 lux 0 sci 5 cities 7 units 39\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Bronze Infantry I attacked at 63,17: beaten off, we lost []\n  * civ 6's Bronze Infantry I attacked at 63,17: won, we lost [\"Spearmen\", \"Spearmen\", \"Spearmen\", \"Spearmen\"]\n  * civ 6 took Hamath, 0 gold, razed true\n  * Lost with Hamath: Spearmen.\nturn 353 1755 B.C. difficulty 2 barbarians 1 gold 78 tax 5 lux 0 sci 5 cities 6 units 34\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Bronze Infantry I attacked at 63,17: won, we lost [\"Skirmishers\"]\nturn 354 1750 B.C. difficulty 2 barbarians 1 gold 80 tax 5 lux 0 sci 5 cities 6 units 33\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 355 1745 B.C. difficulty 2 barbarians 1 gold 82 tax 5 lux 0 sci 5 cities 6 units 33\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 356 1740 B.C. difficulty 2 barbarians 1 gold 84 tax 5 lux 0 sci 5 cities 6 units 33\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6 took Carchemish, 10 gold, razed false\n  * The Greeks take the secret of Battering Ram from us!\nturn 357 1735 B.C. difficulty 2 barbarians 1 gold 75 tax 5 lux 0 sci 5 cities 5 units 33\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"emissary\", \"civ\": 6, \"default\": 0, \"gold\": 0, \"section\": \"EMISSARY\"} -> {'answer': 1}\n> e:   * civ 6 says RID0 0 About { civ: None, advance: None, offered: None, rows: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }\nturn 358 1730 B.C. difficulty 2 barbarians 1 gold 76 tax 5 lux 0 sci 5 cities 5 units 33\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event reports the death of Minos and a 500-gold award.\n  * civ 6's Bronze Infantry I attacked at 68,6: won, we lost [\"Spearmen\"]\n  * City(100, Unsupported(3))\n  * a unit of city 109 disbanded\nturn 359 1725 B.C. difficulty 2 barbarians 1 gold 77 tax 5 lux 0 sci 5 cities 5 units 31\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Bronze Infantry I attacked at 68,6: beaten off, we lost []\nturn 360 1720 B.C. difficulty 2 barbarians 1 gold 78 tax 5 lux 0 sci 5 cities 5 units 31\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6 took Senjirli, 24 gold, razed false\nturn 361 1715 B.C. difficulty 2 barbarians 1 gold 56 tax 5 lux 0 sci 5 cities 4 units 31\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"emissary\", \"civ\": 6, \"default\": 0, \"gold\": 0, \"section\": \"EMISSARY\"} -> {'answer': 1}\n> e:   * civ 6 says RID0 0 About { civ: None, advance: None, offered: None, rows: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }\nturn 362 1710 B.C. difficulty 2 barbarians 1 gold 58 tax 5 lux 0 sci 5 cities 4 units 31\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Bronze Infantry I attacked at 73,13: won, we lost [\"Skirmishers\"]\nturn 363 1705 B.C. difficulty 2 barbarians 1 gold 60 tax 5 lux 0 sci 5 cities 4 units 30\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 364 1700 B.C. difficulty 2 barbarians 1 gold 62 tax 5 lux 0 sci 5 cities 4 units 30\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Bronze Infantry I attacked at 68,6: won, we lost [\"Spearmen\", \"Spearmen\", \"Spearmen\", \"Spearmen\", \"Spearmen\", \"Spearmen\"]\n  * civ 6 took Kadesh, 0 gold, razed true\nturn 365 1695 B.C. difficulty 2 barbarians 1 gold 64 tax 5 lux 0 sci 5 cities 3 units 24\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 366 1690 B.C. difficulty 2 barbarians 1 gold 66 tax 5 lux 0 sci 5 cities 3 units 24\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Bronze Infantry I attacked at 73,17: won, we lost [\"Skirmishers\", \"Skirmishers\", \"Skirmishers\", \"Skirmishers\", \"Skirmishers\"]\n  * civ 6's Bronze Infantry I attacked at 73,19: won, we lost [\"Skirmishers\", \"Skirmishers\", \"Skirmishers\", \"Skirmishers\"]\n  * civ 6 took Kussara, 0 gold, razed true\n  * Hattusas built a unit\nturn 367 1685 B.C. difficulty 2 barbarians 1 gold 66 tax 5 lux 0 sci 5 cities 2 units 16\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event message recorded in play.\nturn 368 1680 B.C. difficulty 2 barbarians 1 gold 66 tax 5 lux 0 sci 5 cities 2 units 16\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 4 food +0 sh 1 tax 2 builds Swordsmen 1/30 price 100 units 12 [Palace,School of Scribes,City Walls]\n24:Kanesh 75,17 size 2 food +0 sh 3 tax 1 builds Early Chariot 6/20 price 37 units 3 [School of Scribes]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 9, 11, 12, 13, 16, 18, 22, 23, 24, 27, 29, 36, 41, 47, 54, 65, 86, 87, 88, 91], \"gold\": 66, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 576, \"research_progress\": 44, \"researching\": 8, \"science\": 5, \"tax\": 5, \"city_science\": 1, \"research_name\": \"Bronze Age\"}"
+  ],
+  [
+   "f",
+   "441:Bronze Infantry I* 72,12 hp 10/10 civ 6\n356:Horsemen 75,13 hp 10/10 civ 6\n560:Bronze Infantry I* 71,17 hp 7/10 civ 6\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "victory",
+   "> victory: {\"turn\": 368, \"remaining\": 336, \"thresholds\": {\"decisive_defeat\": 1, \"decisive_victory\": 7, \"marginal_defeat\": 3, \"marginal_victory\": 5, \"protagonist\": null}, \"held\": 1, \"target\": 5, \"margin\": -4, \"required\": 4, \"available_upper_bound\": 7, \"advice\": \"gain points\"}\n"
+  ],
+  [
+   "research-next 8 30 33",
+   "Research priorities [8, 30, 33]"
+  ],
+  [
+   "u Battering",
+   "none\n"
+  ],
+  [
+   "u Chariot",
+   "220:Chariot II 73,15 hp 10/10 mv 4\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 4 food +0 sh 1 tax 2 builds Swordsmen 1/30 price 100 units 12 [Palace,School of Scribes,City Walls]\n24:Kanesh 75,17 size 2 food +0 sh 3 tax 1 builds Early Chariot 6/20 price 37 units 3 [School of Scribes]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 9, 11, 12, 13, 16, 18, 22, 23, 24, 27, 29, 36, 41, 47, 54, 65, 86, 87, 88, 91], \"gold\": 66, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 576, \"research_progress\": 44, \"researching\": 8, \"science\": 5, \"tax\": 5, \"city_science\": 1, \"research_name\": \"Bronze Age\"}"
+  ],
+  [
+   "build 0 Battering Ram",
+   "> build 0 Battering Ram: prod-set\n"
+  ],
+  [
+   "build 47 Battering Ram",
+   "> build 47 Battering Ram: ? StopIteration \n"
+  ],
+  [
+   "build 63 Battering Ram",
+   "> build 63 Battering Ram: ? StopIteration \n"
+  ],
+  [
+   "build 24 Battering Ram",
+   "> build 24 Battering Ram: prod-set\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 369 1675 B.C. difficulty 2 barbarians 1 gold 66 tax 5 lux 0 sci 5 cities 2 units 16\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Bronze Infantry I attacked at 73,15: beaten off, we lost []\n  * civ 6's Horsemen attacked at 75,17: beaten off, we lost []\nturn 370 1670 B.C. difficulty 2 barbarians 1 gold 66 tax 5 lux 0 sci 5 cities 2 units 16\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 371 1665 B.C. difficulty 2 barbarians 1 gold 66 tax 5 lux 0 sci 5 cities 2 units 16\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 372 1660 B.C. difficulty 2 barbarians 1 gold 66 tax 5 lux 0 sci 5 cities 2 units 16\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 373 1655 B.C. difficulty 2 barbarians 1 gold 66 tax 5 lux 0 sci 5 cities 2 units 16\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 374 1650 B.C. difficulty 2 barbarians 1 gold 68 tax 5 lux 0 sci 5 cities 2 units 16\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Horsemen attacked at 75,17: beaten off, we lost []\nturn 375 1645 B.C. difficulty 2 barbarians 1 gold 69 tax 5 lux 0 sci 5 cities 2 units 16\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Horsemen attacked at 75,17: beaten off, we lost []\nturn 376 1640 B.C. difficulty 2 barbarians 1 gold 70 tax 5 lux 0 sci 5 cities 2 units 16\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Horsemen attacked at 75,17: beaten off, we lost []\nturn 377 1635 B.C. difficulty 2 barbarians 1 gold 71 tax 5 lux 0 sci 5 cities 2 units 16\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 378 1630 B.C. difficulty 2 barbarians 1 gold 72 tax 5 lux 0 sci 5 cities 2 units 16\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 379 1625 B.C. difficulty 2 barbarians 1 gold 73 tax 5 lux 0 sci 5 cities 2 units 16\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event introduces Mursilis I.\nturn 380 1620 B.C. difficulty 2 barbarians 1 gold 74 tax 5 lux 0 sci 5 cities 2 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 381 1615 B.C. difficulty 2 barbarians 1 gold 75 tax 5 lux 0 sci 5 cities 2 units 17\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Bronze Infantry I attacked at 73,15: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 73,15: beaten off, we lost []\nturn 382 1610 B.C. difficulty 2 barbarians 1 gold 76 tax 5 lux 0 sci 5 cities 2 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 383 1605 B.C. difficulty 2 barbarians 1 gold 77 tax 5 lux 0 sci 5 cities 2 units 17\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Horsemen attacked at 75,17: beaten off, we lost []\nturn 384 1600 B.C. difficulty 2 barbarians 1 gold 78 tax 5 lux 0 sci 5 cities 2 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 385 1595 B.C. difficulty 2 barbarians 1 gold 79 tax 5 lux 0 sci 5 cities 2 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 386 1590 B.C. difficulty 2 barbarians 1 gold 80 tax 5 lux 0 sci 5 cities 2 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 387 1585 B.C. difficulty 2 barbarians 1 gold 81 tax 5 lux 0 sci 5 cities 2 units 17\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event reports movements by desert tribes.\n  * civ 6's Horsemen attacked at 75,17: beaten off, we lost []\nturn 388 1580 B.C. difficulty 2 barbarians 1 gold 82 tax 5 lux 0 sci 5 cities 2 units 17\n"
+  ],
+  [
+   "s",
+   "turn 388 1580 B.C. difficulty 2 barbarians 1 gold 82 tax 5 lux 0 sci 5 cities 2 units 17\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}, {\"civ\": 6, \"name\": \"Greeks\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "u Battering",
+   "none\n"
+  ],
+  [
+   "f",
+   "448:Early Chariot* 71,13 hp 10/10 civ 6\n455:Early Chariot* 71,15 hp 10/10 civ 6\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 9, 11, 12, 13, 16, 18, 22, 23, 24, 27, 29, 36, 41, 47, 54, 65, 86, 87, 88, 91], \"gold\": 82, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 576, \"research_progress\": 124, \"researching\": 8, \"science\": 5, \"tax\": 5, \"city_science\": 5, \"research_name\": \"Bronze Age\"}"
+  ],
+  [
+   "research-next 30 33",
+   "Research priorities [30, 33]"
+  ],
+  [
+   "u Battering",
+   "none\n"
+  ],
+  [
+   "reply {\"answer\":1}",
+   "\n"
+  ],
+  [
+   "reply {\"answer\":2}",
+   "\n"
+  ],
+  [
+   "talk 6",
+   "QUESTION {\"ask\": \"talks\", \"civ\": 6, \"default\": 0, \"stage\": \"Topics\"} -> {'answer': 1}\nQUESTION {\"ask\": \"talks\", \"civ\": 6, \"default\": 0, \"stage\": \"Proposal\"} -> {'answer': 2}\nQUESTION {\"ask\": \"talks\", \"civ\": 6, \"default\": 0, \"stage\": \"Refused\"} -> {'answer': 0}\n> talk 6: None\n"
+  ],
+  [
+   "s",
+   "turn 388 1580 B.C. difficulty 2 barbarians 1 gold 82 tax 5 lux 0 sci 5 cities 2 units 17\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}, {\"civ\": 6, \"name\": \"Greeks\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "odds 220 71,17",
+   "> odds 220 71,17: {\"unit\": 220, \"target\": [71, 17], \"seen\": [], \"win_estimate\": null, \"adjacent\": false, \"moves_left\": 16, \"stack_mates\": [0, 1, 14, 52, 69, 72, 142, 268, \"+3 more; use json odds\"], \"walls\": null, \"reason\": \"defenders, terrain or HP unknown\"}\n"
+  ],
+  [
+   "fort 220",
+   "> fort 220: fortified | 220:Chariot II 73,15 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "build 24 Skirmishers",
+   "> build 24 Skirmishers: prod-set\n"
+  ],
+  [
+   "e",
+   "> e:   * Hattusas starves\n  * City(0, Hunger(None))\n  * Kanesh built a unit\nturn 389 1575 B.C. difficulty 2 barbarians 1 gold 83 tax 5 lux 0 sci 5 cities 2 units 18\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event announces a Luwian offensive from the west.\nturn 390 1570 B.C. difficulty 2 barbarians 1 gold 84 tax 5 lux 0 sci 5 cities 2 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 391 1565 B.C. difficulty 2 barbarians 1 gold 85 tax 5 lux 0 sci 5 cities 2 units 18\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event introduces the Hittite response to the Luwians.\nturn 392 1560 B.C. difficulty 2 barbarians 1 gold 86 tax 5 lux 0 sci 5 cities 2 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 393 1555 B.C. difficulty 2 barbarians 1 gold 87 tax 5 lux 0 sci 5 cities 2 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 394 1550 B.C. difficulty 2 barbarians 1 gold 86 tax 5 lux 0 sci 5 cities 2 units 19\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Early Chariot attacked at 75,17: won, we lost [\"Skirmishers\"]\nturn 395 1545 B.C. difficulty 2 barbarians 1 gold 85 tax 5 lux 0 sci 5 cities 2 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 396 1540 B.C. difficulty 2 barbarians 1 gold 84 tax 5 lux 0 sci 5 cities 2 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 397 1535 B.C. difficulty 2 barbarians 1 gold 83 tax 5 lux 0 sci 5 cities 2 units 18\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Early Chariot attacked at 75,17: won, we lost [\"Skirmishers\", \"Skirmishers\", \"Skirmishers\"]\n  * civ 6 took Kanesh, 0 gold, razed true\n  * Lost with Kanesh: Skirmishers, Ladder Tower.\nturn 398 1530 B.C. difficulty 2 barbarians 1 gold 82 tax 5 lux 0 sci 5 cities 1 units 13\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 399 1525 B.C. difficulty 2 barbarians 1 gold 81 tax 5 lux 0 sci 5 cities 1 units 13\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event reports an island disaster in the Aegean.\nturn 400 1520 B.C. difficulty 2 barbarians 1 gold 80 tax 5 lux 0 sci 5 cities 1 units 13\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 401 1515 B.C. difficulty 2 barbarians 1 gold 79 tax 5 lux 0 sci 5 cities 1 units 13\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 402 1510 B.C. difficulty 2 barbarians 1 gold 78 tax 5 lux 0 sci 5 cities 1 units 13\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Early Chariot attacked at 75,15: beaten off, we lost []\nturn 403 1505 B.C. difficulty 2 barbarians 1 gold 77 tax 5 lux 0 sci 5 cities 1 units 13\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 404 1500 B.C. difficulty 2 barbarians 1 gold 76 tax 5 lux 0 sci 5 cities 1 units 13\n"
+  ],
+  [
+   "e",
+   "> e:   * Hattusas built a unit\nturn 405 1495 B.C. difficulty 2 barbarians 1 gold 75 tax 5 lux 0 sci 5 cities 1 units 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 406 1490 B.C. difficulty 2 barbarians 1 gold 74 tax 5 lux 0 sci 5 cities 1 units 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 407 1485 B.C. difficulty 2 barbarians 1 gold 73 tax 5 lux 0 sci 5 cities 1 units 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 408 1480 B.C. difficulty 2 barbarians 1 gold 72 tax 5 lux 0 sci 5 cities 1 units 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 409 1475 B.C. difficulty 2 barbarians 1 gold 71 tax 5 lux 0 sci 5 cities 1 units 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 410 1470 B.C. difficulty 2 barbarians 1 gold 70 tax 5 lux 0 sci 5 cities 1 units 14\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event reports a storm in the Mediterranean.\nturn 411 1465 B.C. difficulty 2 barbarians 1 gold 69 tax 5 lux 0 sci 5 cities 1 units 14\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event reports a storm in the Mediterranean.\nturn 412 1460 B.C. difficulty 2 barbarians 1 gold 68 tax 5 lux 0 sci 5 cities 1 units 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 413 1455 B.C. difficulty 2 barbarians 1 gold 67 tax 5 lux 0 sci 5 cities 1 units 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 414 1450 B.C. difficulty 2 barbarians 1 gold 66 tax 5 lux 0 sci 5 cities 1 units 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 415 1445 B.C. difficulty 2 barbarians 1 gold 65 tax 5 lux 0 sci 5 cities 1 units 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 416 1440 B.C. difficulty 2 barbarians 1 gold 64 tax 5 lux 0 sci 5 cities 1 units 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 417 1435 B.C. difficulty 2 barbarians 1 gold 63 tax 5 lux 0 sci 5 cities 1 units 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 418 1430 B.C. difficulty 2 barbarians 1 gold 62 tax 5 lux 0 sci 5 cities 1 units 14\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 3 food +0 sh 0 tax 1 builds Battering Ram 2/50 price 211 units 13 [Palace,School of Scribes,City Walls]\n"
+  ],
+  [
+   "f",
+   "575:Farmers 73,13 hp 20/20 civ 6\n631:Farmers 71,15 hp 20/20 civ 6\n404:Farmers 70,16 hp 20/20 civ 6\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 9, 11, 12, 13, 16, 18, 22, 23, 24, 27, 29, 36, 41, 47, 54, 65, 86, 87, 88, 91], \"gold\": 62, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 576, \"research_progress\": 175, \"researching\": 8, \"science\": 5, \"tax\": 5, \"city_science\": 1, \"research_name\": \"Bronze Age\"}"
+  ],
+  [
+   "victory",
+   "> victory: {\"turn\": 418, \"remaining\": 286, \"thresholds\": {\"decisive_defeat\": 1, \"decisive_victory\": 7, \"marginal_defeat\": 3, \"marginal_victory\": 5, \"protagonist\": null}, \"held\": 1, \"target\": 5, \"margin\": -4, \"required\": 4, \"available_upper_bound\": 7, \"advice\": \"gain points\"}\n"
+  ],
+  [
+   "s",
+   "turn 418 1430 B.C. difficulty 2 barbarians 1 gold 62 tax 5 lux 0 sci 5 cities 1 units 14\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}, {\"civ\": 6, \"name\": \"Greeks\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 3 food +0 sh 0 tax 1 builds Battering Ram 2/50 price 211 units 13 [Palace,School of Scribes,City Walls]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 9, 11, 12, 13, 16, 18, 22, 23, 24, 27, 29, 36, 41, 47, 54, 65, 86, 87, 88, 91], \"gold\": 62, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 576, \"research_progress\": 175, \"researching\": 8, \"science\": 5, \"tax\": 5, \"city_science\": 1, \"research_name\": \"Bronze Age\"}"
+  ],
+  [
+   "budget",
+   "> budget: {\"gold\": 62, \"tax\": 1, \"upkeep\": 2, \"estimated_net\": -1, \"projected_5_turns\": 57, \"first_priority_build_cost\": null}\n"
+  ],
+  [
+   "f",
+   "575:Farmers 73,13 hp 20/20 civ 6\n631:Farmers 71,15 hp 20/20 civ 6\n404:Farmers 70,16 hp 20/20 civ 6\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "victory",
+   "> victory: {\"turn\": 418, \"remaining\": 286, \"thresholds\": {\"decisive_defeat\": 1, \"decisive_victory\": 7, \"marginal_defeat\": 3, \"marginal_victory\": 5, \"protagonist\": null}, \"held\": 1, \"target\": 5, \"margin\": -4, \"required\": 4, \"available_upper_bound\": 7, \"advice\": \"gain points\"}\n"
+  ],
+  [
+   "u Mursilis",
+   "618:Mursilis I* 75,15 hp 20/20 mv 4\n"
+  ],
+  [
+   "u Battering",
+   "4:Battering Ram 73,15 hp 10/10 mv 1\n"
+  ],
+  [
+   "s",
+   "turn 418 1430 B.C. difficulty 2 barbarians 1 gold 62 tax 5 lux 0 sci 5 cities 1 units 14\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}, {\"civ\": 6, \"name\": \"Greeks\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "C",
+   "9:Ancyra 69,15 size 2 civ 6\n13:Khorsabad 103,33 size 2 civ 3\n14:Goreme 70,12 size 1 civ 6\n25:Alishar 67,13 size 3 civ 6\n26:Melitene 73,11 size 5 civ 0\n46:Karatepe 65,15 size 3 civ 6\n47:Senjirli 68,10 size 3 civ 6\n63:Carchemish 67,17 size 1 civ 6\n"
+  ],
+  [
+   "u Mursilis",
+   "618:Mursilis I* 75,15 hp 20/20 mv 4\n"
+  ],
+  [
+   "f",
+   "575:Farmers 73,13 hp 20/20 civ 6\n631:Farmers 71,15 hp 20/20 civ 6\n404:Farmers 70,16 hp 20/20 civ 6\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "odds 618 69,15",
+   "> odds 618 69,15: {\"unit\": 618, \"target\": [69, 15], \"seen\": [], \"win_estimate\": null, \"adjacent\": false, \"moves_left\": 16, \"stack_mates\": [], \"walls\": true, \"reason\": \"defenders, terrain or HP unknown\"}\n"
+  ],
+  [
+   "m 618 74,14 72,14 70,14",
+   "> m 618 74,14 72,14 70,14: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "odds 618 69,15",
+   "> odds 618 69,15: {\"unit\": 618, \"target\": [69, 15], \"seen\": [], \"win_estimate\": null, \"adjacent\": false, \"moves_left\": 8, \"stack_mates\": [], \"walls\": true, \"reason\": \"defenders, terrain or HP unknown\"}\n"
+  ],
+  [
+   "m 618 69,15",
+   "> m 618 69,15: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "s",
+   "turn 418 1430 B.C. difficulty 2 barbarians 1 gold 62 tax 5 lux 0 sci 5 cities 1 units 14\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}, {\"civ\": 6, \"name\": \"Greeks\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 3 food +0 sh 0 tax 1 builds Battering Ram 2/50 price 211 units 13 [Palace,School of Scribes,City Walls]\n"
+  ],
+  [
+   "b 70,14 5",
+   "? ValueError invalid literal for int() with base 10: '70,14'\n"
+  ],
+  [
+   "u",
+   "618:Mursilis I* 74,14 hp 20/20 mv 2\n1:Swordsmen 73,15 hp 10/10 mv 1\n14:Swordsmen 73,15 hp 10/10 mv 1\n52:Swordsmen 73,15 hp 10/10 mv 1\n69:Swordsmen 73,15 hp 10/10 mv 1\n72:Swordsmen 73,15 hp 10/10 mv 1\n309:Swordsmen 73,15 hp 10/10 mv 1\n315:Swordsmen 73,15 hp 10/10 mv 1\n383:Swordsmen 73,15 hp 10/10 mv 1 F\n220:Chariot II 73,15 hp 10/10 mv 4 F\n4:Battering Ram 73,15 hp 10/10 mv 1\n268:Royal Envoy 73,15 hp 10/10 mv 2\n0:Palace Guard* 73,15 hp 20/20 mv 0 F\n567:Chariot III 73,15 hp 10/10 mv 4\n"
+  ],
+  [
+   "b 70 14 5",
+   "     60  62  64  66  68  70  72  74  76  78  80  \n  9:           p   p   p   p=  p%  p%          \n 10:     h=  p ^ p=  #6  p   p%  h   p%          \n 11:   p   p   g   h   p   p%  #0  g   h       \n 12: p=  p=^ h=  h   p=  #6  p%  p   p   h       \n 13:   p   p   p   #6  p=  p%  g!f p   p   p   \n 14: f   p   h   p   p   p%  p   hM  f   p   h   \n 15:   p   p   #6  p   #6  g!f @13 h   h   h   \n 16: p   p   h   p   p%  p!f p   f   h   h   f   \n 17:   h   h   p   #6  ~   p   f   h   h   f   \n 18: h   p   p   ~   p   ~   p   h!s m   f   p   \n 19:   p   p   ~   p   p   p=  f%  m   f%  p%  \n"
+  ],
+  [
+   "odds 618 73,13",
+   "> odds 618 73,13: {\"unit\": 618, \"target\": [73, 13], \"seen\": [575], \"win_estimate\": 1.0, \"adjacent\": true, \"moves_left\": 8, \"stack_mates\": [], \"walls\": null, \"defender_estimate\": 575, \"attack\": 108, \"defence\": 8, \"firepower\": [2, 1], \"mean_hp_if_won\": 19.57, \"mean_hp_lost\": 0.43, \"veteran\": true, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "m 618 73,13",
+   "> m 618 73,13: attack won | 618:Mursilis I* 74,14 hp 19/20 mv 1\n  * Scenario event reports the capture of a labor unit.\n"
+  ],
+  [
+   "m 567 71,15",
+   "> m 567 71,15: attack won | 567:Chariot III 73,15 hp 10/10 mv 3\n  * Scenario event reports the capture of a labor unit.\n"
+  ],
+  [
+   "odds 567 70,16",
+   "> odds 567 70,16: {\"unit\": 567, \"target\": [70, 16], \"seen\": [404], \"win_estimate\": 0.9999, \"adjacent\": false, \"moves_left\": 12, \"stack_mates\": [0, 1, 4, 14, 52, 69, 72, 220, \"+4 more; use json odds\"], \"walls\": null, \"defender_estimate\": 404, \"attack\": 56, \"defence\": 8, \"firepower\": [1, 1], \"mean_hp_if_won\": 8.25, \"mean_hp_lost\": 1.75, \"veteran\": false, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "fort 567",
+   "> fort 567: fortified | 567:Chariot III 73,15 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 419 1425 B.C. difficulty 2 barbarians 1 gold 61 tax 5 lux 0 sci 5 cities 1 units 16\n"
+  ],
+  [
+   "s",
+   "turn 419 1425 B.C. difficulty 2 barbarians 1 gold 61 tax 5 lux 0 sci 5 cities 1 units 16\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}, {\"civ\": 6, \"name\": \"Greeks\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "f",
+   "633:Early Chariot 71,13 hp 10/10 civ 6\n376:Horsemen 70,14 hp 10/10 civ 6\n404:Farmers 70,16 hp 20/20 civ 6\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "odds 618 71,13",
+   "> odds 618 71,13: {\"unit\": 618, \"target\": [71, 13], \"seen\": [633], \"win_estimate\": 1.0, \"adjacent\": false, \"moves_left\": 16, \"stack_mates\": [575, 631], \"walls\": null, \"defender_estimate\": 633, \"attack\": 108, \"defence\": 12, \"firepower\": [2, 1], \"mean_hp_if_won\": 18.68, \"mean_hp_lost\": 0.32, \"veteran\": true, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": true, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "m 618 72,14 71,13",
+   "> m 618 72,14 71,13: attack won | 618:Mursilis I* 72,14 hp 18/20 mv 2\n"
+  ],
+  [
+   "m 220 71,15 70,16",
+   "> m 220 71,15 70,16: attack won | 220:Chariot II 71,15 hp 9/10 mv 2 F\n  * Scenario event reports the capture of a labor unit.\n"
+  ],
+  [
+   "m 567 71,15 70,14",
+   "> m 567 71,15 70,14: attack won | 567:Chariot III 71,15 hp 8/10 mv 1 F\n"
+  ],
+  [
+   "odds 567 69,15",
+   "> odds 567 69,15: {\"unit\": 567, \"target\": [69, 15], \"seen\": [623, 630], \"win_estimate\": 0.0686, \"adjacent\": true, \"moves_left\": 4, \"stack_mates\": [220], \"walls\": true, \"defender_estimate\": 623, \"attack\": 56, \"defence\": 72, \"firepower\": [1, 1], \"mean_hp_if_won\": 2.26, \"mean_hp_lost\": 7.84, \"veteran\": false, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": true, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "m 567 69,15",
+   "> m 567 69,15: attack lost\n"
+  ],
+  [
+   "fort 567",
+   "> fort 567: REFUSED 567 is not there\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Early Chariot attacked at 71,15: won, we lost [\"Chariot II\"]\n  * civ 6's Horsemen attacked at 72,14: beaten off, we lost []\nturn 420 1420 B.C. difficulty 2 barbarians 1 gold 60 tax 5 lux 0 sci 5 cities 1 units 15\n"
+  ],
+  [
+   "s",
+   "turn 420 1420 B.C. difficulty 2 barbarians 1 gold 60 tax 5 lux 0 sci 5 cities 1 units 15\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}, {\"civ\": 6, \"name\": \"Greeks\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "C",
+   "9:Ancyra 69,15 size 4 civ 6\n13:Khorsabad 103,33 size 2 civ 3\n14:Goreme 70,12 size 1 civ 6\n25:Alishar 67,13 size 3 civ 6\n26:Melitene 73,11 size 5 civ 0\n46:Karatepe 65,15 size 3 civ 6\n47:Senjirli 68,10 size 3 civ 6\n63:Carchemish 67,17 size 1 civ 6\n"
+  ],
+  [
+   "f",
+   "165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "odds 618 69,15",
+   "> odds 618 69,15: {\"unit\": 618, \"target\": [69, 15], \"seen\": [], \"win_estimate\": null, \"adjacent\": false, \"moves_left\": 16, \"stack_mates\": [], \"walls\": true, \"reason\": \"defenders, terrain or HP unknown\"}\n"
+  ],
+  [
+   "m 618 70,14",
+   "> m 618 70,14: moved | 618:Mursilis I* 70,14 hp 17/20 mv 3\n"
+  ],
+  [
+   "odds 618 69,15",
+   "> odds 618 69,15: {\"unit\": 618, \"target\": [69, 15], \"seen\": [448, 623, 630], \"win_estimate\": 1.0, \"adjacent\": true, \"moves_left\": 12, \"stack_mates\": [], \"walls\": true, \"defender_estimate\": 623, \"attack\": 108, \"defence\": 72, \"firepower\": [2, 1], \"mean_hp_if_won\": 14.45, \"mean_hp_lost\": 2.55, \"veteran\": true, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": true, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "f",
+   "99:Spearmen 70,12 hp 10/10 civ 6\n470:Spearmen 70,12 hp 10/10 civ 6\n623:Spearmen 69,15 hp 10/10 civ 6\n448:Early Chariot* 69,15 hp 10/10 civ 6\n630:Early Chariot 69,15 hp 4/10 civ 6\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "s",
+   "turn 420 1420 B.C. difficulty 2 barbarians 1 gold 60 tax 5 lux 0 sci 5 cities 1 units 15\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}, {\"civ\": 6, \"name\": \"Greeks\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "m 618 69,15",
+   "> m 618 69,15: attack won | 618:Mursilis I* 70,14 hp 15/20 mv 1\n"
+  ],
+  [
+   "odds 618 69,15",
+   "> odds 618 69,15: {\"unit\": 618, \"target\": [69, 15], \"seen\": [448, 630], \"win_estimate\": 1.0, \"adjacent\": true, \"moves_left\": 4, \"stack_mates\": [], \"walls\": true, \"defender_estimate\": 448, \"attack\": 108, \"defence\": 54, \"firepower\": [2, 1], \"mean_hp_if_won\": 13.29, \"mean_hp_lost\": 1.71, \"veteran\": true, \"defender_veteran\": true, \"terrain_defence\": 2, \"river\": true, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "m 618 69,15",
+   "> m 618 69,15: attack won | 618:Mursilis I* 70,14 hp 13/20 mv 0\n"
+  ],
+  [
+   "odds 618 69,15",
+   "> odds 618 69,15: {\"unit\": 618, \"target\": [69, 15], \"seen\": [630], \"win_estimate\": null, \"adjacent\": true, \"moves_left\": 0, \"stack_mates\": [], \"walls\": true, \"reason\": \"no attack or movement\"}\n"
+  ],
+  [
+   "m 618 69,15",
+   "> m 618 69,15: REFUSED no moves left\n"
+  ],
+  [
+   "m 52 71,15",
+   "> m 52 71,15: moved | 52:Swordsmen 71,15 hp 10/10 mv 0\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Early Chariot attacked at 70,14: beaten off, we lost []\nturn 421 1415 B.C. difficulty 2 barbarians 1 gold 59 tax 5 lux 0 sci 5 cities 1 units 15\n"
+  ],
+  [
+   "s",
+   "turn 421 1415 B.C. difficulty 2 barbarians 1 gold 59 tax 5 lux 0 sci 5 cities 1 units 15\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}, {\"civ\": 6, \"name\": \"Greeks\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "f",
+   "99:Spearmen 70,12 hp 10/10 civ 6\n470:Spearmen 70,12 hp 10/10 civ 6\n706:Battering Ram 71,17 hp 10/10 civ 6\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "C",
+   "9:Ancyra 69,15 size 4 civ 6\n13:Khorsabad 103,33 size 2 civ 3\n14:Goreme 70,12 size 4 civ 6\n25:Alishar 67,13 size 3 civ 6\n26:Melitene 73,11 size 5 civ 0\n46:Karatepe 65,15 size 3 civ 6\n47:Senjirli 68,10 size 3 civ 6\n63:Carchemish 67,17 size 1 civ 6\n"
+  ],
+  [
+   "m 618 69,15",
+   "QUESTION {\"ask\": \"emissary\", \"civ\": 6, \"default\": 0, \"gold\": 0, \"section\": \"EMISSARY\"} -> {'answer': 1}\nResearch choices 30 Bronze Weapons, 32 Fishing, 33 Improved Harness, 50 Civil Service, 84 Land Trade, 90 Horseback Archery\nQUESTION {\"ask\": \"research\", \"default\": 30} -> {'answer': 30}\n> m 618 69,15: occupied 9 0 | 618:Mursilis I* 69,15 hp 20/20 mv 3.75\n  * civ 6 says RID0 0 About { civ: None, advance: None, offered: None, rows: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }\n"
+  ],
+  [
+   "m 52 69,15",
+   "> m 52 69,15: moved | 52:Swordsmen 69,15 hp 10/10 mv 0\n"
+  ],
+  [
+   "fort 52",
+   "> fort 52: fortified | 52:Swordsmen 69,15 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 3 food +0 sh 0 tax 1 builds Battering Ram 2/50 price 211 units 10 [Palace,School of Scribes,City Walls]\n9:Ancyra 69,15 size 3 food +2 sh 9 tax 4 builds Temple 0/40 price 160 units 2 [Barracks,Barter System,School of Scribes,Governor's Palace,City Walls,Aqueduct,Artisan Quarter,Harbor]\n"
+  ],
+  [
+   "s",
+   "turn 421 1415 B.C. difficulty 2 barbarians 1 gold 175 tax 5 lux 0 sci 5 cities 2 units 15\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}, {\"civ\": 6, \"name\": \"Greeks\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "build 9 Battering Ram",
+   "> build 9 Battering Ram: prod-set\n"
+  ],
+  [
+   "m 383 71,15",
+   "> m 383 71,15: moved | 383:Swordsmen 71,15 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 383",
+   "> fort 383: fortified | 383:Swordsmen 71,15 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 6's Battering Ram attacked at 71,15: won, we lost [\"Swordsmen\"]\n  * civ 6's Bronze Infantry I attacked at 69,15: beaten off, we lost []\nturn 422 1410 B.C. difficulty 2 barbarians 1 gold 167 tax 5 lux 0 sci 5 cities 2 units 14\n"
+  ],
+  [
+   "s",
+   "turn 422 1410 B.C. difficulty 2 barbarians 1 gold 167 tax 5 lux 0 sci 5 cities 2 units 14\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}, {\"civ\": 6, \"name\": \"Greeks\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 3 food +0 sh 1 tax 1 builds Battering Ram 3/50 price 204 units 9 [Palace,School of Scribes,City Walls]\n9:Ancyra 69,15 size 3 food +3 sh 6 tax 4 builds Battering Ram 6/50 price 184 units 2 [Barracks,Barter System,School of Scribes,Governor's Palace,City Walls,Aqueduct,Artisan Quarter,Harbor]\n"
+  ],
+  [
+   "u Mursilis",
+   "618:Mursilis I* 69,15 hp 19/20 mv 4\n"
+  ],
+  [
+   "f",
+   "523:Farmers 68,12 hp 20/20 civ 6\n603:Farmers 68,12 hp 20/20 civ 6\n99:Spearmen 70,12 hp 10/10 civ 6\n470:Spearmen 70,12 hp 10/10 civ 6\n350:Spearmen 67,13 hp 10/10 civ 6\n485:Early Chariot* 66,16 hp 10/10 civ 6\n566:Battering Ram 68,16 hp 10/10 civ 6\n697:Spearmen 67,17 hp 10/10 civ 6\n688:Bronze Infantry I* 71,17 hp 5/10 civ 6\n706:Battering Ram 71,17 hp 9/10 civ 6\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "victory",
+   "> victory: {\"turn\": 422, \"remaining\": 282, \"thresholds\": {\"decisive_defeat\": 1, \"decisive_victory\": 7, \"marginal_defeat\": 3, \"marginal_victory\": 5, \"protagonist\": null}, \"held\": 1, \"target\": 5, \"margin\": -4, \"required\": 4, \"available_upper_bound\": 7, \"advice\": \"gain points\"}\n"
+  ],
+  [
+   "odds 618 68,16",
+   "> odds 618 68,16: {\"unit\": 618, \"target\": [68, 16], \"seen\": [566], \"win_estimate\": 1.0, \"adjacent\": true, \"moves_left\": 16, \"stack_mates\": [52], \"walls\": null, \"defender_estimate\": 566, \"attack\": 108, \"defence\": 12, \"firepower\": [2, 1], \"mean_hp_if_won\": 18.68, \"mean_hp_lost\": 0.32, \"veteran\": true, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": true, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "m 618 68,16",
+   "> m 618 68,16: attack won | 618:Mursilis I* 69,15 hp 18/20 mv 3\n"
+  ],
+  [
+   "odds 618 67,17",
+   "> odds 618 67,17: {\"unit\": 618, \"target\": [67, 17], \"seen\": [697], \"win_estimate\": 1.0, \"adjacent\": false, \"moves_left\": 12, \"stack_mates\": [52], \"walls\": true, \"defender_estimate\": 697, \"attack\": 108, \"defence\": 48, \"firepower\": [2, 1], \"mean_hp_if_won\": 16.53, \"mean_hp_lost\": 1.47, \"veteran\": true, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "fort 618",
+   "> fort 618: fortified | 618:Mursilis I* 69,15 hp 18/20 mv 0 F\n"
+  ],
+  [
+   "build 0 Swordsmen",
+   "> build 0 Swordsmen: prod-set\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 423 1405 B.C. difficulty 2 barbarians 1 gold 161 tax 5 lux 0 sci 5 cities 2 units 14\n"
+  ],
+  [
+   "s",
+   "turn 423 1405 B.C. difficulty 2 barbarians 1 gold 161 tax 5 lux 0 sci 5 cities 2 units 14\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}, {\"civ\": 6, \"name\": \"Greeks\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "f",
+   "523:Farmers 68,12 hp 20/20 civ 6\n603:Farmers 68,12 hp 20/20 civ 6\n99:Spearmen 70,12 hp 10/10 civ 6\n470:Spearmen 70,12 hp 10/10 civ 6\n762:Chariot I 70,12 hp 10/10 civ 6\n350:Spearmen 67,13 hp 10/10 civ 6\n688:Bronze Infantry I* 71,15 hp 5/10 civ 6\n485:Early Chariot* 66,16 hp 10/10 civ 6\n706:Battering Ram 70,16 hp 9/10 civ 6\n697:Spearmen 67,17 hp 10/10 civ 6\n517:Ladder Tower 68,18 hp 10/10 civ 6\n703:Battering Ram* 68,18 hp 9/10 civ 6\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "odds 618 70,16",
+   "> odds 618 70,16: {\"unit\": 618, \"target\": [70, 16], \"seen\": [706], \"win_estimate\": 1.0, \"adjacent\": true, \"moves_left\": 16, \"stack_mates\": [52], \"walls\": null, \"defender_estimate\": 706, \"attack\": 108, \"defence\": 8, \"firepower\": [2, 1], \"mean_hp_if_won\": 17.78, \"mean_hp_lost\": 0.22, \"veteran\": true, \"defender_veteran\": false, \"terrain_defence\": 2, \"river\": false, \"assumption\": \"visible duel, city defenders assumed fortified, current movement; legality and unseen modifiers unknown\"}\n"
+  ],
+  [
+   "m 618 70,16",
+   "> m 618 70,16: attack won | 618:Mursilis I* 69,15 hp 18/20 mv 3 F\n"
+  ],
+  [
+   "m 618 68,16",
+   "> m 618 68,16: moved | 618:Mursilis I* 68,16 hp 18/20 mv 2.75 F\n"
+  ],
+  [
+   "m 618 67,17",
+   "> m 618 67,17: attack won | 618:Mursilis I* 68,16 hp 17/20 mv 1.75 F\n"
+  ],
+  [
+   "m 618 67,17",
+   "QUESTION {\"ask\": \"emissary\", \"civ\": 6, \"default\": 0, \"gold\": 0, \"section\": \"EMISSARY\"} -> {'answer': 1}\n> m 618 67,17: occupied 63 0 | 618:Mursilis I* 67,17 hp 20/20 mv 0.75 F\n  * civ 6 says RID0 0 About { civ: None, advance: None, offered: None, rows: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"emissary\", \"civ\": 4, \"default\": 0, \"gold\": 0, \"section\": \"EMISSARY\"} -> {'answer': 1}\n[423] civ 4: CANCELTREATY1 0 -> no\nQUESTION {\"ask\": \"emissary\", \"civ\": 4, \"default\": 0, \"gold\": 0, \"section\": \"CANCELTREATY1\"} -> {'answer': 0}\n> e:   * Scenario event reports an Egyptian marriage proposal and a payment.\n  * civ 6's Chariot I attacked at 69,15: beaten off, we lost []\n  * civ 6's Battering Ram attacked at 67,17: beaten off, we lost []\n  * Greek units pillage at 71,15.\n  * civ 6's Ladder Tower attacked at 67,17: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 67,17: beaten off, we lost []\n  * Carchemish grew\n  * civ 4 says RID0 0 About { civ: None, advance: None, offered: None, rows: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }\nturn 424 1400 B.C. difficulty 2 barbarians 1 gold 255 tax 5 lux 0 sci 5 cities 3 units 14\n"
+  ],
+  [
+   "s",
+   "turn 424 1400 B.C. difficulty 2 barbarians 1 gold 255 tax 5 lux 0 sci 5 cities 3 units 14\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}, {\"civ\": 4, \"name\": \"Egyptians\", \"relation\": \"War\", \"talks\": true}, {\"civ\": 6, \"name\": \"Greeks\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 3 food +0 sh 1 tax 1 builds Swordsmen 5/30 price 81 units 9 [Palace,School of Scribes,City Walls]\n9:Ancyra 69,15 size 3 food +2 sh 7 tax 6 builds Battering Ram 20/50 price 105 units 1 [Barracks,Barter System,School of Scribes,Governor's Palace,City Walls,Aqueduct,Artisan Quarter,Harbor]\n63:Carchemish 67,17 size 2 food +2 sh 1 tax 4 builds Spearmen 1/20 price 56 units 1 [Barter System,City Walls,Artisan Quarter,Harbor]\n"
+  ],
+  [
+   "u Mursilis",
+   "618:Mursilis I* 67,17 hp 10/20 mv 2 F\n"
+  ],
+  [
+   "build 63 Skirmishers",
+   "> build 63 Skirmishers: prod-set\n"
+  ],
+  [
+   "buy 63",
+   "> buy 63: production-bought\n"
+  ],
+  [
+   "build 9 Skirmishers",
+   "> build 9 Skirmishers: prod-set\n"
+  ],
+  [
+   "buy 9",
+   "> buy 9: REFUSED production is already funded\n"
+  ],
+  [
+   "m 618 68,16",
+   "> m 618 68,16: moved | 618:Mursilis I* 68,16 hp 10/20 mv 1 F\n"
+  ],
+  [
+   "odds 618 68,18",
+   "> odds 618 68,18: {\"unit\": 618, \"target\": [68, 18], \"seen\": [], \"win_estimate\": null, \"adjacent\": true, \"moves_left\": 4, \"stack_mates\": [], \"walls\": null, \"reason\": \"defenders, terrain or HP unknown\"}\n"
+  ],
+  [
+   "m 618 68,18",
+   "> m 618 68,18: moved | 618:Mursilis I* 68,18 hp 10/20 mv 0 F\n"
+  ],
+  [
+   "m 618 67,17",
+   "> m 618 67,17: REFUSED no moves left\n"
+  ],
+  [
+   "fort 618",
+   "> fort 618: fortified | 618:Mursilis I* 68,18 hp 10/20 mv 0 F\n"
+  ],
+  [
+   "e",
+   "> e:   * Egyptian Diplomats destroyed School of Scribes in Hattusas.\n  * civ 6's Chariot I attacked at 69,15: beaten off, we lost []\n  * civ 6's Bronze Infantry I attacked at 73,15: beaten off, we lost []\n  * civ 6's Early Chariot attacked at 69,15: beaten off, we lost []\n  * civ 6's Bronze Infantry I attacked at 68,18: beaten off, we lost []\n  * Carchemish built a unit\n  * Ancyra built a unit\nturn 425 1395 B.C. difficulty 2 barbarians 1 gold 226 tax 5 lux 0 sci 5 cities 3 units 16\n"
+  ],
+  [
+   "s",
+   "turn 425 1395 B.C. difficulty 2 barbarians 1 gold 226 tax 5 lux 0 sci 5 cities 3 units 16\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}, {\"civ\": 4, \"name\": \"Egyptians\", \"relation\": \"War\", \"talks\": true}, {\"civ\": 6, \"name\": \"Greeks\", \"relation\": \"War\", \"talks\": true}]\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 3 food +0 sh 1 tax 1 builds Swordsmen 6/30 price 76 units 9 [Palace,City Walls]\n9:Ancyra 69,15 size 3 food +2 sh 7 tax 6 builds Skirmishers 0/10 price 50 units 2 [Barracks,Barter System,School of Scribes,Governor's Palace,City Walls,Aqueduct,Artisan Quarter,Harbor]\n63:Carchemish 67,17 size 2 food +2 sh 1 tax 4 builds Skirmishers 0/10 price 50 units 1 [Barter System,City Walls,Artisan Quarter,Harbor]\n"
+  ],
+  [
+   "victory",
+   "> victory: {\"turn\": 425, \"remaining\": 279, \"thresholds\": {\"decisive_defeat\": 1, \"decisive_victory\": 7, \"marginal_defeat\": 3, \"marginal_victory\": 5, \"protagonist\": null}, \"held\": 1, \"target\": 5, \"margin\": -4, \"required\": 4, \"available_upper_bound\": 7, \"advice\": \"gain points\"}\n"
+  ],
+  [
+   "reply clear",
+   "Queued replies cleared"
+  ],
+  [
+   "research-next clear",
+   "Research priorities []"
+  ]
+ ],
+ "game": {
+  "scenario": "Scenario/AE3500 5Y Hittites Prince Roving/AE-3500B.SCN",
+  "civ": 1,
+  "seed": 32101,
+  "policy": "original-units-1",
+  "commit": "7a85c9db",
+  "corrections": 5389025430,
+  "difficulty": 2,
+  "barbarian_level": 1,
+  "orders": [
+   {
+    "action": "rates",
+    "tax": 4,
+    "science": 6
+   },
+   {
+    "action": "goto",
+    "unit": 1,
+    "to": [
+     69,
+     15
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 2,
+    "to": [
+     69,
+     15
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 1
+   },
+   {
+    "action": "fortify",
+    "unit": 2
+   },
+   {
+    "action": "build",
+    "city": 0,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 2
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 108,
+    "to": [
+     70,
+     12
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 2,
+    "to": [
+     70,
+     12
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 64,
+    "to": [
+     73,
+     19
+    ]
+   },
+   {
+    "action": "build",
+    "city": 0,
+    "unit_type": 5
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 24
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 1,
+    "to": [
+     73,
+     19
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 112
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 108
+   },
+   {
+    "action": "fortify",
+    "unit": 2
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 64
+   },
+   {
+    "action": "build",
+    "city": 0,
+    "unit_type": 0
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 1
+   },
+   {
+    "action": "build",
+    "city": 15,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 65
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 28,
+    "to": [
+     75,
+     17
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 64,
+    "to": [
+     67,
+     13
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 113,
+    "to": [
+     77,
+     23
+    ]
+   },
+   {
+    "action": "build",
+    "city": 15,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 13
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 102,
+    "to": [
+     75,
+     17
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 121,
+    "to": [
+     67,
+     13
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 18,
+    "to": [
+     73,
+     11
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 113,
+    "to": [
+     81,
+     23
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 102
+   },
+   {
+    "action": "fortify",
+    "unit": 28
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 121
+   },
+   {
+    "action": "fortify",
+    "unit": 64
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 18
+   },
+   {
+    "action": "build",
+    "city": 15,
+    "unit_type": 5
+   },
+   {
+    "action": "goto",
+    "unit": 113,
+    "to": [
+     91,
+     25
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 22
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 18,
+    "to": [
+     73,
+     11
+    ]
+   },
+   {
+    "action": "build",
+    "city": 26,
+    "unit_type": 5
+   },
+   {
+    "action": "buy",
+    "city": 26
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 18
+   },
+   {
+    "action": "fortify",
+    "unit": 99
+   },
+   {
+    "action": "goto",
+    "unit": 113,
+    "to": [
+     103,
+     29
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 86
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 136,
+    "to": [
+     77,
+     17
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 88
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 8,
+    "to": [
+     65,
+     15
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 75,
+    "to": [
+     68,
+     10
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 130,
+    "to": [
+     63,
+     13
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 99,
+    "to": [
+     68,
+     10
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 18,
+    "to": [
+     77,
+     17
+    ]
+   },
+   {
+    "action": "build",
+    "city": 26,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 8
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 75
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 130
+   },
+   {
+    "action": "goto",
+    "unit": 136,
+    "to": [
+     79,
+     17
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 18,
+    "to": [
+     79,
+     17
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 112,
+    "to": [
+     65,
+     15
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 64,
+    "to": [
+     63,
+     13
+    ]
+   },
+   {
+    "action": "buy",
+    "city": 26
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 11
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 136
+   },
+   {
+    "action": "fortify",
+    "unit": 18
+   },
+   {
+    "action": "goto",
+    "unit": 63,
+    "to": [
+     77,
+     17
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 158,
+    "to": [
+     71,
+     9
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 187,
+    "to": [
+     67,
+     17
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 99,
+    "to": [
+     71,
+     9
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 28,
+    "to": [
+     67,
+     17
+    ]
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "improvement": 6
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "improvement": 6
+   },
+   {
+    "action": "build",
+    "city": 0,
+    "improvement": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 9
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 158
+   },
+   {
+    "action": "fortify",
+    "unit": 99
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 187
+   },
+   {
+    "action": "fortify",
+    "unit": 28
+   },
+   {
+    "action": "goto",
+    "unit": 63,
+    "to": [
+     91,
+     25
+    ]
+   },
+   {
+    "action": "build",
+    "city": 14,
+    "improvement": 6
+   },
+   {
+    "action": "build",
+    "city": 25,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 12
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 26,
+    "improvement": 6
+   },
+   {
+    "action": "build",
+    "city": 48,
+    "improvement": 6
+   },
+   {
+    "action": "buy",
+    "city": 48
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 54
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 63,
+    "to": [
+     77,
+     21
+    ]
+   },
+   {
+    "action": "build",
+    "city": 47,
+    "improvement": 8
+   },
+   {
+    "action": "build",
+    "city": 46,
+    "improvement": 8
+   },
+   {
+    "action": "build",
+    "city": 63,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 47
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 63,
+    "to": [
+     81,
+     23
+    ]
+   },
+   {
+    "action": "build",
+    "city": 53,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "revolution",
+    "unit": 0
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 28,
+    "to": [
+     75,
+     17
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 25,
+    "to": [
+     75,
+     17
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 84,
+    "to": [
+     75,
+     17
+    ]
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 28
+   },
+   {
+    "action": "fortify",
+    "unit": 25
+   },
+   {
+    "action": "fortify",
+    "unit": 84
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "revolution",
+    "unit": 0
+   },
+   {
+    "answer": 2
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 87
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "rates",
+    "tax": 3,
+    "science": 7
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 41
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 63,
+    "to": [
+     79,
+     17
+    ]
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 23
+   },
+   {
+    "action": "build",
+    "city": 48,
+    "unit_type": 23
+   },
+   {
+    "action": "goto",
+    "unit": 167,
+    "to": [
+     60,
+     14
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 113,
+    "to": [
+     68,
+     6
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 136,
+    "to": [
+     63,
+     17
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 36
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 167
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 113
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 136
+   },
+   {
+    "action": "goto",
+    "unit": 64,
+    "to": [
+     63,
+     17
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 112,
+    "to": [
+     60,
+     14
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 63,
+    "to": [
+     81,
+     23
+    ]
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 16
+   },
+   {
+    "action": "build",
+    "city": 48,
+    "unit_type": 16
+   },
+   {
+    "answer": 27
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 16
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 30,
+    "to": [
+     73,
+     11
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 70,
+    "to": [
+     73,
+     11
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 71,
+    "to": [
+     73,
+     11
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 92,
+    "to": [
+     73,
+     11
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 231,
+    "to": [
+     73,
+     11
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 142,
+    "to": [
+     73,
+     11
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 28,
+    "to": [
+     73,
+     11
+    ]
+   },
+   {
+    "action": "build",
+    "city": 48,
+    "unit_type": 16
+   },
+   {
+    "action": "build",
+    "city": 15,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 29
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 220,
+    "to": [
+     71,
+     11
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 62,
+    "to": [
+     71,
+     11
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 246,
+    "to": [
+     71,
+     11
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "buy",
+    "city": 99
+   },
+   {
+    "action": "rates",
+    "tax": 4,
+    "science": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 18
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 79,
+    "to": [
+     73,
+     15
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 81,
+    "to": [
+     73,
+     15
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 98,
+    "to": [
+     73,
+     15
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 54,
+    "to": [
+     69,
+     15
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 129,
+    "to": [
+     63,
+     13
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 167,
+    "to": [
+     67,
+     17
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 109,
+    "to": [
+     68,
+     10
+    ]
+   },
+   {
+    "action": "build",
+    "city": 0,
+    "unit_type": 4
+   },
+   {
+    "action": "build",
+    "city": 48,
+    "unit_type": 4
+   },
+   {
+    "action": "rates",
+    "tax": 4,
+    "science": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 91
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 220,
+    "to": [
+     73,
+     15
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 142,
+    "to": [
+     73,
+     15
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 220,
+    "to": [
+     73,
+     15
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 142
+   },
+   {
+    "action": "fortify",
+    "unit": 383
+   },
+   {
+    "action": "rates",
+    "tax": 5,
+    "science": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 0,
+    "unit_type": 24
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 24
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 2
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "talk",
+    "civ": 6
+   },
+   {
+    "action": "fortify",
+    "unit": 220
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 618,
+    "to": [
+     74,
+     14
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 618,
+    "to": [
+     73,
+     13
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 567,
+    "to": [
+     71,
+     15
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 567
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 618,
+    "to": [
+     72,
+     14
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 618,
+    "to": [
+     71,
+     13
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 220,
+    "to": [
+     71,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 220,
+    "to": [
+     70,
+     16
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 567,
+    "to": [
+     71,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 567,
+    "to": [
+     70,
+     14
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 567,
+    "to": [
+     69,
+     15
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 618,
+    "to": [
+     70,
+     14
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 618,
+    "to": [
+     69,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 618,
+    "to": [
+     69,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 52,
+    "to": [
+     71,
+     15
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 30
+   },
+   {
+    "action": "move",
+    "unit": 618,
+    "to": [
+     69,
+     15
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 52,
+    "to": [
+     69,
+     15
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 52
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 24
+   },
+   {
+    "action": "move",
+    "unit": 383,
+    "to": [
+     71,
+     15
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 383
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 618,
+    "to": [
+     68,
+     16
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 618
+   },
+   {
+    "action": "build",
+    "city": 0,
+    "unit_type": 4
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "move",
+    "unit": 618,
+    "to": [
+     70,
+     16
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 618,
+    "to": [
+     68,
+     16
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 618,
+    "to": [
+     67,
+     17
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "move",
+    "unit": 618,
+    "to": [
+     67,
+     17
+    ]
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 63,
+    "unit_type": 5
+   },
+   {
+    "action": "buy",
+    "city": 63
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 5
+   },
+   {
+    "action": "move",
+    "unit": 618,
+    "to": [
+     68,
+     16
+    ]
+   },
+   {
+    "action": "move",
+    "unit": 618,
+    "to": [
+     68,
+     18
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 618
+   },
+   {
+    "action": "end_turn"
+   }
+  ]
+ }
+}

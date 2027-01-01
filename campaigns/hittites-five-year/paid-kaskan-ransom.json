@@ -1,0 +1,2463 @@
+{
+ "practice": true,
+ "source": "ae5-h-32101",
+ "parent": "before-kaskan-ransom",
+ "question": "Pay the first demand and fortify the nearest relief guard.",
+ "summary": "turn 216 2440 B.C. difficulty 2 barbarians 1 gold 257 tax 3 lux 0 sci 7 cities 11 units 20",
+ "visible_sha256": "a47e323dac082ccf4bd7295df9223f0c16dc470717b6492c858126c37ca582e8",
+ "commands": [
+  [
+   "s",
+   "turn 61 3215 B.C. difficulty 2 barbarians 1 gold 168 tax 4 lux 0 sci 6 cities 7 units 8\n[]\n"
+  ],
+  [
+   "u Skirmishers",
+   "2:Skirmishers* 70,12 hp 10/10 mv 2 F\n64:Skirmishers 67,13 hp 10/10 mv 2 F\n112:Skirmishers 69,15 hp 10/10 mv 2 F\n28:Skirmishers 75,17 hp 10/10 mv 2 F\n1:Skirmishers 73,19 hp 10/10 mv 2 F\n18:Skirmishers 73,19 hp 10/10 mv 2\n113:Skirmishers 90,26 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "b 73 12 3",
+   "     67  69  71  73  75  77  79  \n  9:     p   p   p%  p%          \n 10:   h   p   p%  h   p%      \n 11: h   p   p%  @0  g           \n 12:   p   @1  p%  p   p       \n 13: @1  p   p%  g   p           \n 14:   p   p%  p   h   f       \n 15: p   @1  g   @1  h   h       \n"
+  ],
+  [
+   "reply {\"answer\":1}",
+   "\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"ransom\", \"city\": 26, \"default\": 0, \"gold\": 86} -> {'answer': 1}\nResearch choices 22 Domestication, 47 Masonry, 86 Organized Warfare, 88 Writing\nQUESTION {\"ask\": \"research\", \"default\": 22} -> {'answer': 22}\n> e:   * Scenario event message recorded in play.\n  * Discovery(13)\nturn 62 3210 B.C. difficulty 2 barbarians 1 gold 86 tax 4 lux 0 sci 6 cities 7 units 8\n"
+  ],
+  [
+   "s",
+   "turn 62 3210 B.C. difficulty 2 barbarians 1 gold 86 tax 4 lux 0 sci 6 cities 7 units 8\n[]\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 1 food +2 sh 3 tax 1 builds Farmers 32/40 price 19 units 1 [Palace,City Walls]\n9:Ancyra 69,15 size 1 food +2 sh 3 tax 2 builds Farmers 28/40 price 31 units 1 []\n14:Goreme 70,12 size 1 food +2 sh 2 tax 1 builds Farmers 18/40 price 68 units 1 []\n15:Kussara 73,19 size 1 food +0 sh 1 tax 1 builds Skirmishers 3/10 price 16 units 2 []\n24:Kanesh 75,17 size 1 food +1 sh 3 tax 0 builds Farmers 12/40 price 95 units 1 []\n25:Alishar 67,13 size 1 food +2 sh 2 tax 0 builds Farmers 8/40 price 115 units 1 []\n26:Melitene 73,11 size 1 food +2 sh 2 tax 0 builds Farmers 8/40 price 115 units 0 []\n"
+  ],
+  [
+   "g 18 73,11",
+   "> g 18 73,11: goto-set | 18:Skirmishers 71,15 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "build 26 Skirmishers",
+   "> build 26 Skirmishers: prod-set\n"
+  ],
+  [
+   "buy 26",
+   "> buy 26: production-bought\n"
+  ],
+  [
+   "e",
+   "> e:   * Melitene built a unit\nturn 63 3205 B.C. difficulty 2 barbarians 1 gold 86 tax 4 lux 0 sci 6 cities 7 units 9\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 64 3200 B.C. difficulty 2 barbarians 1 gold 90 tax 4 lux 0 sci 6 cities 7 units 9\n"
+  ],
+  [
+   "s",
+   "turn 64 3200 B.C. difficulty 2 barbarians 1 gold 90 tax 4 lux 0 sci 6 cities 7 units 9\n[]\n"
+  ],
+  [
+   "u Skirmishers",
+   "18:Skirmishers 73,11 hp 10/10 mv 0\n99:Skirmishers 73,11 hp 10/10 mv 2\n2:Skirmishers* 70,12 hp 10/10 mv 2 F\n64:Skirmishers 67,13 hp 10/10 mv 2 F\n112:Skirmishers 69,15 hp 10/10 mv 2 F\n28:Skirmishers 75,17 hp 10/10 mv 2 F\n1:Skirmishers 73,19 hp 10/10 mv 2 F\n113:Skirmishers 91,25 hp 10/10 mv 2\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 13, 24, 65], \"gold\": 90, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 96, \"research_progress\": 22, \"researching\": 22, \"science\": 6, \"tax\": 4, \"city_science\": 9, \"research_name\": \"Domestication\"}"
+  ],
+  [
+   "fort 18",
+   "> fort 18: fortified | 18:Skirmishers 73,11 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "fort 99",
+   "> fort 99: fortified | 99:Skirmishers 73,11 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "research-next 86 88 47",
+   "Research priorities [86, 88, 47]"
+  ],
+  [
+   "g 113 103,29",
+   "> g 113 103,29: goto-set | 113:Skirmishers 94,28 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 65 3195 B.C. difficulty 2 barbarians 1 gold 94 tax 4 lux 0 sci 6 cities 7 units 9\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 66 3190 B.C. difficulty 2 barbarians 1 gold 98 tax 4 lux 0 sci 6 cities 7 units 9\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"emissary\", \"civ\": 3, \"default\": 0, \"gold\": 0, \"section\": \"EMISSARY\"} -> {'answer': 1}\n[66] civ 3: PROPOSEPEACE 0 -> no\nQUESTION {\"ask\": \"emissary\", \"civ\": 3, \"default\": 0, \"gold\": 0, \"section\": \"PROPOSEPEACE\"} -> {'answer': 0}\n[66] civ 3: CASHFORPEACE 100 -> yes\nQUESTION {\"ask\": \"emissary\", \"civ\": 3, \"default\": 0, \"gold\": 100, \"section\": \"CASHFORPEACE\"} -> {'answer': 1}\n> e:   * civ 3 says TREATY 0 About { civ: None, advance: None, offered: None, rows: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }\nturn 67 3185 B.C. difficulty 2 barbarians 1 gold 202 tax 4 lux 0 sci 6 cities 7 units 9\n"
+  ],
+  [
+   "e",
+   "> e:   * Melitene built a unit\nturn 68 3180 B.C. difficulty 2 barbarians 1 gold 206 tax 4 lux 0 sci 6 cities 7 units 10\n"
+  ],
+  [
+   "e",
+   "> e:   * Kussara built a unit\nturn 69 3175 B.C. difficulty 2 barbarians 1 gold 210 tax 4 lux 0 sci 6 cities 7 units 11\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 70 3170 B.C. difficulty 2 barbarians 1 gold 214 tax 4 lux 0 sci 6 cities 7 units 11\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 71 3165 B.C. difficulty 2 barbarians 1 gold 218 tax 4 lux 0 sci 6 cities 7 units 11\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 72 3160 B.C. difficulty 2 barbarians 1 gold 222 tax 4 lux 0 sci 6 cities 7 units 11\n"
+  ],
+  [
+   "e",
+   "Research choices 23 The Plow, 32 Fishing, 47 Masonry, 86 Organized Warfare, 88 Writing\nQUESTION {\"ask\": \"research\", \"default\": 23} -> {'answer': 86}\n> e:   * Hattusas grew\n  * Hattusas built a unit\n  * Discovery(22)\nturn 73 3155 B.C. difficulty 2 barbarians 1 gold 226 tax 4 lux 0 sci 6 cities 7 units 12\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 1 food +1 sh 2 tax 1 builds Farmers 0/40 price 320 units 2 [Palace,City Walls]\n9:Ancyra 69,15 size 1 food +2 sh 3 tax 2 builds Farmers 61/40 price None units 1 []\n14:Goreme 70,12 size 1 food +2 sh 2 tax 1 builds Farmers 40/40 price None units 1 []\n15:Kussara 73,19 size 1 food +0 sh 0 tax 1 builds Skirmishers 0/10 price 50 units 2 []\n24:Kanesh 75,17 size 1 food +1 sh 3 tax 0 builds Farmers 45/40 price None units 1 []\n25:Alishar 67,13 size 1 food +2 sh 2 tax 0 builds Farmers 30/40 price 25 units 1 []\n26:Melitene 73,11 size 1 food +2 sh 1 tax 0 builds Skirmishers 5/10 price 11 units 3 []\n"
+  ],
+  [
+   "u Farmers",
+   "136:Farmers 73,15 hp 20/20 mv 1\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n114:Spearmen 103,33 hp 10/10 civ 3\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 13, 22, 24, 65], \"gold\": 226, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 112, \"research_progress\": 7, \"researching\": 86, \"science\": 6, \"tax\": 4, \"city_science\": 9, \"research_name\": \"Organized Warfare\"}"
+  ],
+  [
+   "research-next 88 47 11",
+   "Research priorities [88, 47, 11]"
+  ],
+  [
+   "build 15 Horsemen",
+   "> build 15 Horsemen: cannot; ['Farmers', 'Skirmishers', 'Ziggurat of Ur', 'Artisan Quarter', 'Palace']\n"
+  ],
+  [
+   "g 136 77,17",
+   "> g 136 77,17: goto-set | 136:Farmers 75,15 hp 20/20 mv 0 goto\n"
+  ],
+  [
+   "g 113 114,34",
+   "> g 113 114,34: REFUSED a zone of control bars that step\n"
+  ],
+  [
+   "e",
+   "> e:   * Ancyra grew\n  * Ancyra built a unit\nturn 74 3150 B.C. difficulty 2 barbarians 1 gold 230 tax 4 lux 0 sci 6 cities 7 units 13\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 75 3145 B.C. difficulty 2 barbarians 1 gold 234 tax 4 lux 0 sci 6 cities 7 units 13\n"
+  ],
+  [
+   "e",
+   "> e:   * Goreme grew\n  * Goreme built a unit\nturn 76 3140 B.C. difficulty 2 barbarians 1 gold 238 tax 4 lux 0 sci 6 cities 7 units 14\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 77 3135 B.C. difficulty 2 barbarians 1 gold 242 tax 4 lux 0 sci 6 cities 7 units 14\n"
+  ],
+  [
+   "e",
+   "> e:   * Melitene built a unit\nturn 78 3130 B.C. difficulty 2 barbarians 1 gold 246 tax 4 lux 0 sci 6 cities 7 units 15\n"
+  ],
+  [
+   "e",
+   "> e:   * Melitene grew\n  * Alishar grew\n  * Alishar built a unit\nturn 79 3125 B.C. difficulty 2 barbarians 1 gold 250 tax 4 lux 0 sci 6 cities 7 units 16\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event reports a new Minoan colony.\nturn 80 3120 B.C. difficulty 2 barbarians 1 gold 254 tax 4 lux 0 sci 6 cities 7 units 16\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 81 3115 B.C. difficulty 2 barbarians 1 gold 258 tax 4 lux 0 sci 6 cities 7 units 16\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 82 3110 B.C. difficulty 2 barbarians 1 gold 262 tax 4 lux 0 sci 6 cities 7 units 16\n"
+  ],
+  [
+   "e",
+   "> e:   * Melitene built a unit\nturn 83 3105 B.C. difficulty 2 barbarians 1 gold 266 tax 4 lux 0 sci 6 cities 7 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 84 3100 B.C. difficulty 2 barbarians 1 gold 270 tax 4 lux 0 sci 6 cities 7 units 17\n"
+  ],
+  [
+   "e",
+   "Research choices 11 Horse Training, 23 The Plow, 32 Fishing, 41 Leather Armor, 47 Masonry, 88 Writing\nQUESTION {\"ask\": \"research\", \"default\": 11} -> {'answer': 88}\n> e:   * Discovery(86)\nturn 85 3095 B.C. difficulty 2 barbarians 1 gold 274 tax 4 lux 0 sci 6 cities 7 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 86 3090 B.C. difficulty 2 barbarians 1 gold 278 tax 4 lux 0 sci 6 cities 7 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 87 3085 B.C. difficulty 2 barbarians 1 gold 282 tax 4 lux 0 sci 6 cities 7 units 17\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 1 food +1 sh 2 tax 1 builds Farmers 28/40 price 31 units 1 [Palace,City Walls]\n9:Ancyra 69,15 size 1 food +1 sh 2 tax 2 builds Farmers 26/40 price 37 units 2 []\n14:Goreme 70,12 size 1 food +1 sh 2 tax 1 builds Farmers 22/40 price 52 units 2 []\n15:Kussara 73,19 size 1 food +0 sh 0 tax 1 builds Skirmishers 0/10 price 50 units 2 []\n24:Kanesh 75,17 size 1 food +1 sh 3 tax 0 builds Farmers 87/40 price None units 1 []\n25:Alishar 67,13 size 1 food +1 sh 2 tax 0 builds Farmers 16/40 price 76 units 2 []\n26:Melitene 73,11 size 2 food +2 sh 1 tax 0 builds Skirmishers 4/10 price 13 units 5 []\n"
+  ],
+  [
+   "u Farmers",
+   "75:Farmers 70,12 hp 20/20 mv 1\n130:Farmers 67,13 hp 20/20 mv 1\n8:Farmers 69,15 hp 20/20 mv 1\n136:Farmers 77,17 hp 20/20 mv 1\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n114:Spearmen 103,33 hp 10/10 civ 3\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 13, 22, 24, 65, 86], \"gold\": 282, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 128, \"research_progress\": 21, \"researching\": 88, \"science\": 6, \"tax\": 4, \"city_science\": 9, \"research_name\": \"Writing\"}"
+  ],
+  [
+   "research-next 9 11 47",
+   "Research priorities [9, 11, 47]"
+  ],
+  [
+   "found 136",
+   "> found 136: REFUSED too close to a city\n"
+  ],
+  [
+   "g 8 65,15",
+   "> g 8 65,15: goto-set | 8:Farmers 67,15 hp 20/20 mv 0 goto\n"
+  ],
+  [
+   "g 75 68,10",
+   "> g 75 68,10: goto-set | 75:Farmers 68,12 hp 20/20 mv 0 goto\n"
+  ],
+  [
+   "g 130 63,13",
+   "> g 130 63,13: goto-set | 130:Farmers 65,13 hp 20/20 mv 0 goto\n"
+  ],
+  [
+   "g 99 68,10",
+   "> g 99 68,10: goto-set | 99:Skirmishers 69,11 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "g 18 77,17",
+   "> g 18 77,17: goto-set | 18:Skirmishers 75,13 hp 10/10 mv 0 goto\n"
+  ],
+  [
+   "build 26 City Walls",
+   "> build 26 City Walls: prod-set\n"
+  ],
+  [
+   "build 15 Spearmen",
+   "> build 15 Spearmen: cannot; ['Farmers', 'Skirmishers', 'Ziggurat of Ur', 'Artisan Quarter', 'City Walls', 'Palace']\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 88 3080 B.C. difficulty 2 barbarians 1 gold 286 tax 4 lux 0 sci 6 cities 7 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 89 3075 B.C. difficulty 2 barbarians 1 gold 290 tax 4 lux 0 sci 6 cities 7 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 90 3070 B.C. difficulty 2 barbarians 1 gold 294 tax 4 lux 0 sci 6 cities 7 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 91 3065 B.C. difficulty 2 barbarians 1 gold 298 tax 4 lux 0 sci 6 cities 7 units 17\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event reports a storm and unrest at Hattusas.\nturn 92 3060 B.C. difficulty 2 barbarians 1 gold 302 tax 4 lux 0 sci 6 cities 7 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 93 3055 B.C. difficulty 2 barbarians 1 gold 306 tax 4 lux 0 sci 6 cities 7 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 94 3050 B.C. difficulty 2 barbarians 1 gold 310 tax 4 lux 0 sci 6 cities 7 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 95 3045 B.C. difficulty 2 barbarians 1 gold 314 tax 4 lux 0 sci 6 cities 7 units 17\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event reports Hittite recruitment.\nturn 96 3040 B.C. difficulty 2 barbarians 1 gold 318 tax 4 lux 0 sci 6 cities 7 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 97 3035 B.C. difficulty 2 barbarians 1 gold 322 tax 4 lux 0 sci 6 cities 7 units 18\n"
+  ],
+  [
+   "s",
+   "turn 97 3035 B.C. difficulty 2 barbarians 1 gold 322 tax 4 lux 0 sci 6 cities 7 units 18\n[{\"civ\": 3, \"name\": \"Assyrians\", \"relation\": \"Peace\", \"talks\": false}]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 13, 22, 23, 24, 65, 86], \"gold\": 322, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 162, \"research_progress\": 111, \"researching\": 88, \"science\": 6, \"tax\": 4, \"city_science\": 9, \"research_name\": \"Writing\"}"
+  ],
+  [
+   "u Farmers",
+   "75:Farmers 68,10 hp 20/20 mv 1\n130:Farmers 63,13 hp 20/20 mv 1\n8:Farmers 65,15 hp 20/20 mv 1\n136:Farmers 77,17 hp 20/20 mv 1\n"
+  ],
+  [
+   "research-next 11 47 9",
+   "Research priorities [11, 47, 9]"
+  ],
+  [
+   "found 8",
+   "QUESTION {\"ask\": \"city_name\", \"default\": 1, \"text\": \"Karatepe\"} -> {'answer': 1}\n> found 8: None\n"
+  ],
+  [
+   "found 75",
+   "QUESTION {\"ask\": \"city_name\", \"default\": 1, \"text\": \"Senjirli\"} -> {'answer': 1}\n> found 75: None\n"
+  ],
+  [
+   "found 130",
+   "QUESTION {\"ask\": \"city_name\", \"default\": 1, \"text\": \"Tarsus\"} -> {'answer': 1}\n> found 130: None\n"
+  ],
+  [
+   "g 136 79,17",
+   "> g 136 79,17: goto-set | 136:Farmers 79,17 hp 20/20 mv 0\n"
+  ],
+  [
+   "g 18 79,17",
+   "> g 18 79,17: goto-set | 18:Skirmishers 79,17 hp 10/10 mv 0\n"
+  ],
+  [
+   "g 112 65,15",
+   "> g 112 65,15: goto-set | 112:Skirmishers 65,15 hp 10/10 mv 0\n"
+  ],
+  [
+   "g 64 63,13",
+   "> g 64 63,13: goto-set | 64:Skirmishers 63,13 hp 10/10 mv 0\n"
+  ],
+  [
+   "buy 26",
+   "> buy 26: production-bought\n"
+  ],
+  [
+   "build 24 City Walls",
+   "> build 24 City Walls: prod-set\n"
+  ],
+  [
+   "u Chariot",
+   "63:Early Chariot 71,15 hp 10/10 mv 3\n"
+  ],
+  [
+   "e",
+   "> e:   * Melitene built City Walls\nturn 98 3030 B.C. difficulty 2 barbarians 1 gold 191 tax 4 lux 0 sci 6 cities 10 units 15\n"
+  ],
+  [
+   "e",
+   "> e:   * Kanesh grew\nturn 99 3025 B.C. difficulty 2 barbarians 1 gold 196 tax 4 lux 0 sci 6 cities 10 units 15\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 100 3020 B.C. difficulty 2 barbarians 1 gold 201 tax 4 lux 0 sci 6 cities 10 units 15\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 101 3015 B.C. difficulty 2 barbarians 1 gold 206 tax 4 lux 0 sci 6 cities 10 units 15\n"
+  ],
+  [
+   "e",
+   "Research choices 6 Food Surplus, 11 Horse Training, 32 Fishing, 41 Leather Armor, 47 Masonry\nQUESTION {\"ask\": \"research\", \"default\": 6} -> {'answer': 11}\n> e:   * Kanesh built City Walls\n  * Discovery(88)\nturn 102 3010 B.C. difficulty 2 barbarians 1 gold 210 tax 4 lux 0 sci 6 cities 10 units 15\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 103 3005 B.C. difficulty 2 barbarians 1 gold 214 tax 4 lux 0 sci 6 cities 10 units 15\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 104 3000 B.C. difficulty 2 barbarians 1 gold 218 tax 4 lux 0 sci 6 cities 10 units 15\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 105 2995 B.C. difficulty 2 barbarians 1 gold 222 tax 4 lux 0 sci 6 cities 10 units 15\n"
+  ],
+  [
+   "e",
+   "> e:   * Ancyra grew\n  * Ancyra built a unit\nturn 106 2990 B.C. difficulty 2 barbarians 1 gold 226 tax 4 lux 0 sci 6 cities 10 units 16\n"
+  ],
+  [
+   "e",
+   "> e:   * Goreme grew\n  * Goreme built a unit\nturn 107 2985 B.C. difficulty 2 barbarians 1 gold 230 tax 4 lux 0 sci 6 cities 10 units 17\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 1 food +1 sh 2 tax 1 builds Farmers 68/40 price None units 1 [Palace,City Walls]\n9:Ancyra 69,15 size 1 food +1 sh 2 tax 2 builds Farmers 2/40 price 148 units 1 []\n14:Goreme 70,12 size 1 food +1 sh 2 tax 1 builds Farmers 0/40 price 320 units 2 []\n15:Kussara 73,19 size 1 food +0 sh 0 tax 1 builds Skirmishers 0/10 price 50 units 2 []\n24:Kanesh 75,17 size 2 food +0 sh 5 tax 0 builds City Walls 25/80 price 110 units 1 [City Walls]\n25:Alishar 67,13 size 1 food +2 sh 2 tax 0 builds Farmers 56/40 price None units 0 []\n26:Melitene 73,11 size 2 food +2 sh 1 tax 0 builds City Walls 9/80 price 142 units 3 [City Walls]\n46:Karatepe 65,15 size 1 food +2 sh 2 tax 0 builds Farmers 20/40 price 60 units 1 []\n47:Senjirli 68,10 size 1 food +2 sh 2 tax 0 builds Farmers 20/40 price 60 units 1 []\n48:Tarsus 63,13 size 1 food +1 sh 3 tax 2 builds Farmers 30/40 price 25 units 1 []\n"
+  ],
+  [
+   "u Farmers",
+   "158:Farmers 70,12 hp 20/20 mv 1\n187:Farmers 69,15 hp 20/20 mv 1\n136:Farmers 79,17 hp 20/20 mv 1\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 13, 22, 23, 24, 65, 86, 88], \"gold\": 230, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 180, \"research_progress\": 69, \"researching\": 11, \"science\": 6, \"tax\": 4, \"city_science\": 12, \"research_name\": \"Horse Training\"}"
+  ],
+  [
+   "research-next 9 47 36",
+   "Research priorities [9, 47, 36]"
+  ],
+  [
+   "found 136",
+   "QUESTION {\"ask\": \"city_name\", \"default\": 1, \"text\": \"Alalakh\"} -> {'answer': 1}\n> found 136: None\n"
+  ],
+  [
+   "fort 18",
+   "> fort 18: fortified | 18:Skirmishers 79,17 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "g 63 77,17",
+   "> g 63 77,17: goto-set | 63:Early Chariot 73,19 hp 10/10 mv 0.75\n"
+  ],
+  [
+   "g 158 71,9",
+   "> g 158 71,9: goto-set | 158:Farmers 71,11 hp 20/20 mv 0 goto\n"
+  ],
+  [
+   "g 187 67,17",
+   "> g 187 67,17: goto-set | 187:Farmers 68,16 hp 20/20 mv 0 goto\n"
+  ],
+  [
+   "g 99 71,9",
+   "> g 99 71,9: goto-set | 99:Skirmishers 71,9 hp 10/10 mv 0\n"
+  ],
+  [
+   "g 28 67,17",
+   "> g 28 67,17: goto-set | 28:Skirmishers 73,17 hp 10/10 mv 0\n"
+  ],
+  [
+   "improve 9 6",
+   "prod-set"
+  ],
+  [
+   "improve 24 6",
+   "prod-set"
+  ],
+  [
+   "improve 0 6",
+   "prod-set"
+  ],
+  [
+   "e",
+   "> e: \nturn 108 2980 B.C. difficulty 2 barbarians 1 gold 234 tax 4 lux 0 sci 6 cities 11 units 16\n"
+  ],
+  [
+   "e",
+   "> e:   * Melitene grew\n  * Alishar grew\n  * Alishar built a unit\nturn 109 2975 B.C. difficulty 2 barbarians 1 gold 238 tax 4 lux 0 sci 6 cities 11 units 17\n"
+  ],
+  [
+   "e",
+   "> e:   * Hattusas grew\nturn 110 2970 B.C. difficulty 2 barbarians 1 gold 242 tax 4 lux 0 sci 6 cities 11 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 111 2965 B.C. difficulty 2 barbarians 1 gold 246 tax 4 lux 0 sci 6 cities 11 units 17\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event reports steppe horsemen moving south.\nturn 112 2960 B.C. difficulty 2 barbarians 1 gold 250 tax 4 lux 0 sci 6 cities 11 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 113 2955 B.C. difficulty 2 barbarians 1 gold 254 tax 4 lux 0 sci 6 cities 11 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 114 2950 B.C. difficulty 2 barbarians 1 gold 258 tax 4 lux 0 sci 6 cities 11 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 115 2945 B.C. difficulty 2 barbarians 1 gold 262 tax 4 lux 0 sci 6 cities 11 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 116 2940 B.C. difficulty 2 barbarians 1 gold 266 tax 4 lux 0 sci 6 cities 11 units 17\n"
+  ],
+  [
+   "e",
+   "Research choices 6 Food Surplus, 9 Ceremonial Burial, 32 Fishing, 36 Horseback Riding, 41 Leather Armor, 47 Masonry, 87 The Wheel\nQUESTION {\"ask\": \"research\", \"default\": 6} -> {'answer': 9}\n> e:   * civ 0's unit attacked at 103,31: won, we lost [\"Skirmishers\"]\n  * Discovery(11)\nturn 117 2935 B.C. difficulty 2 barbarians 1 gold 270 tax 4 lux 0 sci 6 cities 11 units 16\n"
+  ],
+  [
+   "e",
+   "> e:   * Senjirli grew\n  * Karatepe grew\n  * Senjirli built a unit\n  * Karatepe built a unit\n  * Kanesh built School of Scribes\nturn 118 2930 B.C. difficulty 2 barbarians 1 gold 273 tax 4 lux 0 sci 6 cities 11 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 119 2925 B.C. difficulty 2 barbarians 1 gold 276 tax 4 lux 0 sci 6 cities 11 units 18\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event reports a new Minoan colony.\nturn 120 2920 B.C. difficulty 2 barbarians 1 gold 279 tax 4 lux 0 sci 6 cities 11 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 121 2915 B.C. difficulty 2 barbarians 1 gold 282 tax 4 lux 0 sci 6 cities 11 units 18\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 11, 13, 22, 23, 24, 65, 86, 88], \"gold\": 282, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 198, \"research_progress\": 57, \"researching\": 9, \"science\": 6, \"tax\": 4, \"city_science\": 12, \"research_name\": \"Ceremonial Burial\"}"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "victory",
+   "> victory: {\"turn\": 121, \"remaining\": 583, \"thresholds\": {\"decisive_defeat\": 1, \"decisive_victory\": 7, \"marginal_defeat\": 3, \"marginal_victory\": 5, \"protagonist\": null}, \"held\": 1, \"target\": 5, \"margin\": -4, \"required\": 4, \"available_upper_bound\": 7, \"advice\": \"gain points\"}\n"
+  ],
+  [
+   "research-next 12 47 36",
+   "Research priorities [12, 47, 36]"
+  ],
+  [
+   "found 158",
+   "QUESTION {\"ask\": \"city_name\", \"default\": 1, \"text\": \"Aleppo\"} -> {'answer': 1}\n> found 158: None\n"
+  ],
+  [
+   "fort 99",
+   "> fort 99: fortified | 99:Skirmishers 71,9 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "found 187",
+   "QUESTION {\"ask\": \"city_name\", \"default\": 1, \"text\": \"Carchemish\"} -> {'answer': 1}\n> found 187: None\n"
+  ],
+  [
+   "fort 28",
+   "> fort 28: fortified | 28:Skirmishers 73,17 hp 10/10 mv 0 F\n"
+  ],
+  [
+   "build 24 Horsemen",
+   "> build 24 Horsemen: cannot; ['Farmers', 'Skirmishers', 'Ziggurat of Ur', 'Artisan Quarter', 'Granary', 'Palace']\n"
+  ],
+  [
+   "build 15 Horsemen",
+   "> build 15 Horsemen: cannot; ['Farmers', 'Skirmishers', 'Ziggurat of Ur', 'Artisan Quarter', 'City Walls', 'School of Scribes', 'Granary', 'Palace']\n"
+  ],
+  [
+   "g 63 91,25",
+   "> g 63 91,25: goto-set | 63:Early Chariot 74,20 hp 10/10 mv 2.75\n"
+  ],
+  [
+   "improve 14 6",
+   "prod-set"
+  ],
+  [
+   "improve 25 8",
+   "prod-set"
+  ],
+  [
+   "e",
+   "> e: \nturn 122 2910 B.C. difficulty 2 barbarians 1 gold 287 tax 4 lux 0 sci 6 cities 13 units 16\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event message recorded in play.\n  * Hattusas built School of Scribes\nturn 123 2905 B.C. difficulty 2 barbarians 1 gold 291 tax 4 lux 0 sci 6 cities 13 units 16\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 124 2900 B.C. difficulty 2 barbarians 1 gold 295 tax 4 lux 0 sci 6 cities 13 units 16\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 125 2895 B.C. difficulty 2 barbarians 1 gold 299 tax 4 lux 0 sci 6 cities 13 units 16\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 126 2890 B.C. difficulty 2 barbarians 1 gold 303 tax 4 lux 0 sci 6 cities 13 units 16\n"
+  ],
+  [
+   "e",
+   "> e:   * Kussara built a unit\nturn 127 2885 B.C. difficulty 2 barbarians 1 gold 307 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 128 2880 B.C. difficulty 2 barbarians 1 gold 311 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 129 2875 B.C. difficulty 2 barbarians 1 gold 315 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 130 2870 B.C. difficulty 2 barbarians 1 gold 319 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 131 2865 B.C. difficulty 2 barbarians 1 gold 323 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "Research choices 6 Food Surplus, 12 Code of Laws, 32 Fishing, 36 Horseback Riding, 41 Leather Armor, 47 Masonry, 87 The Wheel\nQUESTION {\"ask\": \"research\", \"default\": 6} -> {'answer': 12}\n> e:   * Scenario event reports movements by desert tribes.\n  * Discovery(9)\nturn 132 2860 B.C. difficulty 2 barbarians 1 gold 327 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 133 2855 B.C. difficulty 2 barbarians 1 gold 331 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "> e:   * Goreme grew\n  * Ancyra grew\nturn 134 2850 B.C. difficulty 2 barbarians 1 gold 335 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 135 2845 B.C. difficulty 2 barbarians 1 gold 339 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 136 2840 B.C. difficulty 2 barbarians 1 gold 343 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "> e:   * Ancyra built School of Scribes\nturn 137 2835 B.C. difficulty 2 barbarians 1 gold 346 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 2 food +2 sh 3 tax 1 builds School of Scribes 42/80 price 76 units 1 [Palace,School of Scribes,City Walls]\n9:Ancyra 69,15 size 2 food +1 sh 4 tax 2 builds School of Scribes 0/80 price 320 units 0 [School of Scribes]\n14:Goreme 70,12 size 2 food +1 sh 3 tax 1 builds School of Scribes 50/80 price 60 units 1 []\n15:Kussara 73,19 size 1 food +0 sh 0 tax 1 builds Skirmishers 0/10 price 50 units 3 []\n24:Kanesh 75,17 size 2 food +0 sh 5 tax 0 builds School of Scribes 95/80 price None units 0 [School of Scribes,City Walls]\n25:Alishar 67,13 size 1 food +1 sh 2 tax 0 builds City Walls 44/80 price 72 units 1 []\n26:Melitene 73,11 size 3 food +2 sh 2 tax 0 builds City Walls 68/80 price 24 units 3 [City Walls]\n46:Karatepe 65,15 size 1 food +1 sh 2 tax 0 builds Farmers 38/40 price 4 units 2 []\n47:Senjirli 68,10 size 1 food +1 sh 2 tax 0 builds Farmers 38/40 price 4 units 1 []\n48:Tarsus 63,13 size 1 food +1 sh 3 tax 2 builds Farmers 120/40 price None units 1 []\n53:Alalakh 79,17 size 1 food +1 sh 3 tax 0 builds Farmers 90/40 price None units 1 []\n62:Aleppo 71,9 size 1 food +1 sh 2 tax 1 builds Farmers 32/40 price 19 units 1 []\n63:Carchemish 67,17 size 1 food +1 sh 2 tax 1 builds Farmers 32/40 price 19 units 0 []\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 9, 11, 13, 22, 23, 24, 65, 86, 88], \"gold\": 346, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 240, \"research_progress\": 92, \"researching\": 12, \"science\": 6, \"tax\": 4, \"city_science\": 17, \"research_name\": \"Code of Laws\"}"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "research-next 54 47 36",
+   "Research priorities [54, 47, 36]"
+  ],
+  [
+   "improve 26 6",
+   "prod-set"
+  ],
+  [
+   "improve 48 6",
+   "prod-set"
+  ],
+  [
+   "buy 48",
+   "> buy 48: production-bought\n"
+  ],
+  [
+   "u Chariot",
+   "63:Early Chariot 74,20 hp 10/10 mv 3\n"
+  ],
+  [
+   "u Farmers",
+   "113:Farmers 68,10 hp 20/20 mv 1\n136:Farmers 67,13 hp 20/20 mv 1\n167:Farmers 65,15 hp 20/20 mv 1\n"
+  ],
+  [
+   "e",
+   "> e:   * Tarsus grew\n  * Tarsus built School of Scribes\nturn 138 2830 B.C. difficulty 2 barbarians 1 gold 308 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 139 2825 B.C. difficulty 2 barbarians 1 gold 310 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "> e:   * Hattusas grew\nturn 140 2820 B.C. difficulty 2 barbarians 1 gold 312 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 141 2815 B.C. difficulty 2 barbarians 1 gold 314 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 142 2810 B.C. difficulty 2 barbarians 1 gold 316 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "> e:   * Melitene built School of Scribes\nturn 143 2805 B.C. difficulty 2 barbarians 1 gold 317 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 144 2800 B.C. difficulty 2 barbarians 1 gold 318 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "Research choices 6 Food Surplus, 32 Fishing, 36 Horseback Riding, 41 Leather Armor, 47 Masonry, 54 Monarchy, 87 The Wheel\nQUESTION {\"ask\": \"research\", \"default\": 6} -> {'answer': 54}\n> e:   * Discovery(12)\nturn 145 2795 B.C. difficulty 2 barbarians 1 gold 319 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 146 2790 B.C. difficulty 2 barbarians 1 gold 320 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "> e:   * Goreme built School of Scribes\nturn 147 2785 B.C. difficulty 2 barbarians 1 gold 320 tax 4 lux 0 sci 6 cities 13 units 17\n"
+  ],
+  [
+   "e",
+   "> e:   * Alalakh grew\n  * Alalakh built a unit\nturn 148 2780 B.C. difficulty 2 barbarians 1 gold 320 tax 4 lux 0 sci 6 cities 13 units 18\n"
+  ],
+  [
+   "e",
+   "> e:   * Melitene grew\n  * Alishar grew\nturn 149 2775 B.C. difficulty 2 barbarians 1 gold 321 tax 4 lux 0 sci 6 cities 13 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 150 2770 B.C. difficulty 2 barbarians 1 gold 322 tax 4 lux 0 sci 6 cities 13 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 151 2765 B.C. difficulty 2 barbarians 1 gold 323 tax 4 lux 0 sci 6 cities 13 units 18\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 9, 11, 12, 13, 22, 23, 24, 65, 86, 88], \"gold\": 323, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 260, \"research_progress\": 132, \"researching\": 54, \"science\": 6, \"tax\": 4, \"city_science\": 21, \"research_name\": \"Monarchy\"}"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 3 food +1 sh 4 tax 1 builds School of Scribes 96/80 price None units 1 [Palace,School of Scribes,City Walls]\n9:Ancyra 69,15 size 2 food +1 sh 4 tax 2 builds School of Scribes 56/80 price 48 units 0 [School of Scribes]\n14:Goreme 70,12 size 2 food +1 sh 3 tax 1 builds School of Scribes 12/80 price 136 units 1 [School of Scribes]\n15:Kussara 73,19 size 1 food +0 sh 0 tax 1 builds Skirmishers 0/10 price 50 units 3 []\n24:Kanesh 75,17 size 2 food +0 sh 5 tax 0 builds School of Scribes 165/80 price None units 0 [School of Scribes,City Walls]\n25:Alishar 67,13 size 2 food +0 sh 3 tax 0 builds City Walls 75/80 price 10 units 1 []\n26:Melitene 73,11 size 4 food +1 sh 4 tax 1 builds School of Scribes 22/80 price 116 units 3 [School of Scribes,City Walls]\n46:Karatepe 65,15 size 1 food +1 sh 2 tax 0 builds Farmers 66/40 price None units 2 []\n47:Senjirli 68,10 size 1 food +1 sh 2 tax 0 builds Farmers 66/40 price None units 1 []\n48:Tarsus 63,13 size 2 food +0 sh 5 tax 2 builds School of Scribes 65/80 price 30 units 1 [School of Scribes]\n53:Alalakh 79,17 size 1 food +0 sh 3 tax 0 builds Farmers 9/40 price 110 units 2 []\n62:Aleppo 71,9 size 1 food +1 sh 2 tax 1 builds Farmers 60/40 price None units 1 []\n63:Carchemish 67,17 size 1 food +1 sh 2 tax 1 builds Farmers 60/40 price None units 0 []\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "research-next 54 47 36",
+   "Research priorities [54, 47, 36]"
+  ],
+  [
+   "g 63 77,21",
+   "> g 63 77,21: goto-set | 63:Early Chariot 77,21 hp 10/10 mv 0.75\n"
+  ],
+  [
+   "build 24 Spearmen",
+   "> build 24 Spearmen: cannot; ['Farmers', 'Skirmishers', 'Pyramids', 'Artisan Quarter', 'Temple', 'Granary', 'Palace']\n"
+  ],
+  [
+   "build 14 Spearmen",
+   "> build 14 Spearmen: cannot; ['Farmers', 'Skirmishers', 'Pyramids', 'Artisan Quarter', 'City Walls', 'Temple', 'Granary', 'Palace']\n"
+  ],
+  [
+   "improve 47 8",
+   "prod-set"
+  ],
+  [
+   "improve 46 8",
+   "prod-set"
+  ],
+  [
+   "improve 63 8",
+   "prod-set"
+  ],
+  [
+   "e",
+   "> e: \nturn 152 2760 B.C. difficulty 2 barbarians 1 gold 324 tax 4 lux 0 sci 6 cities 13 units 18\n"
+  ],
+  [
+   "e",
+   "> e:   * Alishar built City Walls\nturn 153 2755 B.C. difficulty 2 barbarians 1 gold 324 tax 4 lux 0 sci 6 cities 13 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 154 2750 B.C. difficulty 2 barbarians 1 gold 324 tax 4 lux 0 sci 6 cities 13 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 155 2745 B.C. difficulty 2 barbarians 1 gold 324 tax 4 lux 0 sci 6 cities 13 units 18\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event message recorded in play.\nturn 156 2740 B.C. difficulty 2 barbarians 1 gold 324 tax 4 lux 0 sci 6 cities 13 units 18\n"
+  ],
+  [
+   "e",
+   "Research choices 6 Food Surplus, 32 Fishing, 36 Horseback Riding, 41 Leather Armor, 47 Masonry, 50 Civil Service, 87 The Wheel\nQUESTION {\"ask\": \"research\", \"default\": 6} -> {'answer': 47}\n> e:   * Discovery(54)\nturn 157 2735 B.C. difficulty 2 barbarians 1 gold 324 tax 4 lux 0 sci 6 cities 13 units 18\n"
+  ],
+  [
+   "e",
+   "> e:   * Senjirli grew\n  * Karatepe grew\nturn 158 2730 B.C. difficulty 2 barbarians 1 gold 324 tax 4 lux 0 sci 6 cities 13 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 159 2725 B.C. difficulty 2 barbarians 1 gold 324 tax 4 lux 0 sci 6 cities 13 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 160 2720 B.C. difficulty 2 barbarians 1 gold 324 tax 4 lux 0 sci 6 cities 13 units 18\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event message recorded in play.\nturn 161 2715 B.C. difficulty 2 barbarians 1 gold 324 tax 4 lux 0 sci 6 cities 13 units 18\n"
+  ],
+  [
+   "e",
+   "> e:   * Carchemish grew\n  * Aleppo grew\n  * Aleppo built a unit\nturn 162 2710 B.C. difficulty 2 barbarians 1 gold 325 tax 4 lux 0 sci 6 cities 13 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 163 2705 B.C. difficulty 2 barbarians 1 gold 326 tax 4 lux 0 sci 6 cities 13 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 164 2700 B.C. difficulty 2 barbarians 1 gold 327 tax 4 lux 0 sci 6 cities 13 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 165 2695 B.C. difficulty 2 barbarians 1 gold 328 tax 4 lux 0 sci 6 cities 13 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 166 2690 B.C. difficulty 2 barbarians 1 gold 329 tax 4 lux 0 sci 6 cities 13 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 167 2685 B.C. difficulty 2 barbarians 1 gold 330 tax 4 lux 0 sci 6 cities 13 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 168 2680 B.C. difficulty 2 barbarians 1 gold 331 tax 4 lux 0 sci 6 cities 13 units 19\n"
+  ],
+  [
+   "e",
+   "> e:   * Senjirli built City Walls\n  * Karatepe built City Walls\nturn 169 2675 B.C. difficulty 2 barbarians 1 gold 330 tax 4 lux 0 sci 6 cities 13 units 19\n"
+  ],
+  [
+   "e",
+   "Research choices 6 Food Surplus, 32 Fishing, 36 Horseback Riding, 41 Leather Armor, 50 Civil Service, 87 The Wheel\nQUESTION {\"ask\": \"research\", \"default\": 6} -> {'answer': 6}\n> e:   * Discovery(47)\nturn 170 2670 B.C. difficulty 2 barbarians 1 gold 329 tax 4 lux 0 sci 6 cities 13 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 171 2665 B.C. difficulty 2 barbarians 1 gold 328 tax 4 lux 0 sci 6 cities 13 units 19\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 9, 11, 12, 13, 22, 23, 24, 47, 54, 65, 86, 88], \"gold\": 328, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 300, \"research_progress\": 32, \"researching\": 6, \"science\": 6, \"tax\": 4, \"city_science\": 22, \"research_name\": \"Food Surplus\"}"
+  ],
+  [
+   "u Chariot",
+   "63:Early Chariot 77,21 hp 10/10 mv 3\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "research-next 47 87 36",
+   "Research priorities [47, 87, 36]"
+  ],
+  [
+   "improve 24 2",
+   "REFUSED improvement unavailable"
+  ],
+  [
+   "buy 24",
+   "> buy 24: REFUSED production is already funded\n"
+  ],
+  [
+   "g 63 81,23",
+   "> g 63 81,23: goto-set | 63:Early Chariot 81,23 hp 10/10 mv 0\n"
+  ],
+  [
+   "improve 53 8",
+   "prod-set"
+  ],
+  [
+   "e",
+   "> e: \nturn 172 2660 B.C. difficulty 2 barbarians 1 gold 327 tax 4 lux 0 sci 6 cities 13 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 173 2655 B.C. difficulty 2 barbarians 1 gold 326 tax 4 lux 0 sci 6 cities 13 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 174 2650 B.C. difficulty 2 barbarians 1 gold 325 tax 4 lux 0 sci 6 cities 13 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 175 2645 B.C. difficulty 2 barbarians 1 gold 324 tax 4 lux 0 sci 6 cities 13 units 19\n"
+  ],
+  [
+   "e",
+   "> e:   * Carchemish built City Walls\nturn 176 2640 B.C. difficulty 2 barbarians 1 gold 322 tax 4 lux 0 sci 6 cities 13 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 177 2635 B.C. difficulty 2 barbarians 1 gold 320 tax 4 lux 0 sci 6 cities 13 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 178 2630 B.C. difficulty 2 barbarians 1 gold 318 tax 4 lux 0 sci 6 cities 13 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 179 2625 B.C. difficulty 2 barbarians 1 gold 316 tax 4 lux 0 sci 6 cities 13 units 19\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 0 took Alalakh, 0 gold, razed true\nturn 180 2620 B.C. difficulty 2 barbarians 1 gold 314 tax 4 lux 0 sci 6 cities 12 units 17\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 181 2615 B.C. difficulty 2 barbarians 1 gold 312 tax 4 lux 0 sci 6 cities 12 units 17\n"
+  ],
+  [
+   "e",
+   "> e:   * civ 0's unit attacked at 81,23: won, we lost [\"Early Chariot\"]\nturn 182 2610 B.C. difficulty 2 barbarians 1 gold 310 tax 4 lux 0 sci 6 cities 12 units 16\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 9, 11, 12, 13, 22, 23, 24, 47, 54, 65, 86, 88], \"gold\": 310, \"government\": 1, \"luxury\": 0, \"max_rate\": 6, \"research_cost\": 300, \"research_progress\": 274, \"researching\": 6, \"science\": 6, \"tax\": 4, \"city_science\": 22, \"research_name\": \"Food Surplus\"}"
+  ],
+  [
+   "u Stor",
+   "none\n"
+  ],
+  [
+   "u Chariot",
+   "none\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n165:Storm 74,18 hp 10/10 civ 0\n219:Bronze Infantry I 78,18 hp 4/10 civ 0\n"
+  ],
+  [
+   "revolution 0",
+   "> revolution 0: revolution-started | 0:Palace Guard* 73,15 hp 20/20 mv 0 F\n"
+  ],
+  [
+   "g 63 91,25",
+   "> g 63 91,25: REFUSED 63 is not there\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 183 2605 B.C. difficulty 2 barbarians 1 gold 310 tax 4 lux 0 sci 6 cities 12 units 16\n"
+  ],
+  [
+   "e",
+   "QUESTION {\"ask\": \"ransom\", \"city\": 24, \"default\": 0, \"gold\": 155} -> {'answer': 0}\nQUESTION {\"ask\": \"government\", \"default\": 2} -> {'answer': 2}\nQUESTION {\"ask\": \"rates\", \"default\": 0, \"luxury\": 0, \"science\": 6, \"tax\": 4} -> {'answer': 0}\n> e:   * civ 0 took Kanesh, 23 gold, razed false\nturn 184 2600 B.C. difficulty 2 barbarians 1 gold 287 tax 4 lux 0 sci 6 cities 11 units 16\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 185 2595 B.C. difficulty 2 barbarians 1 gold 288 tax 4 lux 0 sci 6 cities 11 units 16\n"
+  ],
+  [
+   "rates 3 7",
+   "> rates 3 7: rates-set\n"
+  ],
+  [
+   "research-next 87 36 41",
+   "Research priorities [87, 36, 41]"
+  ],
+  [
+   "improve 53 6",
+   "REFUSED improvement unavailable"
+  ],
+  [
+   "improve 26 2",
+   "REFUSED improvement unavailable"
+  ],
+  [
+   "build 24 Skirmishers",
+   "> build 24 Skirmishers: ? StopIteration \n"
+  ],
+  [
+   "g 167 60,14",
+   "> g 167 60,14: goto-set | 167:Farmers 63,15 hp 20/20 mv 0 goto\n"
+  ],
+  [
+   "g 113 68,6",
+   "> g 113 68,6: goto-set | 113:Farmers 68,8 hp 20/20 mv 0 goto\n"
+  ],
+  [
+   "g 136 63,17",
+   "> g 136 63,17: goto-set | 136:Farmers 67,15 hp 20/20 mv 0 goto\n"
+  ],
+  [
+   "e",
+   "Research choices 32 Fishing, 36 Horseback Riding, 41 Leather Armor, 50 Civil Service, 84 Land Trade, 87 The Wheel\nQUESTION {\"ask\": \"research\", \"default\": 32} -> {'answer': 87}\n> e:   * Kussara built a unit\n  * Discovery(6)\nturn 186 2590 B.C. difficulty 2 barbarians 1 gold 287 tax 3 lux 0 sci 7 cities 11 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 187 2585 B.C. difficulty 2 barbarians 1 gold 286 tax 3 lux 0 sci 7 cities 11 units 18\n"
+  ],
+  [
+   "e",
+   "> e:   * Goreme grew\nturn 188 2580 B.C. difficulty 2 barbarians 1 gold 285 tax 3 lux 0 sci 7 cities 11 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 189 2575 B.C. difficulty 2 barbarians 1 gold 284 tax 3 lux 0 sci 7 cities 11 units 18\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 190 2570 B.C. difficulty 2 barbarians 1 gold 283 tax 3 lux 0 sci 7 cities 11 units 18\n"
+  ],
+  [
+   "e",
+   "> e:   * Kussara built a unit\nturn 191 2565 B.C. difficulty 2 barbarians 1 gold 282 tax 3 lux 0 sci 7 cities 11 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 192 2560 B.C. difficulty 2 barbarians 1 gold 281 tax 3 lux 0 sci 7 cities 11 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 193 2555 B.C. difficulty 2 barbarians 1 gold 280 tax 3 lux 0 sci 7 cities 11 units 19\n"
+  ],
+  [
+   "e",
+   "> e:   * Ancyra grew\nturn 194 2550 B.C. difficulty 2 barbarians 1 gold 279 tax 3 lux 0 sci 7 cities 11 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 195 2545 B.C. difficulty 2 barbarians 1 gold 278 tax 3 lux 0 sci 7 cities 11 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 196 2540 B.C. difficulty 2 barbarians 1 gold 277 tax 3 lux 0 sci 7 cities 11 units 19\n"
+  ],
+  [
+   "e",
+   "Research choices 32 Fishing, 36 Horseback Riding, 41 Leather Armor, 50 Civil Service, 84 Land Trade\nQUESTION {\"ask\": \"research\", \"default\": 32} -> {'answer': 32}\n> e:   * Discovery(87)\nturn 197 2535 B.C. difficulty 2 barbarians 1 gold 276 tax 3 lux 0 sci 7 cities 11 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 198 2530 B.C. difficulty 2 barbarians 1 gold 275 tax 3 lux 0 sci 7 cities 11 units 19\n"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 3 food +1 sh 4 tax 1 builds School of Scribes 284/80 price None units 1 [Palace,School of Scribes,City Walls]\n9:Ancyra 69,15 size 3 food +0 sh 5 tax 2 builds School of Scribes 249/80 price None units 0 [School of Scribes]\n14:Goreme 70,12 size 3 food +2 sh 4 tax 1 builds School of Scribes 164/80 price None units 1 [School of Scribes]\n15:Kussara 73,19 size 1 food +0 sh 1 tax 1 builds Skirmishers 7/10 price 6 units 5 []\n25:Alishar 67,13 size 2 food +1 sh 3 tax 0 builds City Walls 135/80 price None units 0 [City Walls]\n26:Melitene 73,11 size 4 food +2 sh 3 tax 1 builds School of Scribes 201/80 price None units 3 [School of Scribes,City Walls]\n46:Karatepe 65,15 size 2 food +1 sh 3 tax 0 builds City Walls 87/80 price None units 1 [City Walls]\n47:Senjirli 68,10 size 2 food +1 sh 3 tax 0 builds City Walls 87/80 price None units 0 [City Walls]\n48:Tarsus 63,13 size 2 food +0 sh 7 tax 2 builds School of Scribes 326/80 price None units 1 [School of Scribes]\n62:Aleppo 71,9 size 1 food +0 sh 2 tax 1 builds Farmers 72/40 price None units 2 []\n63:Carchemish 67,17 size 2 food +0 sh 2 tax 1 builds City Walls 44/80 price 72 units 0 [City Walls]\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 9, 11, 12, 13, 22, 23, 24, 47, 54, 65, 86, 87, 88], \"gold\": 275, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 340, \"research_progress\": 27, \"researching\": 32, \"science\": 7, \"tax\": 3, \"city_science\": 27, \"research_name\": \"Fishing\"}"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n219:Bronze Infantry I 75,17 hp 10/10 civ 0\n232:Royal Envoy 75,17 hp 10/10 civ 0\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "research-next 41 87 36 27",
+   "Research priorities [41, 87, 36, 27]"
+  ],
+  [
+   "u Skirmishers",
+   "99:Skirmishers 71,9 hp 10/10 mv 2 F\n5:Skirmishers 73,11 hp 10/10 mv 2\n85:Skirmishers 73,11 hp 10/10 mv 2\n115:Skirmishers* 73,11 hp 10/10 mv 2\n2:Skirmishers* 70,12 hp 10/10 mv 2 F\n64:Skirmishers 63,13 hp 10/10 mv 2\n112:Skirmishers 65,15 hp 10/10 mv 2\n28:Skirmishers 73,17 hp 10/10 mv 2 F\n1:Skirmishers 73,19 hp 10/10 mv 2 F\n15:Skirmishers 73,19 hp 10/10 mv 2\n25:Skirmishers 73,19 hp 10/10 mv 2\n84:Skirmishers 73,19 hp 10/10 mv 2\n124:Skirmishers 73,19 hp 10/10 mv 2\n"
+  ],
+  [
+   "u Farmers",
+   "113:Farmers 68,6 hp 20/20 mv 1\n14:Farmers 71,9 hp 20/20 mv 1\n167:Farmers 60,14 hp 20/20 mv 1\n136:Farmers 63,17 hp 20/20 mv 1\n"
+  ],
+  [
+   "C",
+   "13:Khorsabad 103,33 size 2 civ 3\n24:Kanesh 75,17 size 1 civ 0\n"
+  ],
+  [
+   "b 75 17 4",
+   "     67  69  71  73  75  77  79  81  83  \n 13: @0  p   p%  g   p   p   p           \n 14:   p   p%  p   h   f   p   h       \n 15: p   @0  g   @1  h   h   h   h       \n 16:   p%  p   p   f   h   h   f   p   \n 17: @0  ~   p   fS  #02 h   f   p       \n 18:   p   ~   p   h!s m   f   p   p%  \n 19: p   p   p=  @5  m   f%  p%  p%      \n 20:   p   p   f%  h%  h%  f%  p%      \n 21:         p   h   h%  h   h   h   f   \n"
+  ],
+  [
+   "improve 0 2",
+   "REFUSED improvement unavailable"
+  ],
+  [
+   "improve 14 2",
+   "REFUSED improvement unavailable"
+  ],
+  [
+   "build 15 Skirmishers",
+   "> build 15 Skirmishers: prod-set\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 199 2525 B.C. difficulty 2 barbarians 1 gold 274 tax 3 lux 0 sci 7 cities 11 units 19\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 200 2520 B.C. difficulty 2 barbarians 1 gold 273 tax 3 lux 0 sci 7 cities 11 units 19\n"
+  ],
+  [
+   "e",
+   "> e:   * Kussara built a unit\nturn 201 2515 B.C. difficulty 2 barbarians 1 gold 272 tax 3 lux 0 sci 7 cities 11 units 20\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 202 2510 B.C. difficulty 2 barbarians 1 gold 271 tax 3 lux 0 sci 7 cities 11 units 20\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 203 2505 B.C. difficulty 2 barbarians 1 gold 270 tax 3 lux 0 sci 7 cities 11 units 20\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 204 2500 B.C. difficulty 2 barbarians 1 gold 269 tax 3 lux 0 sci 7 cities 11 units 20\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 205 2495 B.C. difficulty 2 barbarians 1 gold 268 tax 3 lux 0 sci 7 cities 11 units 20\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 206 2490 B.C. difficulty 2 barbarians 1 gold 267 tax 3 lux 0 sci 7 cities 11 units 20\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 207 2485 B.C. difficulty 2 barbarians 1 gold 266 tax 3 lux 0 sci 7 cities 11 units 20\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 208 2480 B.C. difficulty 2 barbarians 1 gold 265 tax 3 lux 0 sci 7 cities 11 units 20\n"
+  ],
+  [
+   "e",
+   "Research choices 36 Horseback Riding, 41 Leather Armor, 50 Civil Service, 79 The Sail, 84 Land Trade\nQUESTION {\"ask\": \"research\", \"default\": 36} -> {'answer': 41}\n> e:   * Discovery(32)\nturn 209 2475 B.C. difficulty 2 barbarians 1 gold 264 tax 3 lux 0 sci 7 cities 11 units 20\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 210 2470 B.C. difficulty 2 barbarians 1 gold 263 tax 3 lux 0 sci 7 cities 11 units 20\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 211 2465 B.C. difficulty 2 barbarians 1 gold 262 tax 3 lux 0 sci 7 cities 11 units 20\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 212 2460 B.C. difficulty 2 barbarians 1 gold 261 tax 3 lux 0 sci 7 cities 11 units 20\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 213 2455 B.C. difficulty 2 barbarians 1 gold 260 tax 3 lux 0 sci 7 cities 11 units 20\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 214 2450 B.C. difficulty 2 barbarians 1 gold 259 tax 3 lux 0 sci 7 cities 11 units 20\n"
+  ],
+  [
+   "e",
+   "> e:   * Scenario event reports steppe horsemen moving south.\nturn 215 2445 B.C. difficulty 2 barbarians 1 gold 258 tax 3 lux 0 sci 7 cities 11 units 20\n"
+  ],
+  [
+   "e",
+   "> e: \nturn 216 2440 B.C. difficulty 2 barbarians 1 gold 257 tax 3 lux 0 sci 7 cities 11 units 20\n"
+  ],
+  [
+   "research",
+   "{\"advances\": [0, 1, 2, 6, 9, 11, 12, 13, 22, 23, 24, 32, 47, 54, 65, 86, 87, 88], \"gold\": 257, \"government\": 2, \"luxury\": 0, \"max_rate\": 7, \"research_cost\": 396, \"research_progress\": 203, \"researching\": 41, \"science\": 7, \"tax\": 3, \"city_science\": 29, \"research_name\": \"Leather Armor\"}"
+  ],
+  [
+   "c",
+   "0:Hattusas 73,15 size 3 food +1 sh 4 tax 1 builds School of Scribes 356/80 price None units 1 [Palace,School of Scribes,City Walls]\n9:Ancyra 69,15 size 3 food +0 sh 5 tax 2 builds School of Scribes 339/80 price None units 0 [School of Scribes]\n14:Goreme 70,12 size 3 food +2 sh 4 tax 1 builds School of Scribes 236/80 price None units 1 [School of Scribes]\n15:Kussara 73,19 size 1 food +0 sh 0 tax 1 builds Skirmishers 0/10 price 50 units 6 []\n25:Alishar 67,13 size 2 food +1 sh 3 tax 0 builds City Walls 189/80 price None units 0 [City Walls]\n26:Melitene 73,11 size 4 food +1 sh 4 tax 1 builds School of Scribes 271/80 price None units 3 [School of Scribes,City Walls]\n46:Karatepe 65,15 size 2 food +1 sh 3 tax 0 builds City Walls 141/80 price None units 1 [City Walls]\n47:Senjirli 68,10 size 2 food +1 sh 3 tax 0 builds City Walls 141/80 price None units 0 [City Walls]\n48:Tarsus 63,13 size 2 food +0 sh 7 tax 2 builds School of Scribes 452/80 price None units 1 [School of Scribes]\n62:Aleppo 71,9 size 1 food +0 sh 2 tax 1 builds Farmers 108/40 price None units 2 []\n63:Carchemish 67,17 size 2 food +0 sh 2 tax 1 builds City Walls 80/80 price None units 0 [City Walls]\n"
+  ],
+  [
+   "f",
+   "36:Warriors 66,10 hp 10/10 civ 0\n219:Bronze Infantry I 75,17 hp 10/10 civ 0\n232:Royal Envoy 75,17 hp 10/10 civ 0\n165:Storm 74,18 hp 10/10 civ 0\n"
+  ],
+  [
+   "reply clear",
+   "Queued replies cleared"
+  ],
+  [
+   "research-next clear",
+   "Research priorities []"
+  ]
+ ],
+ "game": {
+  "scenario": "Scenario/AE3500 5Y Hittites Prince Roving/AE-3500B.SCN",
+  "civ": 1,
+  "seed": 32101,
+  "policy": "original-units-1",
+  "commit": "7a85c9db",
+  "corrections": 5389025430,
+  "difficulty": 2,
+  "barbarian_level": 1,
+  "orders": [
+   {
+    "action": "rates",
+    "tax": 4,
+    "science": 6
+   },
+   {
+    "action": "goto",
+    "unit": 1,
+    "to": [
+     69,
+     15
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 2,
+    "to": [
+     69,
+     15
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 1
+   },
+   {
+    "action": "fortify",
+    "unit": 2
+   },
+   {
+    "action": "build",
+    "city": 0,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 2
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 108,
+    "to": [
+     70,
+     12
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 2,
+    "to": [
+     70,
+     12
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 64,
+    "to": [
+     73,
+     19
+    ]
+   },
+   {
+    "action": "build",
+    "city": 0,
+    "unit_type": 5
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 24
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 1,
+    "to": [
+     73,
+     19
+    ]
+   },
+   {
+    "action": "fortify",
+    "unit": 112
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 108
+   },
+   {
+    "action": "fortify",
+    "unit": 2
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 64
+   },
+   {
+    "action": "build",
+    "city": 0,
+    "unit_type": 0
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 1
+   },
+   {
+    "action": "build",
+    "city": 15,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 65
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 28,
+    "to": [
+     75,
+     17
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 64,
+    "to": [
+     67,
+     13
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 113,
+    "to": [
+     77,
+     23
+    ]
+   },
+   {
+    "action": "build",
+    "city": 15,
+    "unit_type": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 13
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 102,
+    "to": [
+     75,
+     17
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 121,
+    "to": [
+     67,
+     13
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 18,
+    "to": [
+     73,
+     11
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 113,
+    "to": [
+     81,
+     23
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 102
+   },
+   {
+    "action": "fortify",
+    "unit": 28
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 121
+   },
+   {
+    "action": "fortify",
+    "unit": 64
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 18
+   },
+   {
+    "action": "build",
+    "city": 15,
+    "unit_type": 5
+   },
+   {
+    "action": "goto",
+    "unit": 113,
+    "to": [
+     91,
+     25
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 22
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 18,
+    "to": [
+     73,
+     11
+    ]
+   },
+   {
+    "action": "build",
+    "city": 26,
+    "unit_type": 5
+   },
+   {
+    "action": "buy",
+    "city": 26
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "fortify",
+    "unit": 18
+   },
+   {
+    "action": "fortify",
+    "unit": 99
+   },
+   {
+    "action": "goto",
+    "unit": 113,
+    "to": [
+     103,
+     29
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 86
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 136,
+    "to": [
+     77,
+     17
+    ]
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 88
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 8,
+    "to": [
+     65,
+     15
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 75,
+    "to": [
+     68,
+     10
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 130,
+    "to": [
+     63,
+     13
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 99,
+    "to": [
+     68,
+     10
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 18,
+    "to": [
+     77,
+     17
+    ]
+   },
+   {
+    "action": "build",
+    "city": 26,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 8
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 75
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 130
+   },
+   {
+    "action": "goto",
+    "unit": 136,
+    "to": [
+     79,
+     17
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 18,
+    "to": [
+     79,
+     17
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 112,
+    "to": [
+     65,
+     15
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 64,
+    "to": [
+     63,
+     13
+    ]
+   },
+   {
+    "action": "buy",
+    "city": 26
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 11
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 136
+   },
+   {
+    "action": "fortify",
+    "unit": 18
+   },
+   {
+    "action": "goto",
+    "unit": 63,
+    "to": [
+     77,
+     17
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 158,
+    "to": [
+     71,
+     9
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 187,
+    "to": [
+     67,
+     17
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 99,
+    "to": [
+     71,
+     9
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 28,
+    "to": [
+     67,
+     17
+    ]
+   },
+   {
+    "action": "build",
+    "city": 9,
+    "improvement": 6
+   },
+   {
+    "action": "build",
+    "city": 24,
+    "improvement": 6
+   },
+   {
+    "action": "build",
+    "city": 0,
+    "improvement": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 9
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 158
+   },
+   {
+    "action": "fortify",
+    "unit": 99
+   },
+   {
+    "answer": 1
+   },
+   {
+    "action": "found_city",
+    "unit": 187
+   },
+   {
+    "action": "fortify",
+    "unit": 28
+   },
+   {
+    "action": "goto",
+    "unit": 63,
+    "to": [
+     91,
+     25
+    ]
+   },
+   {
+    "action": "build",
+    "city": 14,
+    "improvement": 6
+   },
+   {
+    "action": "build",
+    "city": 25,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 12
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 26,
+    "improvement": 6
+   },
+   {
+    "action": "build",
+    "city": 48,
+    "improvement": 6
+   },
+   {
+    "action": "buy",
+    "city": 48
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 54
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 63,
+    "to": [
+     77,
+     21
+    ]
+   },
+   {
+    "action": "build",
+    "city": 47,
+    "improvement": 8
+   },
+   {
+    "action": "build",
+    "city": 46,
+    "improvement": 8
+   },
+   {
+    "action": "build",
+    "city": 63,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 47
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 6
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "goto",
+    "unit": 63,
+    "to": [
+     81,
+     23
+    ]
+   },
+   {
+    "action": "build",
+    "city": 53,
+    "improvement": 8
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "revolution",
+    "unit": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 0
+   },
+   {
+    "answer": 2
+   },
+   {
+    "answer": 0
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "rates",
+    "tax": 3,
+    "science": 7
+   },
+   {
+    "action": "goto",
+    "unit": 167,
+    "to": [
+     60,
+     14
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 113,
+    "to": [
+     68,
+     6
+    ]
+   },
+   {
+    "action": "goto",
+    "unit": 136,
+    "to": [
+     63,
+     17
+    ]
+   },
+   {
+    "answer": 87
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 32
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "build",
+    "city": 15,
+    "unit_type": 5
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "answer": 41
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   },
+   {
+    "action": "end_turn"
+   }
+  ]
+ }
+}

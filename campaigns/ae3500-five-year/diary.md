@@ -1,5 +1,7 @@
 # Ancient Empires 3500 BC · five-year test
 
+[All-seven results and review](all-seven.md) covers the later Prince attempts and branches.
+
 Compare the five-year build with the archived ten-year attempts. Prince (2), Roving Bands (1), and `original-units-1` rivals. Persia uses seed 32105 and Evnt-P. Greece uses seed 32106 and Evnt-G. The original goals and objective thresholds carry over. The variant scores at T704 and grants 700 actionable turns. It doubles the final beaker cost and uses the original shield prices. [Scenario files on Drive](https://drive.google.com/file/d/1YN8Nm4yIfu9xVHMdxHObZWZ1wj5iswCH/view?usp=drivesdk)
 
 Start with the same known settlements and rate order. Compare after the same number of played turns and again at the same calendar year. Use the additional time to plan guarded expansion in Persia and a workable transport base in Greece. If the greater calendar time only yields idle shields, unsupported units, or more hostile forces, revise the plan before treating the variant as easier. A scripted attack moving from T130 to T260 should still occur in 2220 BC.
